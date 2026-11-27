@@ -1,0 +1,5431 @@
+{
+  "meta": {
+    "source": "OpenAlex (CC0)",
+    "snapshot_date": "2026-11",
+    "window": "1950–2024",
+    "definition": "75 年顶级期刊/顶会白名单 × 时间检验引用门槛（>20 次被引）",
+    "global_total_works": 362472,
+    "global_country_count": 200,
+    "planned_fields": 60,
+    "mvp_fields": 5
+  },
+  "intro_points": [
+    {
+      "name": "Harvard University",
+      "cc": "US",
+      "lat": 42.375,
+      "lon": -71.106,
+      "w": 69889598
+    },
+    {
+      "name": "Centre National de la Recherche Scientifique",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 58516118
+    },
+    {
+      "name": "Chinese Academy of Sciences",
+      "cc": "CN",
+      "lat": 39.907,
+      "lon": 116.397,
+      "w": 39727881
+    },
+    {
+      "name": "Stanford University",
+      "cc": "US",
+      "lat": 37.424,
+      "lon": -122.166,
+      "w": 39575975
+    },
+    {
+      "name": "Massachusetts Institute of Technology",
+      "cc": "US",
+      "lat": 42.375,
+      "lon": -71.106,
+      "w": 32400792
+    },
+    {
+      "name": "University of California, Berkeley",
+      "cc": "US",
+      "lat": 37.872,
+      "lon": -122.273,
+      "w": 31255504
+    },
+    {
+      "name": "University of Washington",
+      "cc": "US",
+      "lat": 47.606,
+      "lon": -122.332,
+      "w": 30792441
+    },
+    {
+      "name": "University of Oxford",
+      "cc": "GB",
+      "lat": 51.752,
+      "lon": -1.256,
+      "w": 30577824
+    },
+    {
+      "name": "National Institutes of Health",
+      "cc": "US",
+      "lat": 38.981,
+      "lon": -77.1,
+      "w": 30552059
+    },
+    {
+      "name": "University of Michigan",
+      "cc": "US",
+      "lat": 42.278,
+      "lon": -83.741,
+      "w": 30326977
+    },
+    {
+      "name": "Johns Hopkins University",
+      "cc": "US",
+      "lat": 39.29,
+      "lon": -76.612,
+      "w": 30017820
+    },
+    {
+      "name": "University of California, Los Angeles",
+      "cc": "US",
+      "lat": 34.052,
+      "lon": -118.244,
+      "w": 29126175
+    },
+    {
+      "name": "University of Toronto",
+      "cc": "CA",
+      "lat": 43.706,
+      "lon": -79.399,
+      "w": 28791052
+    },
+    {
+      "name": "University of Cambridge",
+      "cc": "GB",
+      "lat": 52.2,
+      "lon": 0.117,
+      "w": 26836639
+    },
+    {
+      "name": "University of Pennsylvania",
+      "cc": "US",
+      "lat": 39.952,
+      "lon": -75.164,
+      "w": 25541978
+    },
+    {
+      "name": "Columbia University",
+      "cc": "US",
+      "lat": 40.714,
+      "lon": -74.006,
+      "w": 24723471
+    },
+    {
+      "name": "University College London",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 24626492
+    },
+    {
+      "name": "Inserm",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 23804062
+    },
+    {
+      "name": "Yale University",
+      "cc": "US",
+      "lat": 41.308,
+      "lon": -72.928,
+      "w": 23379667
+    },
+    {
+      "name": "University of California San Diego",
+      "cc": "US",
+      "lat": 32.716,
+      "lon": -117.165,
+      "w": 23018967
+    },
+    {
+      "name": "University of California, San Francisco",
+      "cc": "US",
+      "lat": 37.775,
+      "lon": -122.419,
+      "w": 21523388
+    },
+    {
+      "name": "University of Minnesota",
+      "cc": "US",
+      "lat": 44.98,
+      "lon": -93.264,
+      "w": 21123127
+    },
+    {
+      "name": "Cornell University",
+      "cc": "US",
+      "lat": 42.441,
+      "lon": -76.497,
+      "w": 20894483
+    },
+    {
+      "name": "University of Wisconsin–Madison",
+      "cc": "US",
+      "lat": 43.073,
+      "lon": -89.401,
+      "w": 20584926
+    },
+    {
+      "name": "Imperial College London",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 19426491
+    },
+    {
+      "name": "University of Chicago",
+      "cc": "US",
+      "lat": 41.85,
+      "lon": -87.65,
+      "w": 18204423
+    },
+    {
+      "name": "Howard Hughes Medical Institute",
+      "cc": "US",
+      "lat": 39.003,
+      "lon": -77.071,
+      "w": 18020601
+    },
+    {
+      "name": "Northwestern University",
+      "cc": "US",
+      "lat": 42.041,
+      "lon": -87.69,
+      "w": 17519183
+    },
+    {
+      "name": "The University of Tokyo",
+      "cc": "JP",
+      "lat": 35.69,
+      "lon": 139.692,
+      "w": 17504901
+    },
+    {
+      "name": "Massachusetts General Hospital",
+      "cc": "US",
+      "lat": 42.358,
+      "lon": -71.06,
+      "w": 17488311
+    },
+    {
+      "name": "University of Illinois Urbana-Champaign",
+      "cc": "US",
+      "lat": 40.111,
+      "lon": -88.207,
+      "w": 17404992
+    },
+    {
+      "name": "University of British Columbia",
+      "cc": "CA",
+      "lat": 49.25,
+      "lon": -123.119,
+      "w": 17322264
+    },
+    {
+      "name": "University of North Carolina at Chapel Hill",
+      "cc": "US",
+      "lat": 35.913,
+      "lon": -79.056,
+      "w": 16774041
+    },
+    {
+      "name": "New York University",
+      "cc": "US",
+      "lat": 40.714,
+      "lon": -74.006,
+      "w": 16702796
+    },
+    {
+      "name": "Washington University in St. Louis",
+      "cc": "US",
+      "lat": 38.627,
+      "lon": -90.198,
+      "w": 16582296
+    },
+    {
+      "name": "Brigham and Women's Hospital",
+      "cc": "US",
+      "lat": 42.358,
+      "lon": -71.06,
+      "w": 15989600
+    },
+    {
+      "name": "University of Pittsburgh",
+      "cc": "US",
+      "lat": 40.441,
+      "lon": -79.996,
+      "w": 15921841
+    },
+    {
+      "name": "Pennsylvania State University",
+      "cc": "US",
+      "lat": 40.793,
+      "lon": -77.86,
+      "w": 15716229
+    },
+    {
+      "name": "The Ohio State University",
+      "cc": "US",
+      "lat": 39.961,
+      "lon": -82.999,
+      "w": 15548564
+    },
+    {
+      "name": "Duke University",
+      "cc": "US",
+      "lat": 35.994,
+      "lon": -78.899,
+      "w": 15177780
+    },
+    {
+      "name": "University of California, Davis",
+      "cc": "US",
+      "lat": 38.545,
+      "lon": -121.741,
+      "w": 15090250
+    },
+    {
+      "name": "The University of Melbourne",
+      "cc": "AU",
+      "lat": -37.814,
+      "lon": 144.963,
+      "w": 14928545
+    },
+    {
+      "name": "Princeton University",
+      "cc": "US",
+      "lat": 40.349,
+      "lon": -74.659,
+      "w": 14659079
+    },
+    {
+      "name": "McGill University",
+      "cc": "CA",
+      "lat": 45.509,
+      "lon": -73.588,
+      "w": 14469351
+    },
+    {
+      "name": "Mayo Clinic",
+      "cc": "US",
+      "lat": 44.022,
+      "lon": -92.47,
+      "w": 14336768
+    },
+    {
+      "name": "University of Southern California",
+      "cc": "US",
+      "lat": 34.052,
+      "lon": -118.244,
+      "w": 14275781
+    },
+    {
+      "name": "ETH Zurich",
+      "cc": "CH",
+      "lat": 47.367,
+      "lon": 8.55,
+      "w": 14223772
+    },
+    {
+      "name": "The University of Sydney",
+      "cc": "AU",
+      "lat": -33.868,
+      "lon": 151.207,
+      "w": 13982871
+    },
+    {
+      "name": "The University of Texas at Austin",
+      "cc": "US",
+      "lat": 30.267,
+      "lon": -97.743,
+      "w": 13962773
+    },
+    {
+      "name": "University of Florida",
+      "cc": "US",
+      "lat": 29.652,
+      "lon": -82.325,
+      "w": 13953710
+    },
+    {
+      "name": "University of Manchester",
+      "cc": "GB",
+      "lat": 53.481,
+      "lon": -2.237,
+      "w": 13911183
+    },
+    {
+      "name": "University of Edinburgh",
+      "cc": "GB",
+      "lat": 55.952,
+      "lon": -3.196,
+      "w": 13444972
+    },
+    {
+      "name": "California Institute of Technology",
+      "cc": "US",
+      "lat": 34.148,
+      "lon": -118.145,
+      "w": 13309668
+    },
+    {
+      "name": "University of Copenhagen",
+      "cc": "DK",
+      "lat": 55.676,
+      "lon": 12.566,
+      "w": 13251394
+    },
+    {
+      "name": "KU Leuven",
+      "cc": "BE",
+      "lat": 50.88,
+      "lon": 4.701,
+      "w": 13206149
+    },
+    {
+      "name": "Universidade de São Paulo",
+      "cc": "BR",
+      "lat": -23.547,
+      "lon": -46.636,
+      "w": 12970324
+    },
+    {
+      "name": "Tsinghua University",
+      "cc": "CN",
+      "lat": 39.907,
+      "lon": 116.397,
+      "w": 12752499
+    },
+    {
+      "name": "University of Maryland, College Park",
+      "cc": "US",
+      "lat": 38.981,
+      "lon": -76.937,
+      "w": 12710369
+    },
+    {
+      "name": "The University of Queensland",
+      "cc": "AU",
+      "lat": -27.468,
+      "lon": 153.028,
+      "w": 12532131
+    },
+    {
+      "name": "Karolinska Institutet",
+      "cc": "SE",
+      "lat": 59.329,
+      "lon": 18.069,
+      "w": 12444829
+    },
+    {
+      "name": "Stanford Medicine",
+      "cc": "US",
+      "lat": 37.424,
+      "lon": -122.166,
+      "w": 12284043
+    },
+    {
+      "name": "Boston University",
+      "cc": "US",
+      "lat": 42.358,
+      "lon": -71.06,
+      "w": 12213382
+    },
+    {
+      "name": "National University of Singapore",
+      "cc": "SG",
+      "lat": 1.29,
+      "lon": 103.85,
+      "w": 12104294
+    },
+    {
+      "name": "University of Arizona",
+      "cc": "US",
+      "lat": 32.222,
+      "lon": -110.926,
+      "w": 12094074
+    },
+    {
+      "name": "Ludwig-Maximilians-Universität München",
+      "cc": "DE",
+      "lat": 48.137,
+      "lon": 11.575,
+      "w": 11800695
+    },
+    {
+      "name": "King's College London",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 11737860
+    },
+    {
+      "name": "Consejo Superior de Investigaciones Científicas",
+      "cc": "ES",
+      "lat": 40.416,
+      "lon": -3.703,
+      "w": 11666795
+    },
+    {
+      "name": "University of Chinese Academy of Sciences",
+      "cc": "CN",
+      "lat": 39.907,
+      "lon": 116.397,
+      "w": 11565036
+    },
+    {
+      "name": "Johns Hopkins Medicine",
+      "cc": "US",
+      "lat": 39.29,
+      "lon": -76.612,
+      "w": 11519479
+    },
+    {
+      "name": "Kyoto University",
+      "cc": "JP",
+      "lat": 35.021,
+      "lon": 135.754,
+      "w": 11468863
+    },
+    {
+      "name": "University of Amsterdam",
+      "cc": "NL",
+      "lat": 52.374,
+      "lon": 4.89,
+      "w": 11329297
+    },
+    {
+      "name": "Emory University",
+      "cc": "US",
+      "lat": 33.749,
+      "lon": -84.388,
+      "w": 11312284
+    },
+    {
+      "name": "Monash University",
+      "cc": "AU",
+      "lat": -37.814,
+      "lon": 144.963,
+      "w": 11287713
+    },
+    {
+      "name": "UNSW Sydney",
+      "cc": "AU",
+      "lat": -33.868,
+      "lon": 151.207,
+      "w": 11111688
+    },
+    {
+      "name": "Rutgers, The State University of New Jersey",
+      "cc": "US",
+      "lat": 40.486,
+      "lon": -74.452,
+      "w": 10992586
+    },
+    {
+      "name": "Michigan State University",
+      "cc": "US",
+      "lat": 42.737,
+      "lon": -84.484,
+      "w": 10900855
+    },
+    {
+      "name": "Texas A&M University",
+      "cc": "US",
+      "lat": 30.628,
+      "lon": -96.334,
+      "w": 10866318
+    },
+    {
+      "name": "University of Alberta",
+      "cc": "CA",
+      "lat": 53.55,
+      "lon": -113.469,
+      "w": 10701797
+    },
+    {
+      "name": "National Cancer Institute",
+      "cc": "US",
+      "lat": 38.981,
+      "lon": -77.1,
+      "w": 10642501
+    },
+    {
+      "name": "Max Planck Society",
+      "cc": "DE",
+      "lat": 48.137,
+      "lon": 11.575,
+      "w": 10539333
+    },
+    {
+      "name": "University of Bristol",
+      "cc": "GB",
+      "lat": 51.455,
+      "lon": -2.597,
+      "w": 10469469
+    },
+    {
+      "name": "Carnegie Mellon University",
+      "cc": "US",
+      "lat": 40.441,
+      "lon": -79.996,
+      "w": 10466690
+    },
+    {
+      "name": "Zhejiang University",
+      "cc": "CN",
+      "lat": 30.294,
+      "lon": 120.161,
+      "w": 10458806
+    },
+    {
+      "name": "Purdue University West Lafayette",
+      "cc": "US",
+      "lat": 40.426,
+      "lon": -86.908,
+      "w": 10397001
+    },
+    {
+      "name": "Shanghai Jiao Tong University",
+      "cc": "CN",
+      "lat": 31.222,
+      "lon": 121.458,
+      "w": 10333133
+    },
+    {
+      "name": "University of California, Irvine",
+      "cc": "US",
+      "lat": 33.669,
+      "lon": -117.823,
+      "w": 10258356
+    },
+    {
+      "name": "Lund University",
+      "cc": "SE",
+      "lat": 55.706,
+      "lon": 13.193,
+      "w": 10146188
+    },
+    {
+      "name": "Technical University of Munich",
+      "cc": "DE",
+      "lat": 48.137,
+      "lon": 11.575,
+      "w": 10131318
+    },
+    {
+      "name": "Utrecht University",
+      "cc": "NL",
+      "lat": 52.091,
+      "lon": 5.122,
+      "w": 10097057
+    },
+    {
+      "name": "Peking University",
+      "cc": "CN",
+      "lat": 39.907,
+      "lon": 116.397,
+      "w": 10028022
+    },
+    {
+      "name": "University of Utah",
+      "cc": "US",
+      "lat": 40.761,
+      "lon": -111.891,
+      "w": 9821546
+    },
+    {
+      "name": "Heidelberg University",
+      "cc": "DE",
+      "lat": 49.408,
+      "lon": 8.691,
+      "w": 9819308
+    },
+    {
+      "name": "University of Colorado Boulder",
+      "cc": "US",
+      "lat": 40.015,
+      "lon": -105.271,
+      "w": 9653552
+    },
+    {
+      "name": "University of Helsinki",
+      "cc": "FI",
+      "lat": 60.17,
+      "lon": 24.935,
+      "w": 9517898
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "cc": "US",
+      "lat": 37.872,
+      "lon": -122.273,
+      "w": 9491598
+    },
+    {
+      "name": "Vanderbilt University",
+      "cc": "US",
+      "lat": 36.166,
+      "lon": -86.784,
+      "w": 9370446
+    },
+    {
+      "name": "University of Zurich",
+      "cc": "CH",
+      "lat": 47.367,
+      "lon": 8.55,
+      "w": 9364562
+    },
+    {
+      "name": "Duke Medical Center",
+      "cc": "US",
+      "lat": 35.994,
+      "lon": -78.899,
+      "w": 9333306
+    },
+    {
+      "name": "University of Birmingham",
+      "cc": "GB",
+      "lat": 52.481,
+      "lon": -1.9,
+      "w": 9251181
+    },
+    {
+      "name": "University of Virginia",
+      "cc": "US",
+      "lat": 38.029,
+      "lon": -78.477,
+      "w": 9226584
+    },
+    {
+      "name": "The University of Texas MD Anderson Cancer Center",
+      "cc": "US",
+      "lat": 29.763,
+      "lon": -95.363,
+      "w": 9202780
+    },
+    {
+      "name": "University of Iowa",
+      "cc": "US",
+      "lat": 41.661,
+      "lon": -91.53,
+      "w": 9162246
+    },
+    {
+      "name": "McMaster University",
+      "cc": "CA",
+      "lat": 43.25,
+      "lon": -79.85,
+      "w": 9111648
+    },
+    {
+      "name": "University of Groningen",
+      "cc": "NL",
+      "lat": 53.219,
+      "lon": 6.567,
+      "w": 9040325
+    },
+    {
+      "name": "Baylor College of Medicine",
+      "cc": "US",
+      "lat": 29.763,
+      "lon": -95.363,
+      "w": 9028217
+    },
+    {
+      "name": "Seoul National University",
+      "cc": "KR",
+      "lat": 37.566,
+      "lon": 126.978,
+      "w": 8896902
+    },
+    {
+      "name": "Sapienza University of Rome",
+      "cc": "IT",
+      "lat": 41.892,
+      "lon": 12.511,
+      "w": 8893108
+    },
+    {
+      "name": "University of Rochester",
+      "cc": "US",
+      "lat": 43.155,
+      "lon": -77.616,
+      "w": 8866062
+    },
+    {
+      "name": "University of California, Santa Barbara",
+      "cc": "US",
+      "lat": 34.421,
+      "lon": -119.698,
+      "w": 8847454
+    },
+    {
+      "name": "Uppsala University",
+      "cc": "SE",
+      "lat": 59.859,
+      "lon": 17.639,
+      "w": 8841282
+    },
+    {
+      "name": "Georgia Institute of Technology",
+      "cc": "US",
+      "lat": 33.749,
+      "lon": -84.388,
+      "w": 8735659
+    },
+    {
+      "name": "The University of Osaka",
+      "cc": "JP",
+      "lat": 34.694,
+      "lon": 135.501,
+      "w": 8732026
+    },
+    {
+      "name": "Brown University",
+      "cc": "US",
+      "lat": 41.824,
+      "lon": -71.413,
+      "w": 8715398
+    },
+    {
+      "name": "Arizona State University",
+      "cc": "US",
+      "lat": 33.415,
+      "lon": -111.909,
+      "w": 8645030
+    },
+    {
+      "name": "Tel Aviv University",
+      "cc": "IL",
+      "lat": 32.081,
+      "lon": 34.781,
+      "w": 8559315
+    },
+    {
+      "name": "University of Milan",
+      "cc": "IT",
+      "lat": 45.464,
+      "lon": 9.19,
+      "w": 8558898
+    },
+    {
+      "name": "Université Pierre-et-Marie-Curie",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 8545945
+    },
+    {
+      "name": "Case Western Reserve University",
+      "cc": "US",
+      "lat": 41.499,
+      "lon": -81.695,
+      "w": 8541537
+    },
+    {
+      "name": "Memorial Sloan Kettering Cancer Center",
+      "cc": "US",
+      "lat": 40.714,
+      "lon": -74.006,
+      "w": 8501352
+    },
+    {
+      "name": "Ghent University",
+      "cc": "BE",
+      "lat": 51.05,
+      "lon": 3.717,
+      "w": 8471909
+    },
+    {
+      "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 8414081
+    },
+    {
+      "name": "Australian National University",
+      "cc": "AU",
+      "lat": -35.283,
+      "lon": 149.128,
+      "w": 8399020
+    },
+    {
+      "name": "The University of Texas Southwestern Medical Center",
+      "cc": "US",
+      "lat": 32.783,
+      "lon": -96.807,
+      "w": 8379890
+    },
+    {
+      "name": "University of Glasgow",
+      "cc": "GB",
+      "lat": 55.865,
+      "lon": -4.258,
+      "w": 8304584
+    },
+    {
+      "name": "University of Sheffield",
+      "cc": "GB",
+      "lat": 53.383,
+      "lon": -1.466,
+      "w": 8189809
+    },
+    {
+      "name": "Université de Montréal",
+      "cc": "CA",
+      "lat": 45.509,
+      "lon": -73.588,
+      "w": 8105514
+    },
+    {
+      "name": "Icahn School of Medicine at Mount Sinai",
+      "cc": "US",
+      "lat": 40.714,
+      "lon": -74.006,
+      "w": 8006385
+    },
+    {
+      "name": "University of Padua",
+      "cc": "IT",
+      "lat": 45.408,
+      "lon": 11.886,
+      "w": 7992654
+    },
+    {
+      "name": "Nanyang Technological University",
+      "cc": "SG",
+      "lat": 1.29,
+      "lon": 103.85,
+      "w": 7914957
+    },
+    {
+      "name": "University of Leeds",
+      "cc": "GB",
+      "lat": 53.796,
+      "lon": -1.548,
+      "w": 7864756
+    },
+    {
+      "name": "University of Southampton",
+      "cc": "GB",
+      "lat": 50.904,
+      "lon": -1.404,
+      "w": 7794915
+    },
+    {
+      "name": "Dana-Farber Cancer Institute",
+      "cc": "US",
+      "lat": 42.358,
+      "lon": -71.06,
+      "w": 7757554
+    },
+    {
+      "name": "University of Nottingham",
+      "cc": "GB",
+      "lat": 52.954,
+      "lon": -1.15,
+      "w": 7715386
+    },
+    {
+      "name": "University of Calgary",
+      "cc": "CA",
+      "lat": 51.05,
+      "lon": -114.085,
+      "w": 7688724
+    },
+    {
+      "name": "University of Oslo",
+      "cc": "NO",
+      "lat": 59.913,
+      "lon": 10.746,
+      "w": 7673874
+    },
+    {
+      "name": "Agricultural Research Service",
+      "cc": "US",
+      "lat": 38.895,
+      "lon": -77.036,
+      "w": 7663760
+    },
+    {
+      "name": "Indiana University",
+      "cc": "US",
+      "lat": 39.165,
+      "lon": -86.526,
+      "w": 7584170
+    },
+    {
+      "name": "University of Bologna",
+      "cc": "IT",
+      "lat": 44.494,
+      "lon": 11.339,
+      "w": 7522913
+    },
+    {
+      "name": "Russian Academy of Sciences",
+      "cc": "RU",
+      "lat": 55.752,
+      "lon": 37.618,
+      "w": 7515598
+    },
+    {
+      "name": "Universitat de Barcelona",
+      "cc": "ES",
+      "lat": 41.389,
+      "lon": 2.159,
+      "w": 7515423
+    },
+    {
+      "name": "University of Hong Kong",
+      "cc": "HK",
+      "lat": 22.269,
+      "lon": 114.129,
+      "w": 7480809
+    },
+    {
+      "name": "Aarhus University",
+      "cc": "DK",
+      "lat": 56.157,
+      "lon": 10.211,
+      "w": 7455151
+    },
+    {
+      "name": "École Polytechnique Fédérale de Lausanne",
+      "cc": "CH",
+      "lat": 46.516,
+      "lon": 6.633,
+      "w": 7399754
+    },
+    {
+      "name": "Wageningen University & Research",
+      "cc": "NL",
+      "lat": 51.97,
+      "lon": 5.667,
+      "w": 7334889
+    },
+    {
+      "name": "University of Alabama at Birmingham",
+      "cc": "US",
+      "lat": 33.521,
+      "lon": -86.802,
+      "w": 7331147
+    },
+    {
+      "name": "Fudan University",
+      "cc": "CN",
+      "lat": 31.222,
+      "lon": 121.458,
+      "w": 7316598
+    },
+    {
+      "name": "Commonwealth Scientific and Industrial Research Organisation",
+      "cc": "AU",
+      "lat": -35.283,
+      "lon": 149.128,
+      "w": 7262998
+    },
+    {
+      "name": "University of Illinois Chicago",
+      "cc": "US",
+      "lat": 41.85,
+      "lon": -87.65,
+      "w": 7254998
+    },
+    {
+      "name": "University of Georgia",
+      "cc": "US",
+      "lat": 33.961,
+      "lon": -83.378,
+      "w": 7147935
+    },
+    {
+      "name": "University of Gothenburg",
+      "cc": "SE",
+      "lat": 57.707,
+      "lon": 11.967,
+      "w": 7120382
+    },
+    {
+      "name": "Centers for Disease Control and Prevention",
+      "cc": "US",
+      "lat": 33.749,
+      "lon": -84.388,
+      "w": 7119223
+    },
+    {
+      "name": "University of Miami",
+      "cc": "US",
+      "lat": 25.721,
+      "lon": -80.268,
+      "w": 7115204
+    },
+    {
+      "name": "United States Department of Agriculture",
+      "cc": "US",
+      "lat": 38.895,
+      "lon": -77.036,
+      "w": 7082016
+    },
+    {
+      "name": "Hebrew University of Jerusalem",
+      "cc": "IL",
+      "lat": 31.769,
+      "lon": 35.216,
+      "w": 7056675
+    },
+    {
+      "name": "Chinese University of Hong Kong",
+      "cc": "HK",
+      "lat": 22.278,
+      "lon": 114.175,
+      "w": 6991519
+    },
+    {
+      "name": "Tohoku University",
+      "cc": "JP",
+      "lat": 38.267,
+      "lon": 140.867,
+      "w": 6987978
+    },
+    {
+      "name": "Western University",
+      "cc": "CA",
+      "lat": 42.983,
+      "lon": -81.233,
+      "w": 6975212
+    },
+    {
+      "name": "Stony Brook University",
+      "cc": "US",
+      "lat": 40.926,
+      "lon": -73.141,
+      "w": 6932649
+    },
+    {
+      "name": "University of Science and Technology of China",
+      "cc": "CN",
+      "lat": 31.864,
+      "lon": 117.281,
+      "w": 6925365
+    },
+    {
+      "name": "National Bureau of Economic Research",
+      "cc": "US",
+      "lat": 42.375,
+      "lon": -71.106,
+      "w": 6919891
+    },
+    {
+      "name": "University of Ottawa",
+      "cc": "CA",
+      "lat": 45.411,
+      "lon": -75.698,
+      "w": 6870878
+    },
+    {
+      "name": "Vrije Universiteit Amsterdam",
+      "cc": "NL",
+      "lat": 52.374,
+      "lon": 4.89,
+      "w": 6857836
+    },
+    {
+      "name": "The University of Western Australia",
+      "cc": "AU",
+      "lat": -31.952,
+      "lon": 115.861,
+      "w": 6824151
+    },
+    {
+      "name": "Assistance Publique – Hôpitaux de Paris",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 6818132
+    },
+    {
+      "name": "University of Bern",
+      "cc": "CH",
+      "lat": 46.948,
+      "lon": 7.447,
+      "w": 6809871
+    },
+    {
+      "name": "North Carolina State University",
+      "cc": "US",
+      "lat": 35.772,
+      "lon": -78.639,
+      "w": 6762001
+    },
+    {
+      "name": "Charité – Universitätsmedizin Berlin",
+      "cc": "DE",
+      "lat": 52.524,
+      "lon": 13.411,
+      "w": 6748606
+    },
+    {
+      "name": "Huazhong University of Science and Technology",
+      "cc": "CN",
+      "lat": 30.583,
+      "lon": 114.267,
+      "w": 6741661
+    },
+    {
+      "name": "University of Liverpool",
+      "cc": "GB",
+      "lat": 53.411,
+      "lon": -2.978,
+      "w": 6708854
+    },
+    {
+      "name": "Erasmus MC",
+      "cc": "NL",
+      "lat": 51.922,
+      "lon": 4.479,
+      "w": 6669948
+    },
+    {
+      "name": "Newcastle University",
+      "cc": "GB",
+      "lat": 54.973,
+      "lon": -1.614,
+      "w": 6527554
+    },
+    {
+      "name": "Cleveland Clinic",
+      "cc": "US",
+      "lat": 41.499,
+      "lon": -81.695,
+      "w": 6456315
+    },
+    {
+      "name": "University of Geneva",
+      "cc": "CH",
+      "lat": 46.202,
+      "lon": 6.146,
+      "w": 6413144
+    },
+    {
+      "name": "Radboud University Nijmegen",
+      "cc": "NL",
+      "lat": 51.843,
+      "lon": 5.853,
+      "w": 6358503
+    },
+    {
+      "name": "University of Massachusetts Amherst",
+      "cc": "US",
+      "lat": 42.375,
+      "lon": -72.519,
+      "w": 6354916
+    },
+    {
+      "name": "University of Cincinnati",
+      "cc": "US",
+      "lat": 39.127,
+      "lon": -84.514,
+      "w": 6283373
+    },
+    {
+      "name": "Queen Mary University of London",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 6269566
+    },
+    {
+      "name": "Tufts University",
+      "cc": "US",
+      "lat": 42.418,
+      "lon": -71.106,
+      "w": 6246356
+    },
+    {
+      "name": "Sun Yat-sen University",
+      "cc": "CN",
+      "lat": 23.117,
+      "lon": 113.25,
+      "w": 6243031
+    },
+    {
+      "name": "University of Tübingen",
+      "cc": "DE",
+      "lat": 48.523,
+      "lon": 9.052,
+      "w": 6232682
+    },
+    {
+      "name": "University of Freiburg",
+      "cc": "DE",
+      "lat": 47.996,
+      "lon": 7.852,
+      "w": 6224604
+    },
+    {
+      "name": "University of Bonn",
+      "cc": "DE",
+      "lat": 50.734,
+      "lon": 7.095,
+      "w": 6212922
+    },
+    {
+      "name": "The University of Adelaide",
+      "cc": "AU",
+      "lat": -34.929,
+      "lon": 138.599,
+      "w": 6208166
+    },
+    {
+      "name": "Iowa State University",
+      "cc": "US",
+      "lat": 42.035,
+      "lon": -93.62,
+      "w": 6207527
+    },
+    {
+      "name": "National Research Council",
+      "cc": "IT",
+      "lat": 41.892,
+      "lon": 12.511,
+      "w": 6203893
+    },
+    {
+      "name": "Indiana University Bloomington",
+      "cc": "US",
+      "lat": 39.165,
+      "lon": -86.526,
+      "w": 6193578
+    },
+    {
+      "name": "Virginia Tech",
+      "cc": "US",
+      "lat": 37.23,
+      "lon": -80.414,
+      "w": 6186995
+    },
+    {
+      "name": "Stockholm University",
+      "cc": "SE",
+      "lat": 59.329,
+      "lon": 18.069,
+      "w": 6114948
+    },
+    {
+      "name": "Cardiff University",
+      "cc": "GB",
+      "lat": 51.48,
+      "lon": -3.18,
+      "w": 6100201
+    },
+    {
+      "name": "Oregon Health & Science University",
+      "cc": "US",
+      "lat": 45.523,
+      "lon": -122.676,
+      "w": 6096312
+    },
+    {
+      "name": "University of Naples Federico II",
+      "cc": "IT",
+      "lat": 40.852,
+      "lon": 14.268,
+      "w": 6062024
+    },
+    {
+      "name": "University of Auckland",
+      "cc": "NZ",
+      "lat": -36.849,
+      "lon": 174.763,
+      "w": 6061814
+    },
+    {
+      "name": "Boston Children's Hospital",
+      "cc": "US",
+      "lat": 42.358,
+      "lon": -71.06,
+      "w": 6040097
+    },
+    {
+      "name": "Université Paris-Sud",
+      "cc": "FR",
+      "lat": 48.696,
+      "lon": 2.187,
+      "w": 6033473
+    },
+    {
+      "name": "University of Waterloo",
+      "cc": "CA",
+      "lat": 43.467,
+      "lon": -80.516,
+      "w": 6014474
+    },
+    {
+      "name": "University of Vienna",
+      "cc": "AT",
+      "lat": 48.208,
+      "lon": 16.372,
+      "w": 5978075
+    },
+    {
+      "name": "University of Göttingen",
+      "cc": "DE",
+      "lat": 51.534,
+      "lon": 9.932,
+      "w": 5973328
+    },
+    {
+      "name": "Delft University of Technology",
+      "cc": "NL",
+      "lat": 52.007,
+      "lon": 4.356,
+      "w": 5971940
+    },
+    {
+      "name": "Beth Israel Deaconess Medical Center",
+      "cc": "US",
+      "lat": 42.34,
+      "lon": -71.105,
+      "w": 5949199
+    },
+    {
+      "name": "Michigan Medicine",
+      "cc": "US",
+      "lat": 42.278,
+      "lon": -83.741,
+      "w": 5890251
+    },
+    {
+      "name": "University of London",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 5854644
+    },
+    {
+      "name": "University of Kentucky",
+      "cc": "US",
+      "lat": 37.989,
+      "lon": -84.478,
+      "w": 5839626
+    },
+    {
+      "name": "Nagoya University",
+      "cc": "JP",
+      "lat": 35.181,
+      "lon": 136.906,
+      "w": 5810426
+    },
+    {
+      "name": "Nanjing University",
+      "cc": "CN",
+      "lat": 32.062,
+      "lon": 118.778,
+      "w": 5780458
+    },
+    {
+      "name": "Leiden University",
+      "cc": "NL",
+      "lat": 52.158,
+      "lon": 4.493,
+      "w": 5768102
+    },
+    {
+      "name": "RWTH Aachen University",
+      "cc": "DE",
+      "lat": 50.777,
+      "lon": 6.083,
+      "w": 5744156
+    },
+    {
+      "name": "University of Colorado Denver",
+      "cc": "US",
+      "lat": 39.739,
+      "lon": -104.985,
+      "w": 5731298
+    },
+    {
+      "name": "Technical University of Denmark",
+      "cc": "DK",
+      "lat": 55.77,
+      "lon": 12.504,
+      "w": 5721300
+    },
+    {
+      "name": "University Medical Center Utrecht",
+      "cc": "NL",
+      "lat": 52.091,
+      "lon": 5.122,
+      "w": 5704936
+    },
+    {
+      "name": "University at Buffalo, State University of New York",
+      "cc": "US",
+      "lat": 42.886,
+      "lon": -78.878,
+      "w": 5673323
+    },
+    {
+      "name": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 5646937
+    },
+    {
+      "name": "National Taiwan University",
+      "cc": "TW",
+      "lat": 25.053,
+      "lon": 121.526,
+      "w": 5642474
+    },
+    {
+      "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+      "cc": "DE",
+      "lat": 49.591,
+      "lon": 11.008,
+      "w": 5634882
+    },
+    {
+      "name": "Amsterdam UMC Location University of Amsterdam",
+      "cc": "NL",
+      "lat": 52.374,
+      "lon": 4.89,
+      "w": 5574253
+    },
+    {
+      "name": "University of Connecticut",
+      "cc": "US",
+      "lat": 41.808,
+      "lon": -72.25,
+      "w": 5565583
+    },
+    {
+      "name": "University of Maryland, Baltimore",
+      "cc": "US",
+      "lat": 39.29,
+      "lon": -76.612,
+      "w": 5551851
+    },
+    {
+      "name": "Los Alamos National Laboratory",
+      "cc": "US",
+      "lat": 35.888,
+      "lon": -106.307,
+      "w": 5540907
+    },
+    {
+      "name": "University of Turin",
+      "cc": "IT",
+      "lat": 45.07,
+      "lon": 7.687,
+      "w": 5511019
+    },
+    {
+      "name": "Medical Research Council",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 5507606
+    },
+    {
+      "name": "Universitat Autònoma de Barcelona",
+      "cc": "ES",
+      "lat": 41.491,
+      "lon": 2.141,
+      "w": 5501278
+    },
+    {
+      "name": "University of Warwick",
+      "cc": "GB",
+      "lat": 52.407,
+      "lon": -1.512,
+      "w": 5446589
+    },
+    {
+      "name": "Albert Einstein College of Medicine",
+      "cc": "US",
+      "lat": 40.85,
+      "lon": -73.866,
+      "w": 5421409
+    },
+    {
+      "name": "Colorado State University",
+      "cc": "US",
+      "lat": 40.585,
+      "lon": -105.084,
+      "w": 5409878
+    },
+    {
+      "name": "University of California, Santa Cruz",
+      "cc": "US",
+      "lat": 36.974,
+      "lon": -122.031,
+      "w": 5339175
+    },
+    {
+      "name": "Sichuan University",
+      "cc": "CN",
+      "lat": 30.667,
+      "lon": 104.067,
+      "w": 5313472
+    },
+    {
+      "name": "Kyushu University",
+      "cc": "JP",
+      "lat": 33.6,
+      "lon": 130.417,
+      "w": 5310792
+    },
+    {
+      "name": "Louisiana State University",
+      "cc": "US",
+      "lat": 30.443,
+      "lon": -91.187,
+      "w": 5308627
+    },
+    {
+      "name": "Hong Kong Polytechnic University",
+      "cc": "HK",
+      "lat": 22.278,
+      "lon": 114.175,
+      "w": 5293568
+    },
+    {
+      "name": "Oak Ridge National Laboratory",
+      "cc": "US",
+      "lat": 36.01,
+      "lon": -84.27,
+      "w": 5261084
+    },
+    {
+      "name": "Argonne National Laboratory",
+      "cc": "US",
+      "lat": 41.674,
+      "lon": -88.002,
+      "w": 5230899
+    },
+    {
+      "name": "Weill Cornell Medicine",
+      "cc": "US",
+      "lat": 40.714,
+      "lon": -74.006,
+      "w": 5225718
+    },
+    {
+      "name": "Wayne State University",
+      "cc": "US",
+      "lat": 42.331,
+      "lon": -83.046,
+      "w": 5224598
+    },
+    {
+      "name": "Leiden University Medical Center",
+      "cc": "NL",
+      "lat": 52.158,
+      "lon": 4.493,
+      "w": 5207640
+    },
+    {
+      "name": "University of Missouri",
+      "cc": "US",
+      "lat": 38.952,
+      "lon": -92.334,
+      "w": 5191936
+    },
+    {
+      "name": "Yonsei University",
+      "cc": "KR",
+      "lat": 37.566,
+      "lon": 126.978,
+      "w": 5170344
+    },
+    {
+      "name": "Karlsruhe Institute of Technology",
+      "cc": "DE",
+      "lat": 49.009,
+      "lon": 8.404,
+      "w": 5134296
+    },
+    {
+      "name": "UCLouvain",
+      "cc": "BE",
+      "lat": 50.668,
+      "lon": 4.614,
+      "w": 5122599
+    },
+    {
+      "name": "Queen's University",
+      "cc": "CA",
+      "lat": 44.23,
+      "lon": -76.481,
+      "w": 5113913
+    },
+    {
+      "name": "Weizmann Institute of Science",
+      "cc": "IL",
+      "lat": 31.894,
+      "lon": 34.812,
+      "w": 5101852
+    },
+    {
+      "name": "University of Tennessee at Knoxville",
+      "cc": "US",
+      "lat": 35.961,
+      "lon": -83.921,
+      "w": 5099728
+    },
+    {
+      "name": "University of Hawaiʻi at Mānoa",
+      "cc": "US",
+      "lat": 21.307,
+      "lon": -157.858,
+      "w": 5096649
+    },
+    {
+      "name": "Xi'an Jiaotong University",
+      "cc": "CN",
+      "lat": 34.258,
+      "lon": 108.929,
+      "w": 5092457
+    },
+    {
+      "name": "Maastricht University",
+      "cc": "NL",
+      "lat": 50.848,
+      "lon": 5.689,
+      "w": 5072600
+    },
+    {
+      "name": "University of Basel",
+      "cc": "CH",
+      "lat": 47.558,
+      "lon": 7.573,
+      "w": 5064582
+    },
+    {
+      "name": "Goethe University Frankfurt",
+      "cc": "DE",
+      "lat": 50.116,
+      "lon": 8.684,
+      "w": 5052774
+    },
+    {
+      "name": "London School of Hygiene & Tropical Medicine",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 5044612
+    },
+    {
+      "name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+      "cc": "AR",
+      "lat": -34.613,
+      "lon": -58.377,
+      "w": 5032249
+    },
+    {
+      "name": "Harbin Institute of Technology",
+      "cc": "CN",
+      "lat": 45.75,
+      "lon": 126.65,
+      "w": 4992784
+    },
+    {
+      "name": "Oregon State University",
+      "cc": "US",
+      "lat": 44.565,
+      "lon": -123.262,
+      "w": 4937210
+    },
+    {
+      "name": "University of Pisa",
+      "cc": "IT",
+      "lat": 43.709,
+      "lon": 10.404,
+      "w": 4936863
+    },
+    {
+      "name": "Broad Institute",
+      "cc": "US",
+      "lat": 42.375,
+      "lon": -71.106,
+      "w": 4910016
+    },
+    {
+      "name": "Aix-Marseille Université",
+      "cc": "FR",
+      "lat": 43.297,
+      "lon": 5.381,
+      "w": 4905932
+    },
+    {
+      "name": "Google (United States)",
+      "cc": "US",
+      "lat": 37.386,
+      "lon": -122.084,
+      "w": 4887199
+    },
+    {
+      "name": "University of Florence",
+      "cc": "IT",
+      "lat": 43.779,
+      "lon": 11.246,
+      "w": 4881480
+    },
+    {
+      "name": "Rockefeller University",
+      "cc": "US",
+      "lat": 40.714,
+      "lon": -74.006,
+      "w": 4863759
+    },
+    {
+      "name": "Florida State University",
+      "cc": "US",
+      "lat": 30.438,
+      "lon": -84.281,
+      "w": 4851869
+    },
+    {
+      "name": "University of Würzburg",
+      "cc": "DE",
+      "lat": 49.794,
+      "lon": 9.951,
+      "w": 4847336
+    },
+    {
+      "name": "Central South University",
+      "cc": "CN",
+      "lat": 28.199,
+      "lon": 112.971,
+      "w": 4819683
+    },
+    {
+      "name": "Humboldt-Universität zu Berlin",
+      "cc": "DE",
+      "lat": 52.524,
+      "lon": 13.411,
+      "w": 4815144
+    },
+    {
+      "name": "United States Geological Survey",
+      "cc": "US",
+      "lat": 38.969,
+      "lon": -77.341,
+      "w": 4807506
+    },
+    {
+      "name": "University of California, Riverside",
+      "cc": "US",
+      "lat": 33.953,
+      "lon": -117.396,
+      "w": 4778156
+    },
+    {
+      "name": "Universidad Nacional Autónoma de México",
+      "cc": "MX",
+      "lat": 19.428,
+      "lon": -99.128,
+      "w": 4773665
+    },
+    {
+      "name": "Technion – Israel Institute of Technology",
+      "cc": "IL",
+      "lat": 32.813,
+      "lon": 34.999,
+      "w": 4766656
+    },
+    {
+      "name": "Shandong University",
+      "cc": "CN",
+      "lat": 36.668,
+      "lon": 116.997,
+      "w": 4754073
+    },
+    {
+      "name": "Hokkaido University",
+      "cc": "JP",
+      "lat": 43.067,
+      "lon": 141.35,
+      "w": 4744838
+    },
+    {
+      "name": "Université Laval",
+      "cc": "CA",
+      "lat": 46.812,
+      "lon": -71.215,
+      "w": 4707938
+    },
+    {
+      "name": "University of York",
+      "cc": "GB",
+      "lat": 53.958,
+      "lon": -1.083,
+      "w": 4699140
+    },
+    {
+      "name": "University of Exeter",
+      "cc": "GB",
+      "lat": 50.724,
+      "lon": -3.528,
+      "w": 4692808
+    },
+    {
+      "name": "Universität Hamburg",
+      "cc": "DE",
+      "lat": 53.551,
+      "lon": 9.993,
+      "w": 4674446
+    },
+    {
+      "name": "Japan Science and Technology Agency",
+      "cc": "JP",
+      "lat": 35.69,
+      "lon": 139.692,
+      "w": 4673731
+    },
+    {
+      "name": "Norwegian University of Science and Technology",
+      "cc": "NO",
+      "lat": 63.43,
+      "lon": 10.395,
+      "w": 4670341
+    },
+    {
+      "name": "Johannes Gutenberg University Mainz",
+      "cc": "DE",
+      "lat": 49.982,
+      "lon": 8.28,
+      "w": 4667230
+    },
+    {
+      "name": "Columbia University Irving Medical Center",
+      "cc": "US",
+      "lat": 40.714,
+      "lon": -74.006,
+      "w": 4665500
+    },
+    {
+      "name": "University of Münster",
+      "cc": "DE",
+      "lat": 51.962,
+      "lon": 7.626,
+      "w": 4646062
+    },
+    {
+      "name": "Technische Universität Dresden",
+      "cc": "DE",
+      "lat": 51.051,
+      "lon": 13.738,
+      "w": 4636891
+    },
+    {
+      "name": "University of South Florida",
+      "cc": "US",
+      "lat": 27.948,
+      "lon": -82.458,
+      "w": 4613908
+    },
+    {
+      "name": "National and Kapodistrian University of Athens",
+      "cc": "GR",
+      "lat": 37.984,
+      "lon": 23.728,
+      "w": 4596462
+    },
+    {
+      "name": "University of New Mexico",
+      "cc": "US",
+      "lat": 35.084,
+      "lon": -106.651,
+      "w": 4592952
+    },
+    {
+      "name": "Wuhan University",
+      "cc": "CN",
+      "lat": 30.583,
+      "lon": 114.267,
+      "w": 4582426
+    },
+    {
+      "name": "University of Cologne",
+      "cc": "DE",
+      "lat": 50.933,
+      "lon": 6.95,
+      "w": 4567564
+    },
+    {
+      "name": "Freie Universität Berlin",
+      "cc": "DE",
+      "lat": 52.524,
+      "lon": 13.411,
+      "w": 4558614
+    },
+    {
+      "name": "University of Rochester Medicine",
+      "cc": "US",
+      "lat": 43.155,
+      "lon": -77.616,
+      "w": 4514878
+    },
+    {
+      "name": "Université Libre de Bruxelles",
+      "cc": "BE",
+      "lat": 50.85,
+      "lon": 4.349,
+      "w": 4512211
+    },
+    {
+      "name": "Scripps Research Institute",
+      "cc": "US",
+      "lat": 32.716,
+      "lon": -117.165,
+      "w": 4503816
+    },
+    {
+      "name": "Goddard Space Flight Center",
+      "cc": "US",
+      "lat": 39.005,
+      "lon": -76.876,
+      "w": 4500628
+    },
+    {
+      "name": "State University of New York",
+      "cc": "US",
+      "lat": 42.653,
+      "lon": -73.756,
+      "w": 4497031
+    },
+    {
+      "name": "Université Paris Diderot",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 4496835
+    },
+    {
+      "name": "Rice University",
+      "cc": "US",
+      "lat": 29.763,
+      "lon": -95.363,
+      "w": 4495733
+    },
+    {
+      "name": "Institut National de la Recherche Agronomique",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 4488966
+    },
+    {
+      "name": "Lyon 1 Université",
+      "cc": "FR",
+      "lat": 45.766,
+      "lon": 4.88,
+      "w": 4486799
+    },
+    {
+      "name": "University of Cape Town",
+      "cc": "ZA",
+      "lat": -33.963,
+      "lon": 18.476,
+      "w": 4482906
+    },
+    {
+      "name": "University of Bergen",
+      "cc": "NO",
+      "lat": 60.393,
+      "lon": 5.324,
+      "w": 4450677
+    },
+    {
+      "name": "Universidade Estadual de Campinas (UNICAMP)",
+      "cc": "BR",
+      "lat": -22.906,
+      "lon": -47.061,
+      "w": 4416992
+    },
+    {
+      "name": "Washington State University",
+      "cc": "US",
+      "lat": 46.731,
+      "lon": -117.18,
+      "w": 4406782
+    },
+    {
+      "name": "Tongji University",
+      "cc": "CN",
+      "lat": 31.222,
+      "lon": 121.458,
+      "w": 4383908
+    },
+    {
+      "name": "Amsterdam UMC Location Vrije Universiteit Amsterdam",
+      "cc": "NL",
+      "lat": 52.374,
+      "lon": 4.89,
+      "w": 4379451
+    },
+    {
+      "name": "Dartmouth College",
+      "cc": "US",
+      "lat": 43.702,
+      "lon": -72.29,
+      "w": 4376161
+    },
+    {
+      "name": "Durham University",
+      "cc": "GB",
+      "lat": 54.777,
+      "lon": -1.576,
+      "w": 4375242
+    },
+    {
+      "name": "KTH Royal Institute of Technology",
+      "cc": "SE",
+      "lat": 59.329,
+      "lon": 18.069,
+      "w": 4371676
+    },
+    {
+      "name": "Universitat de València",
+      "cc": "ES",
+      "lat": 39.474,
+      "lon": -0.38,
+      "w": 4368797
+    },
+    {
+      "name": "University Medical Center Groningen",
+      "cc": "NL",
+      "lat": 53.219,
+      "lon": 6.567,
+      "w": 4366982
+    },
+    {
+      "name": "Radboud University Medical Center",
+      "cc": "NL",
+      "lat": 51.842,
+      "lon": 5.853,
+      "w": 4365830
+    },
+    {
+      "name": "George Washington University",
+      "cc": "US",
+      "lat": 38.895,
+      "lon": -77.036,
+      "w": 4362661
+    },
+    {
+      "name": "University of Aberdeen",
+      "cc": "GB",
+      "lat": 57.144,
+      "lon": -2.098,
+      "w": 4362280
+    },
+    {
+      "name": "Karolinska University Hospital",
+      "cc": "SE",
+      "lat": 59.329,
+      "lon": 18.069,
+      "w": 4358257
+    },
+    {
+      "name": "Universidade do Porto",
+      "cc": "PT",
+      "lat": 41.148,
+      "lon": -8.611,
+      "w": 4352229
+    },
+    {
+      "name": "Universidad Autónoma de Madrid",
+      "cc": "ES",
+      "lat": 40.416,
+      "lon": -3.703,
+      "w": 4348316
+    },
+    {
+      "name": "National Institute of Standards and Technology",
+      "cc": "US",
+      "lat": 39.143,
+      "lon": -77.201,
+      "w": 4342663
+    },
+    {
+      "name": "Dalhousie University",
+      "cc": "CA",
+      "lat": 44.643,
+      "lon": -63.577,
+      "w": 4342198
+    },
+    {
+      "name": "City University of Hong Kong",
+      "cc": "HK",
+      "lat": 22.278,
+      "lon": 114.175,
+      "w": 4334533
+    },
+    {
+      "name": "University of Leicester",
+      "cc": "GB",
+      "lat": 52.639,
+      "lon": -1.132,
+      "w": 4330102
+    },
+    {
+      "name": "Hong Kong University of Science and Technology",
+      "cc": "HK",
+      "lat": 22.278,
+      "lon": 114.175,
+      "w": 4319003
+    },
+    {
+      "name": "University of South Carolina",
+      "cc": "US",
+      "lat": 34.001,
+      "lon": -81.035,
+      "w": 4299203
+    },
+    {
+      "name": "Universidad Complutense de Madrid",
+      "cc": "ES",
+      "lat": 40.416,
+      "lon": -3.703,
+      "w": 4260081
+    },
+    {
+      "name": "Université Paris Descartes",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 4221532
+    },
+    {
+      "name": "Tokyo Institute of Technology",
+      "cc": "JP",
+      "lat": 35.69,
+      "lon": 139.692,
+      "w": 4213044
+    },
+    {
+      "name": "Charles University",
+      "cc": "CZ",
+      "lat": 50.088,
+      "lon": 14.421,
+      "w": 4203955
+    },
+    {
+      "name": "University of Lausanne",
+      "cc": "CH",
+      "lat": 46.516,
+      "lon": 6.633,
+      "w": 4200522
+    },
+    {
+      "name": "University of Manitoba",
+      "cc": "CA",
+      "lat": 49.884,
+      "lon": -97.147,
+      "w": 4181620
+    },
+    {
+      "name": "University of Sussex",
+      "cc": "GB",
+      "lat": 50.828,
+      "lon": -0.139,
+      "w": 4174104
+    },
+    {
+      "name": "University of Nebraska–Lincoln",
+      "cc": "US",
+      "lat": 40.8,
+      "lon": -96.667,
+      "w": 4165629
+    },
+    {
+      "name": "University of Delaware",
+      "cc": "US",
+      "lat": 39.684,
+      "lon": -75.75,
+      "w": 4165513
+    },
+    {
+      "name": "University of Kansas",
+      "cc": "US",
+      "lat": 38.972,
+      "lon": -95.235,
+      "w": 4136808
+    },
+    {
+      "name": "Medical University of Vienna",
+      "cc": "AT",
+      "lat": 48.208,
+      "lon": 16.372,
+      "w": 4130314
+    },
+    {
+      "name": "Virginia Commonwealth University",
+      "cc": "US",
+      "lat": 37.554,
+      "lon": -77.46,
+      "w": 4122253
+    },
+    {
+      "name": "Tianjin University",
+      "cc": "CN",
+      "lat": 39.142,
+      "lon": 117.177,
+      "w": 4117502
+    },
+    {
+      "name": "Fred Hutch Cancer Center",
+      "cc": "US",
+      "lat": 47.606,
+      "lon": -122.332,
+      "w": 4072970
+    },
+    {
+      "name": "Korea University",
+      "cc": "KR",
+      "lat": 37.566,
+      "lon": 126.978,
+      "w": 4072116
+    },
+    {
+      "name": "University of Lisbon",
+      "cc": "PT",
+      "lat": 38.725,
+      "lon": -9.15,
+      "w": 4042384
+    },
+    {
+      "name": "Temple University",
+      "cc": "US",
+      "lat": 39.952,
+      "lon": -75.164,
+      "w": 4036680
+    },
+    {
+      "name": "RIKEN",
+      "cc": "JP",
+      "lat": 35.789,
+      "lon": 139.623,
+      "w": 4030887
+    },
+    {
+      "name": "Sorbonne Université",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 4026624
+    },
+    {
+      "name": "Sungkyunkwan University",
+      "cc": "KR",
+      "lat": 37.291,
+      "lon": 127.009,
+      "w": 4011962
+    },
+    {
+      "name": "Queen's University Belfast",
+      "cc": "GB",
+      "lat": 54.597,
+      "lon": -5.925,
+      "w": 4002796
+    },
+    {
+      "name": "Universität Innsbruck",
+      "cc": "AT",
+      "lat": 47.263,
+      "lon": 11.395,
+      "w": 3994927
+    },
+    {
+      "name": "Christian-Albrechts-Universität zu Kiel",
+      "cc": "DE",
+      "lat": 54.321,
+      "lon": 10.135,
+      "w": 3971538
+    },
+    {
+      "name": "University of Notre Dame",
+      "cc": "US",
+      "lat": 41.7,
+      "lon": -86.238,
+      "w": 3963547
+    },
+    {
+      "name": "The University of Texas at San Antonio Health Science Center",
+      "cc": "US",
+      "lat": 29.424,
+      "lon": -98.494,
+      "w": 3945154
+    },
+    {
+      "name": "The Hospital for Sick Children",
+      "cc": "CA",
+      "lat": 43.706,
+      "lon": -79.399,
+      "w": 3943269
+    },
+    {
+      "name": "National Institute of Allergy and Infectious Diseases",
+      "cc": "US",
+      "lat": 38.981,
+      "lon": -77.1,
+      "w": 3923860
+    },
+    {
+      "name": "Southeast University",
+      "cc": "CN",
+      "lat": 32.062,
+      "lon": 118.778,
+      "w": 3920794
+    },
+    {
+      "name": "South China University of Technology",
+      "cc": "CN",
+      "lat": 23.117,
+      "lon": 113.25,
+      "w": 3919214
+    },
+    {
+      "name": "Heinrich Heine University Düsseldorf",
+      "cc": "DE",
+      "lat": 51.223,
+      "lon": 6.779,
+      "w": 3913532
+    },
+    {
+      "name": "University College Dublin",
+      "cc": "IE",
+      "lat": 53.333,
+      "lon": -6.249,
+      "w": 3901421
+    },
+    {
+      "name": "University of Southern Denmark",
+      "cc": "DK",
+      "lat": 55.396,
+      "lon": 10.388,
+      "w": 3900109
+    },
+    {
+      "name": "University of Antwerp",
+      "cc": "BE",
+      "lat": 51.22,
+      "lon": 4.4,
+      "w": 3898417
+    },
+    {
+      "name": "City University of New York",
+      "cc": "US",
+      "lat": 40.714,
+      "lon": -74.006,
+      "w": 3888733
+    },
+    {
+      "name": "Université Toulouse III - Paul Sabatier",
+      "cc": "FR",
+      "lat": 43.604,
+      "lon": 1.444,
+      "w": 3884993
+    },
+    {
+      "name": "Ruhr University Bochum",
+      "cc": "DE",
+      "lat": 51.482,
+      "lon": 7.216,
+      "w": 3883707
+    },
+    {
+      "name": "Indiana University School of Medicine",
+      "cc": "US",
+      "lat": 39.768,
+      "lon": -86.158,
+      "w": 3872935
+    },
+    {
+      "name": "Trinity College Dublin",
+      "cc": "IE",
+      "lat": 53.333,
+      "lon": -6.249,
+      "w": 3869783
+    },
+    {
+      "name": "Jilin University",
+      "cc": "CN",
+      "lat": 43.88,
+      "lon": 125.323,
+      "w": 3852789
+    },
+    {
+      "name": "Microsoft (United States)",
+      "cc": "US",
+      "lat": 47.674,
+      "lon": -122.122,
+      "w": 3843203
+    },
+    {
+      "name": "Erasmus University Rotterdam",
+      "cc": "NL",
+      "lat": 51.922,
+      "lon": 4.479,
+      "w": 3815229
+    },
+    {
+      "name": "Université Paris-Saclay",
+      "cc": "FR",
+      "lat": 48.683,
+      "lon": 2.133,
+      "w": 3809875
+    },
+    {
+      "name": "Universidade Estadual Paulista (Unesp)",
+      "cc": "BR",
+      "lat": -23.547,
+      "lon": -46.636,
+      "w": 3807233
+    },
+    {
+      "name": "University of Oregon",
+      "cc": "US",
+      "lat": 44.052,
+      "lon": -123.087,
+      "w": 3806802
+    },
+    {
+      "name": "University of Massachusetts Chan Medical School",
+      "cc": "US",
+      "lat": 42.263,
+      "lon": -71.802,
+      "w": 3789274
+    },
+    {
+      "name": "Brookhaven National Laboratory",
+      "cc": "US",
+      "lat": 40.87,
+      "lon": -72.887,
+      "w": 3784582
+    },
+    {
+      "name": "Vanderbilt University Medical Center",
+      "cc": "US",
+      "lat": 36.166,
+      "lon": -86.784,
+      "w": 3777871
+    },
+    {
+      "name": "NYU Langone Health",
+      "cc": "US",
+      "lat": 40.714,
+      "lon": -74.006,
+      "w": 3776461
+    },
+    {
+      "name": "King Saud University",
+      "cc": "SA",
+      "lat": 24.688,
+      "lon": 46.722,
+      "w": 3775929
+    },
+    {
+      "name": "University of Liège",
+      "cc": "BE",
+      "lat": 50.634,
+      "lon": 5.567,
+      "w": 3769636
+    },
+    {
+      "name": "Polish Academy of Sciences",
+      "cc": "PL",
+      "lat": 52.23,
+      "lon": 21.012,
+      "w": 3738849
+    },
+    {
+      "name": "Universidade Federal do Rio de Janeiro",
+      "cc": "BR",
+      "lat": -22.906,
+      "lon": -43.182,
+      "w": 3736802
+    },
+    {
+      "name": "Jet Propulsion Laboratory",
+      "cc": "US",
+      "lat": 34.148,
+      "lon": -118.145,
+      "w": 3731831
+    },
+    {
+      "name": "IBM Research - Thomas J. Watson Research Center",
+      "cc": "US",
+      "lat": 41.271,
+      "lon": -73.778,
+      "w": 3726961
+    },
+    {
+      "name": "Umeå University",
+      "cc": "SE",
+      "lat": 63.828,
+      "lon": 20.26,
+      "w": 3725075
+    },
+    {
+      "name": "Institut Pasteur",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 3723327
+    },
+    {
+      "name": "Northeastern University",
+      "cc": "US",
+      "lat": 42.358,
+      "lon": -71.06,
+      "w": 3714034
+    },
+    {
+      "name": "United States Department of Veterans Affairs",
+      "cc": "US",
+      "lat": 38.895,
+      "lon": -77.036,
+      "w": 3712650
+    },
+    {
+      "name": "Institut de Recherche pour le Développement",
+      "cc": "FR",
+      "lat": 43.297,
+      "lon": 5.381,
+      "w": 3706468
+    },
+    {
+      "name": "Korea Advanced Institute of Science and Technology",
+      "cc": "KR",
+      "lat": 36.349,
+      "lon": 127.385,
+      "w": 3700957
+    },
+    {
+      "name": "University of Otago",
+      "cc": "NZ",
+      "lat": -45.874,
+      "lon": 170.504,
+      "w": 3696202
+    },
+    {
+      "name": "University of Genoa",
+      "cc": "IT",
+      "lat": 44.405,
+      "lon": 8.944,
+      "w": 3682979
+    },
+    {
+      "name": "Wake Forest University",
+      "cc": "US",
+      "lat": 36.1,
+      "lon": -80.244,
+      "w": 3682771
+    },
+    {
+      "name": "Simon Fraser University",
+      "cc": "CA",
+      "lat": 49.266,
+      "lon": -122.953,
+      "w": 3654097
+    },
+    {
+      "name": "Lancaster University",
+      "cc": "GB",
+      "lat": 54.046,
+      "lon": -2.8,
+      "w": 3652822
+    },
+    {
+      "name": "University of Colorado Anschutz",
+      "cc": "US",
+      "lat": 39.729,
+      "lon": -104.832,
+      "w": 3650709
+    },
+    {
+      "name": "Rigshospitalet",
+      "cc": "DK",
+      "lat": 55.676,
+      "lon": 12.566,
+      "w": 3639880
+    },
+    {
+      "name": "Lomonosov Moscow State University",
+      "cc": "RU",
+      "lat": 55.752,
+      "lon": 37.618,
+      "w": 3610123
+    },
+    {
+      "name": "Universidad de Granada",
+      "cc": "ES",
+      "lat": 37.188,
+      "lon": -3.607,
+      "w": 3579461
+    },
+    {
+      "name": "The University of Texas Health Science Center at Houston",
+      "cc": "US",
+      "lat": 29.763,
+      "lon": -95.363,
+      "w": 3577696
+    },
+    {
+      "name": "University of Reading",
+      "cc": "GB",
+      "lat": 51.456,
+      "lon": -0.971,
+      "w": 3570586
+    },
+    {
+      "name": "University of Rome Tor Vergata",
+      "cc": "IT",
+      "lat": 41.892,
+      "lon": 12.511,
+      "w": 3567631
+    },
+    {
+      "name": "Griffith University",
+      "cc": "AU",
+      "lat": -27.468,
+      "lon": 153.028,
+      "w": 3566967
+    },
+    {
+      "name": "German Cancer Research Center",
+      "cc": "DE",
+      "lat": 49.408,
+      "lon": 8.691,
+      "w": 3549978
+    },
+    {
+      "name": "Universidade Federal do Rio Grande do Sul",
+      "cc": "BR",
+      "lat": -30.033,
+      "lon": -51.23,
+      "w": 3549513
+    },
+    {
+      "name": "Chinese Academy of Medical Sciences & Peking Union Medical College",
+      "cc": "CN",
+      "lat": 39.907,
+      "lon": 116.397,
+      "w": 3536153
+    },
+    {
+      "name": "University of Tsukuba",
+      "cc": "JP",
+      "lat": 36.083,
+      "lon": 140.117,
+      "w": 3515808
+    },
+    {
+      "name": "Lawrence Livermore National Laboratory",
+      "cc": "US",
+      "lat": 37.682,
+      "lon": -121.768,
+      "w": 3515087
+    },
+    {
+      "name": "University of Guelph",
+      "cc": "CA",
+      "lat": 43.546,
+      "lon": -80.256,
+      "w": 3511171
+    },
+    {
+      "name": "Macquarie University",
+      "cc": "AU",
+      "lat": -33.868,
+      "lon": 151.207,
+      "w": 3511036
+    },
+    {
+      "name": "Tulane University",
+      "cc": "US",
+      "lat": 29.955,
+      "lon": -90.075,
+      "w": 3507788
+    },
+    {
+      "name": "AT&T (United States)",
+      "cc": "US",
+      "lat": 40.681,
+      "lon": -74.645,
+      "w": 3495772
+    },
+    {
+      "name": "University of East Anglia",
+      "cc": "GB",
+      "lat": 52.628,
+      "lon": 1.298,
+      "w": 3482666
+    },
+    {
+      "name": "King Abdulaziz University",
+      "cc": "SA",
+      "lat": 21.49,
+      "lon": 39.186,
+      "w": 3470667
+    },
+    {
+      "name": "University of Pavia",
+      "cc": "IT",
+      "lat": 45.192,
+      "lon": 9.159,
+      "w": 3468610
+    },
+    {
+      "name": "Eindhoven University of Technology",
+      "cc": "NL",
+      "lat": 51.441,
+      "lon": 5.478,
+      "w": 3451182
+    },
+    {
+      "name": "Queensland University of Technology",
+      "cc": "AU",
+      "lat": -27.468,
+      "lon": 153.028,
+      "w": 3448187
+    },
+    {
+      "name": "Veterans Health Administration",
+      "cc": "US",
+      "lat": 38.901,
+      "lon": -77.035,
+      "w": 3438132
+    },
+    {
+      "name": "Forschungszentrum Jülich",
+      "cc": "DE",
+      "lat": 50.921,
+      "lon": 6.363,
+      "w": 3434372
+    },
+    {
+      "name": "IBM (United States)",
+      "cc": "US",
+      "lat": 41.126,
+      "lon": -73.714,
+      "w": 3423831
+    },
+    {
+      "name": "Université de Toulouse",
+      "cc": "FR",
+      "lat": 43.604,
+      "lon": 1.444,
+      "w": 3420081
+    },
+    {
+      "name": "University of Houston",
+      "cc": "US",
+      "lat": 29.763,
+      "lon": -95.363,
+      "w": 3417587
+    },
+    {
+      "name": "Georgetown University",
+      "cc": "US",
+      "lat": 38.895,
+      "lon": -77.036,
+      "w": 3416188
+    },
+    {
+      "name": "University of Turku",
+      "cc": "FI",
+      "lat": 60.451,
+      "lon": 22.269,
+      "w": 3403415
+    },
+    {
+      "name": "Curtin University",
+      "cc": "AU",
+      "lat": -31.952,
+      "lon": 115.861,
+      "w": 3398715
+    },
+    {
+      "name": "Leipzig University",
+      "cc": "DE",
+      "lat": 51.34,
+      "lon": 12.371,
+      "w": 3398293
+    },
+    {
+      "name": "Linköping University",
+      "cc": "SE",
+      "lat": 58.411,
+      "lon": 15.622,
+      "w": 3395387
+    },
+    {
+      "name": "University of Oklahoma",
+      "cc": "US",
+      "lat": 35.223,
+      "lon": -97.439,
+      "w": 3361900
+    },
+    {
+      "name": "European Organization for Nuclear Research",
+      "cc": "CH",
+      "lat": 46.202,
+      "lon": 6.146,
+      "w": 3338886
+    },
+    {
+      "name": "Children's Hospital of Philadelphia",
+      "cc": "US",
+      "lat": 39.952,
+      "lon": -75.164,
+      "w": 3326239
+    },
+    {
+      "name": "Pitié-Salpêtrière Hospital",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 3324074
+    },
+    {
+      "name": "National Oceanic and Atmospheric Administration",
+      "cc": "US",
+      "lat": 38.895,
+      "lon": -77.036,
+      "w": 3320274
+    },
+    {
+      "name": "University of Hawaii System",
+      "cc": "US",
+      "lat": 21.307,
+      "lon": -157.858,
+      "w": 3317880
+    },
+    {
+      "name": "Deakin University",
+      "cc": "AU",
+      "lat": -37.85,
+      "lon": 145.119,
+      "w": 3310738
+    },
+    {
+      "name": "University of Alabama",
+      "cc": "US",
+      "lat": 33.21,
+      "lon": -87.569,
+      "w": 3309491
+    },
+    {
+      "name": "Beihang University",
+      "cc": "CN",
+      "lat": 39.907,
+      "lon": 116.397,
+      "w": 3308582
+    },
+    {
+      "name": "London School of Economics and Political Science",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 3288153
+    },
+    {
+      "name": "University of Technology Sydney",
+      "cc": "AU",
+      "lat": -33.868,
+      "lon": 151.207,
+      "w": 3283397
+    },
+    {
+      "name": "University of Twente",
+      "cc": "NL",
+      "lat": 52.218,
+      "lon": 6.896,
+      "w": 3278481
+    },
+    {
+      "name": "Aristotle University of Thessaloniki",
+      "cc": "GR",
+      "lat": 40.644,
+      "lon": 22.931,
+      "w": 3270816
+    },
+    {
+      "name": "Dalian University of Technology",
+      "cc": "CN",
+      "lat": 38.912,
+      "lon": 121.602,
+      "w": 3269804
+    },
+    {
+      "name": "University of Dundee",
+      "cc": "GB",
+      "lat": 56.469,
+      "lon": -2.975,
+      "w": 3266281
+    },
+    {
+      "name": "Université de Bordeaux",
+      "cc": "FR",
+      "lat": 44.841,
+      "lon": -0.58,
+      "w": 3254893
+    },
+    {
+      "name": "Technische Universität Berlin",
+      "cc": "DE",
+      "lat": 52.524,
+      "lon": 13.411,
+      "w": 3246316
+    },
+    {
+      "name": "World Health Organization",
+      "cc": "CH",
+      "lat": 46.202,
+      "lon": 6.146,
+      "w": 3235203
+    },
+    {
+      "name": "Medical University of South Carolina",
+      "cc": "US",
+      "lat": 32.776,
+      "lon": -79.933,
+      "w": 3227152
+    },
+    {
+      "name": "Medizinische Hochschule Hannover",
+      "cc": "DE",
+      "lat": 52.371,
+      "lon": 9.733,
+      "w": 3225626
+    },
+    {
+      "name": "University Hospital Zurich",
+      "cc": "CH",
+      "lat": 47.367,
+      "lon": 8.55,
+      "w": 3202961
+    },
+    {
+      "name": "University Health Network",
+      "cc": "CA",
+      "lat": 43.706,
+      "lon": -79.399,
+      "w": 3195964
+    },
+    {
+      "name": "Philipps University of Marburg",
+      "cc": "DE",
+      "lat": 50.809,
+      "lon": 8.771,
+      "w": 3195740
+    },
+    {
+      "name": "University of Saskatchewan",
+      "cc": "CA",
+      "lat": 52.132,
+      "lon": -106.669,
+      "w": 3183907
+    },
+    {
+      "name": "Medical College of Wisconsin",
+      "cc": "US",
+      "lat": 43.039,
+      "lon": -87.906,
+      "w": 3180384
+    },
+    {
+      "name": "University of Newcastle Australia",
+      "cc": "AU",
+      "lat": -32.93,
+      "lon": 151.78,
+      "w": 3176350
+    },
+    {
+      "name": "University of the Witwatersrand",
+      "cc": "ZA",
+      "lat": -26.202,
+      "lon": 28.044,
+      "w": 3165300
+    },
+    {
+      "name": "Justus-Liebig-Universität Gießen",
+      "cc": "DE",
+      "lat": 50.587,
+      "lon": 8.676,
+      "w": 3158463
+    },
+    {
+      "name": "Vrije Universiteit Brussel",
+      "cc": "BE",
+      "lat": 50.85,
+      "lon": 4.349,
+      "w": 3148468
+    },
+    {
+      "name": "Xiamen University",
+      "cc": "CN",
+      "lat": 24.48,
+      "lon": 118.082,
+      "w": 3130805
+    },
+    {
+      "name": "Institut national de recherche en sciences et technologies du numérique",
+      "cc": "FR",
+      "lat": 48.821,
+      "lon": 2.131,
+      "w": 3122343
+    },
+    {
+      "name": "Chalmers University of Technology",
+      "cc": "SE",
+      "lat": 57.707,
+      "lon": 11.967,
+      "w": 3118812
+    },
+    {
+      "name": "Nankai University",
+      "cc": "CN",
+      "lat": 39.142,
+      "lon": 117.177,
+      "w": 3112965
+    },
+    {
+      "name": "York University",
+      "cc": "CA",
+      "lat": 43.706,
+      "lon": -79.399,
+      "w": 3103442
+    },
+    {
+      "name": "National Institute of Mental Health",
+      "cc": "US",
+      "lat": 38.981,
+      "lon": -77.1,
+      "w": 3091973
+    },
+    {
+      "name": "Czech Academy of Sciences",
+      "cc": "CZ",
+      "lat": 50.088,
+      "lon": 14.421,
+      "w": 3088786
+    },
+    {
+      "name": "National Heart, Lung, and Blood Institute",
+      "cc": "US",
+      "lat": 38.981,
+      "lon": -77.1,
+      "w": 3088329
+    },
+    {
+      "name": "Friedrich Schiller University Jena",
+      "cc": "DE",
+      "lat": 50.929,
+      "lon": 11.59,
+      "w": 3083893
+    },
+    {
+      "name": "Swedish University of Agricultural Sciences",
+      "cc": "SE",
+      "lat": 59.859,
+      "lon": 17.639,
+      "w": 3076119
+    },
+    {
+      "name": "Johns Hopkins Hospital",
+      "cc": "US",
+      "lat": 39.29,
+      "lon": -76.612,
+      "w": 3076086
+    },
+    {
+      "name": "Drexel University",
+      "cc": "US",
+      "lat": 39.952,
+      "lon": -75.164,
+      "w": 3074308
+    },
+    {
+      "name": "Politecnico di Milano",
+      "cc": "IT",
+      "lat": 45.464,
+      "lon": 9.19,
+      "w": 3072766
+    },
+    {
+      "name": "Universidade Federal de Minas Gerais",
+      "cc": "BR",
+      "lat": -19.921,
+      "lon": -43.938,
+      "w": 3062746
+    },
+    {
+      "name": "Universität Ulm",
+      "cc": "DE",
+      "lat": 48.398,
+      "lon": 9.992,
+      "w": 3057906
+    },
+    {
+      "name": "Indiana University Indianapolis",
+      "cc": "US",
+      "lat": 39.768,
+      "lon": -86.158,
+      "w": 3050219
+    },
+    {
+      "name": "National Institute of Advanced Industrial Science and Technology",
+      "cc": "JP",
+      "lat": 36.083,
+      "lon": 140.117,
+      "w": 3048919
+    },
+    {
+      "name": "Hospital Clínic de Barcelona",
+      "cc": "ES",
+      "lat": 41.389,
+      "lon": 2.159,
+      "w": 3048531
+    },
+    {
+      "name": "University of Duisburg-Essen",
+      "cc": "DE",
+      "lat": 51.457,
+      "lon": 7.012,
+      "w": 3044992
+    },
+    {
+      "name": "Cincinnati Children's Hospital Medical Center",
+      "cc": "US",
+      "lat": 39.127,
+      "lon": -84.514,
+      "w": 3039664
+    },
+    {
+      "name": "Thomas Jefferson University",
+      "cc": "US",
+      "lat": 39.952,
+      "lon": -75.164,
+      "w": 3006027
+    },
+    {
+      "name": "UCL Queen Square Institute of Neurology",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 2997919
+    },
+    {
+      "name": "Beijing Institute of Technology",
+      "cc": "CN",
+      "lat": 39.907,
+      "lon": 116.397,
+      "w": 2981203
+    },
+    {
+      "name": "University of St Andrews",
+      "cc": "GB",
+      "lat": 56.339,
+      "lon": -2.799,
+      "w": 2974092
+    },
+    {
+      "name": "Université de Strasbourg",
+      "cc": "FR",
+      "lat": 48.584,
+      "lon": 7.746,
+      "w": 2968562
+    },
+    {
+      "name": "Oslo University Hospital",
+      "cc": "NO",
+      "lat": 59.913,
+      "lon": 10.746,
+      "w": 2965220
+    },
+    {
+      "name": "John Radcliffe Hospital",
+      "cc": "GB",
+      "lat": 51.764,
+      "lon": -1.219,
+      "w": 2963041
+    },
+    {
+      "name": "TU Wien",
+      "cc": "AT",
+      "lat": 48.208,
+      "lon": 16.372,
+      "w": 2962837
+    },
+    {
+      "name": "Kansas State University",
+      "cc": "US",
+      "lat": 39.184,
+      "lon": -96.572,
+      "w": 2961704
+    },
+    {
+      "name": "University of Vermont",
+      "cc": "US",
+      "lat": 44.476,
+      "lon": -73.212,
+      "w": 2956114
+    },
+    {
+      "name": "University of Victoria",
+      "cc": "CA",
+      "lat": 48.436,
+      "lon": -123.352,
+      "w": 2955028
+    },
+    {
+      "name": "Universidad de Buenos Aires",
+      "cc": "AR",
+      "lat": -34.613,
+      "lon": -58.377,
+      "w": 2950281
+    },
+    {
+      "name": "Keio University",
+      "cc": "JP",
+      "lat": 35.69,
+      "lon": 139.692,
+      "w": 2949503
+    },
+    {
+      "name": "Ben-Gurion University of the Negev",
+      "cc": "IL",
+      "lat": 31.252,
+      "lon": 34.791,
+      "w": 2925807
+    },
+    {
+      "name": "Helsinki University Hospital",
+      "cc": "FI",
+      "lat": 60.17,
+      "lon": 24.935,
+      "w": 2915452
+    },
+    {
+      "name": "Université de Montpellier",
+      "cc": "FR",
+      "lat": 43.611,
+      "lon": 3.876,
+      "w": 2905789
+    },
+    {
+      "name": "University of Malaya",
+      "cc": "MY",
+      "lat": 3.141,
+      "lon": 101.687,
+      "w": 2905479
+    },
+    {
+      "name": "University of Electronic Science and Technology of China",
+      "cc": "CN",
+      "lat": 30.667,
+      "lon": 104.067,
+      "w": 2886812
+    },
+    {
+      "name": "University of Louisville",
+      "cc": "US",
+      "lat": 38.254,
+      "lon": -85.759,
+      "w": 2881273
+    },
+    {
+      "name": "University of Stuttgart",
+      "cc": "DE",
+      "lat": 48.782,
+      "lon": 9.177,
+      "w": 2880334
+    },
+    {
+      "name": "University of Bath",
+      "cc": "GB",
+      "lat": 51.375,
+      "lon": -2.362,
+      "w": 2860777
+    },
+    {
+      "name": "University Medical Center Hamburg-Eppendorf",
+      "cc": "DE",
+      "lat": 53.551,
+      "lon": 9.993,
+      "w": 2849381
+    },
+    {
+      "name": "University of Oulu",
+      "cc": "FI",
+      "lat": 65.012,
+      "lon": 25.468,
+      "w": 2847508
+    },
+    {
+      "name": "Chongqing University",
+      "cc": "CN",
+      "lat": 29.56,
+      "lon": 106.558,
+      "w": 2825244
+    },
+    {
+      "name": "Beijing Normal University",
+      "cc": "CN",
+      "lat": 39.907,
+      "lon": 116.397,
+      "w": 2824656
+    },
+    {
+      "name": "University of Surrey",
+      "cc": "GB",
+      "lat": 51.235,
+      "lon": -0.574,
+      "w": 2822774
+    },
+    {
+      "name": "École Normale Supérieure - PSL",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 2811167
+    },
+    {
+      "name": "Università Cattolica del Sacro Cuore",
+      "cc": "IT",
+      "lat": 45.464,
+      "lon": 9.19,
+      "w": 2799902
+    },
+    {
+      "name": "University of Bari Aldo Moro",
+      "cc": "IT",
+      "lat": 41.121,
+      "lon": 16.87,
+      "w": 2797632
+    },
+    {
+      "name": "University of the Basque Country",
+      "cc": "ES",
+      "lat": 43.327,
+      "lon": -2.989,
+      "w": 2793739
+    },
+    {
+      "name": "Center for Astrophysics Harvard & Smithsonian",
+      "cc": "US",
+      "lat": 42.375,
+      "lon": -71.106,
+      "w": 2791958
+    },
+    {
+      "name": "University of Milano-Bicocca",
+      "cc": "IT",
+      "lat": 45.464,
+      "lon": 9.19,
+      "w": 2790361
+    },
+    {
+      "name": "Université Paris Cité",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 2784456
+    },
+    {
+      "name": "Texas Tech University",
+      "cc": "US",
+      "lat": 33.578,
+      "lon": -101.855,
+      "w": 2782899
+    },
+    {
+      "name": "Pacific Northwest National Laboratory",
+      "cc": "US",
+      "lat": 46.286,
+      "lon": -119.284,
+      "w": 2782113
+    },
+    {
+      "name": "Aalborg University",
+      "cc": "DK",
+      "lat": 57.048,
+      "lon": 9.919,
+      "w": 2760723
+    },
+    {
+      "name": "Syracuse University",
+      "cc": "US",
+      "lat": 43.048,
+      "lon": -76.147,
+      "w": 2756496
+    },
+    {
+      "name": "University of Wollongong",
+      "cc": "AU",
+      "lat": -34.424,
+      "lon": 150.893,
+      "w": 2750374
+    },
+    {
+      "name": "Hungarian Academy of Sciences",
+      "cc": "HU",
+      "lat": 47.498,
+      "lon": 19.04,
+      "w": 2742240
+    },
+    {
+      "name": "Hiroshima University",
+      "cc": "JP",
+      "lat": 34.4,
+      "lon": 132.45,
+      "w": 2741265
+    },
+    {
+      "name": "Hunan University",
+      "cc": "CN",
+      "lat": 28.199,
+      "lon": 112.971,
+      "w": 2731955
+    },
+    {
+      "name": "Soochow University",
+      "cc": "CN",
+      "lat": 31.304,
+      "lon": 120.595,
+      "w": 2730283
+    },
+    {
+      "name": "University of Strathclyde",
+      "cc": "GB",
+      "lat": 55.865,
+      "lon": -4.258,
+      "w": 2715748
+    },
+    {
+      "name": "Institut Gustave Roussy",
+      "cc": "FR",
+      "lat": 48.794,
+      "lon": 2.36,
+      "w": 2709124
+    },
+    {
+      "name": "University of Perugia",
+      "cc": "IT",
+      "lat": 43.112,
+      "lon": 12.389,
+      "w": 2707223
+    },
+    {
+      "name": "National Research Council Canada",
+      "cc": "CA",
+      "lat": 45.411,
+      "lon": -75.698,
+      "w": 2706089
+    },
+    {
+      "name": "Northwestern Polytechnical University",
+      "cc": "CN",
+      "lat": 34.258,
+      "lon": 108.929,
+      "w": 2705791
+    },
+    {
+      "name": "University of Ljubljana",
+      "cc": "SI",
+      "lat": 46.051,
+      "lon": 14.505,
+      "w": 2698742
+    },
+    {
+      "name": "Hanyang University",
+      "cc": "KR",
+      "lat": 37.566,
+      "lon": 126.978,
+      "w": 2688025
+    },
+    {
+      "name": "University of Pittsburgh Medical Center",
+      "cc": "US",
+      "lat": 40.441,
+      "lon": -79.996,
+      "w": 2686549
+    },
+    {
+      "name": "La Trobe University",
+      "cc": "AU",
+      "lat": -37.814,
+      "lon": 144.963,
+      "w": 2681452
+    },
+    {
+      "name": "Aarhus University Hospital",
+      "cc": "DK",
+      "lat": 56.157,
+      "lon": 10.211,
+      "w": 2673199
+    },
+    {
+      "name": "University of Central Florida",
+      "cc": "US",
+      "lat": 28.538,
+      "lon": -81.379,
+      "w": 2669883
+    },
+    {
+      "name": "Cedars-Sinai Medical Center",
+      "cc": "US",
+      "lat": 34.052,
+      "lon": -118.244,
+      "w": 2636322
+    },
+    {
+      "name": "Zhengzhou University",
+      "cc": "CN",
+      "lat": 34.758,
+      "lon": 113.649,
+      "w": 2633034
+    },
+    {
+      "name": "Centre Hospitalier Universitaire Vaudois",
+      "cc": "CH",
+      "lat": 46.516,
+      "lon": 6.633,
+      "w": 2628954
+    },
+    {
+      "name": "Université Joseph Fourier",
+      "cc": "FR",
+      "lat": 45.179,
+      "lon": 5.715,
+      "w": 2628498
+    },
+    {
+      "name": "Addenbrooke's Hospital",
+      "cc": "GB",
+      "lat": 52.176,
+      "lon": 0.14,
+      "w": 2618245
+    },
+    {
+      "name": "Academia Sinica",
+      "cc": "TW",
+      "lat": 25.053,
+      "lon": 121.526,
+      "w": 2616076
+    },
+    {
+      "name": "West Virginia University",
+      "cc": "US",
+      "lat": 39.63,
+      "lon": -79.956,
+      "w": 2614954
+    },
+    {
+      "name": "University of Tehran",
+      "cc": "IR",
+      "lat": 35.694,
+      "lon": 51.422,
+      "w": 2610573
+    },
+    {
+      "name": "European Molecular Biology Laboratory",
+      "cc": "DE",
+      "lat": 49.408,
+      "lon": 8.691,
+      "w": 2604993
+    },
+    {
+      "name": "Technische Universität Darmstadt",
+      "cc": "DE",
+      "lat": 49.872,
+      "lon": 8.65,
+      "w": 2582747
+    },
+    {
+      "name": "China Agricultural University",
+      "cc": "CN",
+      "lat": 39.907,
+      "lon": 116.397,
+      "w": 2580953
+    },
+    {
+      "name": "University of California System",
+      "cc": "US",
+      "lat": 37.804,
+      "lon": -122.271,
+      "w": 2574606
+    },
+    {
+      "name": "NSF National Center for Atmospheric Research",
+      "cc": "US",
+      "lat": 40.015,
+      "lon": -105.271,
+      "w": 2574428
+    },
+    {
+      "name": "Copenhagen University Hospital",
+      "cc": "DK",
+      "lat": 55.676,
+      "lon": 12.566,
+      "w": 2571730
+    },
+    {
+      "name": "University of Tasmania",
+      "cc": "AU",
+      "lat": -42.879,
+      "lon": 147.329,
+      "w": 2564353
+    },
+    {
+      "name": "Universidad de Chile",
+      "cc": "CL",
+      "lat": -33.457,
+      "lon": -70.648,
+      "w": 2562733
+    },
+    {
+      "name": "Institució Catalana de Recerca i Estudis Avançats",
+      "cc": "ES",
+      "lat": 41.389,
+      "lon": 2.159,
+      "w": 2559372
+    },
+    {
+      "name": "Universitair Ziekenhuis Leuven",
+      "cc": "BE",
+      "lat": 50.88,
+      "lon": 4.701,
+      "w": 2558880
+    },
+    {
+      "name": "George Mason University",
+      "cc": "US",
+      "lat": 38.846,
+      "lon": -77.306,
+      "w": 2554123
+    },
+    {
+      "name": "Stellenbosch University",
+      "cc": "ZA",
+      "lat": -33.935,
+      "lon": 18.867,
+      "w": 2553129
+    },
+    {
+      "name": "Universidad de Sevilla",
+      "cc": "ES",
+      "lat": 37.383,
+      "lon": -5.973,
+      "w": 2547825
+    },
+    {
+      "name": "Wellcome Sanger Institute",
+      "cc": "GB",
+      "lat": 52.2,
+      "lon": 0.117,
+      "w": 2545610
+    },
+    {
+      "name": "National Cheng Kung University",
+      "cc": "TW",
+      "lat": 22.991,
+      "lon": 120.213,
+      "w": 2543286
+    },
+    {
+      "name": "Université de Lille",
+      "cc": "FR",
+      "lat": 50.634,
+      "lon": 3.055,
+      "w": 2537180
+    },
+    {
+      "name": "Merck & Co., Inc., Rahway, NJ, USA (United States)",
+      "cc": "US",
+      "lat": 40.608,
+      "lon": -74.278,
+      "w": 2531951
+    },
+    {
+      "name": "University at Albany, State University of New York",
+      "cc": "US",
+      "lat": 42.653,
+      "lon": -73.756,
+      "w": 2527374
+    },
+    {
+      "name": "National Institute of Diabetes and Digestive and Kidney Diseases",
+      "cc": "US",
+      "lat": 38.981,
+      "lon": -77.1,
+      "w": 2525289
+    },
+    {
+      "name": "St. Jude Children's Research Hospital",
+      "cc": "US",
+      "lat": 35.15,
+      "lon": -90.049,
+      "w": 2522541
+    },
+    {
+      "name": "University Hospital of Geneva",
+      "cc": "CH",
+      "lat": 46.202,
+      "lon": 6.146,
+      "w": 2520727
+    },
+    {
+      "name": "St George's, University of London",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 2513213
+    },
+    {
+      "name": "Capital Medical University",
+      "cc": "CN",
+      "lat": 39.907,
+      "lon": 116.397,
+      "w": 2510068
+    },
+    {
+      "name": "University of Belgrade",
+      "cc": "RS",
+      "lat": 44.804,
+      "lon": 20.465,
+      "w": 2504509
+    },
+    {
+      "name": "Loughborough University",
+      "cc": "GB",
+      "lat": 52.767,
+      "lon": -1.2,
+      "w": 2499672
+    },
+    {
+      "name": "Georgia State University",
+      "cc": "US",
+      "lat": 33.749,
+      "lon": -84.388,
+      "w": 2494995
+    },
+    {
+      "name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "cc": "US",
+      "lat": 38.981,
+      "lon": -77.1,
+      "w": 2483211
+    },
+    {
+      "name": "University of Eastern Finland",
+      "cc": "FI",
+      "lat": 62.601,
+      "lon": 29.763,
+      "w": 2481510
+    },
+    {
+      "name": "The University of Texas Medical Branch at Galveston",
+      "cc": "US",
+      "lat": 29.301,
+      "lon": -94.798,
+      "w": 2479819
+    },
+    {
+      "name": "CEA Paris-Saclay",
+      "cc": "FR",
+      "lat": 48.683,
+      "lon": 2.133,
+      "w": 2479515
+    },
+    {
+      "name": "University of Regensburg",
+      "cc": "DE",
+      "lat": 49.015,
+      "lon": 12.102,
+      "w": 2478960
+    },
+    {
+      "name": "Shenzhen University",
+      "cc": "CN",
+      "lat": 22.546,
+      "lon": 114.068,
+      "w": 2472988
+    },
+    {
+      "name": "Kobe University",
+      "cc": "JP",
+      "lat": 34.691,
+      "lon": 135.183,
+      "w": 2470128
+    },
+    {
+      "name": "Salk Institute for Biological Studies",
+      "cc": "US",
+      "lat": 32.847,
+      "lon": -117.274,
+      "w": 2469663
+    },
+    {
+      "name": "Rush University Medical Center",
+      "cc": "US",
+      "lat": 41.85,
+      "lon": -87.65,
+      "w": 2468131
+    },
+    {
+      "name": "Chinese Academy of Agricultural Sciences",
+      "cc": "CN",
+      "lat": 39.907,
+      "lon": 116.397,
+      "w": 2465469
+    },
+    {
+      "name": "University of Warsaw",
+      "cc": "PL",
+      "lat": 52.23,
+      "lon": 21.012,
+      "w": 2464297
+    },
+    {
+      "name": "The Royal Free Hospital",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 2457599
+    },
+    {
+      "name": "Maastricht University Medical Centre",
+      "cc": "NL",
+      "lat": 50.848,
+      "lon": 5.689,
+      "w": 2455008
+    },
+    {
+      "name": "Helmholtz Munich",
+      "cc": "DE",
+      "lat": 48.25,
+      "lon": 11.567,
+      "w": 2453725
+    },
+    {
+      "name": "Sorbonne Paris Cité",
+      "cc": "FR",
+      "lat": 48.853,
+      "lon": 2.349,
+      "w": 2453711
+    },
+    {
+      "name": "United States Naval Research Laboratory",
+      "cc": "US",
+      "lat": 38.895,
+      "lon": -77.036,
+      "w": 2444908
+    },
+    {
+      "name": "Jagiellonian University",
+      "cc": "PL",
+      "lat": 50.061,
+      "lon": 19.937,
+      "w": 2443564
+    },
+    {
+      "name": "Tehran University of Medical Sciences",
+      "cc": "IR",
+      "lat": 35.694,
+      "lon": 51.422,
+      "w": 2438100
+    },
+    {
+      "name": "RMIT University",
+      "cc": "AU",
+      "lat": -37.814,
+      "lon": 144.963,
+      "w": 2437940
+    },
+    {
+      "name": "SLAC National Accelerator Laboratory",
+      "cc": "US",
+      "lat": 37.454,
+      "lon": -122.182,
+      "w": 2437114
+    },
+    {
+      "name": "University of Coimbra",
+      "cc": "PT",
+      "lat": 40.207,
+      "lon": -8.42,
+      "w": 2423946
+    },
+    {
+      "name": "University of Modena and Reggio Emilia",
+      "cc": "IT",
+      "lat": 44.648,
+      "lon": 10.925,
+      "w": 2418590
+    },
+    {
+      "name": "Pontificia Universidad Católica de Chile",
+      "cc": "CL",
+      "lat": -33.457,
+      "lon": -70.648,
+      "w": 2405488
+    },
+    {
+      "name": "Auburn University",
+      "cc": "US",
+      "lat": 32.61,
+      "lon": -85.481,
+      "w": 2394470
+    },
+    {
+      "name": "St. Michael's Hospital",
+      "cc": "CA",
+      "lat": 43.706,
+      "lon": -79.399,
+      "w": 2388647
+    },
+    {
+      "name": "Université Grenoble Alpes",
+      "cc": "FR",
+      "lat": 45.179,
+      "lon": 5.763,
+      "w": 2382412
+    },
+    {
+      "name": "École Polytechnique",
+      "cc": "FR",
+      "lat": 48.718,
+      "lon": 2.25,
+      "w": 2380466
+    },
+    {
+      "name": "Cancer Research UK",
+      "cc": "GB",
+      "lat": 51.509,
+      "lon": -0.126,
+      "w": 2379119
+    },
+    {
+      "name": "Skåne University Hospital",
+      "cc": "SE",
+      "lat": 55.706,
+      "lon": 13.193,
+      "w": 2368658
+    },
+    {
+      "name": "Genentech",
+      "cc": "US",
+      "lat": 37.775,
+      "lon": -122.419,
+      "w": 2356960
+    },
+    {
+      "name": "Wake Forest University Health Sciences",
+      "cc": "US",
+      "lat": 36.1,
+      "lon": -80.244,
+      "w": 2353742
+    },
+    {
+      "name": "Sahlgrenska University Hospital",
+      "cc": "SE",
+      "lat": 57.707,
+      "lon": 11.967,
+      "w": 2353523
+    },
+    {
+      "name": "Scripps Institution of Oceanography",
+      "cc": "US",
+      "lat": 32.847,
+      "lon": -117.274,
+      "w": 2345905
+    },
+    {
+      "name": "Brigham Young University",
+      "cc": "US",
+      "lat": 40.234,
+      "lon": -111.659,
+      "w": 2342285
+    },
+    {
+      "name": "Rensselaer Polytechnic Institute",
+      "cc": "US",
+      "lat": 42.728,
+      "lon": -73.692,
+      "w": 2340125
+    },
+    {
+      "name": "University of Trieste",
+      "cc": "IT",
+      "lat": 45.65,
+      "lon": 13.777,
+      "w": 2340005
+    },
+    {
+      "name": "Universitat Politècnica de Catalunya",
+      "cc": "ES",
+      "lat": 41.389,
+      "lon": 2.159,
+      "w": 2339443
+    },
+    {
+      "name": "Tufts Medical Center",
+      "cc": "US",
+      "lat": 42.35,
+      "lon": -71.063,
+      "w": 2338025
+    },
+    {
+      "name": "Sandia National Laboratories",
+      "cc": "US",
+      "lat": 35.084,
+      "lon": -106.651,
+      "w": 2318500
+    },
+    {
+      "name": "San Diego State University",
+      "cc": "US",
+      "lat": 32.716,
+      "lon": -117.165,
+      "w": 2315987
+    },
+    {
+      "name": "University of Catania",
+      "cc": "IT",
+      "lat": 37.492,
+      "lon": 15.07,
+      "w": 2315910
+    },
+    {
+      "name": "Clemson University",
+      "cc": "US",
+      "lat": 34.683,
+      "lon": -82.837,
+      "w": 2314403
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "cc": "US",
+      "lat": 38.895,
+      "lon": -77.036,
+      "w": 2309990
+    },
+    {
+      "name": "Kyung Hee University",
+      "cc": "KR",
+      "lat": 37.566,
+      "lon": 126.978,
+      "w": 2300518
+    },
+    {
+      "name": "The University of Texas at Dallas",
+      "cc": "US",
+      "lat": 32.948,
+      "lon": -96.73,
+      "w": 2300331
+    },
+    {
+      "name": "Carleton University",
+      "cc": "CA",
+      "lat": 45.411,
+      "lon": -75.698,
+      "w": 2297100
+    },
+    {
+      "name": "University of KwaZulu-Natal",
+      "cc": "ZA",
+      "lat": -29.858,
+      "lon": 31.029,
+      "w": 2295795
+    },
+    {
+      "name": "Aalto University",
+      "cc": "FI",
+      "lat": 60.205,
+      "lon": 24.652,
+      "w": 2295328
+    },
+    {
+      "name": "Universidade Federal de São Paulo",
+      "cc": "BR",
+      "lat": -23.547,
+      "lon": -46.636,
+      "w": 2291965
+    },
+    {
+      "name": "Indian Institute of Science Bangalore",
+      "cc": "IN",
+      "lat": 12.972,
+      "lon": 77.594,
+      "w": 2288782
+    },
+    {
+      "name": "Amsterdam UMC",
+      "cc": "NL",
+      "lat": 52.374,
+      "lon": 4.89,
+      "w": 2273300
+    },
+    {
+      "name": "Universidad de Zaragoza",
+      "cc": "ES",
+      "lat": 41.656,
+      "lon": -0.877,
+      "w": 2269692
+    },
+    {
+      "name": "Oklahoma State University",
+      "cc": "US",
+      "lat": 36.116,
+      "lon": -97.058,
+      "w": 2266624
+    },
+    {
+      "name": "James Cook University",
+      "cc": "AU",
+      "lat": -19.266,
+      "lon": 146.806,
+      "w": 2266082
+    }
+  ],
+  "fields": [
+    {
+      "index": "01",
+      "slug": "ai-ml",
+      "name_zh": "人工智能与机器学习",
+      "name_en": "Artificial Intelligence & Machine Learning",
+      "domain_zh": "计算机与智能",
+      "accent": "#6CE0A6",
+      "is_gold": false,
+      "filter": "primary_topic.subfield.id:subfields/1702",
+      "venues_label": "Nature/Science/PNAS + NeurIPS/ICML/CVPR/JMLR/TPAMI",
+      "milestones": [
+        {
+          "year": "1956",
+          "text": "达特茅斯会议确立人工智能学科（美）"
+        },
+        {
+          "year": "1986",
+          "text": "反向传播算法奠定神经网络训练基础（英/美）"
+        },
+        {
+          "year": "2012",
+          "text": "AlexNet 引爆深度学习与 GPU 算力革命（加）"
+        },
+        {
+          "year": "2017",
+          "text": "Transformer 架构催生现代大语言模型时代（美）"
+        }
+      ],
+      "narrative": "挤干普通论文水分、回归顶刊顶会与 75 年历史跨度后，美国（高校 + Google/Meta/OpenAI 等企业实验室）在底层范式上的统治力一览无余；中国、英国、加拿大、德国构成核心追赶梯队。",
+      "image_motif": "neural",
+      "image_caption": "Transformer 自注意力与深度神经网络拓扑示意",
+      "image_credit": "Procedural SVG Illustration · CC0",
+      "kpis": {
+        "total_works": 3966,
+        "country_count": 64,
+        "top_country_zh": "美国",
+        "top_country_share": 41.5,
+        "major_players": 18,
+        "top3_share": 61.1
+      },
+      "continents": {
+        "欧洲": 1174,
+        "亚洲": 1202,
+        "北美": 2285,
+        "南美": 14,
+        "非洲": 6,
+        "大洋洲": 163
+      },
+      "countries": {
+        "US": 2010,
+        "CN": 605,
+        "GB": 343,
+        "CA": 270,
+        "DE": 229,
+        "AU": 154,
+        "IL": 141,
+        "FR": 104,
+        "HK": 98,
+        "JP": 91,
+        "CH": 82,
+        "SG": 82,
+        "IT": 80,
+        "ES": 64,
+        "KR": 55,
+        "NL": 50,
+        "AT": 48,
+        "IN": 47,
+        "BE": 31,
+        "TW": 30,
+        "DK": 21,
+        "FI": 21,
+        "SE": 20,
+        "AE": 18,
+        "PT": 17,
+        "GR": 14,
+        "NO": 11,
+        "NZ": 9,
+        "SA": 9,
+        "BR": 7,
+        "IR": 7,
+        "IE": 6,
+        "CZ": 5,
+        "MX": 5,
+        "RU": 5,
+        "TR": 5,
+        "CO": 4,
+        "HU": 4,
+        "MO": 4,
+        "PL": 4,
+        "RO": 4,
+        "LT": 3,
+        "VN": 3,
+        "ZA": 3,
+        "GP": 2,
+        "LU": 2,
+        "MY": 2,
+        "PK": 2,
+        "AR": 1,
+        "BG": 1,
+        "CL": 1,
+        "CY": 1,
+        "EE": 1,
+        "EG": 1,
+        "GE": 1,
+        "GH": 1,
+        "KW": 1,
+        "NG": 1,
+        "QA": 1,
+        "RS": 1,
+        "SI": 1,
+        "SK": 1,
+        "TH": 1,
+        "VE": 1
+      },
+      "country_sum": 4847,
+      "top5": [
+        {
+          "cc": "US",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "count": 2010,
+          "share": 41.5
+        },
+        {
+          "cc": "CN",
+          "name_zh": "中国",
+          "name_en": "China",
+          "count": 605,
+          "share": 12.5
+        },
+        {
+          "cc": "GB",
+          "name_zh": "英国",
+          "name_en": "United Kingdom",
+          "count": 343,
+          "share": 7.1
+        },
+        {
+          "cc": "CA",
+          "name_zh": "加拿大",
+          "name_en": "Canada",
+          "count": 270,
+          "share": 5.6
+        },
+        {
+          "cc": "DE",
+          "name_zh": "德国",
+          "name_en": "Germany",
+          "count": 229,
+          "share": 4.7
+        }
+      ],
+      "others": {
+        "count": 1390,
+        "share": 28.7
+      },
+      "small_notables": [
+        {
+          "cc": "IL",
+          "name_zh": "以色列",
+          "count": 141
+        },
+        {
+          "cc": "HK",
+          "name_zh": "中国香港",
+          "count": 98
+        },
+        {
+          "cc": "CH",
+          "name_zh": "瑞士",
+          "count": 82
+        },
+        {
+          "cc": "SG",
+          "name_zh": "新加坡",
+          "count": 82
+        }
+      ],
+      "bins": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5,
+          30
+        ],
+        [
+          30,
+          80
+        ],
+        [
+          80,
+          230
+        ],
+        [
+          230,
+          2010
+        ]
+      ],
+      "inst_types": {
+        "tagged_total": 5045,
+        "buckets": {
+          "education": 3264,
+          "company": 677,
+          "government": 231,
+          "facility": 674,
+          "other": 199
+        }
+      },
+      "top_institutions": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "count": 181
+        },
+        {
+          "name": "Stanford University",
+          "count": 148
+        },
+        {
+          "name": "Carnegie Mellon University",
+          "count": 140
+        },
+        {
+          "name": "University of California, Berkeley",
+          "count": 131
+        },
+        {
+          "name": "Google (United States)",
+          "count": 118
+        },
+        {
+          "name": "University of Toronto",
+          "count": 90
+        }
+      ]
+    },
+    {
+      "index": "24",
+      "slug": "photolithography",
+      "name_zh": "光刻机与芯片制造",
+      "name_en": "Photolithography & Fab Technology",
+      "domain_zh": "半导体与电子",
+      "accent": "#F48FB1",
+      "is_gold": true,
+      "filter": "primary_topic.id:T11338",
+      "venues_label": "Nature/Science/PNAS + JVST B/IEEE TSM/IEEE EDL",
+      "milestones": [
+        {
+          "year": "1959",
+          "text": "平面光刻工艺发明，开启集成电路量产（美）"
+        },
+        {
+          "year": "1984",
+          "text": "ASML 成立，逐步整合欧洲精密光学供应链（荷/德）"
+        },
+        {
+          "year": "2002",
+          "text": "浸没式光刻突破波长极限，延续摩尔定律（台/美/荷）"
+        },
+        {
+          "year": "2019",
+          "text": "13.5nm 极紫外 EUV 正式投入 7nm 以下量产（荷/美/日）"
+        }
+      ],
+      "narrative": "全球供应链壁垒最高的单点精密赛道。学术端由美国、日本、德国与荷兰奠基，产业端则浓缩为荷兰 ASML、德国蔡司光学、美国光源与日本光刻胶的极限协作。",
+      "image_motif": "litho",
+      "image_caption": "13.5nm 极紫外光刻多层反射镜与晶圆曝光示意",
+      "image_credit": "Procedural SVG Illustration · CC0",
+      "kpis": {
+        "total_works": 660,
+        "country_count": 29,
+        "top_country_zh": "美国",
+        "top_country_share": 60.6,
+        "major_players": 10,
+        "top3_share": 79.6
+      },
+      "continents": {
+        "欧洲": 145,
+        "亚洲": 123,
+        "北美": 433,
+        "南美": 1,
+        "非洲": 0,
+        "大洋洲": 3
+      },
+      "countries": {
+        "US": 427,
+        "JP": 99,
+        "DE": 35,
+        "CH": 19,
+        "FR": 19,
+        "NL": 18,
+        "GB": 17,
+        "GR": 13,
+        "KR": 13,
+        "BE": 8,
+        "CA": 6,
+        "IT": 6,
+        "SG": 5,
+        "ES": 3,
+        "AT": 2,
+        "NZ": 2,
+        "AR": 1,
+        "AU": 1,
+        "CN": 1,
+        "DK": 1,
+        "FI": 1,
+        "HK": 1,
+        "HU": 1,
+        "PK": 1,
+        "QA": 1,
+        "SE": 1,
+        "SK": 1,
+        "TH": 1,
+        "TW": 1
+      },
+      "country_sum": 705,
+      "top5": [
+        {
+          "cc": "US",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "count": 427,
+          "share": 60.6
+        },
+        {
+          "cc": "JP",
+          "name_zh": "日本",
+          "name_en": "Japan",
+          "count": 99,
+          "share": 14.0
+        },
+        {
+          "cc": "DE",
+          "name_zh": "德国",
+          "name_en": "Germany",
+          "count": 35,
+          "share": 5.0
+        },
+        {
+          "cc": "CH",
+          "name_zh": "瑞士",
+          "name_en": "Switzerland",
+          "count": 19,
+          "share": 2.7
+        },
+        {
+          "cc": "FR",
+          "name_zh": "法国",
+          "name_en": "France",
+          "count": 19,
+          "share": 2.7
+        }
+      ],
+      "others": {
+        "count": 106,
+        "share": 15.0
+      },
+      "small_notables": [
+        {
+          "cc": "CH",
+          "name_zh": "瑞士",
+          "count": 19
+        },
+        {
+          "cc": "NL",
+          "name_zh": "荷兰",
+          "count": 18
+        },
+        {
+          "cc": "KR",
+          "name_zh": "韩国",
+          "count": 13
+        },
+        {
+          "cc": "BE",
+          "name_zh": "比利时",
+          "count": 8
+        }
+      ],
+      "bins": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          18,
+          35
+        ],
+        [
+          35,
+          427
+        ]
+      ],
+      "inst_types": {
+        "tagged_total": 917,
+        "buckets": {
+          "education": 396,
+          "company": 224,
+          "government": 55,
+          "facility": 219,
+          "other": 23
+        }
+      },
+      "top_institutions": [
+        {
+          "name": "Massachusetts Institute of Technology",
+          "count": 75
+        },
+        {
+          "name": "University of California, Berkeley",
+          "count": 38
+        },
+        {
+          "name": "University of Wisconsin–Madison",
+          "count": 37
+        },
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "count": 33
+        },
+        {
+          "name": "IBM Research - Thomas J. Watson Research Center",
+          "count": 31
+        },
+        {
+          "name": "Intel (United States)",
+          "count": 29
+        }
+      ]
+    },
+    {
+      "index": "34",
+      "slug": "nuclear-fusion",
+      "name_zh": "可控核聚变",
+      "name_en": "Nuclear Fusion Energy",
+      "domain_zh": "能源与核能",
+      "accent": "#A67CE0",
+      "is_gold": true,
+      "filter": "primary_topic.id:T10592",
+      "venues_label": "Nature/Science/PNAS + Nuclear Fusion/PRL/Physics of Plasmas",
+      "milestones": [
+        {
+          "year": "1958",
+          "text": "苏联建成 T-1 托卡马克，确立磁约束主流路线（苏/俄）"
+        },
+        {
+          "year": "1991",
+          "text": "欧洲 JET 首次实现可控氘氚聚变能量输出（欧/英）"
+        },
+        {
+          "year": "2007",
+          "text": "多国联合启动 ITER 国际热核聚变实验堆（法/多国）"
+        },
+        {
+          "year": "2022",
+          "text": "美国 NIF 首次实现激光惯性约束净能量增益 Q>1（美）"
+        }
+      ],
+      "narrative": "跨越七十年的“人造太阳”耐力赛。与商业科技截然不同，核聚变极度依赖国家级大科学装置与跨国合作，美、德、日、英、法、中、俄的科研设施与政府实验室占绝对主导。",
+      "image_motif": "fusion",
+      "image_caption": "托卡马克环形磁场与高温等离子体约束结构示意",
+      "image_credit": "Procedural SVG Illustration · CC0",
+      "kpis": {
+        "total_works": 604,
+        "country_count": 42,
+        "top_country_zh": "美国",
+        "top_country_share": 18.4,
+        "major_players": 19,
+        "top3_share": 42.7
+      },
+      "continents": {
+        "欧洲": 771,
+        "亚洲": 184,
+        "北美": 237,
+        "南美": 5,
+        "非洲": 0,
+        "大洋洲": 11
+      },
+      "countries": {
+        "US": 222,
+        "DE": 186,
+        "FR": 107,
+        "GB": 98,
+        "JP": 89,
+        "CN": 88,
+        "NL": 45,
+        "ES": 42,
+        "FI": 41,
+        "BE": 34,
+        "IT": 34,
+        "SE": 31,
+        "RU": 27,
+        "PL": 19,
+        "SI": 18,
+        "CH": 17,
+        "AT": 16,
+        "CA": 14,
+        "PT": 13,
+        "CZ": 10,
+        "RO": 9,
+        "AU": 7,
+        "GR": 6,
+        "HR": 5,
+        "NZ": 4,
+        "BR": 3,
+        "IN": 3,
+        "UA": 3,
+        "DK": 2,
+        "EE": 2,
+        "LV": 2,
+        "AR": 1,
+        "CL": 1,
+        "HK": 1,
+        "HU": 1,
+        "IR": 1,
+        "KR": 1,
+        "KZ": 1,
+        "MX": 1,
+        "NO": 1,
+        "RS": 1,
+        "SK": 1
+      },
+      "country_sum": 1208,
+      "top5": [
+        {
+          "cc": "US",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "count": 222,
+          "share": 18.4
+        },
+        {
+          "cc": "DE",
+          "name_zh": "德国",
+          "name_en": "Germany",
+          "count": 186,
+          "share": 15.4
+        },
+        {
+          "cc": "FR",
+          "name_zh": "法国",
+          "name_en": "France",
+          "count": 107,
+          "share": 8.9
+        },
+        {
+          "cc": "GB",
+          "name_zh": "英国",
+          "name_en": "United Kingdom",
+          "count": 98,
+          "share": 8.1
+        },
+        {
+          "cc": "JP",
+          "name_zh": "日本",
+          "name_en": "Japan",
+          "count": 89,
+          "share": 7.4
+        }
+      ],
+      "others": {
+        "count": 506,
+        "share": 41.9
+      },
+      "small_notables": [
+        {
+          "cc": "NL",
+          "name_zh": "荷兰",
+          "count": 45
+        },
+        {
+          "cc": "BE",
+          "name_zh": "比利时",
+          "count": 34
+        },
+        {
+          "cc": "CH",
+          "name_zh": "瑞士",
+          "count": 17
+        },
+        {
+          "cc": "AT",
+          "name_zh": "奥地利",
+          "count": 16
+        }
+      ],
+      "bins": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          20,
+          40
+        ],
+        [
+          40,
+          100
+        ],
+        [
+          100,
+          222
+        ]
+      ],
+      "inst_types": {
+        "tagged_total": 1216,
+        "buckets": {
+          "education": 433,
+          "company": 34,
+          "government": 183,
+          "facility": 439,
+          "other": 127
+        }
+      },
+      "top_institutions": [
+        {
+          "name": "Max Planck Institute for Plasma Physics",
+          "count": 107
+        },
+        {
+          "name": "Forschungszentrum Jülich",
+          "count": 77
+        },
+        {
+          "name": "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+          "count": 55
+        },
+        {
+          "name": "Culham Campus",
+          "count": 55
+        },
+        {
+          "name": "Culham Centre for Fusion Energy",
+          "count": 54
+        },
+        {
+          "name": "ITER",
+          "count": 46
+        }
+      ]
+    },
+    {
+      "index": "36",
+      "slug": "geothermal",
+      "name_zh": "地热能技术",
+      "name_en": "Geothermal Energy Systems",
+      "domain_zh": "能源与环境",
+      "accent": "#E86357",
+      "is_gold": true,
+      "filter": "primary_topic.id:T11225",
+      "venues_label": "Nature/Science/Nature Energy + Geothermics/JGR Solid Earth",
+      "milestones": [
+        {
+          "year": "1904",
+          "text": "意大利拉德雷洛建成人类首座地热发电站（意）"
+        },
+        {
+          "year": "1958",
+          "text": "新西兰怀拉基闪蒸地热电站引领大规模商用（新）"
+        },
+        {
+          "year": "1974",
+          "text": "美国芬顿山首次验证干热岩增强型地热 EGS（美）"
+        },
+        {
+          "year": "2009",
+          "text": "冰岛深钻项目 IDDP 触及超临界岩浆地热层（冰）"
+        }
+      ],
+      "narrative": "最受板块构造与火山带重塑格局的能源赛道。在 75 年顶级地热文献中，意大利、新西兰、冰岛、日本、瑞士与德国凭借长期工程实践，展现出远超人口体量的技术积淀。",
+      "image_motif": "geothermal",
+      "image_caption": "深层干热岩闭环注水换热与地热梯度剖面示意",
+      "image_credit": "Procedural SVG Illustration · CC0",
+      "kpis": {
+        "total_works": 982,
+        "country_count": 64,
+        "top_country_zh": "美国",
+        "top_country_share": 20.2,
+        "major_players": 20,
+        "top3_share": 36.9
+      },
+      "continents": {
+        "欧洲": 468,
+        "亚洲": 271,
+        "北美": 318,
+        "南美": 16,
+        "非洲": 9,
+        "大洋洲": 95
+      },
+      "countries": {
+        "US": 238,
+        "CN": 102,
+        "DE": 95,
+        "IT": 76,
+        "NZ": 73,
+        "JP": 56,
+        "CA": 55,
+        "CH": 51,
+        "FR": 50,
+        "IS": 35,
+        "GB": 34,
+        "TR": 34,
+        "IR": 24,
+        "MX": 24,
+        "AU": 22,
+        "NL": 18,
+        "DK": 15,
+        "ES": 14,
+        "IN": 14,
+        "GR": 12,
+        "PL": 11,
+        "SE": 11,
+        "BE": 9,
+        "ID": 9,
+        "RU": 9,
+        "SA": 7,
+        "HU": 6,
+        "KR": 6,
+        "BR": 4,
+        "CL": 4,
+        "MY": 4,
+        "NO": 4,
+        "AR": 3,
+        "AT": 3,
+        "CZ": 3,
+        "DZ": 3,
+        "PK": 3,
+        "AE": 2,
+        "CO": 2,
+        "EC": 2,
+        "EG": 2,
+        "FI": 2,
+        "HR": 2,
+        "IE": 2,
+        "PT": 2,
+        "SI": 2,
+        "SV": 2,
+        "TH": 2,
+        "TW": 2,
+        "AL": 1,
+        "BD": 1,
+        "CR": 1,
+        "ET": 1,
+        "GH": 1,
+        "IL": 1,
+        "IQ": 1,
+        "KZ": 1,
+        "NG": 1,
+        "OM": 1,
+        "QA": 1,
+        "RS": 1,
+        "SK": 1,
+        "TN": 1,
+        "UY": 1
+      },
+      "country_sum": 1180,
+      "top5": [
+        {
+          "cc": "US",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "count": 238,
+          "share": 20.2
+        },
+        {
+          "cc": "CN",
+          "name_zh": "中国",
+          "name_en": "China",
+          "count": 102,
+          "share": 8.6
+        },
+        {
+          "cc": "DE",
+          "name_zh": "德国",
+          "name_en": "Germany",
+          "count": 95,
+          "share": 8.1
+        },
+        {
+          "cc": "IT",
+          "name_zh": "意大利",
+          "name_en": "Italy",
+          "count": 76,
+          "share": 6.4
+        },
+        {
+          "cc": "NZ",
+          "name_zh": "新西兰",
+          "name_en": "New Zealand",
+          "count": 73,
+          "share": 6.2
+        }
+      ],
+      "others": {
+        "count": 596,
+        "share": 50.5
+      },
+      "small_notables": [
+        {
+          "cc": "CH",
+          "name_zh": "瑞士",
+          "count": 51
+        },
+        {
+          "cc": "IS",
+          "name_zh": "冰岛",
+          "count": 35
+        },
+        {
+          "cc": "NL",
+          "name_zh": "荷兰",
+          "count": 18
+        },
+        {
+          "cc": "DK",
+          "name_zh": "丹麦",
+          "count": 15
+        }
+      ],
+      "bins": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          12,
+          35
+        ],
+        [
+          35,
+          75
+        ],
+        [
+          75,
+          238
+        ]
+      ],
+      "inst_types": {
+        "tagged_total": 1361,
+        "buckets": {
+          "education": 725,
+          "company": 104,
+          "government": 164,
+          "facility": 287,
+          "other": 81
+        }
+      },
+      "top_institutions": [
+        {
+          "name": "Lawrence Berkeley National Laboratory",
+          "count": 44
+        },
+        {
+          "name": "University of Auckland",
+          "count": 41
+        },
+        {
+          "name": "GNS Science",
+          "count": 32
+        },
+        {
+          "name": "GFZ Helmholtz Centre for Geosciences",
+          "count": 28
+        },
+        {
+          "name": "ETH Zurich",
+          "count": 26
+        },
+        {
+          "name": "United States Geological Survey",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "index": "53",
+      "slug": "tropical-parasitology",
+      "name_zh": "热带医学与寄生虫学",
+      "name_en": "Tropical Medicine & Parasitology",
+      "domain_zh": "生命科学与医药",
+      "accent": "#64C46A",
+      "is_gold": true,
+      "filter": "primary_topic.subfield.id:subfields/2405",
+      "venues_label": "Nature/Science/Cell/Lancet/NEJM + Lancet ID/PLOS NTD",
+      "milestones": [
+        {
+          "year": "1972",
+          "text": "屠呦呦团队发现青蒿素，拯救数百万疟疾患者（中）"
+        },
+        {
+          "year": "1975",
+          "text": "伊维菌素发现并彻底改变河盲症与丝虫病防治（日/美）"
+        },
+        {
+          "year": "2002",
+          "text": "恶性疟原虫全基因组测序完成，开启分子靶点时代（英/美）"
+        },
+        {
+          "year": "2021",
+          "text": "WHO 批准人类首款疟疾疫苗 RTS,S 规模接种（英/非）"
+        }
+      ],
+      "narrative": "最具全球南北协同特征的生命科学版图。美、英、瑞士的顶刊医学网络与巴西、肯尼亚、泰国、印度、南非等热带一线研究中心长期深度联动，直接改写数十亿人的生存预期。",
+      "image_motif": "tropical",
+      "image_caption": "寄生虫生命周期与热带媒介传染病分子靶点示意",
+      "image_credit": "Procedural SVG Illustration · CC0",
+      "kpis": {
+        "total_works": 2835,
+        "country_count": 131,
+        "top_country_zh": "美国",
+        "top_country_share": 23.8,
+        "major_players": 20,
+        "top3_share": 41.3
+      },
+      "continents": {
+        "欧洲": 1850,
+        "亚洲": 603,
+        "北美": 1352,
+        "南美": 270,
+        "非洲": 628,
+        "大洋洲": 225
+      },
+      "countries": {
+        "US": 1193,
+        "GB": 621,
+        "CH": 258,
+        "AU": 213,
+        "FR": 188,
+        "CN": 186,
+        "DE": 158,
+        "BR": 130,
+        "CA": 114,
+        "BE": 111,
+        "NL": 105,
+        "KE": 104,
+        "IT": 90,
+        "ES": 87,
+        "TZ": 80,
+        "TH": 65,
+        "UG": 65,
+        "DK": 55,
+        "JP": 50,
+        "IN": 48,
+        "ET": 46,
+        "PE": 44,
+        "AR": 42,
+        "ZA": 41,
+        "SE": 38,
+        "CI": 36,
+        "MX": 34,
+        "NG": 31,
+        "NO": 29,
+        "LA": 27,
+        "PH": 27,
+        "SN": 27,
+        "KR": 26,
+        "CM": 25,
+        "EG": 25,
+        "GH": 25,
+        "UY": 24,
+        "MY": 22,
+        "AT": 19,
+        "CZ": 19,
+        "KH": 18,
+        "VN": 18,
+        "IE": 17,
+        "IL": 15,
+        "MW": 14,
+        "MZ": 14,
+        "ZM": 14,
+        "LK": 13,
+        "ML": 13,
+        "SG": 13,
+        "ZW": 13,
+        "BD": 12,
+        "CG": 11,
+        "EC": 11,
+        "IR": 11,
+        "NZ": 11,
+        "BF": 10,
+        "CO": 10,
+        "GA": 10,
+        "PT": 10,
+        "RW": 10,
+        "BJ": 9,
+        "MA": 8,
+        "SA": 8,
+        "TW": 8,
+        "FI": 7,
+        "ID": 7,
+        "MG": 7,
+        "RU": 7,
+        "CD": 6,
+        "CL": 6,
+        "PL": 6,
+        "TR": 6,
+        "NP": 5,
+        "PA": 5,
+        "PK": 5,
+        "BG": 4,
+        "BI": 4,
+        "GF": 4,
+        "HK": 4,
+        "KN": 4,
+        "LT": 4,
+        "PS": 4,
+        "RO": 4,
+        "TG": 4,
+        "TN": 4,
+        "YE": 4,
+        "BO": 3,
+        "JM": 3,
+        "KG": 3,
+        "LR": 3,
+        "SD": 3,
+        "SK": 3,
+        "SL": 3,
+        "AO": 2,
+        "CU": 2,
+        "DZ": 2,
+        "GM": 2,
+        "GP": 2,
+        "GW": 2,
+        "HN": 2,
+        "HU": 2,
+        "IQ": 2,
+        "LB": 2,
+        "MM": 2,
+        "MN": 2,
+        "NA": 2,
+        "NE": 2,
+        "NI": 2,
+        "RE": 2,
+        "AF": 1,
+        "BA": 1,
+        "CR": 1,
+        "CY": 1,
+        "EE": 1,
+        "GR": 1,
+        "GT": 1,
+        "HR": 1,
+        "IS": 1,
+        "KW": 1,
+        "KZ": 1,
+        "LV": 1,
+        "MQ": 1,
+        "MR": 1,
+        "NC": 1,
+        "PF": 1,
+        "PG": 1,
+        "QA": 1,
+        "RS": 1,
+        "SI": 1,
+        "TO": 1
+      },
+      "country_sum": 5014,
+      "top5": [
+        {
+          "cc": "US",
+          "name_zh": "美国",
+          "name_en": "United States",
+          "count": 1193,
+          "share": 23.8
+        },
+        {
+          "cc": "GB",
+          "name_zh": "英国",
+          "name_en": "United Kingdom",
+          "count": 621,
+          "share": 12.4
+        },
+        {
+          "cc": "CH",
+          "name_zh": "瑞士",
+          "name_en": "Switzerland",
+          "count": 258,
+          "share": 5.1
+        },
+        {
+          "cc": "AU",
+          "name_zh": "澳大利亚",
+          "name_en": "Australia",
+          "count": 213,
+          "share": 4.2
+        },
+        {
+          "cc": "FR",
+          "name_zh": "法国",
+          "name_en": "France",
+          "count": 188,
+          "share": 3.7
+        }
+      ],
+      "others": {
+        "count": 2541,
+        "share": 50.7
+      },
+      "small_notables": [
+        {
+          "cc": "CH",
+          "name_zh": "瑞士",
+          "count": 258
+        },
+        {
+          "cc": "BE",
+          "name_zh": "比利时",
+          "count": 111
+        },
+        {
+          "cc": "NL",
+          "name_zh": "荷兰",
+          "count": 105
+        },
+        {
+          "cc": "DK",
+          "name_zh": "丹麦",
+          "count": 55
+        }
+      ],
+      "bins": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          20,
+          45
+        ],
+        [
+          45,
+          130
+        ],
+        [
+          130,
+          1193
+        ]
+      ],
+      "inst_types": {
+        "tagged_total": 5762,
+        "buckets": {
+          "education": 2247,
+          "company": 76,
+          "government": 919,
+          "facility": 1883,
+          "other": 637
+        }
+      },
+      "top_institutions": [
+        {
+          "name": "Swiss Tropical and Public Health Institute",
+          "count": 141
+        },
+        {
+          "name": "University of Basel",
+          "count": 121
+        },
+        {
+          "name": "London School of Hygiene & Tropical Medicine",
+          "count": 108
+        },
+        {
+          "name": "Imperial College London",
+          "count": 105
+        },
+        {
+          "name": "Centers for Disease Control and Prevention",
+          "count": 104
+        },
+        {
+          "name": "Centre National de la Recherche Scientifique",
+          "count": 92
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Rendered videos & large media
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+
+# Copyrighted / large audio & BGM
+bgm/
+*.mp3
+*.flac
+*.m4a
+*.wav
+*.ogg
+
+# Intermediate render outputs & frame caches
+**/output/
+!**/output/beat_schedule.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

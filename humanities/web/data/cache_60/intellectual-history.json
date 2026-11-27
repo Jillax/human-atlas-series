@@ -1,0 +1,381 @@
+{
+  "slug": "intellectual-history",
+  "topic_ids": [
+    "T12777",
+    "T13153"
+  ],
+  "window": "1950-2025",
+  "filter": "publication_year:1950-2025,type:article|book|book-chapter,is_retracted:false,cited_by_count:>15,topics.id:T12777|T13153",
+  "total_all_works": 527012,
+  "total_cited15": 22869,
+  "country_groups": [
+    {
+      "cc": "US",
+      "count": 2271
+    },
+    {
+      "cc": "GB",
+      "count": 1376
+    },
+    {
+      "cc": "FR",
+      "count": 807
+    },
+    {
+      "cc": "BR",
+      "count": 413
+    },
+    {
+      "cc": "CA",
+      "count": 398
+    },
+    {
+      "cc": "DE",
+      "count": 346
+    },
+    {
+      "cc": "AU",
+      "count": 282
+    },
+    {
+      "cc": "ES",
+      "count": 244
+    },
+    {
+      "cc": "NL",
+      "count": 219
+    },
+    {
+      "cc": "SE",
+      "count": 102
+    },
+    {
+      "cc": "IT",
+      "count": 98
+    },
+    {
+      "cc": "ID",
+      "count": 94
+    },
+    {
+      "cc": "AR",
+      "count": 93
+    },
+    {
+      "cc": "FI",
+      "count": 89
+    },
+    {
+      "cc": "RU",
+      "count": 85
+    },
+    {
+      "cc": "DK",
+      "count": 76
+    },
+    {
+      "cc": "IL",
+      "count": 64
+    },
+    {
+      "cc": "BE",
+      "count": 63
+    },
+    {
+      "cc": "MX",
+      "count": 60
+    },
+    {
+      "cc": "ZA",
+      "count": 57
+    },
+    {
+      "cc": "CH",
+      "count": 54
+    },
+    {
+      "cc": "NO",
+      "count": 48
+    },
+    {
+      "cc": "CO",
+      "count": 45
+    },
+    {
+      "cc": "NZ",
+      "count": 41
+    },
+    {
+      "cc": "PL",
+      "count": 38
+    },
+    {
+      "cc": "PT",
+      "count": 36
+    },
+    {
+      "cc": "IE",
+      "count": 33
+    },
+    {
+      "cc": "TR",
+      "count": 32
+    },
+    {
+      "cc": "UA",
+      "count": 23
+    },
+    {
+      "cc": "CL",
+      "count": 22
+    },
+    {
+      "cc": "EE",
+      "count": 21
+    },
+    {
+      "cc": "AT",
+      "count": 20
+    },
+    {
+      "cc": "JP",
+      "count": 20
+    },
+    {
+      "cc": "LU",
+      "count": 17
+    },
+    {
+      "cc": "CN",
+      "count": 15
+    },
+    {
+      "cc": "IN",
+      "count": 14
+    },
+    {
+      "cc": "HU",
+      "count": 12
+    },
+    {
+      "cc": "IS",
+      "count": 12
+    },
+    {
+      "cc": "SG",
+      "count": 12
+    },
+    {
+      "cc": "CZ",
+      "count": 11
+    },
+    {
+      "cc": "GR",
+      "count": 7
+    },
+    {
+      "cc": "HK",
+      "count": 7
+    },
+    {
+      "cc": "PE",
+      "count": 7
+    },
+    {
+      "cc": "TW",
+      "count": 7
+    },
+    {
+      "cc": "PH",
+      "count": 6
+    },
+    {
+      "cc": "RS",
+      "count": 6
+    },
+    {
+      "cc": "VE",
+      "count": 6
+    },
+    {
+      "cc": "BD",
+      "count": 5
+    },
+    {
+      "cc": "CY",
+      "count": 5
+    },
+    {
+      "cc": "KR",
+      "count": 5
+    },
+    {
+      "cc": "MY",
+      "count": 5
+    },
+    {
+      "cc": "EC",
+      "count": 4
+    },
+    {
+      "cc": "UZ",
+      "count": 4
+    },
+    {
+      "cc": "CR",
+      "count": 3
+    },
+    {
+      "cc": "CU",
+      "count": 3
+    },
+    {
+      "cc": "FJ",
+      "count": 3
+    },
+    {
+      "cc": "RE",
+      "count": 3
+    },
+    {
+      "cc": "RO",
+      "count": 3
+    },
+    {
+      "cc": "SI",
+      "count": 3
+    },
+    {
+      "cc": "BA",
+      "count": 2
+    },
+    {
+      "cc": "GH",
+      "count": 2
+    },
+    {
+      "cc": "HR",
+      "count": 2
+    },
+    {
+      "cc": "IR",
+      "count": 2
+    },
+    {
+      "cc": "MA",
+      "count": 2
+    },
+    {
+      "cc": "MZ",
+      "count": 2
+    },
+    {
+      "cc": "NG",
+      "count": 2
+    },
+    {
+      "cc": "QA",
+      "count": 2
+    },
+    {
+      "cc": "VN",
+      "count": 2
+    },
+    {
+      "cc": "AE",
+      "count": 1
+    },
+    {
+      "cc": "BG",
+      "count": 1
+    },
+    {
+      "cc": "BN",
+      "count": 1
+    },
+    {
+      "cc": "BO",
+      "count": 1
+    },
+    {
+      "cc": "BY",
+      "count": 1
+    },
+    {
+      "cc": "CD",
+      "count": 1
+    },
+    {
+      "cc": "EG",
+      "count": 1
+    },
+    {
+      "cc": "ER",
+      "count": 1
+    },
+    {
+      "cc": "GE",
+      "count": 1
+    },
+    {
+      "cc": "IQ",
+      "count": 1
+    },
+    {
+      "cc": "KH",
+      "count": 1
+    },
+    {
+      "cc": "KZ",
+      "count": 1
+    },
+    {
+      "cc": "LB",
+      "count": 1
+    },
+    {
+      "cc": "LK",
+      "count": 1
+    },
+    {
+      "cc": "LT",
+      "count": 1
+    },
+    {
+      "cc": "LV",
+      "count": 1
+    },
+    {
+      "cc": "PR",
+      "count": 1
+    },
+    {
+      "cc": "SK",
+      "count": 1
+    },
+    {
+      "cc": "TH",
+      "count": 1
+    },
+    {
+      "cc": "TT",
+      "count": 1
+    },
+    {
+      "cc": "TZ",
+      "count": 1
+    },
+    {
+      "cc": "UG",
+      "count": 1
+    },
+    {
+      "cc": "UY",
+      "count": 1
+    },
+    {
+      "cc": "ZM",
+      "count": 1
+    }
+  ]
+}

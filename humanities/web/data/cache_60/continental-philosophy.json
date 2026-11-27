@@ -1,0 +1,378 @@
+{
+  "slug": "continental-philosophy",
+  "topic_ids": [
+    "T11592",
+    "T12366",
+    "T13497"
+  ],
+  "window": "1950-2025",
+  "filter": "publication_year:1950-2025,type:article|book|book-chapter,is_retracted:false,cited_by_count:>15,topics.id:T11592|T12366|T13497",
+  "total_all_works": 489206,
+  "total_cited15": 28331,
+  "country_groups": [
+    {
+      "cc": "US",
+      "count": 3923
+    },
+    {
+      "cc": "GB",
+      "count": 1798
+    },
+    {
+      "cc": "FR",
+      "count": 669
+    },
+    {
+      "cc": "CA",
+      "count": 644
+    },
+    {
+      "cc": "DE",
+      "count": 629
+    },
+    {
+      "cc": "BR",
+      "count": 570
+    },
+    {
+      "cc": "AU",
+      "count": 541
+    },
+    {
+      "cc": "DK",
+      "count": 383
+    },
+    {
+      "cc": "SE",
+      "count": 293
+    },
+    {
+      "cc": "NL",
+      "count": 267
+    },
+    {
+      "cc": "IT",
+      "count": 233
+    },
+    {
+      "cc": "NO",
+      "count": 197
+    },
+    {
+      "cc": "FI",
+      "count": 173
+    },
+    {
+      "cc": "BE",
+      "count": 170
+    },
+    {
+      "cc": "ES",
+      "count": 162
+    },
+    {
+      "cc": "CH",
+      "count": 128
+    },
+    {
+      "cc": "ID",
+      "count": 126
+    },
+    {
+      "cc": "AT",
+      "count": 124
+    },
+    {
+      "cc": "IL",
+      "count": 122
+    },
+    {
+      "cc": "IE",
+      "count": 110
+    },
+    {
+      "cc": "ZA",
+      "count": 95
+    },
+    {
+      "cc": "CL",
+      "count": 94
+    },
+    {
+      "cc": "NZ",
+      "count": 92
+    },
+    {
+      "cc": "CO",
+      "count": 82
+    },
+    {
+      "cc": "MX",
+      "count": 78
+    },
+    {
+      "cc": "PL",
+      "count": 60
+    },
+    {
+      "cc": "PT",
+      "count": 54
+    },
+    {
+      "cc": "AR",
+      "count": 53
+    },
+    {
+      "cc": "RU",
+      "count": 53
+    },
+    {
+      "cc": "HK",
+      "count": 45
+    },
+    {
+      "cc": "JP",
+      "count": 45
+    },
+    {
+      "cc": "CZ",
+      "count": 39
+    },
+    {
+      "cc": "CN",
+      "count": 34
+    },
+    {
+      "cc": "TR",
+      "count": 26
+    },
+    {
+      "cc": "VE",
+      "count": 25
+    },
+    {
+      "cc": "IN",
+      "count": 20
+    },
+    {
+      "cc": "UA",
+      "count": 20
+    },
+    {
+      "cc": "HU",
+      "count": 18
+    },
+    {
+      "cc": "EG",
+      "count": 16
+    },
+    {
+      "cc": "GR",
+      "count": 15
+    },
+    {
+      "cc": "KR",
+      "count": 15
+    },
+    {
+      "cc": "IR",
+      "count": 14
+    },
+    {
+      "cc": "RO",
+      "count": 14
+    },
+    {
+      "cc": "SI",
+      "count": 14
+    },
+    {
+      "cc": "SG",
+      "count": 12
+    },
+    {
+      "cc": "BD",
+      "count": 11
+    },
+    {
+      "cc": "EC",
+      "count": 11
+    },
+    {
+      "cc": "LU",
+      "count": 11
+    },
+    {
+      "cc": "CY",
+      "count": 10
+    },
+    {
+      "cc": "SK",
+      "count": 10
+    },
+    {
+      "cc": "TW",
+      "count": 10
+    },
+    {
+      "cc": "PE",
+      "count": 9
+    },
+    {
+      "cc": "PH",
+      "count": 9
+    },
+    {
+      "cc": "EE",
+      "count": 8
+    },
+    {
+      "cc": "IS",
+      "count": 8
+    },
+    {
+      "cc": "HR",
+      "count": 6
+    },
+    {
+      "cc": "MY",
+      "count": 6
+    },
+    {
+      "cc": "NG",
+      "count": 6
+    },
+    {
+      "cc": "LT",
+      "count": 5
+    },
+    {
+      "cc": "PK",
+      "count": 5
+    },
+    {
+      "cc": "AE",
+      "count": 4
+    },
+    {
+      "cc": "BG",
+      "count": 4
+    },
+    {
+      "cc": "KZ",
+      "count": 4
+    },
+    {
+      "cc": "MT",
+      "count": 4
+    },
+    {
+      "cc": "OM",
+      "count": 4
+    },
+    {
+      "cc": "TH",
+      "count": 4
+    },
+    {
+      "cc": "LI",
+      "count": 3
+    },
+    {
+      "cc": "LK",
+      "count": 3
+    },
+    {
+      "cc": "LV",
+      "count": 3
+    },
+    {
+      "cc": "NP",
+      "count": 3
+    },
+    {
+      "cc": "PR",
+      "count": 3
+    },
+    {
+      "cc": "JO",
+      "count": 2
+    },
+    {
+      "cc": "MO",
+      "count": 2
+    },
+    {
+      "cc": "ZW",
+      "count": 2
+    },
+    {
+      "cc": "BA",
+      "count": 1
+    },
+    {
+      "cc": "BN",
+      "count": 1
+    },
+    {
+      "cc": "BO",
+      "count": 1
+    },
+    {
+      "cc": "CD",
+      "count": 1
+    },
+    {
+      "cc": "CR",
+      "count": 1
+    },
+    {
+      "cc": "CU",
+      "count": 1
+    },
+    {
+      "cc": "FJ",
+      "count": 1
+    },
+    {
+      "cc": "GH",
+      "count": 1
+    },
+    {
+      "cc": "GW",
+      "count": 1
+    },
+    {
+      "cc": "HT",
+      "count": 1
+    },
+    {
+      "cc": "KW",
+      "count": 1
+    },
+    {
+      "cc": "LY",
+      "count": 1
+    },
+    {
+      "cc": "PF",
+      "count": 1
+    },
+    {
+      "cc": "RS",
+      "count": 1
+    },
+    {
+      "cc": "SA",
+      "count": 1
+    },
+    {
+      "cc": "TT",
+      "count": 1
+    },
+    {
+      "cc": "TZ",
+      "count": 1
+    }
+  ]
+}

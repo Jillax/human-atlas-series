@@ -1,0 +1,80 @@
+# Changelog · 《人类现代科技史实力图谱 (1950–2026)》
+
+> 本文件遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/) 与语义化版本规范，记录第一部视频从 MVP 原型到 `v4.x` B 站成片、再到当前 `v5.0` 扩版迭代的完整历程。
+
+---
+
+## [v5.0.0] - 🚧 压制收尾中 (2026-11-27)
+
+> **迭代目标**：在 V4.2 60 领域全量实算基础上，扩充至 **72 领域 / 75 页（总时长 30:53）**，补齐应用数学、云计算、射频雷达、采矿地质、GNSS 遥感、油气、先进陶瓷与玻璃、精准农业、畜牧养殖、食品科技、水资源等关键赛道。
+
+### ✨ feat / 📊 data
+- **领域扩展（60 → 72）**：完成全部新增赛道的 OpenAlex 1950–2024 顶刊与 1950–1991 苏联科学院期刊缓存拉取（`web/data/cache_60/` 新增 `applied-math`、`cloud-computing`、`rf-radar`、`mining-geo`、`gnss-remote-sensing`、`oil-gas`、`ceramics-glass`、`precision-agri`、`livestock-animal`、`water-resources`），同步更新苏联总缓存 [cache_soviet_60.json](file:///d:/03_工作项目/做视频/全球科技/web/data/cache_soviet_60.json)。
+- **双轨实算与 KPI 升级**：更新 [build_v4_data.py](file:///d:/03_工作项目/做视频/全球科技/scripts/build_v4_data.py)、[empirical_track_b.py](file:///d:/03_工作项目/做视频/全球科技/scripts/empirical_track_b.py)、[field_kpis_v4.py](file:///d:/03_工作项目/做视频/全球科技/scripts/field_kpis_v4.py) 及全量富化文件（`v4_enrich_*.json` + [v5_enrich_new.json](file:///d:/03_工作项目/做视频/全球科技/scripts/v5_enrich_new.json)）。
+- **实拍图集补齐**：通过 [fetch_v5_photos.py](file:///d:/03_工作项目/做视频/全球科技/scripts/fetch_v5_photos.py) 补齐并核验 V5 新增与替换实拍图（含 `crop-science.jpg`、`food-science.jpg` 等），登记至 `web/data/photo_credits.json`。
+
+### 🎨 style & ⚡ perf
+- **75 页视觉审计与前端适配**：更新 [app.js](file:///d:/03_工作项目/做视频/全球科技/web/app.js) 与 [styles.css](file:///d:/03_工作项目/做视频/全球科技/web/styles.css)，生成 `output/v4_preview/v5_audit/`（含 `v5_73_summary_72.png` 72 领域总表与 `outro_74.png` 片尾页）完成排版检查。
+- **BGM 母带与 75 页节拍重建**：运行 [build_bgm_and_beats.py](file:///d:/03_工作项目/做视频/全球科技/scripts/build_bgm_and_beats.py)，重新生成适配 75 页（`1853.23s` / 约 `30:53`）的 Synthwave 母带 `_bgm_master_synthwave.m4a` 与 [beat_schedule.json](file:///d:/03_工作项目/做视频/全球科技/output/beat_schedule.json)。
+- **视频压制管线**：更新 [render_video.py](file:///d:/03_工作项目/做视频/全球科技/scripts/render_video.py)，3 并发无损 PNG 采样与切片压制正在运行中（当前进度约 31–33 / 75 页）。
+
+### 📝 待完成 (TODO)
+- [ ] 等待 `render_video.py` 全量 75 页压制与封装完成
+- [ ] 将终版 V5.0 成片归档至 `release/` 并更新 [B站投稿简介.md](file:///d:/03_工作项目/做视频/全球科技/release/B站投稿简介.md)（72 领域章节时间轴）
+
+---
+
+## [v4.2.0] - 2026-11-27
+
+> **里程碑**：60 领域全量实算口径审计定稿版，完成苏联历史数据深度校准并输出 `v4.2` 成片。
+
+### 📦 release
+- 输出新版成片：[人类现代科技史实力图谱_1950-2026_1080p_v4.2.mp4](file:///d:/03_工作项目/做视频/全球科技/release/人类现代科技史实力图谱_1950-2026_1080p_v4.2.mp4)
+
+### 📊 data & 📝 docs
+- **全量实算口径审计表**：发布 [DATA_METHODOLOGY_60.md](file:///d:/03_工作项目/做视频/全球科技/DATA_METHODOLOGY_60.md)，明确 11 个纯科学领域（100% OpenAlex 1950–2024 顶刊实测）与 49 个双轨/产业领域（`empirical_track_b.py` 多支柱权威实测与权重公式）的完整透明口径。
+- **苏联历史切片完善**：结合 [fetch_soviet_data.py](file:///d:/03_工作项目/做视频/全球科技/scripts/fetch_soviet_data.py) 对 1950–1991 苏联加盟共和国去重与 24 本苏联科学院旗舰期刊补足（同步产出 [人类现代科技史实力图谱_1950-2026_1080p_v4.1_soviet.mp4](file:///d:/03_工作项目/做视频/全球科技/output/人类现代科技史实力图谱_1950-2026_1080p_v4.1_soviet.mp4) 验证版）。
+- **富化数据更新**：迭代 [fields_catalog_v4.py](file:///d:/03_工作项目/做视频/全球科技/scripts/fields_catalog_v4.py)、[build_v4_data.py](file:///d:/03_工作项目/做视频/全球科技/scripts/build_v4_data.py)、[v4_enrich_01_20.json](file:///d:/03_工作项目/做视频/全球科技/scripts/v4_enrich_01_20.json) 与 [v4_enrich_21_40.json](file:///d:/03_工作项目/做视频/全球科技/scripts/v4_enrich_21_40.json)。
+
+---
+
+## [v4.1.0] - 2026-11-26
+
+> **里程碑**：引入苏联历史切片、闭环 GOP 拼接与 KPI 指标细化，输出 `v4.1` 成片。
+
+### 📦 release
+- 输出成片：[人类现代科技史实力图谱_1950-2026_1080p_v4.1.mp4](file:///d:/03_工作项目/做视频/全球科技/release/人类现代科技史实力图谱_1950-2026_1080p_v4.1.mp4)
+
+### ✨ feat & ⚡ perf
+- **苏联数据管线**：新增 [fetch_soviet_data.py](file:///d:/03_工作项目/做视频/全球科技/scripts/fetch_soviet_data.py)，解决冷战时期英文期刊索引对苏联科研产出的低估问题。
+- **闭环 GOP 分段拼接**：新增 [stitch_closed_gop.py](file:///d:/03_工作项目/做视频/全球科技/scripts/stitch_closed_gop.py)，配合 `output/clips_hq` 实现单页补渲后秒级无损重封装。
+- **KPI 指标强化**：新增 [field_kpis_v4.py](file:///d:/03_工作项目/做视频/全球科技/scripts/field_kpis_v4.py)，优化 [app.js](file:///d:/03_工作项目/做视频/全球科技/web/app.js) 与 [styles.css](file:///d:/03_工作项目/做视频/全球科技/web/styles.css) 渲染细节。
+
+---
+
+## [v4.0.0] - 2026-11-25
+
+> **里程碑**：首版完整 B 站投稿交付版（25 分 48 秒 · 63 页 · 1080p 30fps CRF-14）。
+
+### 🐛 fix (最高优先级 · 地图合规)
+- 替换早期 `Natural Earth (countries-110m.json)` 底图，切换为国家标准国界世界底图 [world-cn-standard.json](file:///d:/03_工作项目/做视频/全球科技/web/vendor/world-cn-standard.json)（完整保留藏南、阿克赛钦、台湾同色及南海十段线）。
+- 修复 D3 v7 `geoPath` 球面多边形缠绕方向问题（仅对直接相交裁剪的中国与邻国调用 `orient(poly, sign=-1.0)`，避免跨 180° 经线国家反选涂满海洋）。
+
+### ✨ feat & 🎨 style
+- **「一族一色」与格局校验**：在 [fields_catalog_v4.py](file:///d:/03_工作项目/做视频/全球科技/scripts/fields_catalog_v4.py) 与 [build_v4_data.py](file:///d:/03_工作项目/做视频/全球科技/scripts/build_v4_data.py) 中建立 8 大板块单一真相源，并在「中美双雄」格局判定中加入第 3/4 名紧逼度校验。
+- **Synthwave 无缝混音与节拍卡点**：[build_bgm_and_beats.py](file:///d:/03_工作项目/做视频/全球科技/scripts/build_bgm_and_beats.py) 对 7 首 Synthwave 音轨执行 `librosa` 能量裁切、`loudnorm` 响度均衡与 2.5s `acrossfade`，生成 63 页 30fps 精确节拍表 [beat_schedule.json](file:///d:/03_工作项目/做视频/全球科技/output/beat_schedule.json)。
+- **无损逐帧渲染管线**：[render_video.py](file:///d:/03_工作项目/做视频/全球科技/scripts/render_video.py) 放弃 Playwright 默认录屏，改用 `anim_scale = 12` 慢动作无损 PNG 采样 + H.264 `CRF 14` 压制。
+
+### 📦 release & 📝 docs
+- 交付 [B站封面_16x9.png](file:///d:/03_工作项目/做视频/全球科技/release/B站封面_16x9.png)（兼容 4:3 安全区）与 [B站投稿简介.md](file:///d:/03_工作项目/做视频/全球科技/release/B站投稿简介.md)。
+- 沉淀全流程避坑指南至根目录 [PROJECT_RETROSPECTIVE.md](file:///d:/03_工作项目/做视频/PROJECT_RETROSPECTIVE.md)。
+
+---
+
+## [v1.0.0 – v3.0.0] - 2026-11-24
+
+> **原型孵化期**：从 MVP 最小验证扩展至 8 大板块 × 60 领域全量数据框架。
+
+- **`v3.0`（内容富化与预览）**：完成 `enrich_01_20.json`、`enrich_21_40.json`、`enrich_41_60.json` 与 `update_beacons_60.py`，产出首批 `output/v4_preview/` 截图快照。
+- **`v2.0`（60 领域扩展）**：建立 `fields_catalog_60.py`、`fetch_all_60.py`、`curate_leaders.py` 与 `fetch_wikimedia_photos.py`，完成 60 领域实拍图与代表领军人物/机构梳理。
+- **`v1.0`（MVP 原型）**：通过 `fetch_mvp_data.py` 与 `web/data/mvp_data.json` 打通 OpenAlex API + D3.js 世界地图渲染链路。

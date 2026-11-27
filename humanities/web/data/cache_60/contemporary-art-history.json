@@ -1,0 +1,354 @@
+{
+  "slug": "contemporary-art-history",
+  "topic_ids": [
+    "T14322",
+    "T13342",
+    "T13133"
+  ],
+  "window": "1950-2025",
+  "filter": "publication_year:1950-2025,type:article|book|book-chapter,is_retracted:false,cited_by_count:>15,topics.id:T14322|T13342|T13133",
+  "total_all_works": 704621,
+  "total_cited15": 16178,
+  "country_groups": [
+    {
+      "cc": "US",
+      "count": 1853
+    },
+    {
+      "cc": "GB",
+      "count": 711
+    },
+    {
+      "cc": "FR",
+      "count": 441
+    },
+    {
+      "cc": "DE",
+      "count": 272
+    },
+    {
+      "cc": "IT",
+      "count": 232
+    },
+    {
+      "cc": "CA",
+      "count": 228
+    },
+    {
+      "cc": "AU",
+      "count": 211
+    },
+    {
+      "cc": "NL",
+      "count": 161
+    },
+    {
+      "cc": "ES",
+      "count": 146
+    },
+    {
+      "cc": "BR",
+      "count": 121
+    },
+    {
+      "cc": "BE",
+      "count": 92
+    },
+    {
+      "cc": "CH",
+      "count": 71
+    },
+    {
+      "cc": "AT",
+      "count": 69
+    },
+    {
+      "cc": "TR",
+      "count": 66
+    },
+    {
+      "cc": "CN",
+      "count": 64
+    },
+    {
+      "cc": "ID",
+      "count": 60
+    },
+    {
+      "cc": "DK",
+      "count": 56
+    },
+    {
+      "cc": "NZ",
+      "count": 55
+    },
+    {
+      "cc": "IL",
+      "count": 46
+    },
+    {
+      "cc": "JP",
+      "count": 41
+    },
+    {
+      "cc": "SE",
+      "count": 38
+    },
+    {
+      "cc": "HK",
+      "count": 33
+    },
+    {
+      "cc": "PT",
+      "count": 31
+    },
+    {
+      "cc": "NO",
+      "count": 28
+    },
+    {
+      "cc": "PL",
+      "count": 26
+    },
+    {
+      "cc": "RU",
+      "count": 26
+    },
+    {
+      "cc": "FI",
+      "count": 24
+    },
+    {
+      "cc": "SG",
+      "count": 24
+    },
+    {
+      "cc": "RS",
+      "count": 23
+    },
+    {
+      "cc": "KR",
+      "count": 22
+    },
+    {
+      "cc": "GR",
+      "count": 20
+    },
+    {
+      "cc": "IE",
+      "count": 19
+    },
+    {
+      "cc": "CO",
+      "count": 18
+    },
+    {
+      "cc": "MY",
+      "count": 18
+    },
+    {
+      "cc": "UA",
+      "count": 18
+    },
+    {
+      "cc": "MX",
+      "count": 17
+    },
+    {
+      "cc": "UZ",
+      "count": 16
+    },
+    {
+      "cc": "IR",
+      "count": 15
+    },
+    {
+      "cc": "ZA",
+      "count": 15
+    },
+    {
+      "cc": "AR",
+      "count": 14
+    },
+    {
+      "cc": "HU",
+      "count": 13
+    },
+    {
+      "cc": "IN",
+      "count": 13
+    },
+    {
+      "cc": "AE",
+      "count": 10
+    },
+    {
+      "cc": "CL",
+      "count": 9
+    },
+    {
+      "cc": "LU",
+      "count": 9
+    },
+    {
+      "cc": "CZ",
+      "count": 8
+    },
+    {
+      "cc": "EG",
+      "count": 7
+    },
+    {
+      "cc": "LB",
+      "count": 7
+    },
+    {
+      "cc": "SA",
+      "count": 7
+    },
+    {
+      "cc": "TW",
+      "count": 7
+    },
+    {
+      "cc": "JO",
+      "count": 6
+    },
+    {
+      "cc": "PH",
+      "count": 5
+    },
+    {
+      "cc": "VE",
+      "count": 5
+    },
+    {
+      "cc": "CY",
+      "count": 4
+    },
+    {
+      "cc": "DZ",
+      "count": 4
+    },
+    {
+      "cc": "HR",
+      "count": 4
+    },
+    {
+      "cc": "LT",
+      "count": 4
+    },
+    {
+      "cc": "MT",
+      "count": 4
+    },
+    {
+      "cc": "RO",
+      "count": 4
+    },
+    {
+      "cc": "BG",
+      "count": 3
+    },
+    {
+      "cc": "CR",
+      "count": 3
+    },
+    {
+      "cc": "EC",
+      "count": 3
+    },
+    {
+      "cc": "MA",
+      "count": 3
+    },
+    {
+      "cc": "BH",
+      "count": 2
+    },
+    {
+      "cc": "MO",
+      "count": 2
+    },
+    {
+      "cc": "MZ",
+      "count": 2
+    },
+    {
+      "cc": "NP",
+      "count": 2
+    },
+    {
+      "cc": "PE",
+      "count": 2
+    },
+    {
+      "cc": "TH",
+      "count": 2
+    },
+    {
+      "cc": "AZ",
+      "count": 1
+    },
+    {
+      "cc": "BD",
+      "count": 1
+    },
+    {
+      "cc": "CI",
+      "count": 1
+    },
+    {
+      "cc": "CU",
+      "count": 1
+    },
+    {
+      "cc": "DO",
+      "count": 1
+    },
+    {
+      "cc": "EE",
+      "count": 1
+    },
+    {
+      "cc": "KW",
+      "count": 1
+    },
+    {
+      "cc": "LV",
+      "count": 1
+    },
+    {
+      "cc": "NG",
+      "count": 1
+    },
+    {
+      "cc": "PA",
+      "count": 1
+    },
+    {
+      "cc": "PK",
+      "count": 1
+    },
+    {
+      "cc": "PR",
+      "count": 1
+    },
+    {
+      "cc": "SI",
+      "count": 1
+    },
+    {
+      "cc": "SK",
+      "count": 1
+    },
+    {
+      "cc": "UG",
+      "count": 1
+    },
+    {
+      "cc": "VN",
+      "count": 1
+    }
+  ]
+}

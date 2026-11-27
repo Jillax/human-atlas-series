@@ -1,0 +1,414 @@
+{
+  "slug": "econometrics-causality",
+  "topic_ids": [
+    "T11911",
+    "T11270",
+    "T10007"
+  ],
+  "window": "1950-2025",
+  "filter": "publication_year:1950-2025,type:article|book|book-chapter,is_retracted:false,cited_by_count:>15,topics.id:T11911|T11270|T10007",
+  "total_all_works": 694878,
+  "total_cited15": 113008,
+  "country_groups": [
+    {
+      "cc": "US",
+      "count": 36410
+    },
+    {
+      "cc": "GB",
+      "count": 12372
+    },
+    {
+      "cc": "DE",
+      "count": 6592
+    },
+    {
+      "cc": "CN",
+      "count": 6146
+    },
+    {
+      "cc": "IT",
+      "count": 5239
+    },
+    {
+      "cc": "FR",
+      "count": 4727
+    },
+    {
+      "cc": "CA",
+      "count": 3776
+    },
+    {
+      "cc": "AU",
+      "count": 3586
+    },
+    {
+      "cc": "ES",
+      "count": 3390
+    },
+    {
+      "cc": "NL",
+      "count": 2380
+    },
+    {
+      "cc": "JP",
+      "count": 2244
+    },
+    {
+      "cc": "BR",
+      "count": 2170
+    },
+    {
+      "cc": "CH",
+      "count": 2118
+    },
+    {
+      "cc": "TR",
+      "count": 1800
+    },
+    {
+      "cc": "IN",
+      "count": 1446
+    },
+    {
+      "cc": "ID",
+      "count": 1397
+    },
+    {
+      "cc": "BE",
+      "count": 1352
+    },
+    {
+      "cc": "KR",
+      "count": 1238
+    },
+    {
+      "cc": "SE",
+      "count": 1135
+    },
+    {
+      "cc": "GR",
+      "count": 1027
+    },
+    {
+      "cc": "ZA",
+      "count": 1027
+    },
+    {
+      "cc": "NG",
+      "count": 1021
+    },
+    {
+      "cc": "AT",
+      "count": 1007
+    },
+    {
+      "cc": "HK",
+      "count": 1003
+    },
+    {
+      "cc": "TW",
+      "count": 940
+    },
+    {
+      "cc": "PL",
+      "count": 937
+    },
+    {
+      "cc": "MY",
+      "count": 893
+    },
+    {
+      "cc": "DK",
+      "count": 876
+    },
+    {
+      "cc": "IL",
+      "count": 874
+    },
+    {
+      "cc": "PT",
+      "count": 816
+    },
+    {
+      "cc": "PK",
+      "count": 791
+    },
+    {
+      "cc": "NO",
+      "count": 785
+    },
+    {
+      "cc": "RU",
+      "count": 743
+    },
+    {
+      "cc": "FI",
+      "count": 669
+    },
+    {
+      "cc": "NZ",
+      "count": 652
+    },
+    {
+      "cc": "SG",
+      "count": 650
+    },
+    {
+      "cc": "MX",
+      "count": 636
+    },
+    {
+      "cc": "AR",
+      "count": 565
+    },
+    {
+      "cc": "CL",
+      "count": 545
+    },
+    {
+      "cc": "CZ",
+      "count": 531
+    },
+    {
+      "cc": "IE",
+      "count": 520
+    },
+    {
+      "cc": "IR",
+      "count": 411
+    },
+    {
+      "cc": "HU",
+      "count": 406
+    },
+    {
+      "cc": "SA",
+      "count": 391
+    },
+    {
+      "cc": "GH",
+      "count": 329
+    },
+    {
+      "cc": "VN",
+      "count": 322
+    },
+    {
+      "cc": "CY",
+      "count": 301
+    },
+    {
+      "cc": "RO",
+      "count": 286
+    },
+    {
+      "cc": "CO",
+      "count": 270
+    },
+    {
+      "cc": "TN",
+      "count": 255
+    },
+    {
+      "cc": "BD",
+      "count": 246
+    },
+    {
+      "cc": "AE",
+      "count": 244
+    },
+    {
+      "cc": "UA",
+      "count": 204
+    },
+    {
+      "cc": "HR",
+      "count": 174
+    },
+    {
+      "cc": "PH",
+      "count": 165
+    },
+    {
+      "cc": "LT",
+      "count": 156
+    },
+    {
+      "cc": "SI",
+      "count": 155
+    },
+    {
+      "cc": "EG",
+      "count": 132
+    },
+    {
+      "cc": "RS",
+      "count": 130
+    },
+    {
+      "cc": "SK",
+      "count": 130
+    },
+    {
+      "cc": "TH",
+      "count": 129
+    },
+    {
+      "cc": "LB",
+      "count": 128
+    },
+    {
+      "cc": "LU",
+      "count": 119
+    },
+    {
+      "cc": "ET",
+      "count": 99
+    },
+    {
+      "cc": "KE",
+      "count": 99
+    },
+    {
+      "cc": "JO",
+      "count": 89
+    },
+    {
+      "cc": "PE",
+      "count": 84
+    },
+    {
+      "cc": "MA",
+      "count": 83
+    },
+    {
+      "cc": "QA",
+      "count": 79
+    },
+    {
+      "cc": "EE",
+      "count": 76
+    },
+    {
+      "cc": "CM",
+      "count": 75
+    },
+    {
+      "cc": "BG",
+      "count": 70
+    },
+    {
+      "cc": "MO",
+      "count": 64
+    },
+    {
+      "cc": "OM",
+      "count": 62
+    },
+    {
+      "cc": "CI",
+      "count": 58
+    },
+    {
+      "cc": "VE",
+      "count": 58
+    },
+    {
+      "cc": "IS",
+      "count": 51
+    },
+    {
+      "cc": "EC",
+      "count": 49
+    },
+    {
+      "cc": "MK",
+      "count": 49
+    },
+    {
+      "cc": "KW",
+      "count": 46
+    },
+    {
+      "cc": "AZ",
+      "count": 45
+    },
+    {
+      "cc": "DZ",
+      "count": 44
+    },
+    {
+      "cc": "FJ",
+      "count": 42
+    },
+    {
+      "cc": "LK",
+      "count": 41
+    },
+    {
+      "cc": "NP",
+      "count": 38
+    },
+    {
+      "cc": "BH",
+      "count": 37
+    },
+    {
+      "cc": "UY",
+      "count": 36
+    },
+    {
+      "cc": "IQ",
+      "count": 35
+    },
+    {
+      "cc": "TZ",
+      "count": 35
+    },
+    {
+      "cc": "KZ",
+      "count": 32
+    },
+    {
+      "cc": "UZ",
+      "count": 29
+    },
+    {
+      "cc": "ZW",
+      "count": 27
+    },
+    {
+      "cc": "BN",
+      "count": 25
+    },
+    {
+      "cc": "UG",
+      "count": 25
+    },
+    {
+      "cc": "CU",
+      "count": 24
+    },
+    {
+      "cc": "XK",
+      "count": 24
+    },
+    {
+      "cc": "AL",
+      "count": 23
+    },
+    {
+      "cc": "LV",
+      "count": 21
+    },
+    {
+      "cc": "BA",
+      "count": 20
+    },
+    {
+      "cc": "CR",
+      "count": 20
+    }
+  ]
+}

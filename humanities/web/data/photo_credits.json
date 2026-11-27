@@ -1,0 +1,362 @@
+{
+  "analytic-philosophy": {
+    "file": "./assets/photos/analytic-philosophy.jpg",
+    "title": "The School of Athens Fresco by Raphael (Ank Kumar, Infosys Limited) 02.jpg",
+    "artist": "Ank Kumar",
+    "license": "CC BY-SA 4.0"
+  },
+  "continental-philosophy": {
+    "file": "./assets/photos/continental-philosophy.jpg",
+    "title": "The Thinker, Musée Rodin, Paris September 2013 003.jpg",
+    "artist": "Tammy Lo from New York, NY",
+    "license": "CC BY 2.0"
+  },
+  "philosophy-of-science": {
+    "file": "./assets/photos/philosophy-of-science.jpg",
+    "title": "An Experiment on a Bird in the Air Pump.jpg",
+    "artist": "Joseph Wright of Derby",
+    "license": "Public domain"
+  },
+  "ethics-bioethics": {
+    "file": "./assets/photos/ethics-bioethics.jpg",
+    "title": "Trolley Problem.svg",
+    "artist": "Original: McGeddon Vector: Zapyon",
+    "license": "CC BY-SA 4.0"
+  },
+  "philosophy-of-mind-ai": {
+    "file": "./assets/photos/philosophy-of-mind-ai.jpg",
+    "title": "ICub - Festival Economia 2018 2.jpg",
+    "artist": "Niccolò Caranti",
+    "license": "CC BY-SA 4.0"
+  },
+  "east-asian-philosophy": {
+    "file": "./assets/photos/east-asian-philosophy.jpg",
+    "title": "Detail of Three Sages Tasting Vinegar - 16th Century - Tokyo National Museum - Tokyo - Japan (40932269883).jpg",
+    "artist": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0"
+  },
+  "global-history": {
+    "file": "./assets/photos/global-history.jpg",
+    "title": "Nova-totius-terrarum-orbis-geographica-ac-hydrographica-tabula.jpg",
+    "artist": "Guiljelmo Blaeuw (1606) and later editions",
+    "license": "Public domain"
+  },
+  "modern-archaeology": {
+    "file": "./assets/photos/modern-archaeology.jpg",
+    "title": "Xian guerreros terracota detalle.JPG",
+    "artist": "User:airunp",
+    "license": "Public domain"
+  },
+  "economic-history": {
+    "file": "./assets/photos/economic-history.jpg",
+    "title": "Diagram: Maddison Millennial GDP Hockey Stick",
+    "artist": "Editorial Data Schematic",
+    "license": "Original Diagram"
+  },
+  "social-microhistory": {
+    "file": "./assets/photos/social-microhistory.jpg",
+    "title": "Along the River During the Qingming Festival (Qing Court Version) 08a.jpg",
+    "artist": "Five artists from the Painting Academy and active at the Qing court: Chen Mei (陳",
+    "license": "CC BY-SA 4.0"
+  },
+  "intellectual-history": {
+    "file": "./assets/photos/intellectual-history.jpg",
+    "title": "Detail of Tree of Knowledge after Diderot & d'Alembert's Encyclopédie, by Chrétien Frédéric Guillaume Roth.jpg",
+    "artist": "Special Collections, Lehigh University Libraries; Chrétien Frédéric Guillaume Ro",
+    "license": "CC BY-SA 4.0"
+  },
+  "environmental-history": {
+    "file": "./assets/photos/environmental-history.jpg",
+    "title": "20181204 Warming stripes (global, WMO, 1850-2018) - Climate Lab Book (Ed Hawkins).svg",
+    "artist": "Ed Hawkins, climate scientist at University of Reading. CarlinMack created SVG v",
+    "license": "CC BY-SA 4.0"
+  },
+  "history-of-science-med": {
+    "file": "./assets/photos/history-of-science-med.jpg",
+    "title": "Rembrandt - The Anatomy Lesson of Dr Nicolaes Tulp.jpg",
+    "artist": "Rembrandt",
+    "license": "Public domain"
+  },
+  "cultural-heritage-museology": {
+    "file": "./assets/photos/cultural-heritage-museology.jpg",
+    "title": "Cour Napoléon at night - Louvre.jpg",
+    "artist": "Benh LIEU SONG",
+    "license": "CC BY 2.5"
+  },
+  "macroeconomics": {
+    "file": "./assets/photos/macroeconomics.jpg",
+    "title": "IS-LM.jpg",
+    "artist": "policonomics.com/",
+    "license": "CC BY-SA 2.5"
+  },
+  "microeconomics-game-theory": {
+    "file": "./assets/photos/microeconomics-game-theory.jpg",
+    "title": "Schachbrett -- 2021 -- 9676.jpg",
+    "artist": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0"
+  },
+  "institutional-dev-econ": {
+    "file": "./assets/photos/institutional-dev-econ.jpg",
+    "title": "Diagram: Inclusive vs Extractive Institutional Divergence",
+    "artist": "Editorial Data Schematic",
+    "license": "Original Diagram"
+  },
+  "behavioral-economics": {
+    "file": "./assets/photos/behavioral-economics.jpg",
+    "title": "ValunFunProspectTheory.png",
+    "artist": "Value function in Prospect Theory Graph.jpg: Rieger at en.wikipedia / *derivativ",
+    "license": "CC BY-SA 3.0"
+  },
+  "modern-finance": {
+    "file": "./assets/photos/modern-finance.jpg",
+    "title": "NY stock exchange traders floor LC-U9-10548-6.jpg",
+    "artist": "Thomas J. O'Halloran",
+    "license": "Public domain"
+  },
+  "international-trade": {
+    "file": "./assets/photos/international-trade.jpg",
+    "title": "Container ship The CSCL Indian Ocean in the Port of Felixstowe (43954818414).jpg",
+    "artist": "John Fielding from Norwich, UK",
+    "license": "CC BY 2.0"
+  },
+  "econometrics-causality": {
+    "file": "./assets/photos/econometrics-causality.jpg",
+    "title": "Diagram: Regression Discontinuity & Causal DAG",
+    "artist": "Editorial Data Schematic",
+    "license": "Original Diagram"
+  },
+  "modern-management": {
+    "file": "./assets/photos/modern-management.jpg",
+    "title": "Diagram: Porter's Five Forces & Strategic Framework",
+    "artist": "Editorial Data Schematic",
+    "license": "Original Diagram"
+  },
+  "social-theory": {
+    "file": "./assets/photos/social-theory.jpg",
+    "title": "Zeche Zollverein abends.jpg",
+    "artist": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0 de"
+  },
+  "cultural-anthropology": {
+    "file": "./assets/photos/cultural-anthropology.jpg",
+    "title": "2015 Smithsonian folklife festival DC - Cusco Weavers - 09.jpg",
+    "artist": "Jarek Tuszyński",
+    "license": "CC BY 4.0"
+  },
+  "urban-sociology": {
+    "file": "./assets/photos/urban-sociology.jpg",
+    "title": "Shibuya Crossing, Aerial.jpg",
+    "artist": "David Kernan",
+    "license": "CC BY 4.0"
+  },
+  "social-stratification-demo": {
+    "file": "./assets/photos/social-stratification-demo.jpg",
+    "title": "Ilustraçao da foto de Tuca Vieira que Desigualdade social em sao paulo.jpg",
+    "artist": "Gemini",
+    "license": "Public domain"
+  },
+  "economic-network-soc": {
+    "file": "./assets/photos/economic-network-soc.jpg",
+    "title": "The Grand Bazaar, Istanbul (40225248805).jpg",
+    "artist": "Mike McBey",
+    "license": "CC BY 2.0"
+  },
+  "digital-sociology": {
+    "file": "./assets/photos/digital-sociology.jpg",
+    "title": "NYCS smartphones vc.jpg",
+    "artist": "Billie Grace Ward from New York, USA",
+    "license": "CC BY 2.0"
+  },
+  "international-relations": {
+    "file": "./assets/photos/international-relations.jpg",
+    "title": "United Nations General Assembly Hall (3).jpg",
+    "artist": "Basil D Soufi",
+    "license": "CC BY-SA 3.0"
+  },
+  "comparative-politics": {
+    "file": "./assets/photos/comparative-politics.jpg",
+    "title": "Westminster palace.jpg",
+    "artist": "DaniKauf",
+    "license": "CC BY-SA 3.0"
+  },
+  "jurisprudence-rule-of-law": {
+    "file": "./assets/photos/jurisprudence-rule-of-law.jpg",
+    "title": "International Court of Justice HQ 2006.jpg",
+    "artist": "International Court of Justice; originally uploaded by Yeu Ninje at en.wikipedia",
+    "license": "Public domain"
+  },
+  "international-law": {
+    "file": "./assets/photos/international-law.jpg",
+    "title": "United Nations Geneva Council Chamber.jpg",
+    "artist": "Nacaru",
+    "license": "CC BY-SA 4.0"
+  },
+  "law-and-economics": {
+    "file": "./assets/photos/law-and-economics.jpg",
+    "title": "Courtroom of the Supreme Court with Associate Justice Ruth Bader Ginsburg’s chair and the bench in front of her seat draped in black.jpg",
+    "artist": "Fred Schilling, Collection of the Supreme Court of the United States",
+    "license": "Public domain"
+  },
+  "public-policy-governance": {
+    "file": "./assets/photos/public-policy-governance.jpg",
+    "title": "Toronto City Hall Council Chamber (30461915762).jpg",
+    "artist": "The City of Toronto",
+    "license": "CC BY 2.0"
+  },
+  "digital-law-ai-gov": {
+    "file": "./assets/photos/digital-law-ai-gov.jpg",
+    "title": "European Parliament Hemicycle - Brussels 2024.jpg",
+    "artist": "Profpcde",
+    "license": "CC0"
+  },
+  "cognitive-revolution": {
+    "file": "./assets/photos/cognitive-revolution.jpg",
+    "title": "Brain-computer interface experiment.jpg",
+    "artist": "Laurens R. Krol",
+    "license": "CC BY 4.0"
+  },
+  "social-psychology": {
+    "file": "./assets/photos/social-psychology.jpg",
+    "title": "Crowd of runners, Omagh Half Marathon - geograph.org.uk - 6111065.jpg",
+    "artist": "Kenneth Allen",
+    "license": "CC BY-SA 2.0"
+  },
+  "developmental-edu-psych": {
+    "file": "./assets/photos/developmental-edu-psych.jpg",
+    "title": "In Zaporizhzhia, the President Visited an Underground School and Spoke with Children on December 12, 2024 - 15.jpg",
+    "artist": "President Of Ukraine",
+    "license": "CC0"
+  },
+  "clinical-psychotherapy": {
+    "file": "./assets/photos/clinical-psychotherapy.jpg",
+    "title": "Study with the couch, Freud Museum London, 18M0138.jpg",
+    "artist": "Zde",
+    "license": "CC BY-SA 4.0"
+  },
+  "positive-psychology": {
+    "file": "./assets/photos/positive-psychology.jpg",
+    "title": "Two friends relax in a wooden cabin, laughing and sharing stories.jpg",
+    "artist": "Shixart1985",
+    "license": "CC BY 2.0"
+  },
+  "neuropsychology-decision": {
+    "file": "./assets/photos/neuropsychology-decision.jpg",
+    "title": "Connectome.jpg",
+    "artist": "jgmarcelino from Newcastle upon Tyne, UK",
+    "license": "CC BY 2.0"
+  },
+  "evolutionary-crosscultural": {
+    "file": "./assets/photos/evolutionary-crosscultural.jpg",
+    "title": "Human evolution gallery at Natural History Museum 2025-02-16.jpg",
+    "artist": "Matt Brown",
+    "license": "CC BY 2.0"
+  },
+  "modern-linguistics": {
+    "file": "./assets/photos/modern-linguistics.jpg",
+    "title": "Rosetta Stone - British Museum (2931856207).jpg",
+    "artist": "Cristian Bortes from Cluj-Napoca, Romania",
+    "license": "CC BY 2.0"
+  },
+  "literary-theory": {
+    "file": "./assets/photos/literary-theory.jpg",
+    "title": "20170420 Beinecke Rare Book Library Interior Yale University New Haven Connecticut.jpg",
+    "artist": "Michael Kastelic",
+    "license": "CC BY-SA 4.0"
+  },
+  "world-literature": {
+    "file": "./assets/photos/world-literature.jpg",
+    "title": "El Ateneo Grand Splendid, Buenos Aires (38984631534).jpg",
+    "artist": "Deensel",
+    "license": "CC BY 2.0"
+  },
+  "media-communication": {
+    "file": "./assets/photos/media-communication.jpg",
+    "title": "Television Studio Control Room - 39071734671.jpg",
+    "artist": "NASA Hubble",
+    "license": "CC BY 2.0"
+  },
+  "semiotics-narratology": {
+    "file": "./assets/photos/semiotics-narratology.jpg",
+    "title": "Karnak temple wall hieroglyphic script.jpg",
+    "artist": "Mmelouk",
+    "license": "CC BY-SA 4.0"
+  },
+  "translation-studies": {
+    "file": "./assets/photos/translation-studies.jpg",
+    "title": "Hearing of Commissioner-designate Thierry Breton (49068586441).jpg",
+    "artist": "European Parliament from EU",
+    "license": "CC BY 2.0"
+  },
+  "journalism-public-opinion": {
+    "file": "./assets/photos/journalism-public-opinion.jpg",
+    "title": "Offset printers in Sambad Press in Bhubaneswar, Odisha, India.jpg",
+    "artist": "Subhashish Panigrahi",
+    "license": "CC BY-SA 4.0"
+  },
+  "digital-humanities": {
+    "file": "./assets/photos/digital-humanities.jpg",
+    "title": "Bibliothèque nationale de France Salle Labrouste.jpg",
+    "artist": "Stefan Drößler",
+    "license": "CC BY 4.0"
+  },
+  "contemporary-art-history": {
+    "file": "./assets/photos/contemporary-art-history.jpg",
+    "title": "Rachel Whiteread, Tate Modern London April 2006 100.jpg",
+    "artist": "Gryffindor",
+    "license": "Public domain"
+  },
+  "contemporary-architecture": {
+    "file": "./assets/photos/contemporary-architecture.jpg",
+    "title": "Bauhaus-Dessau main building.jpg",
+    "artist": "Wikimedia Commons",
+    "license": "Public domain"
+  },
+  "film-theory-cinema": {
+    "file": "./assets/photos/film-theory-cinema.jpg",
+    "title": "The Famous Final Frame of \"Les Quatre Cents Coups\" (1959)",
+    "artist": "François Truffaut / Les Films du Carrosse",
+    "license": "Editorial Film Still"
+  },
+  "musicology-sound": {
+    "file": "./assets/photos/musicology-sound.jpg",
+    "title": "Wien - Musikverein, großer Saal.JPG",
+    "artist": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0"
+  },
+  "industrial-ux-design": {
+    "file": "./assets/photos/industrial-ux-design.jpg",
+    "title": "Turntable, Dieter Rams (6098613405).jpg",
+    "artist": "Jennifer Balaco",
+    "license": "CC BY 2.0"
+  },
+  "comparative-religion-myth": {
+    "file": "./assets/photos/comparative-religion-myth.jpg",
+    "title": "Central nave - Hagia Sophia (8291196158).jpg",
+    "artist": "Jorge Láscar from Australia",
+    "license": "CC BY 2.0"
+  },
+  "cultural-studies-pop": {
+    "file": "./assets/photos/cultural-studies-pop.jpg",
+    "title": "Akihabara Lights 2.jpg",
+    "artist": "Janek Mann from Edinburgh, UK",
+    "license": "CC BY 2.0"
+  },
+  "political-philosophy": {
+    "file": "./assets/photos/political-philosophy.jpg",
+    "title": "The Acropolis of Athens at dusk on September 6, 2022.jpg",
+    "artist": "George E. Koronaios",
+    "license": "CC BY-SA 4.0"
+  },
+  "family-gender-sociology": {
+    "file": "./assets/photos/family-gender-sociology.jpg",
+    "title": "DSC 7746 A parent and child walk along the shoreline at sunset the sun casting a golden path across the water.jpg",
+    "artist": "PattayaPatrol",
+    "license": "CC BY-SA 4.0"
+  },
+  "urban-planning-landscape": {
+    "file": "./assets/photos/urban-planning-landscape.jpg",
+    "title": "Eixample aire.jpg",
+    "artist": "Alhzeiia",
+    "license": "CC BY-SA 2.0"
+  }
+}

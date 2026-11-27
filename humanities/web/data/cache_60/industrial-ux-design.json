@@ -1,0 +1,414 @@
+{
+  "slug": "industrial-ux-design",
+  "topic_ids": [
+    "T12945",
+    "T12514",
+    "T13515"
+  ],
+  "window": "1950-2025",
+  "filter": "publication_year:1950-2025,type:article|book|book-chapter,is_retracted:false,cited_by_count:>15,topics.id:T12945|T12514|T13515",
+  "total_all_works": 291704,
+  "total_cited15": 10460,
+  "country_groups": [
+    {
+      "cc": "US",
+      "count": 1368
+    },
+    {
+      "cc": "GB",
+      "count": 942
+    },
+    {
+      "cc": "CN",
+      "count": 683
+    },
+    {
+      "cc": "ID",
+      "count": 454
+    },
+    {
+      "cc": "TW",
+      "count": 328
+    },
+    {
+      "cc": "KR",
+      "count": 252
+    },
+    {
+      "cc": "AU",
+      "count": 235
+    },
+    {
+      "cc": "TR",
+      "count": 230
+    },
+    {
+      "cc": "FR",
+      "count": 225
+    },
+    {
+      "cc": "CA",
+      "count": 210
+    },
+    {
+      "cc": "HK",
+      "count": 206
+    },
+    {
+      "cc": "IT",
+      "count": 202
+    },
+    {
+      "cc": "IN",
+      "count": 201
+    },
+    {
+      "cc": "BR",
+      "count": 176
+    },
+    {
+      "cc": "SE",
+      "count": 142
+    },
+    {
+      "cc": "ES",
+      "count": 105
+    },
+    {
+      "cc": "NL",
+      "count": 104
+    },
+    {
+      "cc": "JP",
+      "count": 103
+    },
+    {
+      "cc": "IR",
+      "count": 95
+    },
+    {
+      "cc": "SG",
+      "count": 93
+    },
+    {
+      "cc": "MY",
+      "count": 92
+    },
+    {
+      "cc": "DE",
+      "count": 91
+    },
+    {
+      "cc": "FI",
+      "count": 78
+    },
+    {
+      "cc": "DK",
+      "count": 65
+    },
+    {
+      "cc": "NZ",
+      "count": 62
+    },
+    {
+      "cc": "ZA",
+      "count": 46
+    },
+    {
+      "cc": "PL",
+      "count": 45
+    },
+    {
+      "cc": "CH",
+      "count": 44
+    },
+    {
+      "cc": "PT",
+      "count": 37
+    },
+    {
+      "cc": "NO",
+      "count": 33
+    },
+    {
+      "cc": "RO",
+      "count": 32
+    },
+    {
+      "cc": "SI",
+      "count": 32
+    },
+    {
+      "cc": "GR",
+      "count": 30
+    },
+    {
+      "cc": "IL",
+      "count": 30
+    },
+    {
+      "cc": "BE",
+      "count": 27
+    },
+    {
+      "cc": "HR",
+      "count": 27
+    },
+    {
+      "cc": "LT",
+      "count": 25
+    },
+    {
+      "cc": "TH",
+      "count": 25
+    },
+    {
+      "cc": "AT",
+      "count": 23
+    },
+    {
+      "cc": "AE",
+      "count": 21
+    },
+    {
+      "cc": "RU",
+      "count": 21
+    },
+    {
+      "cc": "CO",
+      "count": 20
+    },
+    {
+      "cc": "EG",
+      "count": 19
+    },
+    {
+      "cc": "PK",
+      "count": 18
+    },
+    {
+      "cc": "UA",
+      "count": 18
+    },
+    {
+      "cc": "IE",
+      "count": 17
+    },
+    {
+      "cc": "ET",
+      "count": 16
+    },
+    {
+      "cc": "GH",
+      "count": 16
+    },
+    {
+      "cc": "MX",
+      "count": 16
+    },
+    {
+      "cc": "MO",
+      "count": 15
+    },
+    {
+      "cc": "BD",
+      "count": 14
+    },
+    {
+      "cc": "SA",
+      "count": 14
+    },
+    {
+      "cc": "AR",
+      "count": 12
+    },
+    {
+      "cc": "CZ",
+      "count": 12
+    },
+    {
+      "cc": "LK",
+      "count": 12
+    },
+    {
+      "cc": "CL",
+      "count": 11
+    },
+    {
+      "cc": "RS",
+      "count": 11
+    },
+    {
+      "cc": "VN",
+      "count": 11
+    },
+    {
+      "cc": "PH",
+      "count": 10
+    },
+    {
+      "cc": "HU",
+      "count": 9
+    },
+    {
+      "cc": "JO",
+      "count": 9
+    },
+    {
+      "cc": "UZ",
+      "count": 9
+    },
+    {
+      "cc": "NG",
+      "count": 8
+    },
+    {
+      "cc": "KW",
+      "count": 7
+    },
+    {
+      "cc": "TN",
+      "count": 7
+    },
+    {
+      "cc": "KE",
+      "count": 6
+    },
+    {
+      "cc": "PE",
+      "count": 6
+    },
+    {
+      "cc": "SK",
+      "count": 6
+    },
+    {
+      "cc": "BW",
+      "count": 5
+    },
+    {
+      "cc": "LB",
+      "count": 5
+    },
+    {
+      "cc": "LV",
+      "count": 5
+    },
+    {
+      "cc": "EC",
+      "count": 4
+    },
+    {
+      "cc": "BA",
+      "count": 3
+    },
+    {
+      "cc": "EE",
+      "count": 3
+    },
+    {
+      "cc": "IS",
+      "count": 3
+    },
+    {
+      "cc": "KZ",
+      "count": 3
+    },
+    {
+      "cc": "MA",
+      "count": 3
+    },
+    {
+      "cc": "QA",
+      "count": 3
+    },
+    {
+      "cc": "TT",
+      "count": 3
+    },
+    {
+      "cc": "AZ",
+      "count": 2
+    },
+    {
+      "cc": "BN",
+      "count": 2
+    },
+    {
+      "cc": "MC",
+      "count": 2
+    },
+    {
+      "cc": "MK",
+      "count": 2
+    },
+    {
+      "cc": "PR",
+      "count": 2
+    },
+    {
+      "cc": "SZ",
+      "count": 2
+    },
+    {
+      "cc": "UG",
+      "count": 2
+    },
+    {
+      "cc": "ZW",
+      "count": 2
+    },
+    {
+      "cc": "BG",
+      "count": 1
+    },
+    {
+      "cc": "BO",
+      "count": 1
+    },
+    {
+      "cc": "CD",
+      "count": 1
+    },
+    {
+      "cc": "CR",
+      "count": 1
+    },
+    {
+      "cc": "CU",
+      "count": 1
+    },
+    {
+      "cc": "CY",
+      "count": 1
+    },
+    {
+      "cc": "GE",
+      "count": 1
+    },
+    {
+      "cc": "GP",
+      "count": 1
+    },
+    {
+      "cc": "IQ",
+      "count": 1
+    },
+    {
+      "cc": "KG",
+      "count": 1
+    },
+    {
+      "cc": "PS",
+      "count": 1
+    },
+    {
+      "cc": "SM",
+      "count": 1
+    },
+    {
+      "cc": "SN",
+      "count": 1
+    }
+  ]
+}

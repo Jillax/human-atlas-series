@@ -1,0 +1,524 @@
+{
+  "steel-special": {
+    "pattern_label": "冀苏鲁三强鼎立",
+    "metric_label": "2024 国家统计局分省粗钢产量占比",
+    "scale_kpi": {
+      "label": "全国粗钢产量",
+      "value": 10.05,
+      "unit": "亿吨",
+      "is_float": true,
+      "decimals": 2,
+      "sub": "稳居全球半壁江山"
+    },
+    "global_kpi": {
+      "label": "全球产量占比",
+      "value": 53.3,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "连续29年世界第一"
+    },
+    "provinces": {
+      "HE": 19.9,
+      "JS": 11.9,
+      "SD": 7.2,
+      "LN": 6.9,
+      "SX": 6.4,
+      "GX": 4.3,
+      "GD": 4.2,
+      "AH": 4.1,
+      "FJ": 3.7,
+      "HB": 3.5,
+      "HA": 3.3,
+      "NM": 3.1,
+      "JX": 2.8,
+      "SC": 2.7,
+      "ZJ": 2.2,
+      "YN": 2.1,
+      "TJ": 1.9,
+      "SN": 1.7,
+      "HN": 1.7,
+      "JL": 1.5,
+      "SH": 1.4,
+      "XJ": 1.3,
+      "GS": 1.1,
+      "HL": 1.1
+    }
+  },
+  "petrochem-fine": {
+    "pattern_label": "鲁苏浙粤沿海大炼化",
+    "metric_label": "2024 石化联合会分省化工营收占比",
+    "scale_kpi": {
+      "label": "石化行业营收",
+      "value": 16.28,
+      "unit": "万亿",
+      "is_float": true,
+      "decimals": 2,
+      "sub": "乙烯产量3493万吨"
+    },
+    "global_kpi": {
+      "label": "全球化工占比",
+      "value": 44.0,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "乙烯产能全球第一"
+    },
+    "provinces": {
+      "SD": 17.8,
+      "JS": 13.6,
+      "ZJ": 11.4,
+      "GD": 9.8,
+      "LN": 6.5,
+      "SH": 4.8,
+      "FJ": 4.4,
+      "HE": 4.1,
+      "SC": 3.6,
+      "HB": 3.5,
+      "HA": 3.2,
+      "AH": 3.0,
+      "XJ": 2.9,
+      "TJ": 2.5,
+      "NM": 2.2,
+      "SN": 2.1,
+      "JX": 1.6,
+      "HN": 1.6,
+      "GX": 1.4
+    }
+  },
+  "cement-glass": {
+    "pattern_label": "苏粤皖鲁冀多极支撑",
+    "metric_label": "2024 国家统计局水泥与平板玻璃综合占比",
+    "scale_kpi": {
+      "label": "全国水泥产量",
+      "value": 18.25,
+      "unit": "亿吨",
+      "is_float": true,
+      "decimals": 2,
+      "sub": "平板玻璃10.04亿重箱"
+    },
+    "global_kpi": {
+      "label": "全球产量占比",
+      "value": 56.5,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "水泥玻璃均居世界第一"
+    },
+    "provinces": {
+      "JS": 8.2,
+      "GD": 8.0,
+      "AH": 7.4,
+      "SD": 7.1,
+      "HE": 6.9,
+      "HB": 6.6,
+      "SC": 6.2,
+      "ZJ": 5.8,
+      "HA": 5.5,
+      "GX": 5.0,
+      "HN": 4.6,
+      "FJ": 4.3,
+      "JX": 4.1,
+      "YN": 3.8,
+      "GZ": 3.5,
+      "SN": 3.2,
+      "CQ": 2.9,
+      "SX": 2.5,
+      "LN": 2.3,
+      "XJ": 2.1
+    }
+  },
+  "aluminum-copper": {
+    "pattern_label": "鲁新蒙滇铝业与赣铜领跑",
+    "metric_label": "2024 国家统计局电解铝与精炼铜综合占比",
+    "scale_kpi": {
+      "label": "电解铝总产量",
+      "value": 4401,
+      "unit": "万吨",
+      "is_float": false,
+      "decimals": 0,
+      "sub": "精炼铜产量1364万吨"
+    },
+    "global_kpi": {
+      "label": "全球电解铝占比",
+      "value": 59.5,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "铜铝冶炼均世界第一"
+    },
+    "provinces": {
+      "SD": 15.6,
+      "XJ": 12.2,
+      "NM": 11.8,
+      "YN": 10.6,
+      "JX": 7.8,
+      "GX": 6.5,
+      "GS": 6.1,
+      "HA": 5.4,
+      "QH": 5.1,
+      "AH": 4.5,
+      "FJ": 2.9,
+      "HB": 2.5,
+      "SC": 2.3,
+      "GZ": 2.0,
+      "SX": 1.8,
+      "JS": 1.5,
+      "ZJ": 1.4
+    }
+  },
+  "lithium-battery": {
+    "pattern_label": "闽粤苏川四极领跑全球",
+    "metric_label": "2024 工信部与行业锂电池出货与产能占比",
+    "scale_kpi": {
+      "label": "锂电池总产量",
+      "value": 1170,
+      "unit": "GWh",
+      "is_float": false,
+      "decimals": 0,
+      "sub": "动力与储能双轮驱动"
+    },
+    "global_kpi": {
+      "label": "全球出货占比",
+      "value": 78.5,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "全产业链绝对世界第一"
+    },
+    "provinces": {
+      "FJ": 21.4,
+      "GD": 19.2,
+      "JS": 16.8,
+      "SC": 10.5,
+      "HB": 6.2,
+      "AH": 5.4,
+      "ZJ": 4.8,
+      "JX": 3.8,
+      "HN": 3.2,
+      "SD": 2.6,
+      "CQ": 2.1,
+      "HA": 1.6,
+      "SN": 1.3,
+      "SH": 1.1
+    }
+  },
+  "advanced-materials": {
+    "pattern_label": "华东东北西北三翼集中",
+    "metric_label": "2024 行业碳纤维与化工新材料产能占比",
+    "scale_kpi": {
+      "label": "碳纤维总产能",
+      "value": 13.55,
+      "unit": "万吨",
+      "is_float": true,
+      "decimals": 2,
+      "sub": "化工新材料规模超万亿"
+    },
+    "global_kpi": {
+      "label": "全球产能占比",
+      "value": 48.6,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "碳纤维产能全球第一"
+    },
+    "provinces": {
+      "JL": 24.5,
+      "JS": 15.2,
+      "SD": 13.8,
+      "XJ": 10.6,
+      "QH": 8.4,
+      "ZJ": 6.8,
+      "SH": 4.5,
+      "NM": 3.8,
+      "GD": 3.2,
+      "SN": 2.8,
+      "SX": 2.1,
+      "AH": 1.7,
+      "LN": 1.4,
+      "HA": 1.2
+    }
+  },
+  "tires-paper": {
+    "pattern_label": "山东领跑粤苏浙紧随",
+    "metric_label": "2024 国家统计局轮胎外胎与机制纸综合占比",
+    "scale_kpi": {
+      "label": "轮胎外胎产量",
+      "value": 11.87,
+      "unit": "亿条",
+      "is_float": true,
+      "decimals": 2,
+      "sub": "机制纸板1.58亿吨"
+    },
+    "global_kpi": {
+      "label": "全球产量占比",
+      "value": 36.2,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "轮胎与造纸均全球第一"
+    },
+    "provinces": {
+      "SD": 31.5,
+      "GD": 12.2,
+      "JS": 11.4,
+      "ZJ": 10.1,
+      "FJ": 6.2,
+      "HA": 5.1,
+      "GX": 4.4,
+      "AH": 3.8,
+      "HB": 3.2,
+      "SC": 2.9,
+      "LN": 2.4,
+      "HE": 2.3,
+      "JX": 2.0,
+      "HN": 1.5,
+      "SH": 1.0
+    }
+  },
+  "cnc-machine-tools": {
+    "pattern_label": "鲁苏浙粤与东北齐驱",
+    "metric_label": "2024 国家统计局金属切削机床产量占比",
+    "scale_kpi": {
+      "label": "切削机床产量",
+      "value": 69.5,
+      "unit": "万台",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "金属加工机床产值2050亿"
+    },
+    "global_kpi": {
+      "label": "全球产值占比",
+      "value": 32.0,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "连续多年产销全球第一"
+    },
+    "provinces": {
+      "SD": 17.2,
+      "JS": 15.6,
+      "ZJ": 14.8,
+      "GD": 13.4,
+      "LN": 7.8,
+      "AH": 5.4,
+      "HB": 4.6,
+      "SH": 4.2,
+      "SN": 3.8,
+      "SC": 3.3,
+      "BJ": 2.6,
+      "HA": 2.5,
+      "FJ": 2.2,
+      "TW": 1.5,
+      "YN": 1.1
+    }
+  },
+  "construction-machinery": {
+    "pattern_label": "湘苏双雄领跑全国",
+    "metric_label": "2024 行业分省工程机械集群产值占比",
+    "scale_kpi": {
+      "label": "全行业营收",
+      "value": 8500,
+      "unit": "亿元",
+      "is_float": false,
+      "decimals": 0,
+      "sub": "13家入围全球50强"
+    },
+    "global_kpi": {
+      "label": "全球50强占比",
+      "value": 24.5,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "海外出口占比近半"
+    },
+    "provinces": {
+      "HN": 28.6,
+      "JS": 23.4,
+      "SD": 12.8,
+      "GX": 7.6,
+      "ZJ": 6.2,
+      "FJ": 5.1,
+      "HA": 4.2,
+      "AH": 3.4,
+      "SH": 2.6,
+      "LN": 2.1,
+      "SN": 1.6,
+      "HE": 1.3,
+      "HB": 1.1
+    }
+  },
+  "industrial-robotics": {
+    "pattern_label": "粤沪苏浙珠长双核集聚",
+    "metric_label": "2024 国家统计局分省工业机器人产量占比",
+    "scale_kpi": {
+      "label": "工业机器人产量",
+      "value": 55.6,
+      "unit": "万套",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "在役存量破200万台"
+    },
+    "global_kpi": {
+      "label": "全球新装机占比",
+      "value": 54.0,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "连续11年全球第一市场"
+    },
+    "provinces": {
+      "GD": 41.8,
+      "SH": 15.2,
+      "JS": 14.4,
+      "ZJ": 8.6,
+      "SD": 4.8,
+      "AH": 3.6,
+      "BJ": 2.5,
+      "LN": 2.2,
+      "HB": 1.9,
+      "CQ": 1.7,
+      "SC": 1.4,
+      "TJ": 1.0,
+      "FJ": 0.9
+    }
+  },
+  "power-turbines": {
+    "pattern_label": "川黑沪三大重装基地",
+    "metric_label": "2024 国家统计局分省发电机组产量占比",
+    "scale_kpi": {
+      "label": "发电机组产量",
+      "value": 2.84,
+      "unit": "亿千瓦",
+      "is_float": true,
+      "decimals": 2,
+      "sub": "水火风核全谱系领先"
+    },
+    "global_kpi": {
+      "label": "全球装备占比",
+      "value": 62.0,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "清洁发电装备全球领跑"
+    },
+    "provinces": {
+      "SC": 18.6,
+      "SH": 14.8,
+      "HL": 13.2,
+      "JS": 12.4,
+      "GD": 9.6,
+      "SD": 6.8,
+      "ZJ": 6.2,
+      "FJ": 4.1,
+      "HE": 3.6,
+      "LN": 3.2,
+      "BJ": 2.8,
+      "HN": 2.4,
+      "CQ": 2.3
+    }
+  },
+  "laser-additive": {
+    "pattern_label": "粤鄂苏陕四极协同",
+    "metric_label": "2024 行业激光设备与3D打印产值占比",
+    "scale_kpi": {
+      "label": "激光与增材规模",
+      "value": 1400,
+      "unit": "亿元",
+      "is_float": false,
+      "decimals": 0,
+      "sub": "激光897亿+3D打印500亿"
+    },
+    "global_kpi": {
+      "label": "全球激光占比",
+      "value": 56.6,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "激光与消费3D打印第一"
+    },
+    "provinces": {
+      "GD": 31.2,
+      "HB": 20.5,
+      "JS": 14.8,
+      "SN": 9.4,
+      "ZJ": 6.8,
+      "SH": 5.4,
+      "BJ": 4.2,
+      "SD": 2.9,
+      "HN": 2.1,
+      "FJ": 1.5,
+      "SC": 1.2
+    }
+  },
+  "instruments-sensors": {
+    "pattern_label": "苏粤浙沪领衔渝豫突围",
+    "metric_label": "2024 国家统计局仪器仪表规上营收占比",
+    "scale_kpi": {
+      "label": "仪器仪表营收",
+      "value": 1.08,
+      "unit": "万亿",
+      "is_float": true,
+      "decimals": 2,
+      "sub": "工业感知与测控底座"
+    },
+    "global_kpi": {
+      "label": "全球市场占比",
+      "value": 26.8,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "全球最大仪表制造国"
+    },
+    "provinces": {
+      "JS": 19.6,
+      "GD": 18.8,
+      "ZJ": 15.4,
+      "SH": 10.2,
+      "CQ": 6.8,
+      "BJ": 6.1,
+      "SD": 5.2,
+      "HA": 4.5,
+      "SN": 3.4,
+      "AH": 2.8,
+      "HB": 2.6,
+      "LN": 2.4,
+      "SC": 2.2
+    }
+  },
+  "agri-general-machinery": {
+    "pattern_label": "鲁豫苏浙农机与通用强省",
+    "metric_label": "2024 国家统计局农机与通用设备产值占比",
+    "scale_kpi": {
+      "label": "农机规上营收",
+      "value": 2480,
+      "unit": "亿元",
+      "is_float": false,
+      "decimals": 0,
+      "sub": "大中拖产量占全球主导"
+    },
+    "global_kpi": {
+      "label": "全球产能占比",
+      "value": 31.5,
+      "unit": "%",
+      "is_float": true,
+      "decimals": 1,
+      "sub": "全球最大农机制造国"
+    },
+    "provinces": {
+      "SD": 26.4,
+      "HA": 16.8,
+      "JS": 14.2,
+      "ZJ": 10.6,
+      "AH": 5.8,
+      "GD": 5.2,
+      "HE": 4.4,
+      "HB": 3.6,
+      "SC": 3.1,
+      "LN": 2.8,
+      "HL": 2.6,
+      "HN": 2.4,
+      "CQ": 2.1
+    }
+  }
+}

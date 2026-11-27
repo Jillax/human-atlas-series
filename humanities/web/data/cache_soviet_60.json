@@ -1,0 +1,415 @@
+{
+  "continental-philosophy": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 30
+  },
+  "analytic-philosophy": {
+    "soviet_1950_1991_total": 3,
+    "soviet_1950_1991_by_cc": {
+      "RU": 3
+    },
+    "soviet_all_1950_1991": 124
+  },
+  "philosophy-of-science": {
+    "soviet_1950_1991_total": 30,
+    "soviet_1950_1991_by_cc": {
+      "RU": 26,
+      "EE": 2,
+      "GE": 1,
+      "MD": 1
+    },
+    "soviet_all_1950_1991": 297
+  },
+  "ethics-bioethics": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "EE": 1
+    },
+    "soviet_all_1950_1991": 22
+  },
+  "political-philosophy": {
+    "soviet_1950_1991_total": 2,
+    "soviet_1950_1991_by_cc": {
+      "EE": 1,
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 30
+  },
+  "philosophy-of-mind-ai": {
+    "soviet_1950_1991_total": 12,
+    "soviet_1950_1991_by_cc": {
+      "RU": 9,
+      "EE": 2,
+      "GE": 1
+    },
+    "soviet_all_1950_1991": 90
+  },
+  "global-history": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 3
+  },
+  "economic-history": {
+    "soviet_1950_1991_total": 2,
+    "soviet_1950_1991_by_cc": {
+      "RU": 2
+    },
+    "soviet_all_1950_1991": 50
+  },
+  "modern-archaeology": {
+    "soviet_1950_1991_total": 42,
+    "soviet_1950_1991_by_cc": {
+      "RU": 23,
+      "EE": 8,
+      "UA": 5,
+      "GE": 4,
+      "LT": 1,
+      "MD": 1
+    },
+    "soviet_all_1950_1991": 165
+  },
+  "social-microhistory": {
+    "soviet_1950_1991_total": 4,
+    "soviet_1950_1991_by_cc": {
+      "RU": 4
+    },
+    "soviet_all_1950_1991": 100
+  },
+  "intellectual-history": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 75
+  },
+  "environmental-history": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 10
+  },
+  "history-of-science-med": {
+    "soviet_1950_1991_total": 28,
+    "soviet_1950_1991_by_cc": {
+      "RU": 27,
+      "EE": 1
+    },
+    "soviet_all_1950_1991": 395
+  },
+  "east-asian-philosophy": {
+    "soviet_1950_1991_total": 3,
+    "soviet_1950_1991_by_cc": {
+      "RU": 2,
+      "AM": 1
+    },
+    "soviet_all_1950_1991": 28
+  },
+  "microeconomics-game-theory": {
+    "soviet_1950_1991_total": 25,
+    "soviet_1950_1991_by_cc": {
+      "RU": 23,
+      "LT": 1,
+      "UA": 1
+    },
+    "soviet_all_1950_1991": 134
+  },
+  "cultural-heritage-museology": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 14
+  },
+  "modern-finance": {
+    "soviet_1950_1991_total": 2,
+    "soviet_1950_1991_by_cc": {
+      "LV": 1,
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 10
+  },
+  "econometrics-causality": {
+    "soviet_1950_1991_total": 17,
+    "soviet_1950_1991_by_cc": {
+      "RU": 15,
+      "UA": 2,
+      "LT": 1
+    },
+    "soviet_all_1950_1991": 74
+  },
+  "institutional-dev-econ": {
+    "soviet_1950_1991_total": 3,
+    "soviet_1950_1991_by_cc": {
+      "RU": 3
+    },
+    "soviet_all_1950_1991": 52
+  },
+  "behavioral-economics": {
+    "soviet_1950_1991_total": 19,
+    "soviet_1950_1991_by_cc": {
+      "RU": 17,
+      "GE": 1,
+      "LT": 1
+    },
+    "soviet_all_1950_1991": 90
+  },
+  "modern-management": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 1
+  },
+  "macroeconomics": {
+    "soviet_1950_1991_total": 3,
+    "soviet_1950_1991_by_cc": {
+      "RU": 3
+    },
+    "soviet_all_1950_1991": 65
+  },
+  "international-trade": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 16
+  },
+  "international-relations": {
+    "soviet_1950_1991_total": 3,
+    "soviet_1950_1991_by_cc": {
+      "RU": 3
+    },
+    "soviet_all_1950_1991": 187
+  },
+  "public-policy-governance": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 52
+  },
+  "comparative-politics": {
+    "soviet_1950_1991_total": 4,
+    "soviet_1950_1991_by_cc": {
+      "RU": 3,
+      "UA": 1
+    },
+    "soviet_all_1950_1991": 23
+  },
+  "jurisprudence-rule-of-law": {
+    "soviet_1950_1991_total": 2,
+    "soviet_1950_1991_by_cc": {
+      "RU": 2
+    },
+    "soviet_all_1950_1991": 34
+  },
+  "international-law": {
+    "soviet_1950_1991_total": 7,
+    "soviet_1950_1991_by_cc": {
+      "RU": 6,
+      "LT": 1
+    },
+    "soviet_all_1950_1991": 53
+  },
+  "cultural-anthropology": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 72
+  },
+  "digital-law-ai-gov": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 1
+  },
+  "social-stratification-demo": {
+    "soviet_1950_1991_total": 7,
+    "soviet_1950_1991_by_cc": {
+      "RU": 6,
+      "EE": 1
+    },
+    "soviet_all_1950_1991": 43
+  },
+  "economic-network-soc": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 4
+  },
+  "urban-sociology": {
+    "soviet_1950_1991_total": 2,
+    "soviet_1950_1991_by_cc": {
+      "RU": 2
+    },
+    "soviet_all_1950_1991": 42
+  },
+  "social-theory": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 27
+  },
+  "law-and-economics": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 11
+  },
+  "family-gender-sociology": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 11
+  },
+  "neuropsychology-decision": {
+    "soviet_1950_1991_total": 9,
+    "soviet_1950_1991_by_cc": {
+      "RU": 9
+    },
+    "soviet_all_1950_1991": 55
+  },
+  "cognitive-revolution": {
+    "soviet_1950_1991_total": 10,
+    "soviet_1950_1991_by_cc": {
+      "RU": 9,
+      "GE": 1
+    },
+    "soviet_all_1950_1991": 62
+  },
+  "social-psychology": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 13
+  },
+  "developmental-edu-psych": {
+    "soviet_1950_1991_total": 2,
+    "soviet_1950_1991_by_cc": {
+      "RU": 2
+    },
+    "soviet_all_1950_1991": 30
+  },
+  "digital-sociology": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 2
+  },
+  "clinical-psychotherapy": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 1
+  },
+  "positive-psychology": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 4
+  },
+  "evolutionary-crosscultural": {
+    "soviet_1950_1991_total": 5,
+    "soviet_1950_1991_by_cc": {
+      "RU": 3,
+      "AM": 1,
+      "BY": 1
+    },
+    "soviet_all_1950_1991": 10
+  },
+  "modern-linguistics": {
+    "soviet_1950_1991_total": 11,
+    "soviet_1950_1991_by_cc": {
+      "RU": 6,
+      "LT": 4,
+      "GE": 1
+    },
+    "soviet_all_1950_1991": 219
+  },
+  "literary-theory": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 1
+  },
+  "world-literature": {
+    "soviet_1950_1991_total": 2,
+    "soviet_1950_1991_by_cc": {
+      "RU": 2
+    },
+    "soviet_all_1950_1991": 12
+  },
+  "translation-studies": {
+    "soviet_1950_1991_total": 5,
+    "soviet_1950_1991_by_cc": {
+      "RU": 5
+    },
+    "soviet_all_1950_1991": 49
+  },
+  "semiotics-narratology": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 3
+  },
+  "media-communication": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 13
+  },
+  "journalism-public-opinion": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 18
+  },
+  "contemporary-art-history": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 14
+  },
+  "urban-planning-landscape": {
+    "soviet_1950_1991_total": 4,
+    "soviet_1950_1991_by_cc": {
+      "EE": 2,
+      "RU": 2
+    },
+    "soviet_all_1950_1991": 103
+  },
+  "digital-humanities": {
+    "soviet_1950_1991_total": 7,
+    "soviet_1950_1991_by_cc": {
+      "RU": 5,
+      "BY": 1,
+      "UA": 1
+    },
+    "soviet_all_1950_1991": 74
+  },
+  "contemporary-architecture": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 19
+  },
+  "film-theory-cinema": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 3
+  },
+  "industrial-ux-design": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 1
+  },
+  "musicology-sound": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 7
+  },
+  "comparative-religion-myth": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 4
+  },
+  "cultural-studies-pop": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 2
+  }
+}

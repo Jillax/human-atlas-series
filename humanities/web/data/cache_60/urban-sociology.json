@@ -1,0 +1,414 @@
+{
+  "slug": "urban-sociology",
+  "topic_ids": [
+    "T11645",
+    "T12273",
+    "T12325"
+  ],
+  "window": "1950-2025",
+  "filter": "publication_year:1950-2025,type:article|book|book-chapter,is_retracted:false,cited_by_count:>15,topics.id:T11645|T12273|T12325",
+  "total_all_works": 311525,
+  "total_cited15": 48234,
+  "country_groups": [
+    {
+      "cc": "US",
+      "count": 14638
+    },
+    {
+      "cc": "CN",
+      "count": 4509
+    },
+    {
+      "cc": "GB",
+      "count": 4073
+    },
+    {
+      "cc": "CA",
+      "count": 1676
+    },
+    {
+      "cc": "NL",
+      "count": 1590
+    },
+    {
+      "cc": "FR",
+      "count": 1545
+    },
+    {
+      "cc": "BR",
+      "count": 1509
+    },
+    {
+      "cc": "DE",
+      "count": 1433
+    },
+    {
+      "cc": "AU",
+      "count": 1430
+    },
+    {
+      "cc": "HK",
+      "count": 947
+    },
+    {
+      "cc": "ES",
+      "count": 918
+    },
+    {
+      "cc": "IT",
+      "count": 769
+    },
+    {
+      "cc": "SE",
+      "count": 764
+    },
+    {
+      "cc": "JP",
+      "count": 732
+    },
+    {
+      "cc": "CL",
+      "count": 605
+    },
+    {
+      "cc": "MX",
+      "count": 548
+    },
+    {
+      "cc": "AR",
+      "count": 501
+    },
+    {
+      "cc": "KR",
+      "count": 481
+    },
+    {
+      "cc": "BE",
+      "count": 416
+    },
+    {
+      "cc": "CH",
+      "count": 391
+    },
+    {
+      "cc": "IL",
+      "count": 350
+    },
+    {
+      "cc": "SG",
+      "count": 336
+    },
+    {
+      "cc": "ZA",
+      "count": 335
+    },
+    {
+      "cc": "CO",
+      "count": 306
+    },
+    {
+      "cc": "IN",
+      "count": 298
+    },
+    {
+      "cc": "IR",
+      "count": 295
+    },
+    {
+      "cc": "PT",
+      "count": 280
+    },
+    {
+      "cc": "TR",
+      "count": 272
+    },
+    {
+      "cc": "AT",
+      "count": 241
+    },
+    {
+      "cc": "PL",
+      "count": 240
+    },
+    {
+      "cc": "NZ",
+      "count": 219
+    },
+    {
+      "cc": "DK",
+      "count": 218
+    },
+    {
+      "cc": "NO",
+      "count": 202
+    },
+    {
+      "cc": "ID",
+      "count": 199
+    },
+    {
+      "cc": "FI",
+      "count": 198
+    },
+    {
+      "cc": "MY",
+      "count": 172
+    },
+    {
+      "cc": "TW",
+      "count": 156
+    },
+    {
+      "cc": "GR",
+      "count": 132
+    },
+    {
+      "cc": "CZ",
+      "count": 125
+    },
+    {
+      "cc": "EG",
+      "count": 124
+    },
+    {
+      "cc": "IE",
+      "count": 114
+    },
+    {
+      "cc": "HU",
+      "count": 108
+    },
+    {
+      "cc": "SA",
+      "count": 95
+    },
+    {
+      "cc": "EE",
+      "count": 93
+    },
+    {
+      "cc": "RU",
+      "count": 69
+    },
+    {
+      "cc": "NG",
+      "count": 67
+    },
+    {
+      "cc": "GH",
+      "count": 64
+    },
+    {
+      "cc": "EC",
+      "count": 63
+    },
+    {
+      "cc": "PE",
+      "count": 63
+    },
+    {
+      "cc": "AE",
+      "count": 62
+    },
+    {
+      "cc": "BD",
+      "count": 53
+    },
+    {
+      "cc": "MO",
+      "count": 50
+    },
+    {
+      "cc": "RO",
+      "count": 47
+    },
+    {
+      "cc": "IQ",
+      "count": 42
+    },
+    {
+      "cc": "DZ",
+      "count": 40
+    },
+    {
+      "cc": "CY",
+      "count": 39
+    },
+    {
+      "cc": "VE",
+      "count": 39
+    },
+    {
+      "cc": "JO",
+      "count": 38
+    },
+    {
+      "cc": "PK",
+      "count": 38
+    },
+    {
+      "cc": "QA",
+      "count": 38
+    },
+    {
+      "cc": "PH",
+      "count": 35
+    },
+    {
+      "cc": "LU",
+      "count": 33
+    },
+    {
+      "cc": "TH",
+      "count": 33
+    },
+    {
+      "cc": "SK",
+      "count": 28
+    },
+    {
+      "cc": "KE",
+      "count": 27
+    },
+    {
+      "cc": "SI",
+      "count": 26
+    },
+    {
+      "cc": "LT",
+      "count": 25
+    },
+    {
+      "cc": "TZ",
+      "count": 24
+    },
+    {
+      "cc": "VN",
+      "count": 20
+    },
+    {
+      "cc": "LK",
+      "count": 18
+    },
+    {
+      "cc": "BG",
+      "count": 17
+    },
+    {
+      "cc": "ET",
+      "count": 17
+    },
+    {
+      "cc": "MA",
+      "count": 15
+    },
+    {
+      "cc": "PS",
+      "count": 15
+    },
+    {
+      "cc": "RS",
+      "count": 15
+    },
+    {
+      "cc": "UA",
+      "count": 15
+    },
+    {
+      "cc": "LB",
+      "count": 13
+    },
+    {
+      "cc": "BO",
+      "count": 10
+    },
+    {
+      "cc": "CR",
+      "count": 10
+    },
+    {
+      "cc": "CU",
+      "count": 10
+    },
+    {
+      "cc": "HR",
+      "count": 9
+    },
+    {
+      "cc": "OM",
+      "count": 9
+    },
+    {
+      "cc": "PR",
+      "count": 9
+    },
+    {
+      "cc": "UY",
+      "count": 8
+    },
+    {
+      "cc": "CG",
+      "count": 7
+    },
+    {
+      "cc": "IS",
+      "count": 7
+    },
+    {
+      "cc": "BH",
+      "count": 6
+    },
+    {
+      "cc": "KP",
+      "count": 6
+    },
+    {
+      "cc": "LV",
+      "count": 6
+    },
+    {
+      "cc": "GP",
+      "count": 5
+    },
+    {
+      "cc": "GT",
+      "count": 5
+    },
+    {
+      "cc": "MN",
+      "count": 5
+    },
+    {
+      "cc": "MZ",
+      "count": 5
+    },
+    {
+      "cc": "PY",
+      "count": 5
+    },
+    {
+      "cc": "AL",
+      "count": 4
+    },
+    {
+      "cc": "BA",
+      "count": 4
+    },
+    {
+      "cc": "BJ",
+      "count": 4
+    },
+    {
+      "cc": "BW",
+      "count": 4
+    },
+    {
+      "cc": "RE",
+      "count": 4
+    },
+    {
+      "cc": "RW",
+      "count": 4
+    }
+  ]
+}

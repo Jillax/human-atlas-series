@@ -17,8 +17,10 @@
       --gold: #f0b94b;
       --emerald: #52c48a;
       --amber: #f59e0b;
+      --blue: #4ea8de;
       --amber-bg: rgba(245, 158, 11, 0.12);
       --emerald-bg: rgba(82, 196, 138, 0.12);
+      --blue-bg: rgba(78, 168, 222, 0.12);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -41,14 +43,18 @@
       padding: 48px 24px 64px;
     }
 
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
     /* Header */
     .hero {
       display: flex;
       flex-direction: column;
       gap: 16px;
-      padding-bottom: 36px;
+      padding-bottom: 32px;
       border-bottom: 1px solid var(--border);
-      margin-bottom: 36px;
+      margin-bottom: 32px;
     }
 
     .eyebrow {
@@ -78,7 +84,7 @@
     }
 
     .hero-desc {
-      max-width: 760px;
+      max-width: 780px;
       color: var(--text-dim);
       font-size: 15.5px;
     }
@@ -86,8 +92,8 @@
     .stats-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 6px;
+      gap: 10px;
+      margin-top: 4px;
     }
 
     .stat-pill {
@@ -122,7 +128,7 @@
       padding: 26px;
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 16px;
       position: relative;
       overflow: hidden;
       transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
@@ -139,7 +145,6 @@
       transform: translateY(-2px);
     }
 
-    /* Construction tape top bar for WIP cards */
     .card.wip {
       border-style: dashed;
       border-color: rgba(245, 158, 11, 0.35);
@@ -178,6 +183,13 @@
       text-transform: uppercase;
     }
 
+    .badge-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
     .badge {
       display: inline-flex;
       align-items: center;
@@ -200,6 +212,13 @@
       border: 1px solid rgba(245, 158, 11, 0.35);
     }
 
+    .badge-ver {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
     .card h2 {
       font-size: 22px;
       font-weight: 700;
@@ -216,7 +235,7 @@
       font-size: 14.5px;
     }
 
-    /* Progress bar for WIP */
+    /* Progress bar */
     .progress-wrap {
       display: flex;
       flex-direction: column;
@@ -228,6 +247,7 @@
       justify-content: space-between;
       font-size: 12.5px;
       color: var(--text-dim);
+      gap: 8px;
     }
 
     .progress-track {
@@ -241,6 +261,10 @@
       height: 100%;
       border-radius: 999px;
       background: linear-gradient(90deg, #d97706, #fbbf24);
+    }
+
+    .progress-fill.done {
+      background: linear-gradient(90deg, #2ea86f, #6ce0a6);
     }
 
     /* Checklist */
@@ -330,6 +354,132 @@
       opacity: 0.9;
     }
 
+    /* Changelog / Version Section */
+    .section-block {
+      margin-top: 42px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 22px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .section-sub {
+      font-size: 13.5px;
+      color: var(--text-dim);
+      margin-top: 2px;
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-dim);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .tab-btn.active {
+      background: var(--gold);
+      color: #111315;
+      border-color: var(--gold);
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tl-item {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 16px;
+      padding: 16px;
+      border-radius: 12px;
+      background: rgba(0, 0, 0, 0.22);
+      border: 1px solid var(--border);
+    }
+
+    .tl-left {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .tl-ver {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    .tl-date {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .tl-proj {
+      display: inline-block;
+      width: fit-content;
+      font-size: 11.5px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text-dim);
+      border: 1px solid var(--border);
+    }
+
+    .tl-right h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .tl-notes {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 13.5px;
+      color: var(--text-dim);
+    }
+
+    .tl-notes li::before {
+      content: "• ";
+      color: var(--text-muted);
+    }
+
     footer {
       margin-top: 44px;
       padding-top: 22px;
@@ -344,6 +494,7 @@
 
     @media (max-width: 820px) {
       .card { grid-column: span 12; }
+      .tl-item { grid-template-columns: 1fr; gap: 10px; }
     }
   </style>
 </head>
@@ -356,12 +507,13 @@
       </div>
       <h1>人类图谱系列 · 交互式网页馆</h1>
       <p class="hero-desc">
-        收录数据可视化纪录片系列全部企划的网页版本。已完工项目可直接进入 1920×1080 全屏交互图谱浏览；施工中项目将持续同步数据建模、年鉴核验与视觉打磨进度。
+        收录数据可视化纪录片系列全部企划的网页版本与本地迭代进度。已完工项目可直接进入 1920×1080 全屏交互图谱浏览；施工中项目实时同步版本号、数据模型、年鉴核验与压制里程碑。
       </p>
-      <div class="stats-row">
+      <div class="stats-row tabular">
         <span class="stat-pill">总企划 <strong>3 部</strong></span>
         <span class="stat-pill">已上线网页版 <strong style="color: var(--emerald);">1 部</strong></span>
         <span class="stat-pill">正在施工中 <strong style="color: var(--amber);">2 部</strong></span>
+        <span class="stat-pill">最近同步 <strong>2026-11-27</strong></span>
       </div>
     </header>
 
@@ -373,12 +525,25 @@
             <div class="index-tag">PROJECT 01 · 第一部</div>
             <h2>《人类现代科技史实力图谱 (1950–2026)》</h2>
           </div>
-          <span class="badge badge-done">✅ 已完工 · v5.1 在线可访问</span>
+          <div class="badge-group">
+            <span class="badge badge-ver">v5.1.0</span>
+            <span class="badge badge-done">✅ 网页版已完工</span>
+          </div>
         </div>
 
         <p class="subtitle">
           覆盖 8 大核心板块 × 72 个硬核科技领域，融合 OpenAlex 75 年顶刊科学底盘与全球细分产业现实格局。完整保留 75 页交互式世界地图、机构类型堆叠柱状图、代表性先驱灯塔与自动播放控制栏。
         </p>
+
+        <div class="progress-wrap">
+          <div class="progress-head">
+            <span>网页版 &amp; 成片进度（v5.1）</span>
+            <span class="tabular">100% · 75/75 页成片已压制</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill done" style="width: 100%;"></div>
+          </div>
+        </div>
 
         <div class="meta-chips">
           <span class="chip">75 页交互图谱</span>
@@ -400,7 +565,10 @@
             <div class="index-tag">PROJECT 02 · 第二部</div>
             <h2>《人类现代人文社科实力图谱 (1950–2026)》</h2>
           </div>
-          <span class="badge badge-wip">🚧 施工中 · v0.5.0-dev</span>
+          <div class="badge-group">
+            <span class="badge badge-ver">v0.5.0-dev</span>
+            <span class="badge badge-wip">🚧 施工中</span>
+          </div>
         </div>
 
         <p class="subtitle">
@@ -409,8 +577,8 @@
 
         <div class="progress-wrap">
           <div class="progress-head">
-            <span>当前施工进度</span>
-            <span>约 75%（数据模型就绪，视觉与成片压制中）</span>
+            <span>当前施工进度（v0.5.0-dev）</span>
+            <span class="tabular">75% · 数据模型就绪</span>
           </div>
           <div class="progress-track">
             <div class="progress-fill" style="width: 75%;"></div>
@@ -436,7 +604,10 @@
             <div class="index-tag">PROJECT 03 · 第三部</div>
             <h2>《中国各产业版图分布图谱》</h2>
           </div>
-          <span class="badge badge-wip">🚧 施工中 · v0.4.0-dev</span>
+          <div class="badge-group">
+            <span class="badge badge-ver">v0.4.0-dev</span>
+            <span class="badge badge-wip">🚧 施工中</span>
+          </div>
         </div>
 
         <p class="subtitle">
@@ -445,8 +616,8 @@
 
         <div class="progress-wrap">
           <div class="progress-head">
-            <span>当前施工进度</span>
-            <span>约 65%（年鉴实据核验与配图精修中）</span>
+            <span>当前施工进度（v0.4.0-dev）</span>
+            <span class="tabular">65% · 年鉴实据核验中</span>
           </div>
           <div class="progress-track">
             <div class="progress-fill" style="width: 65%;"></div>
@@ -466,10 +637,149 @@
       </article>
     </main>
 
+    <!-- Version & Changelog Section -->
+    <section class="section-block" aria-label="版本演进与更新进度">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">版本演进与更新进度 (Changelog)</h2>
+          <p class="section-sub">同步自本地各项目 CHANGELOG.md 语义化版本记录</p>
+        </div>
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-filter="all">全部项目</button>
+          <button class="tab-btn" data-filter="tech">01 全球科技</button>
+          <button class="tab-btn" data-filter="humanities">02 人文社科</button>
+          <button class="tab-btn" data-filter="china">03 中国产业</button>
+        </div>
+      </div>
+
+      <div id="timeline" class="timeline"></div>
+    </section>
+
     <footer>
       <span>人类图谱系列 · 数据可视化纪录片网页馆</span>
-      <span>GitHub Pages 静态托管 · 实时更新施工状态</span>
+      <span>GitHub Pages 静态托管 · 同步本地语义化版本日志</span>
     </footer>
   </div>
+
+  <script>
+    const RELEASES = [
+      {
+        proj: "tech",
+        projName: "01 全球科技",
+        ver: "v5.1.0",
+        date: "2026-11-27",
+        title: "72 领域 / 75 页全量成片压制完成与网页版上线",
+        notes: [
+          "输出 75 页 1080p 终版成片（人类现代科技史实力图谱_1950-2026_1080p_v5.1.mp4）",
+          "完成 60 → 72 领域扩版（应用数学、云计算、射频雷达、GNSS 遥感等 12 个新增赛道）",
+          "打包 75 页交互式网页版并上线 GitHub Pages 公网访问"
+        ]
+      },
+      {
+        proj: "humanities",
+        projName: "02 人文社科",
+        ver: "v0.5.0-dev",
+        date: "2026-11-27",
+        title: "🚧 V2.0 多源复合量化模型与苏联历史校准",
+        notes: [
+          "按学科特性划分 empirical (60/40)、balanced (50/50)、canon (35/65) 三类权重",
+          "整合 OpenAlex + QS 2025 学科排名前 30 + 诺贝尔/普利兹克/三大电影节等国际荣誉",
+          "补齐 1950–1991 苏联人文社科历史切片；待完成排版巡检与 BGM 压制"
+        ]
+      },
+      {
+        proj: "china",
+        projName: "03 中国产业",
+        ver: "v0.4.0-dev",
+        date: "2026-11-27",
+        title: "🚧 60 核心产业国家统计年鉴 OCR 核验与配图精修",
+        notes: [
+          "逐项核对金融、电商、原煤、水电、造船、软件、香港 GDP 等细分产业各省市占比",
+          "批量替换低质或图文不符实拍配图并同步 photo_credits.json",
+          "待完成全量 60 产业年鉴核验、BGM 混音与 1080p 成片压制"
+        ]
+      },
+      {
+        proj: "tech",
+        projName: "01 全球科技",
+        ver: "v4.2.0",
+        date: "2026-11-27",
+        title: "60 领域全量实算口径审计定稿版",
+        notes: [
+          "发布全量实算口径审计表（11 个纯科学领域 + 49 个双轨产业领域）",
+          "结合 1950–1991 苏联加盟共和国去重与 24 本苏联科学院旗舰期刊补足历史数据"
+        ]
+      },
+      {
+        proj: "china",
+        projName: "03 中国产业",
+        ver: "v0.3.0",
+        date: "2026-11-27",
+        title: "56 → 60 核心产业升级与 34 省级行政区归一化",
+        notes: [
+          "拆分 8 个独立产业，严格校验零斜杠与 34 省级行政区份额归一化至 100.0%",
+          "完成 60 产业高清实拍图补齐并输出 preview_60 视觉验证"
+        ]
+      },
+      {
+        proj: "humanities",
+        projName: "02 人文社科",
+        ver: "v0.4.0",
+        date: "2026-11-26",
+        title: "OpenAlex 60 领域主题映射与多轮版面打磨",
+        notes: [
+          "完成 60 个人文社科领域 OpenAlex 主题筛选与本地缓存",
+          "确立「博物馆特展画册」深炭黑基底 + 古典矿物色板，完成 preview_v2 → v4 视觉验证"
+        ]
+      },
+      {
+        proj: "tech",
+        projName: "01 全球科技",
+        ver: "v4.0.0 – v4.1.0",
+        date: "2026-11-25 ~ 26",
+        title: "首版 B 站投稿交付版与闭环 GOP 分段拼接",
+        notes: [
+          "切换国家标准国界世界底图（完整保留藏南、阿克赛钦、台湾同色及南海十段线）",
+          "7 首 Synthwave 无缝混音 + 30fps 节拍卡点 + 无损 PNG 慢动作采样 CRF-14 压制"
+        ]
+      }
+    ];
+
+    const timelineEl = document.getElementById("timeline");
+    const tabBtns = document.querySelectorAll(".tab-btn");
+
+    function renderTimeline(filter) {
+      const items = filter === "all" ? RELEASES : RELEASES.filter((r) => r.proj === filter);
+      timelineEl.innerHTML = items
+        .map(
+          (item) => `
+          <div class="tl-item">
+            <div class="tl-left">
+              <span class="tl-ver">${item.ver}</span>
+              <span class="tl-date tabular">${item.date}</span>
+              <span class="tl-proj">${item.projName}</span>
+            </div>
+            <div class="tl-right">
+              <h3>${item.title}</h3>
+              <ul class="tl-notes">
+                ${item.notes.map((n) => `<li>${n}</li>`).join("")}
+              </ul>
+            </div>
+          </div>
+        `
+        )
+        .join("");
+    }
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        tabBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderTimeline(btn.dataset.filter);
+      });
+    });
+
+    renderTimeline("all");
+  </script>
 </body>
 </html>

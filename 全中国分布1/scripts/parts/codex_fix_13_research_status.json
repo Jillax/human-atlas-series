@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-29",
+  "accepted_corrections": 0,
+  "required_corrections": 13,
+  "locked_entries": 47,
+  "no_production_quantitative_changes": true,
+  "entries": [
+    {
+      "slug": "rare-earth-minerals",
+      "name": "稀土锂钨与战略矿产",
+      "before_top1": "福建",
+      "before_share": 20.5,
+      "before_observed_regions": 10,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "核实2024第二批通知附件按两家集团分配，正文要求集团再向地方分解；集团指标不能全归总部。尚缺稀土锂钨同年分省分解与综合权重。",
+      "source_leads": [
+        "https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=100483"
+      ]
+    },
+    {
+      "slug": "laser-additive",
+      "name": "激光加工与增材制造",
+      "before_top1": "广东",
+      "before_share": 58.0,
+      "before_observed_regions": 5,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "找到激光产业报告区域总量线索，尚未取得12省同年激光及增材制造原值；华南华中地区总量不拆成省份。",
+      "source_leads": [
+        "https://www.cncos.org.cn/Content/view/id/2079.html"
+      ]
+    },
+    {
+      "slug": "high-speed-rail",
+      "name": "轨道交通与高铁装备",
+      "before_top1": "陕西",
+      "before_share": 36.2,
+      "before_observed_regions": 6,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "找到中国中车2024年报；全集团及产品业务收入不能按基地名单均分，尚缺12省轨道业务原始产值。",
+      "source_leads": [
+        "https://www.crrcgc.cc/crrcgc/articleFileDir/2025-09/06/e38f22d96c174c789cc1d19d673b401d.pdf"
+      ]
+    },
+    {
+      "slug": "commercial-space",
+      "name": "商业航天与卫星应用",
+      "before_top1": "北京",
+      "before_share": 82.7,
+      "before_observed_regions": 4,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "尚未取得2024商业火箭卫星相关业务的12省原始规模表；基地或企业名单不是产值，发射场数量不能转换成营收份额。",
+      "source_leads": [
+        "https://www.spacejournal.cn/zght/cn/article/pdf/preview/0bf6d04d-d14d-4c45-a386-bb590b61f3a1.pdf"
+      ]
+    },
+    {
+      "slug": "uav-low-altitude",
+      "name": "无人机与低空经济",
+      "before_top1": "浙江",
+      "before_share": 68.9,
+      "before_observed_regions": 2,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "找到赛迪低空研究线索及民航大学指数研究。指数/企业数不等于省级营收；没有取得包含大疆等主体的同口径2024分省产业规模。",
+      "source_leads": [
+        "https://www.cauc.edu.cn/air_trans/info/1164/1239.htm"
+      ]
+    },
+    {
+      "slug": "compute-east-west",
+      "name": "算力中心与东数西算",
+      "before_top1": "上海",
+      "before_share": 41.8,
+      "before_observed_regions": 5,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "信通院2024评价报告原PDF已下载47页；部分基础数据截至2023年，印刷第14页为无数值标注的分布矩形图，不能冒充31省精确EFLOPS表，TOP10指数不可改成全国份额。",
+      "source_leads": [
+        "https://www.caict.ac.cn/kxyj/qwfb/bps/202412/P020241231608353591118.pdf",
+        "https://www.odcc.org.cn/news/p-1879463193510518785.html"
+      ]
+    },
+    {
+      "slug": "furniture-home",
+      "name": "定制家居与家具制造",
+      "before_top1": "浙江",
+      "before_share": 46.7,
+      "before_observed_regions": 8,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "工信部公布2024年规模以上家具制造业营业收入6771.5亿元，无分省表。分省年度接口的32个产品不含家具。付费转载样本的家具行30省合计6878.18亿元，与6771.5相差106.68亿元，不能当作原值。",
+      "source_leads": [
+        "https://www.miit.gov.cn/gxsj/tjfx/xfpgy/qg/art/2025/art_b5a657980bc648a88952ecbe2159c784.html",
+        "https://cnfa.com.cn/messdetail1s44.html?lid=2"
+      ]
+    },
+    {
+      "slug": "smallgoods-toys",
+      "name": "日用轻工与小商品集群",
+      "before_top1": "上海",
+      "before_share": 41.2,
+      "before_observed_regions": 6,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "分省年度库的规模以上指标只有工业合计，没有文教工美分行业。年鉴表3-31仍未打开。市场成交额与制造业营收继续分开，未合成。",
+      "source_leads": [
+        "https://www.stats.gov.cn/fw/bmdcxmsp/bmzd/202404/t20240423_1948665.html"
+      ]
+    },
+    {
+      "slug": "food-beverages",
+      "name": "食品饮料与休闲预制菜",
+      "before_top1": "上海",
+      "before_share": 16.5,
+      "before_observed_regions": 28,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "分省年度接口确认农副食品、食品制造、酒饮料茶只有全国营收：53093.01、21864.12、15832.41亿元，分省格为空。未把饮料产量当作全行业。年鉴表3-20至3-22仍缺可打开的原表，故未写入。",
+      "source_leads": [
+        "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData"
+      ]
+    },
+    {
+      "slug": "tcm-herbs",
+      "name": "中医药与道地药材",
+      "before_top1": "广东",
+      "before_share": 32.8,
+      "before_observed_regions": 26,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "国家数据年度中成药响应只返回全国195.35万吨，分省为空；需要分省中成药及饮片原值。全国数不拆给省份。",
+      "source_leads": [
+        "https://data.stats.gov.cn/dg/website/page.html#/pc/national/fsYearData"
+      ]
+    },
+    {
+      "slug": "expo-dutyfree",
+      "name": "商贸会展与免税零售",
+      "before_top1": "北京",
+      "before_share": 75.6,
+      "before_observed_regions": 6,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "贸促会2024报告已保存。展览面积与免税销售额量纲不同，需分别原值与明示综合规则；港澳购物中心租金不能代替免税销售。",
+      "source_leads": [
+        "https://www.ccpit.org/image/1641603198017880066/0d5e5316b26c49fb96ad63bec4ff9551.pdf"
+      ]
+    },
+    {
+      "slug": "culture-tourism",
+      "name": "文化旅游与演艺文旅",
+      "before_top1": "北京",
+      "before_share": 29.1,
+      "before_observed_regions": 19,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "尚缺31省及港澳同范围、同期间的原始收入表。各省旅游总收入与港澳入境旅客花费需先核对覆盖对象。",
+      "source_leads": [
+        "https://www.stats.gov.cn/sj/ndsj/2025/html/note.htm"
+      ]
+    },
+    {
+      "slug": "film-gaming",
+      "name": "影视动漫与数字游戏",
+      "before_top1": "浙江",
+      "before_share": 32.6,
+      "before_observed_regions": 13,
+      "status": "not_accepted_not_applied",
+      "verified_or_missing": "找到全国游戏实际销售收入与广东协会营收资料；国内市场消费额、企业全球收入、票房不能直接相加，私企相关收入与地域需原表支持。",
+      "source_leads": [
+        "https://www.gegia.cn/newsinfo/8089436.html",
+        "https://ggia.com.cn/xiehuidongtai/230.html"
+      ]
+    }
+  ],
+  "fetched_components": [
+    "nbs_api/monthly_99807a2c306d45c8a7427e6549b41e45.json",
+    "nbs_api/monthly_89a2b3c43fbe40f0afeb5c47e505a827.json",
+    "fix_13/caict_evaluation_2024.pdf"
+  ],
+  "acceptance_note": "2026-11-29复核：分省年度库没有这13项所需的分行业营收或中成药、家具产量。工业统计年鉴2025的表3-20、3-21、3-22、3-28、3-31能对上食品、家具和文教口径，但免费页面没有原值。转载样本未标年份，家具行对不上工信部全国数，因此13项都未写入覆盖补丁。"
+}

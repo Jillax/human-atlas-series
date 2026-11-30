@@ -64,6 +64,27 @@ def main():
             with open(grok_path, "r", encoding="utf-8") as f:
                 quant_all.update(json.load(f))
 
+    codex_path = os.path.join(PARTS_DIR, "codex_quant.json")
+    if os.path.exists(codex_path):
+        with open(codex_path, "r", encoding="utf-8") as f:
+            quant_all.update(json.load(f))
+
+    # Task-specific corrections are the final quantitative overlay. The other
+    # 47 entries must remain unchanged, including their existing metrics.
+    fix_path = os.path.join(PARTS_DIR, "codex_fix_13.json")
+    allowed_fixes = {
+        "culture-tourism", "food-beverages", "furniture-home", "tcm-herbs",
+        "rare-earth-minerals", "high-speed-rail", "uav-low-altitude",
+        "film-gaming", "compute-east-west", "smallgoods-toys",
+        "expo-dutyfree", "commercial-space", "laser-additive",
+    }
+    fixes = {}
+    if os.path.exists(fix_path):
+        with open(fix_path, "r", encoding="utf-8") as f:
+            fixes = json.load(f)
+        assert set(fixes) <= allowed_fixes, "Correction overlay touches locked entries"
+        quant_all.update(fixes)
+
     photos_path = os.path.join(ROOT, "web", "data", "photo_credits.json")
     photos_map = json.load(open(photos_path, encoding="utf-8")) if os.path.exists(photos_path) else {}
 
@@ -82,7 +103,11 @@ def main():
 
         provs_raw = {k.upper(): float(v) for k, v in q["provinces"].items() if k.upper() in PROVINCE_META and float(v) > 0}
         total = sum(provs_raw.values()) or 100.0
-        provs_norm = {k: round(v / total * 100.0, 2) for k, v in provs_raw.items()}
+        if q.get("share_basis") == "national_total":
+            assert 0 < total <= 100.01, (slug, total)
+            provs_norm = {k: round(v, 2) for k, v in provs_raw.items()}
+        else:
+            provs_norm = {k: round(v / total * 100.0, 2) for k, v in provs_raw.items()}
 
         provinces_by_adcode = {}
         region_sums = {r: 0.0 for r in ["华东", "华南", "华北", "华中", "西南", "西北", "东北"]}
@@ -106,7 +131,8 @@ def main():
         top5_sum = sum(x["share"] for x in top5)
         others_share = max(0.0, round(100.0 - top5_sum, 1))
         top1 = ranked[0]
-        top3_share = round(sum(x["share"] for x in ranked[:3]), 1)
+        top3_raw = sum(sorted(provs_raw.values(), reverse=True)[:3])
+        top3_share = round(top3_raw if q.get("share_basis") == "national_total" else top3_raw / total * 100.0, 1)
         major_players = sum(1 for x in ranked if x["share"] >= 3.0)
 
         leader_counts[top1["code"]] = leader_counts.get(top1["code"], 0) + 1
@@ -123,11 +149,20 @@ def main():
             "image_caption": n.get("image_caption", ""),
             "photo": photos_map.get(slug),
             "pattern_label": q.get("pattern_label", "多省协同发展"),
-            "metric_label": q.get("metric_label", "2024 权威分省统计占比"),
+            "metric_label": q.get("metric_label", "分省统计占比") if q.get("source_ref") else "区域分布估计（分省数据待核验）",
             "source_ref": q.get("source_ref", ""),
-            "narrative": n.get("narrative", ""),
+            "source_status": q.get("source_status", "sourced") if q.get("source_ref") else "unverified_estimate",
+            "metric_scope": q.get("metric_scope"),
+            "scope_note": q.get("scope_note"),
+            "sample_count": q.get("sample_count"),
+            "sample_revenue_cny": q.get("sample_revenue_cny"),
+            "sample_manifest": q.get("sample_manifest"),
+            "composite_method": q.get("composite_method"),
+            "share_basis": q.get("share_basis", "normalized_listed_provinces"),
+            "unallocated_share": q.get("unallocated_share", 0),
+            "narrative": q.get("narrative", n.get("narrative", "")),
             "milestones": n.get("milestones", [])[:6],
-            "chain_summary": n.get("chain_summary", {}),
+            "chain_summary": q.get("chain_summary", n.get("chain_summary", {})),
             "hubs": h.get("hubs", [])[:8],
             "giants": h.get("giants", [])[:8],
             "provinces": provinces_by_adcode,
@@ -167,7 +202,7 @@ def main():
     payload = {
         "meta": {
             "title": "中国各产业版图分布图谱",
-            "subtitle": "8 大产业板块 × 60 个核心门类 · 34 省级行政区全景实力分布",
+            "subtitle": "8 大产业板块 × 60 个核心门类 · 区域分工、产业集群与代表企业",
             "window": "2024–2025",
             "total_catalog": len(catalog),
             "live_count": len(fields),
@@ -176,6 +211,14 @@ def main():
         },
         "catalog": catalog,
         "intro_points": intro_points,
+        "regional_roles": {
+            spec["slug"]: {
+                key: narr_all[spec["slug"]]["chain_summary"][key]
+                for key in ("row1_label", "row1_items", "row2_label", "row2_items")
+            }
+            for spec in INDUSTRIES_60
+        },
+        "pending_quant_review": sorted(allowed_fixes - fixes.keys()),
         "fields": fields,
     }
 

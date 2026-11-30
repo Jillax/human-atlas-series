@@ -44,7 +44,7 @@ def main():
     overflows = []
 
     # Save representative PNG screenshots across all 8 sectors + intro + summary + outro
-    snap_indices = {0, 1, 8, 11, 15, 17, 22, 23, 26, 29, 31, 40, 44, 45, 46, 54, 57, 62}
+    snap_indices = {0, 1, 10, 12, 14, 19, 24, 25, 28, 33, 34, 38, 39, 42, 48, 51, 58, 59, 60, 61, 62}
 
     try:
         with sync_playwright() as p:
@@ -86,7 +86,7 @@ def main():
     finally:
         server.shutdown()
 
-    print("\n=== FULL 59-SLIDE QA SUMMARY ===")
+    print(f"\n=== FULL {total_slides}-SLIDE QA SUMMARY ===")
     print(f"Total Slides Audited : {total_slides}")
     print(f"JS Console Errors    : {len(errors)}")
     for e in errors[:10]:

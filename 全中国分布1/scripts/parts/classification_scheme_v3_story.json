@@ -1,0 +1,2014 @@
+{
+  "name": "中国各产业版图分布图谱：区域优势与产业链分工目录 V3",
+  "date": "2026-11-28",
+  "status": "内容分类候选方案；正式60页数据暂未切换",
+  "purpose": "让观众看见各省、城市、产业集群与企业承担的产业分工，展示地方王牌产业、隐形冠军和完整产业网络。",
+  "structure": [
+    "叙事板块",
+    "可独立成图的产业赛道",
+    "省域—城市集群—企业—产业链位置"
+  ],
+  "chapter_count": 20,
+  "candidate_track_count": 273,
+  "count_note": "赛道数是本版清单的自然结果，不是目标上限；不能据此声称已取得全部数据。",
+  "chapters": [
+    {
+      "id": "01",
+      "name": "粮食种植与特色农业",
+      "audience_question": "哪些地方承担粮食供给，哪些地方形成特色作物优势？",
+      "boundary": "以作物生产地为主；种子研发、制种与设施种植各用对应指标，茶叶深加工另归食品章。",
+      "tracks": [
+        {
+          "id": "01-01",
+          "name": "稻米",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-02",
+          "name": "小麦",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-03",
+          "name": "玉米",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-04",
+          "name": "大豆",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-05",
+          "name": "薯类与杂粮",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-06",
+          "name": "蔬菜",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-07",
+          "name": "水果",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-08",
+          "name": "茶叶种植与初制",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-09",
+          "name": "棉花",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-10",
+          "name": "油料作物（不含单列的大豆）",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-11",
+          "name": "糖料作物",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-12",
+          "name": "花卉苗木",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-13",
+          "name": "种子生产与制种",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "01-14",
+          "name": "设施农业",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "畜牧水产与林竹资源",
+      "audience_question": "牧场、渔场和森林资源怎样形成不同地方的产业底座？",
+      "boundary": "养殖和采运看资源与生产地；肉乳水产加工、木竹制品分别进入下游章节。",
+      "tracks": [
+        {
+          "id": "02-01",
+          "name": "生猪养殖",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "02-02",
+          "name": "肉牛养殖",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "02-03",
+          "name": "奶牛与生鲜乳",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "02-04",
+          "name": "养羊业",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "02-05",
+          "name": "肉禽与蛋禽",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "02-06",
+          "name": "海洋捕捞",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "02-07",
+          "name": "淡水捕捞",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "02-08",
+          "name": "海水养殖",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "02-09",
+          "name": "淡水养殖",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "02-10",
+          "name": "林木培育与木材采运",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "02-11",
+          "name": "竹资源与竹材采运",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "02-12",
+          "name": "林下经济",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "能源供给与电力版图",
+      "audience_question": "能源在哪里生产，电力怎样支撑全国生产生活？",
+      "boundary": "开采、发电、输送和储能运营分别统计；不拿发电量表示设备制造实力。",
+      "tracks": [
+        {
+          "id": "03-01",
+          "name": "煤炭开采与洗选",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-02",
+          "name": "原油开采",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-03",
+          "name": "常规天然气开采",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-04",
+          "name": "页岩气与煤层气",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-05",
+          "name": "火力发电",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-06",
+          "name": "水力发电",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-07",
+          "name": "核电运营",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-08",
+          "name": "陆上风电",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-09",
+          "name": "海上风电",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-10",
+          "name": "光伏发电",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-11",
+          "name": "生物质与其他发电",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-12",
+          "name": "跨区域电力输送",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "03-13",
+          "name": "储能电站运营",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "战略矿产与金属工业",
+      "audience_question": "资源所在地与冶炼加工基地如何分工？",
+      "boundary": "同一金属按矿山、冶炼和加工看区位差异；总览和细分不重复计入排名。",
+      "tracks": [
+        {
+          "id": "04-01",
+          "name": "铁矿采选",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-02",
+          "name": "铜矿采选",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-03",
+          "name": "铝土矿采选",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-04",
+          "name": "铅锌矿采选",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-05",
+          "name": "锂资源开发",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-06",
+          "name": "稀土资源开发",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-07",
+          "name": "钨钼锑等战略矿产",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-08",
+          "name": "黄金等贵金属矿采选",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-09",
+          "name": "普通钢铁冶炼",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-10",
+          "name": "特钢与不锈钢",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-11",
+          "name": "铜冶炼与铜加工",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-12",
+          "name": "电解铝与铝加工",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-13",
+          "name": "铅锌冶炼",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-14",
+          "name": "镍钴等有色冶炼",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "04-15",
+          "name": "稀土冶炼分离与功能材料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "石化化工与高性能材料",
+      "audience_question": "大宗原料怎样进入精细化工和高性能材料链条？",
+      "boundary": "新材料必须落到具体产品；锂电专用材料归新能源章，避免一份业务跨章重复。",
+      "tracks": [
+        {
+          "id": "05-01",
+          "name": "原油炼化",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-02",
+          "name": "焦化与煤化工",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-03",
+          "name": "基础石化原料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-04",
+          "name": "基础化学原料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-05",
+          "name": "化肥",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-06",
+          "name": "农药",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-07",
+          "name": "涂料油墨与胶黏剂",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-08",
+          "name": "美妆与个人护理品制造",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-09",
+          "name": "洗涤与清洁用品制造",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-10",
+          "name": "合成树脂与工程塑料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-11",
+          "name": "合成橡胶",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-12",
+          "name": "橡胶与塑料制品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-13",
+          "name": "高性能膜材料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-14",
+          "name": "碳纤维与复合材料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "05-15",
+          "name": "电子化学品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "建材造纸与基础加工",
+      "audience_question": "哪些基础材料和加工集群托住建筑与制造业？",
+      "boundary": "光伏玻璃归新能源制造；家具归家居；纸制包装和印刷按加工环节分别观察。",
+      "tracks": [
+        {
+          "id": "06-01",
+          "name": "水泥与熟料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "06-02",
+          "name": "建筑平板玻璃",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "06-03",
+          "name": "建筑陶瓷",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "06-04",
+          "name": "特种陶瓷",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "06-05",
+          "name": "玻璃纤维",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "06-06",
+          "name": "耐火材料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "06-07",
+          "name": "石墨与碳素材料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "06-08",
+          "name": "木材加工与人造板",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "06-09",
+          "name": "竹木制品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "06-10",
+          "name": "纸浆与造纸",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "06-11",
+          "name": "纸制品与纸包装",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "06-12",
+          "name": "包装印刷",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "name": "新能源装备与电池产业链",
+      "audience_question": "新能源产业链的材料、部件和整机分别集中在哪里？",
+      "boundary": "制造看工厂与相关产品业务；新能源整车归汽车章，电站运营归能源章。",
+      "tracks": [
+        {
+          "id": "07-01",
+          "name": "光伏硅料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-02",
+          "name": "光伏硅片",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-03",
+          "name": "光伏电池片",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-04",
+          "name": "光伏组件",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-05",
+          "name": "逆变器",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-06",
+          "name": "光伏玻璃与辅材",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-07",
+          "name": "风电整机",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-08",
+          "name": "风电关键零部件",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-09",
+          "name": "动力电池",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-10",
+          "name": "储能电池",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-11",
+          "name": "正负极材料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-12",
+          "name": "电解液与隔膜",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "07-13",
+          "name": "氢能装备与燃料电池",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "name": "工业装备与精密制造",
+      "audience_question": "中国的生产工具、关键设备和精密制造能力分布在哪里？",
+      "boundary": "关键部件、本体、集成服务可分别成图；半导体设备和医疗器械归各自产业链章。",
+      "tracks": [
+        {
+          "id": "08-01",
+          "name": "金属切削机床",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-02",
+          "name": "金属成形机床",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-03",
+          "name": "工业机器人本体",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-04",
+          "name": "机器人关键零部件",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-05",
+          "name": "工业自动化与产线集成",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-06",
+          "name": "工程机械",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-07",
+          "name": "矿山与冶金装备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-08",
+          "name": "农业机械",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-09",
+          "name": "泵阀与压缩机",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-10",
+          "name": "轴承传动与紧固件",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-11",
+          "name": "电梯与起重输送设备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-12",
+          "name": "发电机组与重型燃机",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-13",
+          "name": "核电装备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-14",
+          "name": "输变电与特高压装备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-15",
+          "name": "激光器与激光设备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-16",
+          "name": "增材制造设备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-17",
+          "name": "工业仪器与分析检测设备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "08-18",
+          "name": "工业传感器",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "name": "汽车与地面交通装备",
+      "audience_question": "整车、零部件与轨道装备形成了怎样的制造网络？",
+      "boundary": "汽车总量可作章内总览，不与新能源子项重复排名；电池主制造链归新能源章。",
+      "tracks": [
+        {
+          "id": "09-01",
+          "name": "燃油乘用车",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "09-02",
+          "name": "新能源汽车整车",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "09-03",
+          "name": "商用汽车",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "09-04",
+          "name": "汽车传统零部件",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "09-05",
+          "name": "智能驾驶硬件与车载系统",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "09-06",
+          "name": "轮胎",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "09-07",
+          "name": "铁路机车",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "09-08",
+          "name": "高速动车组",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "09-09",
+          "name": "城市轨道车辆",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "09-10",
+          "name": "轨道交通关键配套",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "09-11",
+          "name": "摩托车",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "09-12",
+          "name": "自行车与电动自行车",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "空天海洋与无人装备",
+      "audience_question": "船舶、飞机、航天器与无人装备背后有哪些区域分工？",
+      "boundary": "制造与运营分别明示，军民用范围分别说明；低空运营另挂专题关联。",
+      "tracks": [
+        {
+          "id": "10-01",
+          "name": "船舶制造",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-02",
+          "name": "船舶动力与配套",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-03",
+          "name": "海洋工程装备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-04",
+          "name": "民用飞机制造",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-05",
+          "name": "航空发动机",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-06",
+          "name": "航空关键零部件",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-07",
+          "name": "运载火箭与发射服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-08",
+          "name": "卫星制造",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-09",
+          "name": "卫星运营与遥感应用",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-10",
+          "name": "北斗导航与位置服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-11",
+          "name": "消费级无人机",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-12",
+          "name": "工业级无人机",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-13",
+          "name": "通用航空与新型低空飞行器",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "10-14",
+          "name": "低空运营与行业应用",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "半导体与电子硬件",
+      "audience_question": "从芯片到终端，哪些地区承担设计、制造、配套和装配？",
+      "boundary": "按产业链组织而非照搬统计门类；设计与制造各有主归属，不用芯片块数概括全链。",
+      "tracks": [
+        {
+          "id": "11-01",
+          "name": "集成电路设计",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-02",
+          "name": "晶圆制造",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-03",
+          "name": "封装与测试",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-04",
+          "name": "半导体设备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-05",
+          "name": "半导体材料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-06",
+          "name": "显示面板",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-07",
+          "name": "光学与光电器件",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-08",
+          "name": "印制电路板",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-09",
+          "name": "电子元件",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-10",
+          "name": "手机与智能终端",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-11",
+          "name": "计算机与服务器制造",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-12",
+          "name": "消费级智能穿戴",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-13",
+          "name": "通信网络设备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "11-14",
+          "name": "光通信器件与设备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "软件算力与数字产业",
+      "audience_question": "数字产业的设施、软件、平台和应用分别依托哪些地方？",
+      "boundary": "数据中心标实际机房位置，服务与研发标业务归属；AI必须写清相关业务范围。",
+      "tracks": [
+        {
+          "id": "12-01",
+          "name": "数据中心与算力设施",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "12-02",
+          "name": "云计算与算力服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "12-03",
+          "name": "基础软件",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "12-04",
+          "name": "工业软件",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "12-05",
+          "name": "企业应用软件",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "12-06",
+          "name": "网络安全",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "12-07",
+          "name": "信息技术服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "12-08",
+          "name": "人工智能相关业务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "12-09",
+          "name": "电商平台",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "12-10",
+          "name": "社交与内容平台",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "12-11",
+          "name": "生活服务与出行平台",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "纺织鞋服与特色轻工",
+      "audience_question": "哪些城市和县域依靠细分产品形成产业集群？",
+      "boundary": "这一章专门容纳有地区辨识度的特色集群；细分产品有独立证据才制作份额图。",
+      "tracks": [
+        {
+          "id": "13-01",
+          "name": "棉纺织",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-02",
+          "name": "毛麻丝纺织",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-03",
+          "name": "涤纶锦纶等常规化纤",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-04",
+          "name": "家纺",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-05",
+          "name": "产业用纺织品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-06",
+          "name": "服装制造",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-07",
+          "name": "针织与袜业",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-08",
+          "name": "婚纱礼服",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-09",
+          "name": "制鞋",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-10",
+          "name": "皮革与箱包",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-11",
+          "name": "拉链纽扣等服装辅料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-12",
+          "name": "玩具与潮玩",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-13",
+          "name": "文具",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-14",
+          "name": "乐器",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-15",
+          "name": "眼镜",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-16",
+          "name": "假发",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-17",
+          "name": "伞具",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-18",
+          "name": "珠宝首饰与工艺品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "13-19",
+          "name": "体育用品制造",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "食品酒饮与地方风味",
+      "audience_question": "农产品怎样转化为食品工业和地方品牌？",
+      "boundary": "原料产地与加工基地对照；风味品牌作为叙事，份额用明确产品或业务统计。",
+      "tracks": [
+        {
+          "id": "14-01",
+          "name": "粮油加工",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-02",
+          "name": "制糖",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-03",
+          "name": "肉类加工",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-04",
+          "name": "乳制品加工",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-05",
+          "name": "水产品加工",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-06",
+          "name": "果蔬与特色食品加工",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-07",
+          "name": "饲料",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-08",
+          "name": "宠物食品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-09",
+          "name": "调味品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-10",
+          "name": "休闲与方便食品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-11",
+          "name": "预制食品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-12",
+          "name": "白酒",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-13",
+          "name": "啤酒",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-14",
+          "name": "葡萄酒与其他酒",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-15",
+          "name": "饮料与包装饮用水",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-16",
+          "name": "精制茶与茶产品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "14-17",
+          "name": "烟草制品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "家电家居与日用消费",
+      "audience_question": "日常用品背后的制造集群集中在哪里？",
+      "boundary": "陶瓷卫浴等可按最终用途归本章，建材章不重复纳入同一业务；普通五金加工与家居五金区分。",
+      "tracks": [
+        {
+          "id": "15-01",
+          "name": "空调",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "15-02",
+          "name": "冰箱与冷柜",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "15-03",
+          "name": "洗衣机",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "15-04",
+          "name": "厨卫电器",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "15-05",
+          "name": "小家电",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "15-06",
+          "name": "照明与灯具",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "15-07",
+          "name": "定制家具",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "15-08",
+          "name": "软体与其他家具",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "15-09",
+          "name": "卫浴与家居五金",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "15-10",
+          "name": "宠物用品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "15-11",
+          "name": "日用杂品",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "name": "生物医药与医疗健康",
+      "audience_question": "药物、器械、研发服务和医疗资源如何形成产业集群？",
+      "boundary": "药材、制药、器械和医疗服务分开；创新药是业务属性，不用全部化药收入代替。",
+      "tracks": [
+        {
+          "id": "16-01",
+          "name": "化学原料药",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "16-02",
+          "name": "化学制剂",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "16-03",
+          "name": "生物药与疫苗",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "16-04",
+          "name": "中药材种植",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "16-05",
+          "name": "中药饮片与中成药",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "16-06",
+          "name": "医药研发与生产外包",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "16-07",
+          "name": "医学影像设备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "16-08",
+          "name": "治疗与生命支持设备",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "16-09",
+          "name": "医疗耗材",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "16-10",
+          "name": "体外诊断",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "16-11",
+          "name": "医疗服务集群",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "name": "交通物流与重大工程",
+      "audience_question": "交通枢纽、物流网络和工程建设怎样把各地连接起来？",
+      "boundary": "港口吞吐量、运输经营收入、建筑企业产值、项目所在地分开；基建不替代装备制造。",
+      "tracks": [
+        {
+          "id": "17-01",
+          "name": "港口集装箱运输",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "17-02",
+          "name": "港口大宗货物运输",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "17-03",
+          "name": "航运经营与海事服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "17-04",
+          "name": "航空货运与机场枢纽",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "17-05",
+          "name": "铁路货运与陆港",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "17-06",
+          "name": "公路物流与多式联运",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "17-07",
+          "name": "仓储与冷链",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "17-08",
+          "name": "快递",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "17-09",
+          "name": "房屋建筑",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "17-10",
+          "name": "铁路道路与桥隧工程",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "17-11",
+          "name": "水利港口与能源工程",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "17-12",
+          "name": "建筑安装与装饰",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "name": "商贸金融与专业服务",
+      "audience_question": "哪些地方组织商品、资金和专业服务的全国流动？",
+      "boundary": "只按具体服务活动组织；教育科研资源作为研发专题的支撑视角，不另列行政机构名录。",
+      "tracks": [
+        {
+          "id": "18-01",
+          "name": "专业批发市场与小商品贸易",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-02",
+          "name": "大宗商品贸易",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-03",
+          "name": "商超与连锁零售",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-04",
+          "name": "跨境电商",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-05",
+          "name": "免税零售",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-06",
+          "name": "会展服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-07",
+          "name": "银行与金融服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-08",
+          "name": "证券基金与资产管理",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-09",
+          "name": "保险",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-10",
+          "name": "支付与金融科技",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-11",
+          "name": "工业设计与工程设计",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-12",
+          "name": "检验检测与认证",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-13",
+          "name": "研发与技术转化服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-14",
+          "name": "法律会计与管理咨询",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-15",
+          "name": "人力资源与服务外包",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-16",
+          "name": "广告营销与商务服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "18-17",
+          "name": "房地产开发与物业服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "name": "文旅传媒与数字内容",
+      "audience_question": "自然文化资源、内容生产和消费服务形成了哪些地方优势？",
+      "boundary": "景区、住宿、餐饮、演艺和内容生产分别用对应指标；旅游总览不与分项相加。",
+      "tracks": [
+        {
+          "id": "19-01",
+          "name": "自然景区与度假旅游",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "19-02",
+          "name": "历史文化旅游",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "19-03",
+          "name": "旅行社与旅游组织服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "19-04",
+          "name": "酒店与民宿",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "19-05",
+          "name": "餐饮与地方餐饮品牌",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "19-06",
+          "name": "文旅演艺",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "19-07",
+          "name": "影视制作",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "19-08",
+          "name": "电影院线",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "19-09",
+          "name": "动漫与数字内容",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "19-10",
+          "name": "数字游戏",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "19-11",
+          "name": "新闻出版",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "19-12",
+          "name": "体育赛事与休闲娱乐",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "name": "环保循环与城市产业服务",
+      "audience_question": "资源回收、污染治理和城市运行形成哪些专业化产业？",
+      "boundary": "将制造、治理运营和生活服务分别定义；电池回收不混入新电池制造产量。",
+      "tracks": [
+        {
+          "id": "20-01",
+          "name": "环保装备制造",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "20-02",
+          "name": "水处理与供水运营",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "20-03",
+          "name": "固废与危废处理",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "20-04",
+          "name": "再生金属加工",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "20-05",
+          "name": "废塑料与废纸再生",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "20-06",
+          "name": "动力电池回收利用",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "20-07",
+          "name": "城市燃气与供热运营",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "20-08",
+          "name": "园林与生态修复服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "20-09",
+          "name": "家政与生活服务产业",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "20-10",
+          "name": "宠物服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        },
+        {
+          "id": "20-11",
+          "name": "养老照护服务",
+          "data_status": "candidate_needs_topic_specific_audit"
+        }
+      ]
+    }
+  ],
+  "editorial_rules": [
+    "行业代码只作后台口径校验；展示目录按观众可理解的产业赛道组织。",
+    "每个赛道说明全国分布、代表城市集群、关键企业及上下游位置；有证据再解释区位成因。",
+    "能形成不同区域格局或承担不同链条环节的赛道可以单列；同义题、空泛概念不凑数。",
+    "生产制造、设施运营、服务应用分别设置指标；已有母题份额不直接分配给新子题。",
+    "跨主题可以关联同一赛道，但只保留一个主目录入口。",
+    "总览、子项和不同指标不重复计入地区冠军数；有多地经营的企业不自动代表注册地生产。",
+    "地方特色产业有独立指标就成图；仅有个别案例时可做集群插页，不编造全国占比。",
+    "港澳台按相应赛道的实际产业纳入；可比数据不足时明示覆盖范围。"
+  ],
+  "cross_chapter_links": [
+    {
+      "theme": "低空产业",
+      "tracks": "无人机与飞行器制造、通信导航、运营应用"
+    },
+    {
+      "theme": "海洋产业",
+      "tracks": "海水养殖、海洋捕捞、海上风电、船舶海工、港口航运"
+    },
+    {
+      "theme": "智能制造",
+      "tracks": "工业软件、机器人、数控机床、传感器、工业自动化"
+    },
+    {
+      "theme": "半导体全链",
+      "tracks": "设计、制造、封测、设备、材料及下游应用"
+    },
+    {
+      "theme": "银发与健康",
+      "tracks": "药械、医疗服务、养老照护及相关消费"
+    },
+    {
+      "theme": "绿色循环",
+      "tracks": "新能源、节能设备、污染治理、回收再生"
+    }
+  ],
+  "old_60_mapping": [
+    {
+      "slug": "grain-seeds",
+      "name": "粮食主产与现代种业",
+      "new_chapter_ids": [
+        "01"
+      ]
+    },
+    {
+      "slug": "vegetables-fruits",
+      "name": "蔬菜瓜果与设施农业",
+      "new_chapter_ids": [
+        "01"
+      ]
+    },
+    {
+      "slug": "livestock-dairy",
+      "name": "畜牧养殖与肉蛋奶",
+      "new_chapter_ids": [
+        "02",
+        "14"
+      ]
+    },
+    {
+      "slug": "marine-fishery",
+      "name": "海洋渔业与水产养殖",
+      "new_chapter_ids": [
+        "02",
+        "14"
+      ]
+    },
+    {
+      "slug": "tea-specialty",
+      "name": "茶叶与特色经济作物",
+      "new_chapter_ids": [
+        "01",
+        "14"
+      ]
+    },
+    {
+      "slug": "cotton-sugar-oil",
+      "name": "棉花糖料与油料作物",
+      "new_chapter_ids": [
+        "01"
+      ]
+    },
+    {
+      "slug": "forestry-bamboo",
+      "name": "现代林业与竹木加工",
+      "new_chapter_ids": [
+        "02",
+        "06"
+      ]
+    },
+    {
+      "slug": "coal-energy",
+      "name": "煤炭开采与现代煤化工",
+      "new_chapter_ids": [
+        "03",
+        "05"
+      ]
+    },
+    {
+      "slug": "oil-gas",
+      "name": "油气开采与油气炼化",
+      "new_chapter_ids": [
+        "03",
+        "05"
+      ]
+    },
+    {
+      "slug": "rare-earth-minerals",
+      "name": "稀土锂钨与战略矿产",
+      "new_chapter_ids": [
+        "04"
+      ]
+    },
+    {
+      "slug": "hydropower",
+      "name": "水力发电与西电东送",
+      "new_chapter_ids": [
+        "03"
+      ]
+    },
+    {
+      "slug": "solar-pv",
+      "name": "光伏制造与硅料全链",
+      "new_chapter_ids": [
+        "07"
+      ]
+    },
+    {
+      "slug": "wind-power",
+      "name": "风电装备与海上风电",
+      "new_chapter_ids": [
+        "03",
+        "07"
+      ]
+    },
+    {
+      "slug": "nuclear-uhv",
+      "name": "核电运营与特高压电网",
+      "new_chapter_ids": [
+        "03",
+        "08"
+      ]
+    },
+    {
+      "slug": "steel-special",
+      "name": "钢铁冶炼与特种钢材",
+      "new_chapter_ids": [
+        "04"
+      ]
+    },
+    {
+      "slug": "petrochem-fine",
+      "name": "石油化工与精细化工",
+      "new_chapter_ids": [
+        "05"
+      ]
+    },
+    {
+      "slug": "cement-glass",
+      "name": "水泥玻璃与绿色建材",
+      "new_chapter_ids": [
+        "06",
+        "07"
+      ]
+    },
+    {
+      "slug": "aluminum-copper",
+      "name": "铜铝冶炼与轻量化合金",
+      "new_chapter_ids": [
+        "04"
+      ]
+    },
+    {
+      "slug": "lithium-battery",
+      "name": "动力与储能锂电池",
+      "new_chapter_ids": [
+        "07"
+      ]
+    },
+    {
+      "slug": "advanced-materials",
+      "name": "化工新材料与碳纤维",
+      "new_chapter_ids": [
+        "05"
+      ]
+    },
+    {
+      "slug": "rubber-tires",
+      "name": "橡胶轮胎与橡塑制品",
+      "new_chapter_ids": [
+        "05",
+        "09",
+        "15"
+      ]
+    },
+    {
+      "slug": "paper-packaging",
+      "name": "现代造纸与绿色包装",
+      "new_chapter_ids": [
+        "06"
+      ]
+    },
+    {
+      "slug": "cnc-machine-tools",
+      "name": "工业母机与数控机床",
+      "new_chapter_ids": [
+        "08"
+      ]
+    },
+    {
+      "slug": "construction-machinery",
+      "name": "工程机械与矿山装备",
+      "new_chapter_ids": [
+        "08"
+      ]
+    },
+    {
+      "slug": "industrial-robotics",
+      "name": "工业机器人与智能产线",
+      "new_chapter_ids": [
+        "08"
+      ]
+    },
+    {
+      "slug": "power-turbines",
+      "name": "发电装备与重型燃机",
+      "new_chapter_ids": [
+        "08"
+      ]
+    },
+    {
+      "slug": "laser-additive",
+      "name": "激光加工与增材制造",
+      "new_chapter_ids": [
+        "08"
+      ]
+    },
+    {
+      "slug": "instruments-sensors",
+      "name": "仪器仪表与工业传感器",
+      "new_chapter_ids": [
+        "08"
+      ]
+    },
+    {
+      "slug": "agri-machinery",
+      "name": "农业机械与智慧农机",
+      "new_chapter_ids": [
+        "08"
+      ]
+    },
+    {
+      "slug": "general-machinery",
+      "name": "通用机械与泵阀电梯",
+      "new_chapter_ids": [
+        "08"
+      ]
+    },
+    {
+      "slug": "nev-auto",
+      "name": "汽车制造与新能源汽车",
+      "new_chapter_ids": [
+        "09"
+      ]
+    },
+    {
+      "slug": "auto-parts-adas",
+      "name": "汽车零部件与智能驾驶",
+      "new_chapter_ids": [
+        "09"
+      ]
+    },
+    {
+      "slug": "high-speed-rail",
+      "name": "轨道交通与高铁装备",
+      "new_chapter_ids": [
+        "09"
+      ]
+    },
+    {
+      "slug": "shipbuilding-marine",
+      "name": "船舶制造与海洋工程",
+      "new_chapter_ids": [
+        "10"
+      ]
+    },
+    {
+      "slug": "aviation-c919",
+      "name": "航空制造与民用大飞机",
+      "new_chapter_ids": [
+        "10"
+      ]
+    },
+    {
+      "slug": "commercial-space",
+      "name": "商业航天与卫星应用",
+      "new_chapter_ids": [
+        "10"
+      ]
+    },
+    {
+      "slug": "uav-low-altitude",
+      "name": "无人机与低空经济",
+      "new_chapter_ids": [
+        "10"
+      ]
+    },
+    {
+      "slug": "semiconductors",
+      "name": "集成电路与半导体全链",
+      "new_chapter_ids": [
+        "11"
+      ]
+    },
+    {
+      "slug": "display-opto",
+      "name": "新型显示与光学光电",
+      "new_chapter_ids": [
+        "11"
+      ]
+    },
+    {
+      "slug": "consumer-electronics",
+      "name": "消费电子与智能终端",
+      "new_chapter_ids": [
+        "11"
+      ]
+    },
+    {
+      "slug": "telecom-5g",
+      "name": "通信设备与5G光通信",
+      "new_chapter_ids": [
+        "11"
+      ]
+    },
+    {
+      "slug": "compute-east-west",
+      "name": "算力中心与东数西算",
+      "new_chapter_ids": [
+        "12"
+      ]
+    },
+    {
+      "slug": "ai-software",
+      "name": "人工智能与基础软件",
+      "new_chapter_ids": [
+        "12"
+      ]
+    },
+    {
+      "slug": "ecommerce-platforms",
+      "name": "互联网平台与跨境电商",
+      "new_chapter_ids": [
+        "12",
+        "18"
+      ]
+    },
+    {
+      "slug": "textile-apparel",
+      "name": "纺织化纤与鞋服箱包",
+      "new_chapter_ids": [
+        "13"
+      ]
+    },
+    {
+      "slug": "smart-appliances",
+      "name": "智能家电与厨卫生态",
+      "new_chapter_ids": [
+        "15"
+      ]
+    },
+    {
+      "slug": "furniture-home",
+      "name": "定制家居与家具制造",
+      "new_chapter_ids": [
+        "15"
+      ]
+    },
+    {
+      "slug": "smallgoods-toys",
+      "name": "日用轻工与小商品集群",
+      "new_chapter_ids": [
+        "13",
+        "15",
+        "18"
+      ]
+    },
+    {
+      "slug": "food-beverages",
+      "name": "食品饮料与休闲预制菜",
+      "new_chapter_ids": [
+        "14"
+      ]
+    },
+    {
+      "slug": "baijiu-brewing",
+      "name": "名优白酒与酿酒产业",
+      "new_chapter_ids": [
+        "14"
+      ]
+    },
+    {
+      "slug": "biopharma",
+      "name": "生物医药与创新药研发",
+      "new_chapter_ids": [
+        "16"
+      ]
+    },
+    {
+      "slug": "tcm-herbs",
+      "name": "中医药与道地药材",
+      "new_chapter_ids": [
+        "16"
+      ]
+    },
+    {
+      "slug": "medical-devices",
+      "name": "高端医疗器械与影像",
+      "new_chapter_ids": [
+        "16"
+      ]
+    },
+    {
+      "slug": "finance-capital",
+      "name": "金融中心与资本市场",
+      "new_chapter_ids": [
+        "18"
+      ]
+    },
+    {
+      "slug": "ports-shipping",
+      "name": "港口航运与集装箱贸易",
+      "new_chapter_ids": [
+        "17"
+      ]
+    },
+    {
+      "slug": "express-logistics",
+      "name": "快递物流与航空货运",
+      "new_chapter_ids": [
+        "17"
+      ]
+    },
+    {
+      "slug": "mega-infrastructure",
+      "name": "建筑工程与超级基建",
+      "new_chapter_ids": [
+        "17"
+      ]
+    },
+    {
+      "slug": "expo-dutyfree",
+      "name": "商贸会展与免税零售",
+      "new_chapter_ids": [
+        "18"
+      ]
+    },
+    {
+      "slug": "culture-tourism",
+      "name": "文化旅游与演艺文旅",
+      "new_chapter_ids": [
+        "19"
+      ]
+    },
+    {
+      "slug": "film-gaming",
+      "name": "影视动漫与数字游戏",
+      "new_chapter_ids": [
+        "19"
+      ]
+    }
+  ],
+  "retired_scheme": "classification_scheme_v2.json：统计目录方案已撤回，不作为本片展示分类"
+}

@@ -1,0 +1,589 @@
+{
+  "as_of": "2026-11-28",
+  "sourced_map_entries": 60,
+  "unresolved_map_entries": 0,
+  "note": "按用户批准的可追溯代表口径完成60项：原有28项，加5项官方代表指标、27项上市样本营收。样本营收不等于全行业全国份额，2024营收按2026年11月采集时注册地或总部归集。原复合产业全口径仍有差异，详见逐项口径及旧缺口备份。",
+  "added_this_run": [
+    "rare-earth-minerals",
+    "solar-pv",
+    "aluminum-copper",
+    "lithium-battery",
+    "advanced-materials",
+    "rubber-tires",
+    "construction-machinery",
+    "industrial-robotics",
+    "laser-additive",
+    "general-machinery",
+    "auto-parts-adas",
+    "aviation-c919",
+    "commercial-space",
+    "uav-low-altitude",
+    "semiconductors",
+    "display-opto",
+    "compute-east-west",
+    "furniture-home",
+    "smallgoods-toys",
+    "food-beverages",
+    "baijiu-brewing",
+    "biopharma",
+    "tcm-herbs",
+    "medical-devices",
+    "expo-dutyfree",
+    "culture-tourism",
+    "film-gaming",
+    "wind-power",
+    "nuclear-uhv",
+    "shipbuilding-marine",
+    "high-speed-rail",
+    "instruments-sensors"
+  ],
+  "verified_raw_series": [
+    "oil_crops",
+    "fruit_including_melons",
+    "meat",
+    "milk",
+    "dry_tea",
+    "forest_grass_industry_output",
+    "nuclear_generation",
+    "livestock_output",
+    "aquatic_output",
+    "vegetables",
+    "fruit_including_melons_api",
+    "crude_oil",
+    "natural_gas",
+    "crude_refining",
+    "civil_steel_ships",
+    "railway_locomotives",
+    "electrical_instruments",
+    "wind_generation"
+  ],
+  "completed_representative_entries": 32,
+  "original_full_scope_not_claimed": true,
+  "previous_missing_entries": [
+    {
+      "slug": "rare-earth-minerals",
+      "name": "稀土锂钨与战略矿产",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 工信部稀土开采冶炼指标（蒙/川/赣/闽/粤）+ 锂资源（川/青/赣/新）+ 钨锑（赣/湘）综合占比。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "solar-pv",
+      "name": "光伏制造与硅料全链",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 工信部/CPIA 分省多晶硅（新/蒙/川/青）+ 硅片电池组件（苏/浙/皖/陕/冀）全链产值占比。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "wind-power",
+      "name": "风电装备与海上风电",
+      "status": "partial_components",
+      "saved_components": [
+        "wind_generation"
+      ],
+      "requested_metric": "核查 2024 国家能源局分省风电并网装机/发电量（蒙/新/冀/鲁/甘）与整机海风制造（苏/粤/闽/浙）综合占比。",
+      "remaining_gap": "已取得31省风电发电量；仍缺同年分省风电装备制造、海风制造可比数据。"
+    },
+    {
+      "slug": "nuclear-uhv",
+      "name": "核电运营与特高压电网",
+      "status": "partial_components",
+      "saved_components": [
+        "nuclear_generation"
+      ],
+      "requested_metric": "核查 2024 国家统计局分省核电发电量（粤/浙/闽/苏/辽/桂/琼/鲁）+ 特高压核心装备制造省份占比。",
+      "remaining_gap": "已取得核电发电量；仍缺同年特高压核心装备制造的分省可比数据。"
+    },
+    {
+      "slug": "aluminum-copper",
+      "name": "铜铝冶炼与轻量化合金",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 国家统计局分省电解铝（鲁/新/蒙/滇/青/甘）+ 精炼铜（赣/鲁/皖/铜陵/沪/浙）综合占比。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "lithium-battery",
+      "name": "动力与储能锂电池",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 工信部/GGII 分省锂离子电池产量与产能占比（全国 1170 GWh，苏/闽/粤/川/皖/鄂/赣/浙等）。",
+      "remaining_gap": "全国自然只数与GWh口径不同；尚未取得可比的分省动力、储能电池GWh明细。"
+    },
+    {
+      "slug": "advanced-materials",
+      "name": "化工新材料与碳纤维",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 赛奥碳纤维/工信部分省碳纤维（吉/苏/鲁/青/新/沪）及高性能树脂膜材料综合产能占比。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "rubber-tires",
+      "name": "橡胶轮胎与橡塑制品",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 国家统计局分省橡胶轮胎外胎产量（全国 11.87 亿条，鲁/浙/苏/皖/粤/闽/辽/贵等精确占比）。",
+      "remaining_gap": "官方全国轮胎产量已核；新版分省月度指标目录未列轮胎，尚未取得其他官方渠道完整分省明细。"
+    },
+    {
+      "slug": "construction-machinery",
+      "name": "工程机械与矿山装备",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 中国工程机械工业协会分省产值占比（湘长沙/苏徐州/鲁济宁临沂/桂柳州/豫郑州/皖合肥等）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "industrial-robotics",
+      "name": "工业机器人与智能产线",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 国家统计局分省工业机器人产量（全国 55.6 万套，粤/苏/沪/浙/鲁/皖/辽/川等精确占比）。",
+      "remaining_gap": "官方全国55.6万套和广东24.68万套已核；新版分省月度指标目录未列机器人，尚未取得完整分省明细。"
+    },
+    {
+      "slug": "laser-additive",
+      "name": "激光加工与增材制造",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 中国激光产业发展报告分省激光设备与金属 3D 打印产值占比（粤深圳/鄂武汉光谷/苏苏州/沪/陕西安/鲁等）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "instruments-sensors",
+      "name": "仪器仪表与工业传感器",
+      "status": "partial_components",
+      "saved_components": [
+        "electrical_instruments"
+      ],
+      "requested_metric": "核查 2024 国家统计局分省规上仪器仪表制造业营收占比（苏/浙/粤/沪/渝/鲁/京/豫等）。",
+      "remaining_gap": "已取得电工仪器仪表28923.2万台分省产量；仍缺全行业规上营收，不以电工仪表代替所有工业传感器。"
+    },
+    {
+      "slug": "general-machinery",
+      "name": "通用机械与泵阀电梯",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 国家统计局/中通协分省通用设备（泵/阀/压缩机/电梯）营收与电梯产量占比（苏/浙/粤/沪/鲁/辽等）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "auto-parts-adas",
+      "name": "汽车零部件与智能驾驶",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 中汽协/工信部分省汽车零部件规上营收与智能座舱/智驾产值占比（浙/苏/粤/沪/鲁/皖/鄂/渝/吉等）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "high-speed-rail",
+      "name": "轨道交通与高铁装备",
+      "status": "partial_components",
+      "saved_components": [
+        "railway_locomotives"
+      ],
+      "requested_metric": "核查 2024 工信部/中车系分省轨交装备产值占比（湘株洲/鲁青岛/吉长春/苏常州南京/川成都/冀唐山/京/晋大同）。",
+      "remaining_gap": "已取得机车947辆分省产量；普通机车不等于高铁动车组及全部轨交装备产值。"
+    },
+    {
+      "slug": "shipbuilding-marine",
+      "name": "船舶制造与海洋工程",
+      "status": "partial_components",
+      "saved_components": [
+        "civil_steel_ships"
+      ],
+      "requested_metric": "核查 2024 工信部分省造船完工量（全国 4818 万载重吨，苏 47%+/沪/辽/粤/鲁/浙/闽精确占比）。",
+      "remaining_gap": "已取得分省民用钢质船舶产量4011.35万载重吨；与工信部造船完工4818万载重吨口径不同，不能混用，也未覆盖海工装备。"
+    },
+    {
+      "slug": "aviation-c919",
+      "name": "航空制造与民用大飞机",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 航空工业与 C919 产业链分省产值占比（陕西安/川成都/沪浦东/辽沈阳/赣南昌景德镇/津/黑/贵）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "commercial-space",
+      "name": "商业航天与卫星应用",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 中国商业航天白皮书分省商业火箭/卫星制造与测控产值占比（京/沪/陕/粤/鄂/川/吉/琼/浙）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "uav-low-altitude",
+      "name": "无人机与低空经济",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 赛迪顾问/民航局分省低空经济与工业/消费无人机产值占比（粤深圳广州/苏/浙/川/京/皖/沪/湘）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "semiconductors",
+      "name": "集成电路与半导体全链",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 两岸集成电路产值综合占比（**必须含台湾省 `TW`** + 大陆 4514 亿块分省产值：台/苏/沪/粤/京/浙/鄂/皖/川/陕）。",
+      "remaining_gap": "已取得大陆分省集成电路产量；仍缺两岸各省同口径产值，不能把台湾产值和大陆块数直接相加。"
+    },
+    {
+      "slug": "display-opto",
+      "name": "新型显示与光学光电",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 中国光学光电子协会分省新型显示（LCD/OLED）与光电产值占比（**含台湾省 `TW`** + 粤/皖/川/鄂/苏/闽/京）。",
+      "remaining_gap": "仍缺包含台湾的显示、光学光电全链同口径分省产值。"
+    },
+    {
+      "slug": "compute-east-west",
+      "name": "算力中心与东数西算",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 中国信通院《中国综合算力指数》分省在用算力规模/标准机架数占比（冀/粤/京/苏/浙/沪/蒙/贵/宁/甘/川/鲁）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "furniture-home",
+      "name": "定制家居与家具制造",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 国家统计局/中家协分省规上家具制造业营收占比（粤/浙/赣/鲁/川/苏/闽/冀/豫/鄂）。",
+      "remaining_gap": "已核工信部全国6771.5亿元；尚未取得同年31省家具制造业营收明细。"
+    },
+    {
+      "slug": "smallgoods-toys",
+      "name": "日用轻工与小商品集群",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 国家统计局/轻工联分省文教工美体育娱乐用品（含玩具潮玩）与小商品商贸产值占比（浙/粤/鲁/苏/闽/沪/京/湘）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "food-beverages",
+      "name": "食品饮料与休闲预制菜",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 国家统计局分省农副食品加工+食品制造+软饮料规上总营收占比（鲁/豫/粤/苏/川/鄂/闽/浙/湘/冀）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "baijiu-brewing",
+      "name": "名优白酒与酿酒产业",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 中国酒业协会/统计局分省白酒+啤酒营收与产量占比（川/贵/苏/皖/晋/鲁/豫/鄂/粤）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "biopharma",
+      "name": "生物医药与创新药研发",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 工信部医药工业年报分省化学药+生物制品营收及创新药管线占比（苏/粤/鲁/浙/京/沪/川/冀/吉/鄂）。",
+      "remaining_gap": "已保存中国医药企业管理协会2024运行报告，含全国和部分省门槛描述；未取得分省化学药、生物制品营收明细。"
+    },
+    {
+      "slug": "tcm-herbs",
+      "name": "中医药与道地药材",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 国家统计局/中医药局分省中成药产量与中药饮片产值占比（川/粤/赣/鲁/皖/滇/浙/苏/桂/京/冀/甘/贵/闽/吉）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "medical-devices",
+      "name": "高端医疗器械与影像",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 国家药监局/中国医疗器械蓝皮书分省医疗器械规上营收与三类注册证占比（粤/苏/沪/鲁/浙/京/鄂/川/湘/津/辽）。",
+      "remaining_gap": "尚未取得2024/2025年、与题名匹配、可追溯的完整分省统计；保留待核验，未填造数。"
+    },
+    {
+      "slug": "expo-dutyfree",
+      "name": "商贸会展与免税零售",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 中国会展经济研究会分省室内展览面积 + 海关总署海南离岛免税/社零高端消费综合占比（粤/沪/鲁/浙/苏/京/琼/川/港/澳）。",
+      "remaining_gap": "已保存中国贸促会2024展览报告；仍缺与免税零售及港澳可比的综合分省数据。"
+    },
+    {
+      "slug": "culture-tourism",
+      "name": "文化旅游与演艺文旅",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 各省文旅厅公报分省旅游总收入 + **港澳 `HK`/`MO`**入境游收入综合占比（苏/浙/粤/川/鲁/豫/滇/湘/京/沪/港/澳等）。",
+      "remaining_gap": "各地旅游总收入与港澳旅游收入覆盖对象不同，尚未完成可比口径核对。"
+    },
+    {
+      "slug": "film-gaming",
+      "name": "影视动漫与数字游戏",
+      "status": "unresolved",
+      "saved_components": [],
+      "requested_metric": "核查 2024 中国音数协游戏产业报告（3257.8 亿元）+ 国家电影局分省票房与影视出品综合占比（粤/沪/京/浙/苏/川/鲁/闽/湘）。",
+      "remaining_gap": "已取得官方全国票房；仍缺分省电影、动漫和数字游戏同年营收及综合权重。"
+    }
+  ],
+  "missing_entries": [],
+  "representative_entries": [
+    {
+      "slug": "rare-earth-minerals",
+      "name": "稀土锂钨与战略矿产",
+      "metric": "2024样本营收·现注册地及总部（16项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：三级行业=稀土、锂、钨。",
+      "sample_count": 16,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "solar-pv",
+      "name": "光伏制造与硅料全链",
+      "metric": "2024样本营收·现注册地及总部（65项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：二级行业=光伏设备。",
+      "sample_count": 65,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "aluminum-copper",
+      "name": "铜铝冶炼与轻量化合金",
+      "metric": "2024样本营收·现注册地及总部（46项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：三级行业=铜、铝。",
+      "sample_count": 46,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "lithium-battery",
+      "name": "动力与储能锂电池",
+      "metric": "2024样本营收·现注册地及总部（33项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：三级行业=锂电池；不含电池化学品。",
+      "sample_count": 33,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "advanced-materials",
+      "name": "化工新材料与碳纤维",
+      "metric": "2024样本营收·现注册地及总部（57项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：三级行业=膜材料、合成树脂、改性塑料，另选中简科技、光威复材、中复神鹰三家碳纤维企业。",
+      "sample_count": 57,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "rubber-tires",
+      "name": "橡胶轮胎与橡塑制品",
+      "metric": "2024样本营收·现注册地及总部（132项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：证监会行业=橡胶和塑料制品业；包括塑料制品。",
+      "sample_count": 132,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "construction-machinery",
+      "name": "工程机械与矿山装备",
+      "metric": "2024样本营收·现注册地及总部（33项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：二级行业=工程机械。",
+      "sample_count": 33,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "industrial-robotics",
+      "name": "工业机器人与智能产线",
+      "metric": "2024样本营收·现注册地及总部（20项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：三级行业=机器人；包括产业链部件企业。",
+      "sample_count": 20,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "laser-additive",
+      "name": "激光加工与增材制造",
+      "metric": "2024样本营收·现注册地及总部（13项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：三级行业=激光设备，另选铂力特、华曙高科；均按企业全部营收。",
+      "sample_count": 13,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "general-machinery",
+      "name": "通用机械与泵阀电梯",
+      "metric": "2024样本营收·现注册地及总部（252项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：证监会行业=通用设备制造业。",
+      "sample_count": 252,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "auto-parts-adas",
+      "name": "汽车零部件与智能驾驶",
+      "metric": "2024样本营收·现注册地及总部（245项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：二级行业=汽车零部件；不能单独表示智能驾驶业务。",
+      "sample_count": 245,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "aviation-c919",
+      "name": "航空制造与民用大飞机",
+      "metric": "2024样本营收·现注册地及总部（48项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：二级行业=航空装备Ⅱ；军民用混合，不能单独表示C919产业链。",
+      "sample_count": 48,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "commercial-space",
+      "name": "商业航天与卫星应用",
+      "metric": "2024样本营收·现注册地及总部（6项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：明确选取中国卫星、中国卫通、航天宏图、中科星图、航宇微、航天环宇；全部营收包含非商业航天业务。",
+      "sample_count": 6,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "uav-low-altitude",
+      "name": "无人机与低空经济",
+      "metric": "2024样本营收·现注册地及总部（3项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：候选为航天彩虹、中无人机、纵横股份、观典防务；按可取得年报和公司资料筛选，实际纳入前三家，观典防务未匹配到有效资料；军民用混合，使用全部营收。",
+      "sample_count": 3,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "semiconductors",
+      "name": "集成电路与半导体全链",
+      "metric": "2024样本营收·现注册地及总部（356项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：A股二级行业=半导体；台湾上市、上柜半導體業公司另表加入。 台湾使用上市及上柜公司2024年12月累计营收，月报与A股年报口径略异；新台币以2024年平均汇率折算。",
+      "sample_count": 356,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "display-opto",
+      "name": "新型显示与光学光电",
+      "metric": "2024样本营收·现注册地及总部（203项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：A股二级行业=光学光电子；台湾上市、上柜光電業公司另表加入；两地行业边界存在差异。 台湾使用上市及上柜公司2024年12月累计营收，月报与A股年报口径略异；新台币以2024年平均汇率折算。",
+      "sample_count": 203,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "compute-east-west",
+      "name": "算力中心与东数西算",
+      "metric": "2024样本营收·现注册地及总部（10项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：明确选取数据港、光环新网、奥飞数据、润泽科技、宝信软件、科华数据、首都在线、城地香江、铜牛信息、广东榕泰；全部营收并非IDC分部营收，注册地不能代表机房位置或算力规模。",
+      "sample_count": 10,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "furniture-home",
+      "name": "定制家居与家具制造",
+      "metric": "2024样本营收·现注册地及总部（28项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：证监会行业=家具制造业。",
+      "sample_count": 28,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "smallgoods-toys",
+      "name": "日用轻工与小商品集群",
+      "metric": "2024样本营收·现注册地及总部（22项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：二级行业=文娱用品，另选德艺文创；包含文具、玩具、乐器及体育用品，只是小商品玩具的代表性子集。",
+      "sample_count": 22,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "food-beverages",
+      "name": "食品饮料与休闲预制菜",
+      "metric": "2024样本营收·现注册地及总部（190项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：证监会行业=农副食品加工业、食品制造业、酒饮料精制茶制造业。",
+      "sample_count": 190,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "baijiu-brewing",
+      "name": "名优白酒与酿酒产业",
+      "metric": "2024样本营收·现注册地及总部（36项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：二级行业=白酒Ⅱ、非白酒。",
+      "sample_count": 36,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "biopharma",
+      "name": "生物医药与创新药研发",
+      "metric": "2024样本营收·现注册地及总部（208项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：二级行业=化学制药、生物制品；含原料药及仿制药，不能单独表示创新药。",
+      "sample_count": 208,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "tcm-herbs",
+      "name": "中医药与道地药材",
+      "metric": "2024样本营收·现注册地及总部（66项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：二级行业=中药Ⅱ；企业营收不能单独表示药材种植产量。",
+      "sample_count": 66,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "medical-devices",
+      "name": "高端医疗器械与影像",
+      "metric": "2024样本营收·现注册地及总部（129项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：二级行业=医疗器械。",
+      "sample_count": 129,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "expo-dutyfree",
+      "name": "商贸会展与免税零售",
+      "metric": "2024样本营收·现注册地及总部（7项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：A股三级行业=会展服务或二级行业=旅游零售Ⅱ；香港加入笔克远东，澳门加入金沙中国购物中心及会议渡轮零售其他分部。 港为笔克远东截至2024年10月31日财年；澳为金沙中国购物中心493百万美元、会议渡轮零售其他207百万美元之和。样本混合公司及相关分部，包含非会展收入，仅是旅游零售相关经营规模代理。",
+      "sample_count": 7,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "culture-tourism",
+      "name": "文化旅游与演艺文旅",
+      "metric": "2024样本营收·现注册地及总部（35项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：A股二级行业=旅游及景区、酒店餐饮；香港加入香港上海大酒店；澳门加入金沙中国非博彩分部。 港为香港上海大酒店合并收入，包含住宅销售等非酒店收入；澳为金沙中国四类非博彩分部收入1734百万美元。包含零售餐饮，样本混合公司及相关分部。",
+      "sample_count": 35,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "film-gaming",
+      "name": "影视动漫与数字游戏",
+      "metric": "2024样本营收·现注册地及总部（42项）",
+      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：二级行业=影视院线、游戏Ⅱ。",
+      "sample_count": 42,
+      "source_status": "representative_listed_sample"
+    },
+    {
+      "slug": "wind-power",
+      "name": "风电装备与海上风电",
+      "metric": "2024代表指标·规模以上工业风力发电量",
+      "scope_note": "仅为风电发电量，不能表示风机整机制造份额。 空白省份为原表未提供数值，不断言产量为零。全国与分省加总存在尾差时分母取两者较大值；原值保留于原始表。",
+      "sample_count": null,
+      "source_status": "representative_official"
+    },
+    {
+      "slug": "nuclear-uhv",
+      "name": "核电运营与特高压电网",
+      "metric": "2024代表指标·协会所列核电机组发电量",
+      "scope_note": "按电厂所在地汇总协会表3所列机组，国核示范工程原表暂缺；不包含特高压装备制造。 空白省份为原表未提供数值，不断言产量为零。全国与分省加总存在尾差时分母取两者较大值；原值保留于原始表。",
+      "sample_count": null,
+      "source_status": "representative_official"
+    },
+    {
+      "slug": "shipbuilding-marine",
+      "name": "船舶制造与海洋工程",
+      "metric": "2024代表指标·民用钢质船舶产量",
+      "scope_note": "统计局民用钢质船舶产量口径，不是工信部造船完工量，也不包含全部海工装备。 空白省份为原表未提供数值，不断言产量为零。全国与分省加总存在尾差时分母取两者较大值；原值保留于原始表。",
+      "sample_count": null,
+      "source_status": "representative_official"
+    },
+    {
+      "slug": "high-speed-rail",
+      "name": "轨道交通与高铁装备",
+      "metric": "2024代表指标·铁路机车产量",
+      "scope_note": "铁路机车是轨道装备代表性子项，不能表示高速动车组产量。 空白省份为原表未提供数值，不断言产量为零。全国与分省加总存在尾差时分母取两者较大值；原值保留于原始表。",
+      "sample_count": null,
+      "source_status": "representative_official"
+    },
+    {
+      "slug": "instruments-sensors",
+      "name": "仪器仪表与工业传感器",
+      "metric": "2024代表指标·电工仪器仪表产量",
+      "scope_note": "仅为电工仪器仪表子项，不能表示所有传感器及仪器仪表。 空白省份为原表未提供数值，不断言产量为零。全国与分省加总存在尾差时分母取两者较大值；原值保留于原始表。",
+      "sample_count": null,
+      "source_status": "representative_official"
+    }
+  ]
+}

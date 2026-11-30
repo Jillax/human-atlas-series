@@ -60,6 +60,16 @@
   const nineDashFeatures = chinaMap.nine_dash || [];
   const sectorColorMap = new Map((data.meta.sectors || []).map((s) => [s.name, s.color]));
 
+  const pendingQuantReview = new Set(data.pending_quant_review || []);
+  const missingMapColor = "#1b1f24";
+
+  function sourceLabel(field, compact = false) {
+    if (field.source_status === "unverified_estimate") return "待核验估计";
+    if (field.share_basis === "listed_company_sample_revenue") return compact ? "营收样本" : "上市公司营收样本";
+    if (field.source_status === "representative_official") return compact ? "代表指标" : "官方或行业代表指标";
+    return "统计指标";
+  }
+
   const slides = [
     { type: "intro", label: "00 · 片头总览" },
     ...data.fields.map((f) => ({
@@ -94,16 +104,6 @@
     return arr;
   }
 
-  function provMapColor(accentHex, val, maxVal) {
-    if (!val || val <= 0 || !maxVal) return "#1b1f24";
-    const ratio = Math.min(1, val / maxVal);
-    const t = Math.pow(ratio, 0.54);
-    const base = d3.hsl(accentHex);
-    return d3
-      .hsl(base.h, Math.min(0.95, 0.28 + 0.64 * Math.pow(t, 0.75)), 0.16 + 0.56 * t)
-      .formatHex();
-  }
-
   function binIndex(val, bins) {
     if (!val || val <= 0) return -1;
     for (let i = 0; i < bins.length; i++) {
@@ -112,11 +112,11 @@
     return bins.length - 1;
   }
 
-  function footerHTML() {
+  function footerHTML(label) {
     return `
       <div class="footer-bar">
-        <span></span>
-        <span>底图：自然资源部标准中国分省国界（含完整藏南/阿克赛钦/台湾省/南海十段线）· 口径：国家统计局 / 工信部 / 行业协会 (2024–2025)</span>
+        <span>${label}</span>
+        <span>底图：自然资源部标准中国分省国界（含完整藏南/阿克赛钦/台湾省/南海十段线）· 数据：官方统计、行业协会、上市年报及营收月报；各页口径分别标注</span>
       </div>`;
   }
 
@@ -191,16 +191,15 @@
           <div class="intro-title">中国各产业版图分布图谱</div>
           <div class="gold-rule"></div>
           <div class="intro-funnel tabular">
-            立足国民经济三次产业全门类，划分 <strong>8 大核心产业板块 × ${data.catalog.length} 个细分赛道</strong>。<br/>
-            全景透视全国 <strong>34 个省级行政区</strong> 的产能份额、七大地理区格局、核心产业之都与龙头企业矩阵。
+            本图谱选取 <strong>${data.meta.sectors.length} 大板块 × ${data.catalog.length} 个专题</strong>。<br/>
+            从省级指标、产业链分工、特色集群和代表企业，看各地各自做什么。
           </div>
           <div class="intro-sectors-strip">${sectorPillsHTML}</div>
         </div>
         <div class="intro-callout">
-          <b>为什么做这张图谱：</b>中国是全球唯一拥有联合国产业分类中全部工业门类的国家。不同省份在自然禀赋、港口区位与产业集群演化下，形成了高度专业化的全国分工网络。<br/>
-          <b>底图星光：</b>全国 50+ 核心工业重镇与产业之都实测经纬度坐标，覆盖 8 大板块 × ${data.catalog.length} 门类全景。
+          <b>底图亮点：</b>标记图谱选录的产业城市和集群。
         </div>
-        ${footerHTML("《中国各产业版图分布图谱》 · 8 大板块「一族一色」视觉体系")}
+        ${footerHTML("《中国各产业版图分布图谱》 · 片头总览")}
       </div>`;
 
     const width = 1920;
@@ -282,21 +281,18 @@
     stage.style.setProperty("--slide-dur", `${slideDurSec}s`);
 
     const ramp = makeAccentRamp(f.accent, f.bins.length);
-    const fmtBinPct = (v) => {
-      const p = v / 100;
-      return p < 1 ? `${p.toFixed(1)}%` : `${Math.round(p)}%`;
-    };
+    const fmtBinPct = (value) => (value / 100).toLocaleString("zh-CN", { maximumFractionDigits: 2 }) + "%";
+    const mapColor = (value) => ramp[binIndex(value, f.bins)] || missingMapColor;
+    const sample = f.share_basis === "listed_company_sample_revenue";
+    const pending = pendingQuantReview.has(f.slug);
 
     const renderBeaconItem = (item, idx) => {
       const m = item.match(/^(.+?)\s*\(([^)]+)\)$/);
       const name = m ? m[1].trim() : item;
       const provTag = m ? m[2].trim() : "";
-      const rank = idx + 1;
-      const topCls = rank <= 3 ? " top-tier" : "";
       const delay = ((1.06 + idx * 0.032) * animScale).toFixed(2);
       return `
-        <div class="beacon-row anim-beacon-row${topCls}" style="animation-delay:${delay}s">
-          <span class="beacon-rank tabular">${rank}</span>
+        <div class="beacon-row anim-beacon-row" style="animation-delay:${delay}s">
           <span class="beacon-name">${name}</span>
           ${provTag ? `<span class="beacon-cc">${provTag}</span>` : ""}
         </div>`;
@@ -305,16 +301,15 @@
     const hubsHTML = (f.hubs || []).slice(0, 8).map(renderBeaconItem).join("");
     const giantsHTML = (f.giants || []).slice(0, 8).map(renderBeaconItem).join("");
 
-    const cs = f.chain_summary || {};
+    const cs = data.regional_roles?.[f.slug] || f.chain_summary || {};
     const chainBoxHTML = `
       <div class="dual-track-box">
         <div class="patent-top-row">
-          <span class="patent-title">${cs.title || "全国产业链分工与区域格局"}</span>
-          <span class="patent-meta tabular">${cs.meta || ""}</span>
+          <span class="patent-title">区域分工</span>
         </div>
         <div class="dual-track-row">
           <span class="dt-label">${cs.row1_label || "核心高地"}</span>
-          <div class="dt-items tabular">${(cs.row1_items || []).map((t, i) => (i === 0 ? `<strong>${t}</strong>` : `<span>${t}</span>`)).join("")}</div>
+          <div class="dt-items tabular">${(cs.row1_items || []).map((t) => `<span>${t}</span>`).join("")}</div>
         </div>
         <div class="dual-track-row">
           <span class="dt-label ind">${cs.row2_label || "协同亮点"}</span>
@@ -332,13 +327,13 @@
       <div class="map-region-overlay anim-region-overlay tabular">
         <div class="mc-header">
           <span>七大地理区分布</span>
-          <span class="mc-sub">全国占比</span>
+          <span class="mc-sub">${f.share_basis === "listed_company_sample_revenue" ? "样本营收占比" : "指标占比"}</span>
         </div>
         <div class="mc-rows">
           ${regRows
             .map((r, idx) => {
               const pctW = r.val > 0 ? Math.max(2, (r.val / regMax) * 100) : 0;
-              const isEmpty = r.val < 0.05;
+              const isEmpty = r.val === 0;
               const delay = ((0.54 + idx * 0.04) * animScale).toFixed(2);
               return `
                 <div class="mc-row${isEmpty ? " is-empty" : ""}">
@@ -346,7 +341,7 @@
                   <div class="mc-track">
                     <div class="cont-fill" style="width:${pctW.toFixed(1)}%;animation-delay:${delay}s"></div>
                   </div>
-                  <span class="mc-val">${r.val.toFixed(1)}%</span>
+                  <span class="mc-val">${isEmpty ? "—" : r.val.toFixed(1) + "%"}</span>
                 </div>`;
             })
             .join("")}
@@ -375,7 +370,7 @@
           </div>
           <div class="kpi-strip tabular">
             <div class="kpi-block">
-              <div class="kpi-label">全国第一省</div>
+              <div class="kpi-label">${f.share_basis === "listed_company_sample_revenue" ? "样本首位地区" : "指标首位地区"}</div>
               <div class="kpi-value primary" id="kpi-topshare">0.0<span class="kpi-unit">%</span></div>
               <div class="kpi-sub"><span class="prov-badge">${f.kpis.top_prov_short}</span>${f.kpis.top_prov_zh}</div>
             </div>
@@ -390,9 +385,9 @@
               <div class="kpi-sub">${globalKpi.sub}</div>
             </div>
             <div class="kpi-block">
-              <div class="kpi-label">前三省集中度 CR3</div>
+              <div class="kpi-label">${f.share_basis === "listed_company_sample_revenue" ? "样本前三地占比" : "前三地指标占比"}</div>
               <div class="kpi-value" id="kpi-top3">0.0<span class="kpi-unit">%</span></div>
-              <div class="kpi-sub">主力省份(≥3%) ${f.kpis.major_players} 席</div>
+              <div class="kpi-sub">占比达到 3% 的地区 · ${f.kpis.major_players} 个</div>
             </div>
           </div>
         </header>
@@ -410,14 +405,14 @@
             <div class="bio-section">
               <p class="narrative-text anim-narrative">${f.narrative}</p>
               <div class="milestones-box anim-milestones-box tabular">
-                <div class="milestones-title">中国产业发展关键坐标 · 从起步到领跑</div>
+                <div class="milestones-title">产业发展里程碑</div>
                 <div class="milestones-list">
                   ${(f.milestones || [])
                     .map(
                       (m, idx) => `
                       <div class="milestone-row anim-milestone" style="animation-delay:${((0.42 + idx * 0.045) * animScale).toFixed(2)}s">
-                        <span class="ms-year">${m.year}</span>
-                        <span>${m.text}</span>
+                        <span class="ms-year">${m.year}年</span>
+                        <span>${m.text.trim().replace(/[。！？.!?]+$/, "")}。</span>
                       </div>`
                     )
                     .join("")}
@@ -429,6 +424,13 @@
           <section class="right-col">
             <div class="map-panel anim-map-panel">
               <div class="choropleth-wrap" id="field-map"></div>
+              <div class="map-scope${pending ? " is-pending" : ""}">
+                <div class="map-scope-heading">
+                  <strong>${sourceLabel(f)}</strong>
+                  ${pending ? '<span class="map-review">数据待复核</span>' : ""}
+                </div>
+                <div>${sample ? "按企业注册地或经营总部归集" : "采用本页标注的统计口径"} · 地图列出 ${Object.keys(f.provinces).length} 地</div>
+              </div>
               ${regionOverlayHTML}
               <div class="scs-inset" id="scs-inset"><span class="scs-inset-label">南海诸岛</span></div>
               <div class="map-meta-bar">
@@ -437,7 +439,7 @@
                   <span title="${(f.source_ref || "").replace(/"/g, "&quot;")}">${f.metric_label}</span>
                 </div>
                 <div class="legend-bins tabular">
-                  <span class="legend-title">省级份额梯队</span>
+                  <span class="bin-item"><span class="bin-swatch bin-missing" style="background:${missingMapColor}"></span>${sample ? "未见样本" : "无正值记录"}</span>
                   <div class="bin-items">
                     ${f.bins
                       .map(
@@ -456,8 +458,8 @@
             <div class="bottom-split">
               <div class="pie-section anim-pie-section">
                 <div class="section-heading">
-                  <span>省级实力格局构成</span>
-                  <span class="sub-note">Top 5 + 其他省区</span>
+                  <span>${f.share_basis === "listed_company_sample_revenue" ? "样本营收地区构成" : "省级指标占比构成"}</span>
+                  <span class="sub-note">按本页口径</span>
                 </div>
                 <div class="pie-body">
                   <div id="field-pie" class="anim-pie" style="width:152px;height:152px;flex-shrink:0;"></div>
@@ -471,15 +473,15 @@
                 <div class="beacons-grid anim-hubs">
                   <div class="beacon-col">
                     <div class="beacon-heading">
-                      <span>核心产业之都 · 特色集群</span>
-                      <span class="beacon-rank-hint">代表城市</span>
+                      <span>特色产业集群</span>
+                      <span class="beacon-hint">城市或基地</span>
                     </div>
                     <div class="beacon-list">${hubsHTML}</div>
                   </div>
                   <div class="beacon-col giants">
                     <div class="beacon-heading">
-                      <span>龙头企业 · 国之重器</span>
-                      <span class="beacon-rank-hint">标杆主体</span>
+                      <span>代表企业与机构</span>
+                      <span class="beacon-hint">专题选录</span>
                     </div>
                     <div class="beacon-list">${giantsHTML}</div>
                   </div>
@@ -489,7 +491,7 @@
           </section>
         </div>
 
-        ${footerHTML(`第 ${f.index} 期 · ${f.domain_zh} · ${f.name_zh}`)}
+        ${footerHTML(`专题 ${f.index} · ${f.domain_zh} · ${f.name_zh}`)}
       </div>`;
 
     // KPI roll-up animations
@@ -536,7 +538,6 @@
       .attr("stroke", "rgba(255, 255, 255, 0.032)")
       .attr("stroke-width", 0.6);
 
-    const maxProvVal = Math.max(1, ...Object.values(f.provinces || {}));
     const top1Adcode = window.CODE_TO_ADCODE[f.kpis.top_prov_code] || "";
 
     svgMap
@@ -558,7 +559,7 @@
       .ease(d3.easeCubicOut)
       .attr("fill", (d) => {
         const val = f.provinces[String(d.id)] || 0;
-        return provMapColor(f.accent, val, maxProvVal);
+        return mapColor(val);
       })
       .attr("stroke", (d) => (String(d.id) === top1Adcode ? "rgba(255, 255, 255, 0.65)" : "#0c0e11"))
       .attr("stroke-width", (d) => (String(d.id) === top1Adcode ? 1.6 : 0.9));
@@ -566,7 +567,7 @@
     // Render standard South China Sea Inset Box with synchronized province fill
     renderSCSInset("#scs-inset", (d) => {
       const val = f.provinces[String(d.id)] || 0;
-      return provMapColor(f.accent, val, maxProvVal);
+      return mapColor(val);
     });
 
     // Donut Chart (Top 5 Provinces + Others) with Hue-Collision-Free High-Contrast Palette
@@ -612,7 +613,7 @@
       pieData.push({
         code: null,
         short: "余",
-        name: "其他省区",
+        name: sample ? "其他样本地区" : "其余份额",
         share: f.others.share,
         color: "#2b313a",
         muted: true,
@@ -712,7 +713,7 @@
         .attr("text-anchor", "middle")
         .attr("fill", "#9aa3b0")
         .attr("font-size", "10.5px")
-        .text(`Top 1 · ${top1.name}`);
+        .text(`首位 · ${top1.name}`);
     }
 
     const pieLegendEl = document.getElementById("pie-legend");
@@ -758,12 +759,12 @@
       <div class="summary-screen">
         <div class="summary-header anim-header">
           <div>
-            <div class="summary-title">中国各产业版图 · ${data.catalog.length} 门类全景总表</div>
+            <div class="summary-title">中国各产业版图 · ${data.catalog.length} 个产业专题</div>
             <div class="summary-rule"></div>
-            <div class="summary-sub">8 大核心产业板块 × ${data.catalog.length} 个国民经济重点门类 · 34 省级行政区权威统计全景分布</div>
+            <div class="summary-sub">各页列出本页指标或样本占比居首的地区</div>
           </div>
           <div class="summary-leaders-bar anim-patent tabular">
-            <span style="color:var(--text-muted);font-size:13px;">全国 Top 1 领跑省：</span>
+            <span style="color:var(--text-muted);font-size:13px;">各地区居首页数</span>
             ${leadersBarHTML}
           </div>
         </div>
@@ -788,7 +789,7 @@
                           ${
                             live
                               ? `<div class="m-val">${live.kpis.top_prov_zh} ${live.kpis.top_prov_share.toFixed(1)}%</div>
-                                 <div class="m-top">${live.pattern_label}</div>`
+                                 <div class="m-top${pendingQuantReview.has(item.slug) ? " is-pending" : ""}">${sourceLabel(live, true)}${pendingQuantReview.has(item.slug) ? " · 待复核" : ""}</div>`
                               : `<div class="m-val pending">待扩充</div>`
                           }
                         </div>
@@ -800,7 +801,7 @@
             .join("")}
         </div>
 
-        ${footerHTML("《中国各产业版图分布图谱》 · 国民经济全门类架构预览")}
+        ${footerHTML("《中国各产业版图分布图谱》 · 专题总览")}
       </div>`;
 
     (data.meta.leader_summary || []).forEach((x, i) => {
@@ -818,32 +819,32 @@
           <div class="outro-kicker">EPILOGUE · METHODOLOGY &amp; CREDITS</div>
           <div class="outro-title">数据口径与制作说明</div>
           <div class="outro-rule"></div>
-          <div class="outro-sub">《中国各产业版图分布图谱》 · 8 大板块 × ${data.catalog.length} 个核心产业 · 34 省级行政区</div>
+          <div class="outro-sub">《中国各产业版图分布图谱》 · ${data.meta.sectors.length} 大板块 × ${data.catalog.length} 个专题</div>
         </div>
 
         <div class="outro-cards">
           <div class="outro-card anim-milestone" style="animation-delay:${(0.12 * animScale).toFixed(2)}s">
             <div class="outro-card-tag">01 · 产业分类体系</div>
-            <div class="outro-card-title">覆盖国民经济三次产业全门类</div>
+            <div class="outro-card-title">沿产业链看区域分工</div>
             <ul class="outro-list">
-              <li>参照<b>《国民经济行业分类》</b>与工信部 41 工业大类，梳理为 8 大板块 × ${data.catalog.length} 核心产业。</li>
-              <li>每大板块采用<b>「一族一色」</b>专属色调，保持长视频视觉记忆连贯。</li>
+              <li>专题跨农业、工业和服务业，按产业链和区域分工组织。</li>
+              <li>每页按同一顺序呈现产业历程、地区指标、区域分工、集群与企业。</li>
             </ul>
           </div>
           <div class="outro-card anim-milestone" style="animation-delay:${(0.24 * animScale).toFixed(2)}s">
             <div class="outro-card-tag">02 · 统计口径与来源</div>
-            <div class="outro-card-title">省级份额 × 产业之都 × 龙头企业</div>
+            <div class="outro-card-title">统计指标、代表指标与营收样本</div>
             <ul class="outro-list">
-              <li>主图数据锚定<b>国家统计局、工信部、中汽协、国家能源局</b>等 2024–2025 权威口径。</li>
-              <li>右侧集中呈现<b>核心产业之都</b>与<b>龙头企业</b>，还原从省域到城市的真实分工。</li>
+              <li>各页分别采用<b>官方统计、行业协会、上市公司年报及营收月报</b>，代表指标与样本营收均明示口径。</li>
+              <li>营收样本按企业注册地或总部归集，占比以本页样本总营收为分母。右下角列出区域分工及代表主体。</li>
             </ul>
           </div>
           <div class="outro-card anim-milestone" style="animation-delay:${(0.36 * animScale).toFixed(2)}s">
             <div class="outro-card-tag">03 · 地图合规与渲染</div>
-            <div class="outro-card-title">国家标准底图 × 1080p 无损压制</div>
+            <div class="outro-card-title">底图、图例与数据状态</div>
             <ul class="outro-list">
               <li>采用自然资源部标准中国分省国界，完整呈现<b>藏南、阿克赛钦、台湾省与南海十段线</b>。</li>
-              <li>支持逐帧无损 PNG 采样 + FFmpeg CRF-14 压制与音乐节拍卡点。</li>
+              <li>地图与图例使用同一档位。灰色地区无正值记录或未见样本。${pendingQuantReview.size ? `当前 ${pendingQuantReview.size} 个专题标为待复核。` : ""}</li>
             </ul>
           </div>
         </div>
@@ -853,7 +854,7 @@
           <div class="outro-cta">感谢观看 · 欢迎在评论区聊聊你家乡的王牌产业与隐形冠军！</div>
         </div>
 
-        ${footerHTML("《中国各产业版图分布图谱》 · 数据可视化纪录片自动生产引擎")}
+        ${footerHTML("《中国各产业版图分布图谱》 · 数据口径与制作说明")}
       </div>`;
   }
 

@@ -462,7 +462,7 @@ html, body {
 
 .milestone-row {
   display: grid;
-  grid-template-columns: 58px 1fr;
+  grid-template-columns: 64px 1fr;
   gap: 8px;
   font-size: 15.2px;
   font-weight: 500;
@@ -511,6 +511,45 @@ html, body {
   overflow: hidden;
   background: radial-gradient(ellipse 68% 64% at 50% 48%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 72%);
   border-radius: 6px;
+}
+
+.map-scope {
+  position: absolute;
+  top: 10px;
+  left: 6px;
+  z-index: 4;
+  display: grid;
+  gap: 5px;
+  padding: 9px 13px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 5px;
+  background: rgba(13, 15, 16, 0.9);
+  font-size: 13.5px;
+  color: var(--text-secondary);
+}
+
+.map-scope-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  color: var(--text-primary);
+  font-size: 15.5px;
+}
+
+.map-scope.is-pending {
+  border-color: rgba(240, 185, 75, 0.45);
+}
+
+.map-review, .m-top.is-pending {
+  color: var(--gold);
+}
+
+.map-review {
+  font-size: 12px;
+}
+
+.bin-missing {
+  border: 1px solid var(--border-subtle);
 }
 
 /* Floating 7-Region Breakdown Card - Enlarged & Extended Right */
@@ -651,11 +690,6 @@ html, body {
   align-items: center;
   gap: 10px;
   flex-shrink: 0;
-}
-
-.legend-title {
-  font-size: 13.5px;
-  color: var(--text-secondary);
 }
 
 .bin-items {
@@ -805,15 +839,6 @@ html, body {
   flex-shrink: 0;
 }
 
-.patent-meta {
-  font-size: 12.2px;
-  color: var(--text-secondary);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  min-width: 0;
-}
-
 .dual-track-row {
   display: grid;
   grid-template-columns: 106px 1fr;
@@ -847,11 +872,6 @@ html, body {
   font-weight: 500;
   overflow: hidden;
   white-space: nowrap;
-}
-
-.dt-items strong {
-  color: #ffffff;
-  font-weight: 700;
 }
 
 .beacons-grid {
@@ -892,7 +912,7 @@ html, body {
   flex-shrink: 0;
 }
 
-.beacon-rank-hint {
+.beacon-hint {
   font-size: 11px;
   font-weight: 400;
   color: var(--text-muted);
@@ -917,23 +937,6 @@ html, body {
   min-width: 0;
 }
 
-.beacon-row.top-tier {
-  color: #f8fafc;
-}
-
-.beacon-rank {
-  width: 16px;
-  flex-shrink: 0;
-  font-size: 13px;
-  font-weight: 700;
-  color: #64748b;
-  text-align: right;
-}
-
-.beacon-row.top-tier .beacon-rank {
-  color: var(--accent);
-}
-
 .beacon-name {
   flex: 1;
   min-width: 0;
@@ -941,10 +944,6 @@ html, body {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-}
-
-.beacon-row.top-tier .beacon-name {
-  font-weight: 600;
 }
 
 .beacon-cc {
@@ -958,11 +957,6 @@ html, body {
   padding: 1px 6px;
   border-radius: 3px;
   line-height: 1.3;
-}
-
-.beacon-row.top-tier .beacon-cc {
-  color: color-mix(in srgb, var(--accent) 88%, #ffffff);
-  background: color-mix(in srgb, var(--accent) 14%, transparent);
 }
 
 /* ==================== MASTER DIRECTORY (48 INDUSTRIES) ==================== */
@@ -1043,7 +1037,7 @@ html, body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 5px 11px;
+  padding: 5px 8px;
   border: 1px solid var(--border-hairline);
   border-left: 3px solid var(--cell-accent, var(--border-subtle));
   border-radius: 4px;
@@ -1060,7 +1054,7 @@ html, body {
 .matrix-left {
   display: flex;
   align-items: baseline;
-  gap: 10px;
+  gap: 6px;
   min-width: 0;
 }
 
@@ -1071,7 +1065,7 @@ html, body {
 }
 
 .m-name {
-  font-size: 15.5px;
+  font-size: 14.5px;
   color: #e6eaef;
   font-weight: 500;
   white-space: nowrap;

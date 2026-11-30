@@ -1,0 +1,972 @@
+{
+  "天津": {
+    "start": "https://stats.tj.gov.cn/nianjian/2025nj/zk/indexch.htm",
+    "visited": [
+      "https://stats.tj.gov.cn/nianjian/2025nj/zk/left.htm",
+      "https://stats.tj.gov.cn/nianjian/2025nj/zk/indexch.htm"
+    ],
+    "industrial_tables": [
+      {
+        "title": "5-3 工业生产者出厂价格指数(2020-2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/05-03.jpg"
+      },
+      {
+        "title": "5-4 按行业分工业生产者出厂价格指数(2020-2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/05-04.jpg"
+      },
+      {
+        "title": "5-5 工业生产者购进价格指数(2020-2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/05-05.jpg"
+      },
+      {
+        "title": "8-17 工业固体废物利用与处置情况(2022-2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/08-17.jpg"
+      },
+      {
+        "title": "9-9 工业行业主要能源终端消费量(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/09-09.jpg"
+      },
+      {
+        "title": "10-6 能源工业固定资产投资(不含农户)比上年增长情况",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/10-06.jpg"
+      },
+      {
+        "title": "13-1 规模以上工业企业主要经济效益指标",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-01.jpg"
+      },
+      {
+        "title": "13-2 各区规模以上工业企业主要效益指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-02.jpg"
+      },
+      {
+        "title": "13-3 规模以上工业企业主要经济指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-03.jpg"
+      },
+      {
+        "title": "13-4 按行业分规模以上工业企业主要经济指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-04.jpg"
+      },
+      {
+        "title": "13-5 规模以上工业企业主要经济效益指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-05.jpg"
+      },
+      {
+        "title": "13-6 分行业规模以上工业企业主要经济效益指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-06.jpg"
+      },
+      {
+        "title": "13-7 规模以上大中型工业企业主要经济效益指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-07.jpg"
+      },
+      {
+        "title": "13-8 分行业规模以上大中型工业企业主要经济效益指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-08.jpg"
+      },
+      {
+        "title": "13-9 规模以上小微型工业企业主要经济效益指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-09.jpg"
+      },
+      {
+        "title": "13-10 分行业规模以上小微型工业企业主要经济效益指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-10.jpg"
+      },
+      {
+        "title": "13-11 分行业规模以上国有控股工业企业主要经济效益指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-11.jpg"
+      },
+      {
+        "title": "13-12 分行业规模以上私营工业企业主要效益指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-12.jpg"
+      },
+      {
+        "title": "13-13 分行业规模以上外商投资和港澳台投资工业企业主要效益指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-13.jpg"
+      },
+      {
+        "title": "13-15 现代工业产业体系主要经济效益指标(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-15.jpg"
+      },
+      {
+        "title": "13-16 现代工业产业体系主要经济指标占全市规模以上工业比重(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-16.jpg"
+      },
+      {
+        "title": "13-17 工业战略性新兴产业基本情况(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-17.jpg"
+      },
+      {
+        "title": "13-22 规模以上工业主要产品产量(1981-2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-22.jpg"
+      },
+      {
+        "title": "13-23 规模以上工业主要产品产量",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-23.jpg"
+      },
+      {
+        "title": "13-25 工业产能利用率(2015-2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-25.jpg"
+      },
+      {
+        "title": "13-26 规模以上工业主要产品生产能力",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/13-26.jpg"
+      },
+      {
+        "title": "20-10 规模以上工业企业研发活动基本情况(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/20-10.jpg"
+      },
+      {
+        "title": "20-11 按行业分规模以上工业企业科学研究与试验发展(R&D)活动情况(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/20-11.jpg"
+      },
+      {
+        "title": "20-12 按行业分规模以上工业企业研发机构情况(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/20-12.jpg"
+      },
+      {
+        "title": "20-13 按行业分规模以上工业企业专利情况(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/20-13.jpg"
+      },
+      {
+        "title": "20-14 按行业分规模以上非工业企业科学研究与试验发展(R&D)活动情况(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/20-14.jpg"
+      },
+      {
+        "title": "20-15 按行业分规模以上非工业企业研发机构情况(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/20-15.jpg"
+      },
+      {
+        "title": "20-16 按行业分规模以上非工业企业专利情况(2024年)",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/html/20-16.jpg"
+      }
+    ]
+  },
+  "河北": {
+    "start": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/indexch.htm",
+    "visited": [
+      "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/left.htm",
+      "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/indexch.htm"
+    ],
+    "industrial_tables": [
+      {
+        "title": "5-6 按工业行业分工业生产者出厂价格指数",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0506.jpg"
+      },
+      {
+        "title": "5-7 工业生产者出厂价格分类指数",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0507.jpg"
+      },
+      {
+        "title": "5-8 工业生产者购进价格指数",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0508.jpg"
+      },
+      {
+        "title": "8-5 规模以上工业企业分行业能源消耗情况",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0805.jpg"
+      },
+      {
+        "title": "8-6 主要耗能工业企业单位产品能源消耗情况",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0806.jpg"
+      },
+      {
+        "title": "8-9 分市工业用电量",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0809.jpg"
+      },
+      {
+        "title": "9-6 分市工业领域固定资产投资(不含农户)比上年增长情况(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0906.jpg"
+      },
+      {
+        "title": "第十二篇　工业",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/ge12.jpg"
+      },
+      {
+        "title": "12-1 规模以上工业企业主要指标(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1201.jpg"
+      },
+      {
+        "title": "12-2 按行业分规模以上工业企业主要指标(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1202.jpg"
+      },
+      {
+        "title": "12-3 规模以上工业企业主要指标",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1203.jpg"
+      },
+      {
+        "title": "12-4 按行业分国有控股工业企业主要指标(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1204.jpg"
+      },
+      {
+        "title": "12-5 国有控股工业企业主要指标",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1205.jpg"
+      },
+      {
+        "title": "12-6 按行业分私营工业企业主要指标(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1206.jpg"
+      },
+      {
+        "title": "12-7 私营工业企业主要指标",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1207.jpg"
+      },
+      {
+        "title": "12-8 按行业分外商投资和港澳台投资工业企业主要指标(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1208.jpg"
+      },
+      {
+        "title": "12-9 外商投资和港澳台投资工业企业主要指标",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1209.jpg"
+      },
+      {
+        "title": "12-10 按行业分大中型工业企业主要指标(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1210.jpg"
+      },
+      {
+        "title": "12-11 大中型工业企业主要指标",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1211.jpg"
+      },
+      {
+        "title": "12-12 工业产品产量",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1212.jpg"
+      },
+      {
+        "title": "12-13 分市工业产品产量(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1213.jpg"
+      },
+      {
+        "title": "18-4 规模以上工业企业的科技活动基本情况",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1804.jpg"
+      },
+      {
+        "title": "18-5 按登记注册统计类别分规模以上工业企业研究与试验发展(R&D)活动及专利情况(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1805.jpg"
+      },
+      {
+        "title": "18-6 按行业分规模以上工业企业研究与试验发展(R&D)活动及专利情况(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1806.jpg"
+      },
+      {
+        "title": "18-7 按登记注册统计类别分规模以上工业企业新产品开发及生产情况(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1807.jpg"
+      },
+      {
+        "title": "18-8 按行业分规模以上工业企业新产品开发及生产情况(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1808.jpg"
+      },
+      {
+        "title": "18-9 分市规模以上工业企业研究与试验发展(R&D)活动及专利情况(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1809.jpg"
+      },
+      {
+        "title": "18-10 分市规模以上工业企业新产品开发及生产情况(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1810.jpg"
+      },
+      {
+        "title": "18-11 按行业分规模以上工业企业产品和工艺创新情况(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1811.jpg"
+      },
+      {
+        "title": "18-12 按行业分规模以上工业企业组织(管理)和营销创新情况(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1812.jpg"
+      },
+      {
+        "title": "18-14 按登记注册统计类别分规模以上工业企业组织(管理)和营销创新情况(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1814.jpg"
+      },
+      {
+        "title": "18-16 按登记注册统计类别分规模以上工业企业产品和工艺创新情况(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/1816.jpg"
+      },
+      {
+        "title": "附录2-8 规模以上工业企业主要经济指标(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/f2-08.jpg"
+      },
+      {
+        "title": "附录2-9 主要工业产品产量(2024年)",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/f2-09.jpg"
+      }
+    ]
+  },
+  "山西": {
+    "start": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/indexch.htm",
+    "visited": [
+      "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/left.htm",
+      "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/indexch.htm"
+    ],
+    "industrial_tables": [
+      {
+        "title": "3-6 工业生产者出厂价格指数",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/03-06.jpg"
+      },
+      {
+        "title": "3-7 工业生产者分行业出厂价格指数",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/03-07.jpg"
+      },
+      {
+        "title": "3-8 工业生产者购进价格指数",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/03-08.jpg"
+      },
+      {
+        "title": "10-1 规模以上工业增加值增长速度",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/10-01.jpg"
+      },
+      {
+        "title": "10-2 主要年份主要工业产品产量",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/10-02.jpg"
+      },
+      {
+        "title": "10-3 规模以上工业主要产品产量",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/10-03.jpg"
+      },
+      {
+        "title": "10-4 规模以上工业企业主要财务指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/10-04.jpg"
+      },
+      {
+        "title": "10-5 国有控股工业企业主要财务指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/10-05.jpg"
+      },
+      {
+        "title": "10-6 外商投资和港澳台投资工业企业主要财务指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/10-06.jpg"
+      },
+      {
+        "title": "10-7 大中型工业企业主要财务指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/10-07.jpg"
+      },
+      {
+        "title": "10-8 规模以上工业企业主要效益指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/10-08.jpg"
+      },
+      {
+        "title": "10-9 国有控股工业企业主要效益指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/10-09.jpg"
+      },
+      {
+        "title": "10-10 外商投资和港澳台投资工业企业主要效益指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/10-10.jpg"
+      },
+      {
+        "title": "10-11 大中型工业企业主要效益指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/10-11.jpg"
+      },
+      {
+        "title": "16-27 规模以上工业企业研究与试验发展(R&D)活动基本情况",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/16-27.jpg"
+      },
+      {
+        "title": "16-28 按登记注册统计类别分规模以上工业企业研究与试验发展(R&D)活动及专利情况(2023年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/16-28.jpg"
+      },
+      {
+        "title": "16-29 按登记注册类型分规模以上工业企业研究与试验发展(R&D)活动及专利情况(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/16-29.jpg"
+      },
+      {
+        "title": "16-30 按行业分规模以上工业企业研究与试验发展(R&D)活动及专利情况(2023年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/16-30.jpg"
+      },
+      {
+        "title": "16-31 按行业分规模以上工业企业研究与试验发展(R&D)活动及专利情况(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/16-31.jpg"
+      },
+      {
+        "title": "16-32 按登记注册统计类别分规模以上工业企业新产品开发及生产情况(2023年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/16-32.jpg"
+      },
+      {
+        "title": "16-33 按登记注册统计类别分规模以上工业企业新产品开发及生产情况(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/16-33.jpg"
+      },
+      {
+        "title": "16-34 按行业分规模以上工业企业新产品开发及生产情况(2023年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/16-34.jpg"
+      },
+      {
+        "title": "16-35 按行业分规模以上工业企业新产品开发及生产情况(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/16-35.jpg"
+      },
+      {
+        "title": "17-28 全省工业企业“三废”排放与治理情况",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/17-28.jpg"
+      },
+      {
+        "title": "19-30 规模以上工业主要产品产量(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/19-30.jpg"
+      },
+      {
+        "title": "19-31 规模以上工业企业主要指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/19-31.jpg"
+      },
+      {
+        "title": "19-32 国有控股工业企业主要指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/19-32.jpg"
+      },
+      {
+        "title": "19-33 外商投资和港澳台投资工业企业主要指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/19-33.jpg"
+      },
+      {
+        "title": "19-34 大中型工业企业主要指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/19-34.jpg"
+      },
+      {
+        "title": "20-14 规模以上工业企业主要指标(2024年)",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/html/20-14.jpg"
+      }
+    ]
+  },
+  "辽宁": {
+    "start": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/indexch.htm",
+    "visited": [
+      "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/indexch.htm",
+      "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/left.htm"
+    ],
+    "industrial_tables": [
+      {
+        "title": "9-6 工业生产者出厂价格分类指数",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/09-06.jpg"
+      },
+      {
+        "title": "9-7 工业生产者购进价格分类指数",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/09-07.jpg"
+      },
+      {
+        "title": "12-3 各地区工业废气排放及处理情况",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/12-03.jpg"
+      },
+      {
+        "title": "12-4 各地区工业固体废物产生及处理利用情况",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/12-04.jpg"
+      },
+      {
+        "title": "十四、工业",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/ge14.jpg"
+      },
+      {
+        "title": "14-1 规模以上工业企业主要指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-01.jpg"
+      },
+      {
+        "title": "14-2 各地区规模以上工业企业主要指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-02.jpg"
+      },
+      {
+        "title": "14-3 各地区规模以上工业企业主要经济效益指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-03.jpg"
+      },
+      {
+        "title": "14-4 按行业分规模以上工业企业主要指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-04.jpg"
+      },
+      {
+        "title": "14-5 按行业分规模以上工业企业主要经济效益指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-05.jpg"
+      },
+      {
+        "title": "14-6 国有控股工业企业主要指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-06.jpg"
+      },
+      {
+        "title": "14-7 各地区国有控股工业企业主要指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-07.jpg"
+      },
+      {
+        "title": "14-8 各地区国有控股工业企业主要经济效益指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-08.jpg"
+      },
+      {
+        "title": "14-9 按行业分外商投资和港澳台投资工业企业主要指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-09.jpg"
+      },
+      {
+        "title": "14-10 按行业分的大中型工业企业主要指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-10.jpg"
+      },
+      {
+        "title": "14-11 按行业分的大中型工业企业主要经济效益指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-11.jpg"
+      },
+      {
+        "title": "14-12 各地区大中型工业企业主要指标",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-12.jpg"
+      },
+      {
+        "title": "14-13 主要工业产品产量",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-13.jpg"
+      },
+      {
+        "title": "14-14 各地区主要工业产品产量",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/zk/html/14-14.jpg"
+      }
+    ]
+  },
+  "吉林": {
+    "start": "http://tjj.jl.gov.cn/tjsj/tjnj/2025/",
+    "visited": [
+      "http://tjj.jl.gov.cn/tjsj/tjnj/2025/"
+    ],
+    "industrial_tables": []
+  },
+  "福建": {
+    "start": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/indexch.htm",
+    "visited": [
+      "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/left.htm",
+      "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/indexch.htm"
+    ],
+    "industrial_tables": [
+      {
+        "title": "5-10 规模以上工业企业能源购进、消费及库存(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/05-10.jpg"
+      },
+      {
+        "title": "5-11 按行业分规模以上工业企业主要能源产品消费量(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/05-11.jpg"
+      },
+      {
+        "title": "5-12 按行业分规模以上工业综合能源消费量(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/05-12.jpg"
+      },
+      {
+        "title": "5-14 各设区市规模以上工业万元增加值能耗升降情况",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/05-14.jpg"
+      },
+      {
+        "title": "7-3 分行业工业生产者出厂价格指数",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/07-03.jpg"
+      },
+      {
+        "title": "7-4 工业生产者出厂价格指数",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/07-04.jpg"
+      },
+      {
+        "title": "7-5 工业生产者购进价格指数",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/07-05.jpg"
+      },
+      {
+        "title": "第十一篇　工业",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/ge11.jpg"
+      },
+      {
+        "title": "11-1 工业总产值指数",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-01.jpg"
+      },
+      {
+        "title": "11-2 规模以上工业企业单位数",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-02.jpg"
+      },
+      {
+        "title": "11-3 规模以上工业企业主要指标",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-03.jpg"
+      },
+      {
+        "title": "11-4 规模以上工业企业主要经济指标",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-04.jpg"
+      },
+      {
+        "title": "11-5 规模以上工业企业主要指标(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-05.jpg"
+      },
+      {
+        "title": "11-6 大中型工业企业主要经济指标(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-06.jpg"
+      },
+      {
+        "title": "11-7 国有控股工业企业主要经济指标(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-07.jpg"
+      },
+      {
+        "title": "11-8 规模以上外商及港澳台投资工业企业主要经济指标(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-08.jpg"
+      },
+      {
+        "title": "11-9 规模以上工业企业主要工业产品产量",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-09.jpg"
+      },
+      {
+        "title": "11-10 规模以上工业企业产品产量",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-10.jpg"
+      },
+      {
+        "title": "11-11 规模以上工业企业主要经济效益指标",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-11.jpg"
+      },
+      {
+        "title": "11-12 规模以上工业企业主要经济效益指标(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/11-12.jpg"
+      },
+      {
+        "title": "15-2 规模以上工业企业研究与试验发展(R&D)活动情况(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/15-02.jpg"
+      },
+      {
+        "title": "18-3 工业污染排放及处理利用情况",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/18-03.jpg"
+      },
+      {
+        "title": "18-6 设区市一般工业固体废物产生和处置情况(2022-2023年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/18-06.jpg"
+      },
+      {
+        "title": "20-1 营业收入前300家工业企业(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/20-01.jpg"
+      },
+      {
+        "title": "21-11 规模以上工业增加值增速(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/21-11.jpg"
+      },
+      {
+        "title": "21-12 规模以上工业企业主要财务指标(2024年)",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/html/21-12.jpg"
+      }
+    ]
+  },
+  "河南": {
+    "start": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/indexch.htm",
+    "visited": [
+      "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/left.htm",
+      "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/indexch.htm"
+    ],
+    "industrial_tables": [
+      {
+        "title": "5-3 工业主要产业投资增速及结构",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/0503.jpg"
+      },
+      {
+        "title": "5-4 能源原材料工业投资增速及结构",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/0504.jpg"
+      },
+      {
+        "title": "7-8 规模以上工业企业分品种能源购进、消费及库存(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/0708.jpg"
+      },
+      {
+        "title": "7-9 规模以上工业企业分行业主要能源消费量(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/0709.jpg"
+      },
+      {
+        "title": "7-10 规模以上工业企业分地区主要能源消费量(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/0710.jpg"
+      },
+      {
+        "title": "9-5 工业生产者出厂价格指数",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/0905.jpg"
+      },
+      {
+        "title": "9-6 工业生产者购进价格指数",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/0906.jpg"
+      },
+      {
+        "title": "十三、工业",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/ge13.jpg"
+      },
+      {
+        "title": "13-1 各种分组的规模以上工业增加值指数",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1301.jpg"
+      },
+      {
+        "title": "13-2 规模以上工业企业主要指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1302.jpg"
+      },
+      {
+        "title": "13-3 规模以上国有控股工业企业主要指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1303.jpg"
+      },
+      {
+        "title": "13-4 规模以上公有制工业企业主要指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1304.jpg"
+      },
+      {
+        "title": "13-5 规模以上私营工业企业主要指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1305.jpg"
+      },
+      {
+        "title": "13-6 规模以上工业主要产业增加值(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1306.jpg"
+      },
+      {
+        "title": "13-7 各市规模以上工业企业主要指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1307.jpg"
+      },
+      {
+        "title": "13-8 规模以上工业企业主要经济效益指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1308.jpg"
+      },
+      {
+        "title": "13-9 规模以上国有控股工业企业主要经济效益指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1309.jpg"
+      },
+      {
+        "title": "13-10 规模以上公有制工业企业主要经济效益指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1310.jpg"
+      },
+      {
+        "title": "13-11 规模以上私营工业企业主要经济效益指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1311.jpg"
+      },
+      {
+        "title": "13-12 各市规模以上工业企业主要经济效益指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1312.jpg"
+      },
+      {
+        "title": "13-13 各市规模以上主要工业产品产量(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/1313.jpg"
+      },
+      {
+        "title": "21-3 规模以上工业企业研究与试验发展(R&D)人员活动情况(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/2103.jpg"
+      },
+      {
+        "title": "21-4 规模以上工业企业研究与试验发展(R&D)经费支出活动情况(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/2104.jpg"
+      },
+      {
+        "title": "21-5 规模以上工业企业研究与试验发展(R&D)活动情况(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/2105.jpg"
+      },
+      {
+        "title": "21-8 各市规模以上工业企业研究与试验发展(R&D)活动情况(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/2108.jpg"
+      },
+      {
+        "title": "26-3 各县(市、区)规模以上工业主要指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/2603.jpg"
+      },
+      {
+        "title": "27-6 全国及各省区市规模以上工业主要统计指标(2024年)",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/html/2706.jpg"
+      }
+    ]
+  },
+  "北京": {
+    "start": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/indexch.htm",
+    "visited": [
+      "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/indexch.htm",
+      "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/left.htm"
+    ],
+    "industrial_tables": [
+      {
+        "title": "4-5 工业生产者出厂价格及购进价格指数(2000-2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C0405.jpg"
+      },
+      {
+        "title": "4-6 工业生产者出厂价格指数",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C0406.jpg"
+      },
+      {
+        "title": "4-7 工业生产者出厂价格指数(按行业分)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C0407.jpg"
+      },
+      {
+        "title": "4-8 工业生产者购进价格指数",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C0408.jpg"
+      },
+      {
+        "title": "7-17 分行业规模以上工业用水量情况",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C0717.jpg"
+      },
+      {
+        "title": "十二、工业",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/ge12.jpg"
+      },
+      {
+        "title": "12-1 规模以上工业总产值(1984-2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1201.jpg"
+      },
+      {
+        "title": "12-2 规模以上工业企业主要经济指标(1978-2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1202.jpg"
+      },
+      {
+        "title": "12-3 规模以上工业产品产量(1978-2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1203.jpg"
+      },
+      {
+        "title": "12-4 规模以上工业企业主要经济指标(2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1204.jpg"
+      },
+      {
+        "title": "12-5 分行业规模以上工业企业主要经济指标(2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1205.jpg"
+      },
+      {
+        "title": "12-6 分行业规模以上国有控股工业企业主要经济指标(2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1206.jpg"
+      },
+      {
+        "title": "12-7 分行业规模以上港澳台及外商投资工业企业主要经济指标(2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1207.jpg"
+      },
+      {
+        "title": "12-8 分行业规模以上大中型工业企业主要经济指标(2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1208.jpg"
+      },
+      {
+        "title": "12-9 规模以上工业企业主要效益指标(2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1209.jpg"
+      },
+      {
+        "title": "12-10 规模以上工业企业主要工业产品生产能力",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1210.jpg"
+      },
+      {
+        "title": "12-11 规模以上工业主要产品产量",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1211.jpg"
+      },
+      {
+        "title": "12-13 规模以上工业战略性新兴产业总产值",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1213.jpg"
+      },
+      {
+        "title": "19-4 规模以上工业企业研究与试验发展(R&D)活动基本情况(2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1904.jpg"
+      },
+      {
+        "title": "19-5 规模以上工业企业研究与试验发展(R&D)及相关活动情况(按行业分)(2024年)",
+        "url": "https://nj.tjj.beijing.gov.cn/nj/main/2025-tjnj/zk/e/html/C1905.jpg"
+      }
+    ]
+  },
+  "贵州": {
+    "start": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/indexch.htm",
+    "visited": [
+      "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/indexch.htm",
+      "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/left.htm"
+    ],
+    "industrial_tables": [
+      {
+        "title": "规模以上工业总产值",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/tu12.jpg"
+      },
+      {
+        "title": "9-2 工业生产者出厂价格分类指数",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/09-02.jpg"
+      },
+      {
+        "title": "9-3 工业生产者购进价格指数",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/09-03.jpg"
+      },
+      {
+        "title": "14-1 规模以上工业企业单位数",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-01.jpg"
+      },
+      {
+        "title": "14-2 按行业分规模以上工业企业单位数",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-02.jpg"
+      },
+      {
+        "title": "14-3 规模以上工业增加值比重",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-03.jpg"
+      },
+      {
+        "title": "14-4 规模以上分行业工业增加值比重",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-04.jpg"
+      },
+      {
+        "title": "14-5 规模以上工业总产值",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-05.jpg"
+      },
+      {
+        "title": "14-6 按行业分规模以上工业总产值",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-06.jpg"
+      },
+      {
+        "title": "14-7 规模以上工业企业主要经济指标",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-07.jpg"
+      },
+      {
+        "title": "14-8 大中型工业企业主要经济指标",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-08.jpg"
+      },
+      {
+        "title": "14-9 规模以上工业主要产品产量",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-09.jpg"
+      },
+      {
+        "title": "14-10 规模以上工业企业主要经济指标(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-10.jpg"
+      },
+      {
+        "title": "14-11 规模以上工业企业分行业主要经济指标(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-11.jpg"
+      },
+      {
+        "title": "14-12 规模以上国有控股工业企业主要经济指标(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-12.jpg"
+      },
+      {
+        "title": "14-13 规模以上集体工业企业主要经济指标(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-13.jpg"
+      },
+      {
+        "title": "14-14 规模以上外商投资和港澳台商投资工业企业主要经济指标(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-14.jpg"
+      },
+      {
+        "title": "14-15 规模以上工业企业主要经济效益指标(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-15.jpg"
+      },
+      {
+        "title": "14-16 规模以上国有控股工业企业主要经济效益指标(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-16.jpg"
+      },
+      {
+        "title": "14-17 规模以上集体工业企业主要经济效益指标(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-17.jpg"
+      },
+      {
+        "title": "14-18 大中型工业企业主要经济指标占全省规模以上工业比重(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-18.jpg"
+      },
+      {
+        "title": "14-19 规模以上大中型工业企业分行业主要经济指标(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-19.jpg"
+      },
+      {
+        "title": "14-20 规模以上工业用工人数(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-20.jpg"
+      },
+      {
+        "title": "14-22 历年工业增加值增长速度",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-22.jpg"
+      },
+      {
+        "title": "14-23 历年规模以上工业主要经济指标",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/14-23.jpg"
+      },
+      {
+        "title": "21-3 规模以上工业企业科技活动",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/21-03.jpg"
+      },
+      {
+        "title": "21-4 规模以上工业企研究与试验发展(R&D)活动及专利情况(2024年)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/21-04.jpg"
+      },
+      {
+        "title": "21-5 规模以上工业企业新产品开发及生产情况(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/21-05.jpg"
+      },
+      {
+        "title": "25-18 各市(州)规模以上工业增加值增速",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-18.jpg"
+      },
+      {
+        "title": "25-19 各市(州)规模以上工业企业主要工业产品产量(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-19.jpg"
+      },
+      {
+        "title": "25-38 各县(市、区、特区)规模以上工业增加值增速",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/25-38.jpg"
+      },
+      {
+        "title": "26-4 全国及各省(区、市)主要工业产品产量(2024)",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/html/26-04.jpg"
+      }
+    ]
+  },
+  "广西": {
+    "start": "https://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/indexch.htm",
+    "visited": [
+      "https://tjj.gxzf.gov.cn/tjsj/tjnj/material/tjnj20200415/2025/indexch.htm"
+    ],
+    "industrial_tables": []
+  }
+}

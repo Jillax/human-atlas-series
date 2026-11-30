@@ -1,0 +1,417 @@
+[
+  {
+    "province": "北京",
+    "url": "https://tjj.beijing.gov.cn/tjsj_31433/tjnj_31441/bjtjnj_31442/",
+    "status": 403,
+    "final_url": "https://tjj.beijing.gov.cn/tjsj_31433/tjnj_31441/bjtjnj_31442/",
+    "candidates": [],
+    "frames": []
+  },
+  {
+    "province": "天津",
+    "url": "https://stats.tj.gov.cn/tjsj_52032/tjnj/",
+    "status": 200,
+    "final_url": "https://stats.tj.gov.cn/tjsj_52032/tjnj/",
+    "candidates": [
+      {
+        "title": "2025年天津统计年鉴",
+        "url": "https://stats.tj.gov.cn/nianjian/2025nj/zk/indexch.htm"
+      },
+      {
+        "title": "2024年天津统计年鉴",
+        "url": "https://stats.tj.gov.cn/nianjian/2024nj/zk/indexch.htm"
+      }
+    ],
+    "frames": []
+  },
+  {
+    "province": "河北",
+    "url": "http://tjj.hebei.gov.cn/hbstjj/sj/sjcx/tjnj/",
+    "status": 200,
+    "final_url": "https://tjj.hebei.gov.cn/hbstjj/sj/sjcx/tjnj/",
+    "candidates": [
+      {
+        "title": "河北统计年鉴—2025",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/indexch.htm"
+      },
+      {
+        "title": "河北统计年鉴—2024",
+        "url": "https://tjj.hebei.gov.cn/hbstjj/tjnj/2024/zk/indexch.htm"
+      }
+    ],
+    "frames": []
+  },
+  {
+    "province": "山西",
+    "url": "https://tjj.shanxi.gov.cn/sxsj-show/yearData",
+    "status": 200,
+    "final_url": "https://tjj.shanxi.gov.cn/sxsj-show/yearData",
+    "candidates": [
+      {
+        "title": "山西省2025年统计年鉴 上传时间:2026-01-08",
+        "url": "https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2025/zk/indexch.htm"
+      },
+      {
+        "title": "山西省2024年统计年鉴 上传时间:2025-03-03",
+        "url": "http://tjj.shanxi.gov.cn/tjsj/tjnj/nj2024/zk/indexch.htm"
+      }
+    ],
+    "frames": []
+  },
+  {
+    "province": "内蒙古",
+    "url": "https://tj.nmg.gov.cn/datashow/pubmgr/publishmanage.htm?m=queryPubData&procode=0003&cmenu=A017",
+    "status": 200,
+    "final_url": "https://tj.nmg.gov.cn/datashow/pubmgr/publishmanage.htm?m=queryPubData&procode=0003&cmenu=A017",
+    "candidates": [
+      {
+        "title": "2025",
+        "url": "https://tj.nmg.gov.cn/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=37804&prefix=cbw"
+      },
+      {
+        "title": "2004",
+        "url": "https://tj.nmg.gov.cn/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2025"
+      }
+    ],
+    "frames": []
+  },
+  {
+    "province": "辽宁",
+    "url": "https://tjj.ln.gov.cn/tjj/tjsj/tjnj/index.shtml",
+    "status": 200,
+    "final_url": "https://tjj.ln.gov.cn/tjj/tjsj/tjnj/index.shtml",
+    "candidates": [
+      {
+        "title": "辽宁省2025年全国1%人口抽样调查",
+        "url": "https://tjj.ln.gov.cn/tjj/tjgz/gdzt/lns2025nqgrkcydc/index.shtml"
+      },
+      {
+        "title": "最新消息",
+        "url": "https://tjj.ln.gov.cn/tjj/tjgz/gdzt/lns2025nqgrkcydc/zxxx/index.shtml"
+      },
+      {
+        "title": "文件通知",
+        "url": "https://tjj.ln.gov.cn/tjj/tjgz/gdzt/lns2025nqgrkcydc/wjtz/index.shtml"
+      },
+      {
+        "title": "调查动态",
+        "url": "https://tjj.ln.gov.cn/tjj/tjgz/gdzt/lns2025nqgrkcydc/dcdt/index.shtml"
+      },
+      {
+        "title": "答疑解惑",
+        "url": "https://tjj.ln.gov.cn/tjj/tjgz/gdzt/lns2025nqgrkcydc/dyjh/index.shtml"
+      },
+      {
+        "title": "下载中心",
+        "url": "https://tjj.ln.gov.cn/tjj/tjgz/gdzt/lns2025nqgrkcydc/xzzx/index.shtml"
+      },
+      {
+        "title": "2025年辽宁省统计年鉴",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2025/indexch.htm"
+      },
+      {
+        "title": "2024年辽宁省统计年鉴",
+        "url": "https://tjj.ln.gov.cn/tjj/tjsj/otherpages/2024/indexch.htm"
+      }
+    ],
+    "frames": []
+  },
+  {
+    "province": "吉林",
+    "url": "https://tjj.jl.gov.cn/tjsj/tjnj/",
+    "status": 200,
+    "final_url": "https://tjj.jl.gov.cn/tjsj/tjnj/",
+    "candidates": [
+      {
+        "title": "2025年统计年鉴",
+        "url": "http://tjj.jl.gov.cn/tjsj/tjnj/2025/"
+      },
+      {
+        "title": "2024年统计年鉴",
+        "url": "http://tjj.jl.gov.cn/tjsj/tjnj/2024/"
+      }
+    ],
+    "frames": [
+      "https://tjj.jl.gov.cn/qt/wzdb/"
+    ]
+  },
+  {
+    "province": "黑龙江",
+    "url": "https://tjj.hlj.gov.cn/tjjnianjian/2025/zk/indexch.htm",
+    "status": 403,
+    "final_url": "https://tjj.hlj.gov.cn/tjjnianjian/2025/zk/indexch.htm",
+    "candidates": [],
+    "frames": []
+  },
+  {
+    "province": "上海",
+    "url": "https://tjj.sh.gov.cn/tjnj/20260302/ab5e54f645fd4184b9e9c3aeef8a1c6c.html",
+    "status": 403,
+    "final_url": "https://tjj.sh.gov.cn/tjnj/20260302/ab5e54f645fd4184b9e9c3aeef8a1c6c.html",
+    "candidates": [],
+    "frames": []
+  },
+  {
+    "province": "江苏",
+    "url": "https://tj.jiangsu.gov.cn/col/col93166/index.html",
+    "status": 403,
+    "final_url": "https://tj.jiangsu.gov.cn/col/col93166/index.html",
+    "candidates": [],
+    "frames": []
+  },
+  {
+    "province": "浙江",
+    "url": "https://tjj.zj.gov.cn/col/col1525563/index.html",
+    "status": 200,
+    "final_url": "https://tjj.zj.gov.cn/col/col1525563/index.html",
+    "candidates": [],
+    "frames": []
+  },
+  {
+    "province": "安徽",
+    "url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjnj/index.html",
+    "status": 403,
+    "final_url": "https://tjj.ah.gov.cn/ssah/qwfbjd/tjnj/index.html",
+    "candidates": [],
+    "frames": []
+  },
+  {
+    "province": "福建",
+    "url": "https://tjj.fujian.gov.cn/xxgk/ndsj/",
+    "status": 200,
+    "final_url": "https://tjj.fujian.gov.cn/xxgk/ndsj/",
+    "candidates": [
+      {
+        "title": "福建统计年鉴2025年",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2025/zk/indexch.htm"
+      },
+      {
+        "title": "福建统计年鉴2024年",
+        "url": "https://tjj.fujian.gov.cn/tongjinianjian/dz2024/indexch.htm"
+      }
+    ],
+    "frames": []
+  },
+  {
+    "province": "江西",
+    "url": "https://tjj.jiangxi.gov.cn/jxstjj/col/col38595/index.html",
+    "error": "HTTPSConnectionPool(host='tjj.jiangxi.gov.cn', port=443): Max retries exceeded with url: /jxstjj/col/col38595/index.html (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGO"
+  },
+  {
+    "province": "山东",
+    "url": "http://tjj.shandong.gov.cn/col/col6279/index.html",
+    "status": 200,
+    "final_url": "http://tjj.shandong.gov.cn/col/col6279/index.html",
+    "candidates": [],
+    "frames": [
+      "http://tjj.shandong.gov.cn/module/visitcount/visit.jsp?type=2&i_webid=15&i_columnid=6279"
+    ]
+  },
+  {
+    "province": "河南",
+    "url": "https://tjj.henan.gov.cn/tjfw/tjcbw/tjnj/",
+    "status": 200,
+    "final_url": "https://tjj.henan.gov.cn/tjfw/tjcbw/tjnj/",
+    "candidates": [
+      {
+        "title": "统计年鉴2025",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2025/zk/indexch.htm"
+      },
+      {
+        "title": "统计年鉴2024",
+        "url": "https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2024nj/zk/indexch.htm"
+      }
+    ],
+    "frames": []
+  },
+  {
+    "province": "湖北",
+    "url": "https://tjj.hubei.gov.cn/tjsj/sjkscx/tjnj/qstjnj/",
+    "status": 412,
+    "final_url": "https://tjj.hubei.gov.cn/tjsj/sjkscx/tjnj/qstjnj/",
+    "candidates": [],
+    "frames": []
+  },
+  {
+    "province": "湖南",
+    "url": "https://tjj.hunan.gov.cn/hntj/tjfx/hntjnj/index.html",
+    "error": "HTTPSConnectionPool(host='tjj.hunan.gov.cn', port=443): Max retries exceeded with url: /hntj/tjfx/hntjnj/index.html (Caused by SSLError(SSLError(1, '[SSL: BAD_ECPOINT] bad ecpoint "
+  },
+  {
+    "province": "广东",
+    "url": "https://stats.gd.gov.cn/gdtjnj/index.html",
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+    "province": "广西",
+    "url": "http://tjj.gxzf.gov.cn/tjsj/tjnj/",
+    "status": 200,
+    "final_url": "http://tjj.gxzf.gov.cn/tjsj/tjnj/",
+    "candidates": [
+      {
+        "title": "2025年",
+        "url": "http://tjj.gxzf.gov.cn//tjsj/tjnj/material/tjnj20200415/2025/indexch.htm"
+      }
+    ],
+    "frames": []
+  },
+  {
+    "province": "海南",
+    "url": "https://stats.hainan.gov.cn/tjj/tjsu/ndsj/",
+    "status": 200,
+    "final_url": "https://stats.hainan.gov.cn/tjj/tjsu/ndsj/",
+    "candidates": [],
+    "frames": [
+      "https://stats.hainan.gov.cn/tjj/tjsu/ndsj/2025/18gb_list.html"
+    ]
+  },
+  {
+    "province": "重庆",
+    "url": "https://tjj.cq.gov.cn/zwgk_233/tjnj/",
+    "status": 200,
+    "final_url": "https://tjj.cq.gov.cn/zwgk_233/tjnj/",
+    "candidates": [
+      {
+        "title": "2025重庆统计年鉴",
+        "url": "javascript:void(0)"
+      },
+      {
+        "title": "2024重庆统计年鉴",
+        "url": "javascript:void(0)"
+      },
+      {
+        "title": "50011202501701号",
+        "url": "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=50011202501701"
+      },
+      {
+        "title": "",
+        "url": "http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=50011202501701"
+      }
+    ],
+    "frames": []
+  },
+  {
+    "province": "四川",
+    "url": "https://tjj.sc.gov.cn/scstjj/c112132/pic_list.shtml",
+    "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
+  {
+    "province": "贵州",
+    "url": "https://hgk.guizhou.gov.cn/publish/tj/index.html",
+    "status": 200,
+    "final_url": "https://hgk.guizhou.gov.cn/publish/tj/index.html",
+    "candidates": [
+      {
+        "title": "2025年",
+        "url": "https://hgk.guizhou.gov.cn/publish/tj/2025/zk/indexch.htm"
+      }
+    ],
+    "frames": []
+  },
+  {
+    "province": "云南",
+    "url": "https://stats.yn.gov.cn/List22.aspx",
+    "status": 404,
+    "final_url": "https://stats.yn.gov.cn/List22.aspx",
+    "candidates": [],
+    "frames": []
+  },
+  {
+    "province": "陕西",
+    "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/",
+    "status": 200,
+    "final_url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/",
+    "candidates": [
+      {
+        "title": "2025年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/sxtjnj/index.html?2025"
+      },
+      {
+        "title": "2012年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250512_3517191.html"
+      },
+      {
+        "title": "2011年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519614.html"
+      },
+      {
+        "title": "2010年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519612.html"
+      },
+      {
+        "title": "2009年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519610.html"
+      },
+      {
+        "title": "2008年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250520_3520559.html"
+      },
+      {
+        "title": "2007年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519609.html"
+      },
+      {
+        "title": "2006年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519603.html"
+      },
+      {
+        "title": "2005年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519602.html"
+      },
+      {
+        "title": "2004年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519601.html"
+      },
+      {
+        "title": "2003年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519598.html"
+      },
+      {
+        "title": "2002年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519597.html"
+      },
+      {
+        "title": "2001年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519594.html"
+      },
+      {
+        "title": "2000年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519593.html"
+      },
+      {
+        "title": "1999年",
+        "url": "https://tjj.shaanxi.gov.cn/tjsj/ndsj/tjnj/202505/t20250516_3519587.html"
+      }
+    ],
+    "frames": []
+  },
+  {
+    "province": "甘肃",
+    "url": "https://tjj.gansu.gov.cn/tjj/c109464/info_disp.shtml",
+    "status": 412,
+    "final_url": "https://tjj.gansu.gov.cn/tjj/c109464/info_disp.shtml",
+    "candidates": [],
+    "frames": []
+  },
+  {
+    "province": "青海",
+    "url": "http://tjj.qinghai.gov.cn/tjData/qhtjnj/",
+    "status": 412,
+    "final_url": "http://tjj.qinghai.gov.cn/tjData/qhtjnj/",
+    "candidates": [],
+    "frames": []
+  },
+  {
+    "province": "宁夏",
+    "url": "https://nxdata.com.cn/publish.htm?cn=G01",
+    "error": "HTTPSConnectionPool(host='nxdata.com.cn', port=443): Max retries exceeded with url: /publish.htm?cn=G01 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF "
+  },
+  {
+    "province": "新疆（注：有《2021新疆》，没有发现后续年份的。）",
+    "url": "https://tjj.xinjiang.gov.cn/tjj/tjnj/jump.shtml",
+    "status": 200,
+    "final_url": "https://tjj.xinjiang.gov.cn/tjj/tjnj/jump.shtml",
+    "candidates": [],
+    "frames": []
+  }
+]

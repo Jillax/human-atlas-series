@@ -1,0 +1,951 @@
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+	
+	<title></title>
+
+
+
+
+
+
+
+<meta name="author" content="北京华通人商用信息有限公司"/>
+<meta name=viewport content="width=1200,maximum-scale=1,user-scalable=no">
+<link rel="shortcut icon" href="/datashow/images/favourite.ico" />
+<link rel="stylesheet" type="text/css" href="/datashow/css/bootstrap-reset.css" />
+<link rel="stylesheet" type="text/css" href="/datashow/css/main.css" />
+<link rel="stylesheet" type="text/css" href="/datashow/css/main_nm.css" />
+<link rel="stylesheet" type="text/css" href="/datashow/css/zTreeStyle.css" />
+<script type="text/javascript" src="/datashow/js/lib/sea.js?v=1.0"></script>
+<script id="cfgjs" type="text/javascript" base="/datashow" src="/datashow/js/config/seed.js?v=1.0"></script>
+<link rel="stylesheet" type="text/css" href="/datashow/css/nav-tabs.css" />
+<link rel="stylesheet" type="text/css" href="/datashow/css/infor.css">
+<style type="text/css">
+
+.publishItemList {
+	padding: 20px 0;
+}
+
+.publishItemList .line {
+	float: left;
+	padding: 3px;
+	margin: 5px;
+	background: url(/datashow/images/publishline.png);
+}
+.publishItemList .item {
+	padding: 5px 8px;
+	background: #fff;
+	float:left;
+}
+
+</style>
+</head>
+<body>
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+    document.title="内蒙古统计综合数据平台";
+</script>
+<style>
+	.pub-header .logo{
+		height: 71px;
+	    background-size: contain;
+	    margin-left: 10px;
+	}
+    .submenu {
+        position: absolute;
+        width: 100% !important;
+        background: #8079fb;
+        z-index: 99;
+        left: 0px;
+        right: 0px;
+        top: 40px;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        display: none;
+    }
+
+    .submenu-t {
+        width: 100%;
+        padding: 0 63px;
+        margin: 0 auto;
+        background: none;
+        border: none;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .submenu-t ul {
+        list-style: none;
+        margin-left: 0;
+        padding-left: 0;
+        height: 90%;
+        width: 100%;
+    }
+
+    .submenu-f {
+        width: calc(100%/ 6);
+        float: left;
+        padding: 15px 0;
+        margin-right: 20px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .submenu-f>ul {
+        border-left: none;
+    }
+    .submenu-f .glyphicon {
+        display: none;
+    }
+    .submenu-f > a {
+        text-align: left;
+        line-height: 20px;
+        font-size: 14px;
+        color: #fff !important;
+        margin-bottom: 0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: block;
+        text-decoration: none;
+        letter-spacing: 1px;
+    }
+
+    .submenu-f > a[href="javascript:;"] {
+        color: rgb(37,60,83) !important;
+        margin-bottom: 10px;
+        cursor: default;
+        font-weight: bold;
+    }
+
+    .submenu-f i {
+        display: inline-block;
+        width: 20px;
+        margin-right: 5px;
+        font-size: 20px;
+    }
+
+    .submenu-f li a {
+        display: block;
+        text-align: left;
+        font-size: 12px;
+        color: #ffffff !important;
+        line-height: 30px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        text-decoration: none;
+        margin-bottom: 0px;
+    }
+
+    .submenu-f li a:hover {
+        color: #ff8a4b !important;
+    }
+
+    .topnav>ul {
+        margin-left: 16px !important;
+    }
+
+    .topnav .nav>li {
+        margin-left: 28px !important;
+    }
+
+    .topnav>.navbar-nav>li {
+        position: relative !important;
+    }
+</style>
+
+<div id="tops" class="pub-header">
+    <div class="page-container">
+        <div class="header-top clearfix">
+            <a class="logo" href="/datashow/index.htm">内蒙古数据</a>
+            <span class="logotext">内蒙古统计综合数据平台</span>
+            <div class="search-box">
+                <form action="/datashow/search.htm" method="get">
+                    <span class="search-logo"></span>
+                    <div class="input-box">
+                        <input type="text" class="search-input" name="s"
+                               placeholder="请输入数据" autocomplete="off" maxlength="60">
+                        <button type="submit"></button>
+                    </div>
+                </form>
+                <div class="searchList">
+                    <ul>
+                        
+                        <li><a href="/datashow/search/searchdata.htm?key=%e6%80%bb%e4%ba%ba%e5%8f%a3">总人口</a></li>
+                        <li><a href="/datashow/search/searchdata.htm?key=%e7%a4%be%e4%bc%9a%e6%b6%88%e8%b4%b9%e5%93%81%e9%9b%b6%e5%94%ae%e6%80%bb%e9%a2%9d">社会消费品零售总额</a></li>
+                        <li><a href="/datashow/search/searchdata.htm?key=%e7%b2%ae%e9%a3%9f%e4%ba%a7%e9%87%8f">粮食产量</a></li>
+                        <li><a href="/datashow/search/searchdata.htm?key=%e7%89%9b%e5%a5%b6%e4%ba%a7%e9%87%8f">牛奶产量</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="userlogin">
+                
+            </div>
+        </div>
+        <div class="topnav">
+            
+            <ul class="nav navbar-nav">
+                
+
+
+
+
+
+
+
+	<li 
+		class="active" >
+		
+			<a target="" href="/datashow/index.htm">首页</a>
+		
+		
+	</li>
+
+	<li 
+		 >
+		
+		
+			<a target="" href="javascript:;" class="dropdown-toggle" data-toggle="dropdown">全区数据<span class="caret"></span></a>
+			<ul class="dropdown-menu">
+				
+				
+
+
+
+
+
+
+
+	<li 
+		 >
+		
+			<a target="" href="/datashow/easyquery/easyquery.htm?cn=A0101">月度数据</a>
+		
+		
+	</li>
+
+	<li 
+		 >
+		
+			<a target="" href="/datashow/easyquery/easyquery.htm?cn=A0102">季度数据</a>
+		
+		
+	</li>
+
+	<li 
+		 >
+		
+			<a target="" href="/datashow/easyquery/easyquery.htm?cn=A0103">年度数据</a>
+		
+		
+	</li>
+
+			</ul>
+		
+	</li>
+
+	<li 
+		 >
+		
+		
+			<a target="" href="javascript:;" class="dropdown-toggle" data-toggle="dropdown">盟市数据<span class="caret"></span></a>
+			<ul class="dropdown-menu">
+				
+				
+
+
+
+
+
+
+
+	<li 
+		 >
+		
+			<a target="" href="/datashow/easyquery/easyquery.htm?cn=B0101">月度数据</a>
+		
+		
+	</li>
+
+	<li 
+		 >
+		
+			<a target="" href="/datashow/easyquery/easyquery.htm?cn=B0102">季度数据</a>
+		
+		
+	</li>
+
+	<li 
+		 >
+		
+			<a target="" href="/datashow/easyquery/easyquery.htm?cn=B0103">年度数据</a>
+		
+		
+	</li>
+
+			</ul>
+		
+	</li>
+
+	<li 
+		 >
+		
+		
+			<a target="" href="javascript:;" class="dropdown-toggle" data-toggle="dropdown">旗县数据
+<span class="caret"></span></a>
+			<ul class="dropdown-menu">
+				
+				
+
+
+
+
+
+
+
+	<li 
+		 >
+		
+			<a target="" href="/datashow/easyquery/easyquery.htm?cn=D0101">旗县数据
+</a>
+		
+		
+	</li>
+
+			</ul>
+		
+	</li>
+
+	<li 
+		 >
+		
+			<a target="" href="/datashow/quick/QuickShowAct.htm?cn=G01">快速查询</a>
+		
+		
+	</li>
+
+	<li 
+		 >
+		
+			<a target="" href="/datashow/pubmgr/publishmanage.htm?m=queryPubData&procode=0003&cn=A017">出版物
+</a>
+		
+		
+	</li>
+
+            </ul>
+        </div>
+    </div>
+</div>
+	<div class="bg1"></div>
+	<input type="hidden" id="initTreePara" value="0003" />
+	<input type="hidden" id="procode" value="0003" />
+	<input type="hidden" id="searchPara" value="" />
+	<div class="container-fluid" id="mainpanel">
+		<div class="col-md-2 left-panel">
+			<div class="panel tree-panel">
+				<div class="panel-heading">
+					<span class="glyphicon glyphicon-list"></span> 节点树
+				</div>
+			</div>
+			<ul id="treeDemo" class="ztree ztree-margin"></ul>
+		</div>
+		<div class="col-md-10 right-panel">
+			<div class="J_zbmgr_data_table">
+				
+
+
+
+
+
+
+<input type="hidden" id="top" value="" />
+<input type="hidden" id="bottom" value="" />
+
+	<div class="conpanel">
+		<div class="pull-l ">
+			<img class="conimg" src="/files_pub/publish//df529c6daa6843359af055c5553e3a6b/df529c6daa6843359af055c5553e3a6b.jpg" />
+		</div>
+		<div class="panel panel-default pull-r">
+			<div class="panel-header clearfix">
+				<div class="toolbar-left">统计年鉴</div>
+			</div>
+			<div class="panel-body">
+				<div class="itemo">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;《内蒙古统计年鉴》是一部按年度连续出版的大型统计资料书。本年鉴通过大量的统计数据，全面反映了内蒙古经济社会和科技发展变化情况，是国内外各界人士了解内蒙古、认识内蒙古的重要统计资料工具书</div>
+
+				<div style="overflow: hidden" class="publishItemList">
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=37804&prefix=cbw" class="J_opr_edit">2025</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=34456&prefix=cbw" class="J_opr_edit">2024</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=28837&prefix=cbw" class="J_opr_edit">2023</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=27270&prefix=cbw" class="J_opr_edit">2022</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=21704&prefix=cbw" class="J_opr_edit">2021</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=19604&prefix=cbw" class="J_opr_edit">2020</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=13405&prefix=cbw" class="J_opr_edit">2019</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=14405&prefix=cbw" class="J_opr_edit">2018</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=14406&prefix=cbw" class="J_opr_edit">2017</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=14404&prefix=cbw" class="J_opr_edit">2016</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=14407&prefix=cbw" class="J_opr_edit">2015</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2012" class="J_opr_edit">2014</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2015" class="J_opr_edit">2013</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2016" class="J_opr_edit">2012</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2017&prefix=cbw" class="J_opr_edit">2011</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2018" class="J_opr_edit">2009</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=24270&prefix=cbw" class="J_opr_edit">2010</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2013" class="J_opr_edit">2008</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2019" class="J_opr_edit">2007</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2020&prefix=cbw" class="J_opr_edit">2006</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2021" class="J_opr_edit">2005</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2025" class="J_opr_edit">2004</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2022" class="J_opr_edit">2003</a>
+									
+								
+							</div>
+						</div>
+					
+						<div class="line">
+							<div class="item">
+								
+									
+									
+										<a target="_blank" href="/datashow/pubmgr/publishmanage.htm?m=iframePublish&cn=A017&url=/datashowmgr/content/ContentShow.htm?code=2023" class="J_opr_edit">2002</a>
+									
+								
+							</div>
+						</div>
+					
+				</div>
+				<div class="itemo"></div>
+			</div>
+		</div>
+	</div>
+
+<div class="toolbar-right">
+	<ul class="pagination J_zbmgr_pagination"><li class="disabled"><span>首页</span></li><li class="disabled"><span>上一页</span></li><li class="active"><span>1</span></li><li class="disabled"><span>下一页</span></li><li class="disabled"><span>末页,共1页</span></li></ul>
+</div>
+			</div>
+		</div>
+	</div>
+	<div class="sidebar"></div>
+	<div class="common-tips"></div>
+	
+
+
+
+
+
+
+<link rel="stylesheet" type="text/css" href="/datashow/css/footer.css" />
+<div class="footer_box">
+    <div class="footer_main">
+        <ul class="yqlj_box" ergodic="view" aria-label="友情链接视窗区">
+            <li style="margin-left: 0;"><a style="text-align:center;" href="http://www.gov.cn/">中国政府网</a></li>
+            <li><a style="text-align:center;" href="http://www.stats.gov.cn/">国家统计局</a></li>
+            <li><a style="text-align:center;" href="http://www.nmg.gov.cn/">内蒙古自治区人民政府</a></li>
+
+            <li>
+                <div class="l_yqlj_box">
+                    <span>各省市统计局</span>
+                    <!-- <img src="/datashow/images/footer/footer1.png" alt=""> -->
+                </div>
+                <div class="l_yqzz l_yqzz2">
+                    
+                        <a href="http://tjj.beijing.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.beijing.gov.cn/" target="_blank">北京统计局</a>
+                        
+                    
+                        <a href="http://stats.tj.gov.cn/" target="_blank">
+                            </a><a href="http://stats.tj.gov.cn/" target="_blank">天津统计局</a>
+                        
+                    
+                        <a href="http://tjj.hebei.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.hebei.gov.cn/" target="_blank">河北统计局</a>
+                        
+                    
+                        <a href="http://tjj.shanxi.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.shanxi.gov.cn/" target="_blank">山西统计局</a>
+                        
+                    
+                        <a href="http://tjj.ln.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.ln.gov.cn/" target="_blank">辽宁统计局</a>
+                        
+                    
+                        <a href="http://tjj.jl.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.jl.gov.cn/" target="_blank">吉林统计局</a>
+                        
+                    
+                        <a href="http://tjj.hlj.gov.cn" target="_blank">
+                            </a><a href="http://tjj.hlj.gov.cn" target="_blank">黑龙江统计局</a>
+                        
+                    
+                        <a href="http://tjj.sh.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.sh.gov.cn/" target="_blank">上海统计局</a>
+                        
+                    
+                        <a href="http://tj.jiangsu.gov.cn/index.html" target="_blank">
+                            </a><a href="http://tj.jiangsu.gov.cn/index.html" target="_blank">江苏统计局</a>
+                        
+                    
+                        <a href="http://tjj.zj.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.zj.gov.cn/" target="_blank">浙江统计局</a>
+                        
+                    
+                        <a href="http://tjj.ah.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.ah.gov.cn/" target="_blank">安徽统计局</a>
+                        
+                    
+                        <a href="http://tjj.fujian.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.fujian.gov.cn/" target="_blank">福建统计局</a>
+                        
+                    
+                        <a href="http://tjj.jiangxi.gov.cn" target="_blank">
+                            </a><a href="http://tjj.jiangxi.gov.cn" target="_blank">江西统计局</a>
+                        
+                    
+                        <a href="http://tjj.shandong.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.shandong.gov.cn/" target="_blank">山东统计局</a>
+                        
+                    
+                        <a href="http://tjj.henan.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.henan.gov.cn/" target="_blank">河南统计局</a>
+                        
+                    
+                        <a href="http://tjj.hubei.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.hubei.gov.cn/" target="_blank">湖北统计局</a>
+                        
+                    
+                        <a href="http://tjj.hunan.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.hunan.gov.cn/" target="_blank">湖南统计局</a>
+                        
+                    
+                        <a href="http://stats.gd.gov.cn/" target="_blank">
+                            </a><a href="http://stats.gd.gov.cn/" target="_blank">广东统计局</a>
+                        
+                    
+                        <a href="http://tjj.gxzf.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.gxzf.gov.cn/" target="_blank">广西统计局</a>
+                        
+                    
+                        <a href="http://stats.hainan.gov.cn/tjj/index.html" target="_blank">
+                            </a><a href="http://stats.hainan.gov.cn/tjj/index.html" target="_blank">海南统计局</a>
+                        
+                    
+                        <a href="http://tjj.cq.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.cq.gov.cn/" target="_blank">重庆统计局</a>
+                        
+                    
+                        <a href="http://tjj.sc.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.sc.gov.cn/" target="_blank">四川统计局</a>
+                        
+                    
+                        <a href="http://stjj.guizhou.gov.cn/" target="_blank">
+                            </a><a href="http://stjj.guizhou.gov.cn/" target="_blank">贵州统计局</a>
+                        
+                    
+                        <a href="http://stats.yn.gov.cn/" target="_blank">
+                            </a><a href="http://stats.yn.gov.cn/" target="_blank">云南统计局</a>
+                        
+                    
+                        <a href="http://tjj.shaanxi.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.shaanxi.gov.cn/" target="_blank">陕西统计局</a>
+                        
+                    
+                        <a href="http://tjj.gansu.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.gansu.gov.cn/" target="_blank">甘肃统计局</a>
+                        
+                    
+                        <a href="http://tjj.qinghai.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.qinghai.gov.cn/" target="_blank">青海统计局</a>
+                        
+                    
+                        <a href="http://tjj.xizang.gov.cn/" target="_blank">
+                            </a><a href="http://tjj.xizang.gov.cn/" target="_blank">西藏统计局</a>
+                        
+                    
+                        <a href="http://tj.nx.gov.cn/" target="_blank">
+                            </a><a href="http://tj.nx.gov.cn/" target="_blank">宁夏统计局</a>
+                        
+                    
+                        <a href="http://tjj.xinjiang.gov.cn" target="_blank">
+                            </a><a href="http://tjj.xinjiang.gov.cn" target="_blank">新疆统计局</a>
+                        
+                    
+                        <a href="https://www.dsec.gov.mo/zh-MO/" target="_blank">
+                            </a><a href="https://www.dsec.gov.mo/zh-MO/" target="_blank">澳门统计局</a>
+                        
+                    
+                        <a href="https://www.censtatd.gov.hk/sc/" target="_blank">
+                            </a><a href="https://www.censtatd.gov.hk/sc/" target="_blank">香港统计局</a>
+                        
+                    
+                </div>
+            </li>
+            <li>
+                <div class="l_yqlj_box">
+                    <span>各盟市统计局</span>
+                    <!-- <img src="/datashow/images/footer/footer1.png" alt=""> -->
+                </div>
+                <div class="l_yqzz l_yqzz2">
+                    
+                        <a href="http://tjj.huhhot.gov.cn" target="_blank">
+                            </a><a href="http://tjj.huhhot.gov.cn" target="_blank">呼和浩特市</a>
+                        
+                    
+                        <a href="http://tjj.baotou.gov.cn" target="_blank">
+                            </a><a href="http://tjj.baotou.gov.cn" target="_blank">包头市</a>
+                        
+                    
+                        <a href="http://tjj.hlbe.gov.cn" target="_blank">
+                            </a><a href="http://tjj.hlbe.gov.cn" target="_blank">呼伦贝尔市</a>
+                        
+                    
+                        <a href="http://tjj.xam.gov.cn" target="_blank">
+                            </a><a href="http://tjj.xam.gov.cn" target="_blank">兴安盟</a>
+                        
+                    
+                        <a href="http://tjj.tongliao.gov.cn" target="_blank">
+                            </a><a href="http://tjj.tongliao.gov.cn" target="_blank">通辽市</a>
+                        
+                    
+                        <a href="http://tjj.chifeng.gov.cn" target="_blank">
+                            </a><a href="http://tjj.chifeng.gov.cn" target="_blank">赤峰市</a>
+                        
+                    
+                        <a href="http://tjj.xlgl.gov.cn" target="_blank">
+                            </a><a href="http://tjj.xlgl.gov.cn" target="_blank">锡林郭勒盟</a>
+                        
+                    
+                        <a href="http://tjj.wulanchabu.gov.cn" target="_blank">
+                            </a><a href="http://tjj.wulanchabu.gov.cn" target="_blank">乌兰察布市</a>
+                        
+                    
+                        <a href="http://tjj.ordos.gov.cn" target="_blank">
+                            </a><a href="http://tjj.ordos.gov.cn" target="_blank">鄂尔多斯市</a>
+                        
+                    
+                        <a href="http://tjj.bynr.gov.cn" target="_blank">
+                            </a><a href="http://tjj.bynr.gov.cn" target="_blank">巴彦淖尔市</a>
+                        
+                    
+                        <a href="http://tjj.wuhai.gov.cn" target="_blank">
+                            </a><a href="http://tjj.wuhai.gov.cn" target="_blank">乌海市</a>
+                        
+                    
+                        <a href="http://tjj.als.gov.cn" target="_blank">
+                            </a><a href="http://tjj.als.gov.cn" target="_blank">阿拉善统计局</a>
+                        
+                    
+                </div>
+            </li>
+
+        </ul>
+        <div class="footer_bottom phoneStyle">
+            <div class="l_footer_leftc">
+                主办单位：内蒙古自治区统计局 <br>
+                地址：内蒙古自治区呼和浩特市新华大街63号1号楼<br>
+                邮编：010055 <br>
+                数据咨询：0471-6611709       网站管理：0471-6945672<br>
+                政府网站标识码：1500000043
+                <!-- <a href="https://beian.miit.gov.cn/">ICP备案：蒙ICP备19004084号-1号</a><br />
+                <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=15010202150851"><img src='./material/images/anBei.png' style="padding-right: 5px;margin-left: 5px;" />蒙公网安备
+                    15010202150851号</a> -->
+            </div>
+        </div>
+        <div class="footer_bottom pcStyle" ergodic="view" aria-label="友情链接视窗区">
+            
+            <div class="footer_listg">
+                <a target="_blank" href="./wzdt/">网站地图</a>
+                <a href="./wzsm/202106/t20210601_1601059.html">网站声明</a>
+                <a href="./lxwm/202106/t20210601_1601061.html">联系我们</a>
+            </div>
+            <div class="fottbotm">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;主办单位：内蒙古自治区统计局&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;地址：内蒙古自治区呼和浩特市新华大街181号1号楼&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;邮编：010055&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;数据咨询：0471-4891709</div>
+            <!-- <div class="l_footer_line"></div> -->
+            <div class="fottbotr dzjg">
+                <div class="l_left_gai" id="l_left_gai">
+                    <a href="http://bszs.conac.cn/sitename?method=show&amp;id=0719E8B52D52698DE053022819AC9468" target="_blank"><img src="/datashow/images/index/logo_dang.png" style="width:79px;"></a>
+                </div>
+                <div class="l_left_jiucuo" id="l_left_jiucuo">
+                    <script id="_jiucuo_" sitecode="1500000043" src="https://zfwzgl.www.gov.cn/exposure/jiucuo.js"></script>
+                </div>
+            </div>
+            <!-- <div class="l_footer_leftc">
+                主办单位：内蒙古自治区统计局 <br>
+                地址：内蒙古自治区呼和浩特市新华大街63号1号楼 邮编：010055 <br>
+数据咨询：0471-6611709       网站管理：0471-6945672  <a style="padding: 5px 15px;background-color: #0765a8; border-radius: 30px;color:#fff">网站支持IPv6</a><br>
+                政府网站标识码：1500000043
+                <script id="_trs_ta_js" src="//ta.trs.cn/c/js/ta.js?mpid=4919" async="async" defer="defer"></script>
+                <a href="https://beian.miit.gov.cn/">ICP备案：蒙ICP备19004084号</a> <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=15010202150851"><img src="/datashow/images/index/logo_gongan.png" style="padding-right: 5px;margin-left: 5px;">蒙公网安备
+                    15010202150851号</a>
+<script type="text/javascript">document.write(unescape("%3Cspan id='cnzz_stat_icon_1280743510'%3E%3C/span%3E%3Cscript src='https://s9.cnzz.com/z_stat.php%3Fid%3D1280743510%26show%3Dpic1' type='text/javascript'%3E%3C/script%3E"));</script><span id="cnzz_stat_icon_1280743510"></span><script src="https://s9.cnzz.com/z_stat.php?id=1280743510&amp;show=pic1" type="text/javascript"></script>
+            </div> -->
+            <!-- <div class="l_footer_line l_footer_line2"></div> -->
+            <!-- <div class="l_footer_rightg" id="l_footer_rightg">
+                
+            </div> -->
+        </div>
+    </div>
+    <div class="footb">
+        <div class="footbl">网站支持IPV6</div>
+        <span>政府网站标识码：1500000043</span>
+        <span><a href="https://beian.miit.gov.cn/" target="_blank">ICP备案号：蒙ICP备19004084号</a> &nbsp;<img src="/datashow/images/index/logo_gongan.png">&nbsp; <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=15010202150851" target="_blank">蒙公网安备&nbsp; 15010202150851号</a></span>
+        <span>此平台数据归内蒙古自治区统计局所有&nbsp;<img src="/datashow/images/footer/cuzz.png"></span>
+    </div>
+</div>
+
+	<script type="text/javascript">
+		seajs.use('/datashow/js/func/publish/conmain');
+	</script>
+</body>
+</html>

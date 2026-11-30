@@ -1,0 +1,2211 @@
+{
+  "_meta": {
+    "batch": "5/5",
+    "fetched_at": "2026-11-28",
+    "rule": "Verified laureate or official-statistic tables only. Two or three nationalities on one person are split equally. A joint award to named people gives each person a full count. UN-system peace prizes are excluded so a headquarters city is not treated as a national research school."
+  },
+  "rolf_schock_logic_philosophy": {
+    "source": "Wikipedia, Rolf Schock Prizes, Logic and Philosophy table, citing the Royal Swedish Academy of Sciences",
+    "source_url": "https://en.wikipedia.org/wiki/Rolf_Schock_Prizes",
+    "window": "1993-2026",
+    "note": "Logic and Philosophy only. Mathematics, visual arts and music are excluded. 2020 Prawitz and Martin-Löf are two Swedish laureates. 2024 Kamp is Germany/Netherlands and Heim is the United States. 2008 Nagel is Yugoslavia/United States. 2026 van Fraassen was awarded in January 2026.",
+    "fetched_at": "2026-11-28",
+    "total_laureates": 18,
+    "laureates": [
+      {
+        "year": 1993,
+        "name": "Willard V. Quine",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1995,
+        "name": "Michael Dummett",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 1997,
+        "name": "Dana S. Scott",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1999,
+        "name": "John Rawls",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2001,
+        "name": "Saul A. Kripke",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2003,
+        "name": "Solomon Feferman",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2005,
+        "name": "Jaakko Hintikka",
+        "cc": [
+          "FI"
+        ]
+      },
+      {
+        "year": 2008,
+        "name": "Thomas Nagel",
+        "cc": [
+          "YU",
+          "US"
+        ]
+      },
+      {
+        "year": 2011,
+        "name": "Hilary Putnam",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2014,
+        "name": "Derek Parfit",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2017,
+        "name": "Ruth Millikan",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2018,
+        "name": "Saharon Shelah",
+        "cc": [
+          "IL"
+        ]
+      },
+      {
+        "year": 2020,
+        "name": "Dag Prawitz",
+        "cc": [
+          "SE"
+        ]
+      },
+      {
+        "year": 2020,
+        "name": "Per Martin-Löf",
+        "cc": [
+          "SE"
+        ]
+      },
+      {
+        "year": 2022,
+        "name": "David Kaplan",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Hans Kamp",
+        "cc": [
+          "DE",
+          "NL"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Irene Heim",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2026,
+        "name": "Bas van Fraassen",
+        "cc": [
+          "NL",
+          "US"
+        ]
+      }
+    ],
+    "counts": {
+      "DE": 0.5,
+      "FI": 1.0,
+      "GB": 2.0,
+      "IL": 1.0,
+      "NL": 1.0,
+      "SE": 2.0,
+      "US": 10.0,
+      "YU": 0.5
+    },
+    "counts_sum": 18.0
+  },
+  "acl_lifetime_achievement": {
+    "source": "ACL Admin Wiki recipient list, cross-checked with Computational Linguistics lifetime-achievement talks",
+    "source_url": "https://www.aclweb.org/adminwiki/index.php/ACL_Lifetime_Achievement_Award_Recipients",
+    "window": "2002-2026",
+    "note": "One laureate a year. Country is the nationality used in the award biography. 2026 Fernando Pereira is Portuguese/American and is split. Li Sheng (李生) is counted as CN.",
+    "fetched_at": "2026-11-28",
+    "total_laureates": 25,
+    "laureates": [
+      {
+        "year": 2002,
+        "name": "Aravind Joshi",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2003,
+        "name": "Makoto Nagao",
+        "cc": [
+          "JP"
+        ]
+      },
+      {
+        "year": 2004,
+        "name": "Karen Spärck Jones",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2005,
+        "name": "Martin Kay",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2006,
+        "name": "Eva Hajičová",
+        "cc": [
+          "CZ"
+        ]
+      },
+      {
+        "year": 2007,
+        "name": "Lauri Karttunen",
+        "cc": [
+          "FI"
+        ]
+      },
+      {
+        "year": 2008,
+        "name": "Yorick Wilks",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2009,
+        "name": "Fred Jelinek",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2010,
+        "name": "William A. Woods",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2011,
+        "name": "Eugene Charniak",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2012,
+        "name": "Charles J. Fillmore",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2013,
+        "name": "Jerry R. Hobbs",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2014,
+        "name": "Robert L. Mercer",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2015,
+        "name": "Sheng Li",
+        "cc": [
+          "CN"
+        ]
+      },
+      {
+        "year": 2016,
+        "name": "Joan Bresnan",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2017,
+        "name": "Barbara Grosz",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2018,
+        "name": "Mark Steedman",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2019,
+        "name": "Ronald M. Kaplan",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2020,
+        "name": "Bonnie Webber",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2021,
+        "name": "Jun'ichi Tsujii",
+        "cc": [
+          "JP"
+        ]
+      },
+      {
+        "year": 2022,
+        "name": "Martha Evens",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2023,
+        "name": "Martha Palmer",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Ralph Grishman",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2025,
+        "name": "Kathleen McKeown",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2026,
+        "name": "Fernando Pereira",
+        "cc": [
+          "PT",
+          "US"
+        ]
+      }
+    ],
+    "counts": {
+      "CN": 1.0,
+      "CZ": 1.0,
+      "FI": 1.0,
+      "GB": 4.0,
+      "JP": 2.0,
+      "PT": 0.5,
+      "US": 15.5
+    },
+    "counts_sum": 25.0
+  },
+  "hasselblad_photography_award": {
+    "source": "Wikipedia, Hasselblad Award winners. Nationality is the laureate's primary national affiliation; dual careers are split.",
+    "source_url": "https://en.wikipedia.org/wiki/Hasselblad_Award",
+    "window": "1980-2026",
+    "note": "The 2004 award to Bernd and Hilla Becher counts as two German laureates. No award was given in 1983, 2021. Wikipedia lists names and years; it does not print a nationality column.",
+    "fetched_at": "2026-11-28",
+    "total_laureates": 46,
+    "laureates": [
+      {
+        "year": 1980,
+        "name": "Lennart Nilsson",
+        "cc": [
+          "SE"
+        ]
+      },
+      {
+        "year": 1981,
+        "name": "Ansel Adams",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1982,
+        "name": "Henri Cartier-Bresson",
+        "cc": [
+          "FR"
+        ]
+      },
+      {
+        "year": 1984,
+        "name": "Manuel Álvarez Bravo",
+        "cc": [
+          "MX"
+        ]
+      },
+      {
+        "year": 1985,
+        "name": "Irving Penn",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1986,
+        "name": "Ernst Haas",
+        "cc": [
+          "AT",
+          "US"
+        ]
+      },
+      {
+        "year": 1987,
+        "name": "Hiroshi Hamaya",
+        "cc": [
+          "JP"
+        ]
+      },
+      {
+        "year": 1988,
+        "name": "Édouard Boubat",
+        "cc": [
+          "FR"
+        ]
+      },
+      {
+        "year": 1989,
+        "name": "Sebastião Salgado",
+        "cc": [
+          "BR"
+        ]
+      },
+      {
+        "year": 1990,
+        "name": "William Klein",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1991,
+        "name": "Richard Avedon",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1992,
+        "name": "Josef Koudelka",
+        "cc": [
+          "CZ"
+        ]
+      },
+      {
+        "year": 1993,
+        "name": "Sune Jonsson",
+        "cc": [
+          "SE"
+        ]
+      },
+      {
+        "year": 1994,
+        "name": "Susan Meiselas",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1995,
+        "name": "Robert Häusser",
+        "cc": [
+          "DE"
+        ]
+      },
+      {
+        "year": 1996,
+        "name": "Robert Frank",
+        "cc": [
+          "CH",
+          "US"
+        ]
+      },
+      {
+        "year": 1997,
+        "name": "Christer Strömholm",
+        "cc": [
+          "SE"
+        ]
+      },
+      {
+        "year": 1998,
+        "name": "William Eggleston",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1999,
+        "name": "Cindy Sherman",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2000,
+        "name": "Boris Mikhailov",
+        "cc": [
+          "UA"
+        ]
+      },
+      {
+        "year": 2001,
+        "name": "Hiroshi Sugimoto",
+        "cc": [
+          "JP"
+        ]
+      },
+      {
+        "year": 2002,
+        "name": "Jeff Wall",
+        "cc": [
+          "CA"
+        ]
+      },
+      {
+        "year": 2003,
+        "name": "Malick Sidibé",
+        "cc": [
+          "ML"
+        ]
+      },
+      {
+        "year": 2004,
+        "name": "Bernd Becher",
+        "cc": [
+          "DE"
+        ]
+      },
+      {
+        "year": 2004,
+        "name": "Hilla Becher",
+        "cc": [
+          "DE"
+        ]
+      },
+      {
+        "year": 2005,
+        "name": "Lee Friedlander",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2006,
+        "name": "David Goldblatt",
+        "cc": [
+          "ZA"
+        ]
+      },
+      {
+        "year": 2007,
+        "name": "Nan Goldin",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2008,
+        "name": "Graciela Iturbide",
+        "cc": [
+          "MX"
+        ]
+      },
+      {
+        "year": 2009,
+        "name": "Robert Adams",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2010,
+        "name": "Sophie Calle",
+        "cc": [
+          "FR"
+        ]
+      },
+      {
+        "year": 2011,
+        "name": "Walid Raad",
+        "cc": [
+          "LB"
+        ]
+      },
+      {
+        "year": 2012,
+        "name": "Paul Graham",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2013,
+        "name": "Joan Fontcuberta",
+        "cc": [
+          "ES"
+        ]
+      },
+      {
+        "year": 2014,
+        "name": "Miyako Ishiuchi",
+        "cc": [
+          "JP"
+        ]
+      },
+      {
+        "year": 2015,
+        "name": "Wolfgang Tillmans",
+        "cc": [
+          "DE"
+        ]
+      },
+      {
+        "year": 2016,
+        "name": "Stan Douglas",
+        "cc": [
+          "CA"
+        ]
+      },
+      {
+        "year": 2017,
+        "name": "Rineke Dijkstra",
+        "cc": [
+          "NL"
+        ]
+      },
+      {
+        "year": 2018,
+        "name": "Oscar Muñoz",
+        "cc": [
+          "CO"
+        ]
+      },
+      {
+        "year": 2019,
+        "name": "Daidō Moriyama",
+        "cc": [
+          "JP"
+        ]
+      },
+      {
+        "year": 2020,
+        "name": "Alfredo Jaar",
+        "cc": [
+          "CL"
+        ]
+      },
+      {
+        "year": 2022,
+        "name": "Dayanita Singh",
+        "cc": [
+          "IN"
+        ]
+      },
+      {
+        "year": 2023,
+        "name": "Carrie Mae Weems",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Ingrid Pollard",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2025,
+        "name": "Sophie Ristelhueber",
+        "cc": [
+          "FR"
+        ]
+      },
+      {
+        "year": 2026,
+        "name": "Zanele Muholi",
+        "cc": [
+          "ZA"
+        ]
+      }
+    ],
+    "counts": {
+      "AT": 0.5,
+      "BR": 1.0,
+      "CA": 2.0,
+      "CH": 0.5,
+      "CL": 1.0,
+      "CO": 1.0,
+      "CZ": 1.0,
+      "DE": 4.0,
+      "ES": 1.0,
+      "FR": 4.0,
+      "GB": 2.0,
+      "IN": 1.0,
+      "JP": 4.0,
+      "LB": 1.0,
+      "ML": 1.0,
+      "MX": 2.0,
+      "NL": 1.0,
+      "SE": 3.0,
+      "UA": 1.0,
+      "US": 12.0,
+      "ZA": 2.0
+    },
+    "counts_sum": 46.0
+  },
+  "ibsen_and_venice_theatre": {
+    "source": "Wikipedia, International Ibsen Award; La Biennale di Venezia, Golden Lion for Lifetime Achievement in Theatre (Silver Lion excluded)",
+    "source_url": "https://en.wikipedia.org/wiki/International_Ibsen_Award",
+    "source_url_venice": "https://www.labiennale.org/en/news/2025-lion-awards-theatre",
+    "window": "2006-2026",
+    "note": "The two series are concatenated. 2018 Venice counts Rezza and Mastrella as two Italian laureates. Company awards use the company's home country.",
+    "fetched_at": "2026-11-28",
+    "total_laureates": 31,
+    "laureates": [
+      {
+        "year": 2008,
+        "name": "Peter Brook",
+        "cc": [
+          "GB",
+          "FR"
+        ]
+      },
+      {
+        "year": 2009,
+        "name": "Ariane Mnouchkine",
+        "cc": [
+          "FR"
+        ]
+      },
+      {
+        "year": 2010,
+        "name": "Jon Fosse",
+        "cc": [
+          "NO"
+        ]
+      },
+      {
+        "year": 2012,
+        "name": "Heiner Goebbels",
+        "cc": [
+          "DE"
+        ]
+      },
+      {
+        "year": 2014,
+        "name": "Peter Handke",
+        "cc": [
+          "AT"
+        ]
+      },
+      {
+        "year": 2016,
+        "name": "Forced Entertainment",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2018,
+        "name": "Christoph Marthaler",
+        "cc": [
+          "CH"
+        ]
+      },
+      {
+        "year": 2020,
+        "name": "Taylor Mac",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2022,
+        "name": "Back to Back Theatre",
+        "cc": [
+          "AU"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Lola Arias",
+        "cc": [
+          "AR"
+        ]
+      },
+      {
+        "year": 2026,
+        "name": "Jaha Koo",
+        "cc": [
+          "KR"
+        ]
+      },
+      {
+        "year": 2006,
+        "name": "Ferruccio Soleri",
+        "cc": [
+          "IT"
+        ]
+      },
+      {
+        "year": 2007,
+        "name": "Ariane Mnouchkine",
+        "cc": [
+          "FR"
+        ]
+      },
+      {
+        "year": 2008,
+        "name": "Roger Assaf",
+        "cc": [
+          "LB"
+        ]
+      },
+      {
+        "year": 2009,
+        "name": "Irene Papas",
+        "cc": [
+          "GR"
+        ]
+      },
+      {
+        "year": 2011,
+        "name": "Thomas Ostermeier",
+        "cc": [
+          "DE"
+        ]
+      },
+      {
+        "year": 2012,
+        "name": "Luca Ronconi",
+        "cc": [
+          "IT"
+        ]
+      },
+      {
+        "year": 2013,
+        "name": "Romeo Castellucci",
+        "cc": [
+          "IT"
+        ]
+      },
+      {
+        "year": 2014,
+        "name": "Jan Lauwers",
+        "cc": [
+          "BE"
+        ]
+      },
+      {
+        "year": 2015,
+        "name": "Christoph Marthaler",
+        "cc": [
+          "CH"
+        ]
+      },
+      {
+        "year": 2016,
+        "name": "Declan Donnellan",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2017,
+        "name": "Katrin Brack",
+        "cc": [
+          "DE"
+        ]
+      },
+      {
+        "year": 2018,
+        "name": "Antonio Rezza",
+        "cc": [
+          "IT"
+        ]
+      },
+      {
+        "year": 2018,
+        "name": "Flavia Mastrella",
+        "cc": [
+          "IT"
+        ]
+      },
+      {
+        "year": 2019,
+        "name": "Jens Hillje",
+        "cc": [
+          "DE"
+        ]
+      },
+      {
+        "year": 2020,
+        "name": "Franco Visioli",
+        "cc": [
+          "IT"
+        ]
+      },
+      {
+        "year": 2021,
+        "name": "Krzysztof Warlikowski",
+        "cc": [
+          "PL"
+        ]
+      },
+      {
+        "year": 2022,
+        "name": "Christiane Jatahy",
+        "cc": [
+          "BR"
+        ]
+      },
+      {
+        "year": 2023,
+        "name": "Armando Punzo",
+        "cc": [
+          "IT"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Back to Back Theatre",
+        "cc": [
+          "AU"
+        ]
+      },
+      {
+        "year": 2025,
+        "name": "Elizabeth LeCompte",
+        "cc": [
+          "US"
+        ]
+      }
+    ],
+    "counts": {
+      "AR": 1.0,
+      "AT": 1.0,
+      "AU": 2.0,
+      "BE": 1.0,
+      "BR": 1.0,
+      "CH": 2.0,
+      "DE": 4.0,
+      "FR": 2.5,
+      "GB": 2.5,
+      "GR": 1.0,
+      "IT": 7.0,
+      "KR": 1.0,
+      "LB": 1.0,
+      "NO": 1.0,
+      "PL": 1.0,
+      "US": 2.0
+    },
+    "counts_sum": 31.0
+  },
+  "stockholm_criminology_prize": {
+    "source": "Wikipedia, Stockholm Prize in Criminology, prize-winners section, citing Stockholm University",
+    "source_url": "https://en.wikipedia.org/wiki/Stockholm_Prize_in_Criminology",
+    "window": "2006-2026",
+    "note": "2027 Anthony Braga and David M. Kennedy are listed on the page as future recipients and are excluded. Shared prizes count each named person in full. Triple nationality on Tremblay is split in thirds.",
+    "fetched_at": "2026-11-28",
+    "total_laureates": 36,
+    "laureates": [
+      {
+        "year": 2006,
+        "name": "John Braithwaite",
+        "cc": [
+          "AU"
+        ]
+      },
+      {
+        "year": 2006,
+        "name": "Friedrich Lösel",
+        "cc": [
+          "DE"
+        ]
+      },
+      {
+        "year": 2007,
+        "name": "Alfred Blumstein",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2007,
+        "name": "Terrie E. Moffitt",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2008,
+        "name": "David Olds",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2008,
+        "name": "Jonathan Shepherd",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2009,
+        "name": "John Hagan",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2009,
+        "name": "Eugenio Raúl Zaffaroni",
+        "cc": [
+          "AR"
+        ]
+      },
+      {
+        "year": 2010,
+        "name": "David Weisburd",
+        "cc": [
+          "IL",
+          "US"
+        ]
+      },
+      {
+        "year": 2011,
+        "name": "John H. Laub",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2011,
+        "name": "Robert J. Sampson",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2012,
+        "name": "Jan van Dijk",
+        "cc": [
+          "NL"
+        ]
+      },
+      {
+        "year": 2013,
+        "name": "David P. Farrington",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2014,
+        "name": "Daniel S. Nagin",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2014,
+        "name": "Joan Petersilia",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2015,
+        "name": "Ronald V. Clarke",
+        "cc": [
+          "GB",
+          "US"
+        ]
+      },
+      {
+        "year": 2015,
+        "name": "Patricia Mayhew",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2016,
+        "name": "Travis Hirschi",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2016,
+        "name": "Cathy Spatz Widom",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2016,
+        "name": "Per-Olof H. Wikström",
+        "cc": [
+          "SE",
+          "GB"
+        ]
+      },
+      {
+        "year": 2017,
+        "name": "Richard E. Tremblay",
+        "cc": [
+          "CA",
+          "FR",
+          "IE"
+        ]
+      },
+      {
+        "year": 2018,
+        "name": "Herman Goldstein",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2019,
+        "name": "Ruth Dreifuss",
+        "cc": [
+          "CH"
+        ]
+      },
+      {
+        "year": 2019,
+        "name": "Peter Reuter",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2020,
+        "name": "Philip J. Cook",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2020,
+        "name": "Franklin Zimring",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2021,
+        "name": "Elijah Anderson",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2022,
+        "name": "Peggy Giordano",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2022,
+        "name": "Francis T. Cullen",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2023,
+        "name": "Beatriz Magaloni",
+        "cc": [
+          "MX",
+          "US"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Gary LaFree",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Tom R. Tyler",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2025,
+        "name": "Frances Crook",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2025,
+        "name": "Bryan Stevenson",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2026,
+        "name": "Mark W. Lipsey",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2026,
+        "name": "Charis Kubrin",
+        "cc": [
+          "US"
+        ]
+      }
+    ],
+    "counts": {
+      "AR": 1.0,
+      "AU": 1.0,
+      "CA": 0.333,
+      "CH": 1.0,
+      "DE": 1.0,
+      "FR": 0.333,
+      "GB": 5.0,
+      "IE": 0.333,
+      "IL": 0.5,
+      "MX": 0.5,
+      "NL": 1.0,
+      "SE": 0.5,
+      "US": 23.5
+    },
+    "counts_sum": 35.999
+  },
+  "yidan_education_prize": {
+    "source": "Wikipedia, Yidan Prize, Education Research and Education Development tables",
+    "source_url": "https://en.wikipedia.org/wiki/Yidan_Prize",
+    "window": "2017-2025",
+    "note": "Each year's two prizes are both counted. 2020 development counts Lucy Lake and Angeline Murimirwa separately. 2024 development also names Marwa Zahr; the Wikipedia table does not print her nationality, so she is omitted rather than assigned a guessed country. Agarwal is counted at the US institution cited in the award (MIT/edX).",
+    "fetched_at": "2026-11-28",
+    "total_laureates": 20,
+    "laureates": [
+      {
+        "year": 2017,
+        "name": "Carol S. Dweck",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2017,
+        "name": "Vicky Colbert",
+        "cc": [
+          "CO"
+        ]
+      },
+      {
+        "year": 2018,
+        "name": "Anant Agarwal",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2018,
+        "name": "Larry Hedges",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2019,
+        "name": "Usha Goswami",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2019,
+        "name": "Fazle Hasan Abed",
+        "cc": [
+          "BD"
+        ]
+      },
+      {
+        "year": 2020,
+        "name": "Carl Wieman",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2020,
+        "name": "Lucy Lake",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2020,
+        "name": "Angeline Murimirwa",
+        "cc": [
+          "ZW"
+        ]
+      },
+      {
+        "year": 2021,
+        "name": "Eric A. Hanushek",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2021,
+        "name": "Rukmini Banerji",
+        "cc": [
+          "IN"
+        ]
+      },
+      {
+        "year": 2022,
+        "name": "Linda Darling-Hammond",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2022,
+        "name": "Yongxin Zhu",
+        "cc": [
+          "CN"
+        ]
+      },
+      {
+        "year": 2023,
+        "name": "Michelene Chi",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2023,
+        "name": "Shai Reshef",
+        "cc": [
+          "IL"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Wolfgang Lutz",
+        "cc": [
+          "AT"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Mark Jordans",
+        "cc": [
+          "NL"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Luke Stannard",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2025,
+        "name": "Uri Wilensky",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2025,
+        "name": "Mamadou Amadou Ly",
+        "cc": [
+          "SN"
+        ]
+      }
+    ],
+    "counts": {
+      "AT": 1.0,
+      "BD": 1.0,
+      "CN": 1.0,
+      "CO": 1.0,
+      "GB": 3.0,
+      "IL": 1.0,
+      "IN": 1.0,
+      "NL": 1.0,
+      "SN": 1.0,
+      "US": 8.0,
+      "ZW": 1.0
+    },
+    "counts_sum": 20.0
+  },
+  "price_medal_scientometrics": {
+    "source": "ISSI, Derek de Solla Price Memorial Medal, which prints country next to recent laureates; early years agree with the Wikipedia medal table",
+    "source_url": "https://www.issi-society.org/awards/derek-de-solla-price-memorial-medal/",
+    "window": "1984-2025",
+    "note": "Nalimov is the Soviet Union. Vlachý is entered as CZ. Glänzel is Germany/Hungary. Joint medals give each named person a full count. The medal is biennial after 1989, with a gap before 1993.",
+    "fetched_at": "2026-11-28",
+    "total_laureates": 33,
+    "laureates": [
+      {
+        "year": 1984,
+        "name": "Eugene Garfield",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1985,
+        "name": "Michael J. Moravcsik",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1986,
+        "name": "Tibor Braun",
+        "cc": [
+          "HU"
+        ]
+      },
+      {
+        "year": 1987,
+        "name": "Vasily V. Nalimov",
+        "cc": [
+          "SU"
+        ]
+      },
+      {
+        "year": 1987,
+        "name": "Henry Small",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1988,
+        "name": "Francis Narin",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1989,
+        "name": "Bertram C. Brookes",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 1989,
+        "name": "Jan Vlachý",
+        "cc": [
+          "CZ"
+        ]
+      },
+      {
+        "year": 1993,
+        "name": "András Schubert",
+        "cc": [
+          "HU"
+        ]
+      },
+      {
+        "year": 1995,
+        "name": "Anthony F. J. van Raan",
+        "cc": [
+          "NL"
+        ]
+      },
+      {
+        "year": 1995,
+        "name": "Robert K. Merton",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1997,
+        "name": "John Irvine",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 1997,
+        "name": "Ben Martin",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 1997,
+        "name": "Belver C. Griffith",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1999,
+        "name": "Wolfgang Glänzel",
+        "cc": [
+          "DE",
+          "HU"
+        ]
+      },
+      {
+        "year": 1999,
+        "name": "Henk F. Moed",
+        "cc": [
+          "NL"
+        ]
+      },
+      {
+        "year": 2001,
+        "name": "Ronald Rousseau",
+        "cc": [
+          "BE"
+        ]
+      },
+      {
+        "year": 2001,
+        "name": "Leo Egghe",
+        "cc": [
+          "BE"
+        ]
+      },
+      {
+        "year": 2003,
+        "name": "Loet Leydesdorff",
+        "cc": [
+          "NL"
+        ]
+      },
+      {
+        "year": 2005,
+        "name": "Peter Ingwersen",
+        "cc": [
+          "DK"
+        ]
+      },
+      {
+        "year": 2005,
+        "name": "Howard D. White",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2007,
+        "name": "Katherine W. McCain",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2009,
+        "name": "Péter Vinkler",
+        "cc": [
+          "HU"
+        ]
+      },
+      {
+        "year": 2009,
+        "name": "Michel Zitt",
+        "cc": [
+          "FR"
+        ]
+      },
+      {
+        "year": 2011,
+        "name": "Olle Persson",
+        "cc": [
+          "SE"
+        ]
+      },
+      {
+        "year": 2013,
+        "name": "Blaise Cronin",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2015,
+        "name": "Mike Thelwall",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 2017,
+        "name": "Judit Bar-Ilan",
+        "cc": [
+          "IL"
+        ]
+      },
+      {
+        "year": 2019,
+        "name": "Lutz Bornmann",
+        "cc": [
+          "DE"
+        ]
+      },
+      {
+        "year": 2021,
+        "name": "Ludo Waltman",
+        "cc": [
+          "NL"
+        ]
+      },
+      {
+        "year": 2023,
+        "name": "Kevin W. Boyack",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2023,
+        "name": "Richard Klavans",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 2025,
+        "name": "Gunnar Sivertsen",
+        "cc": [
+          "NO"
+        ]
+      }
+    ],
+    "counts": {
+      "BE": 2.0,
+      "CZ": 1.0,
+      "DE": 1.5,
+      "DK": 1.0,
+      "FR": 1.0,
+      "GB": 4.0,
+      "HU": 3.5,
+      "IL": 1.0,
+      "NL": 4.0,
+      "NO": 1.0,
+      "SE": 1.0,
+      "SU": 1.0,
+      "US": 11.0
+    },
+    "counts_sum": 33.0
+  },
+  "wipo_ip_filings_pct_trademark": {
+    "source": "WIPO PCT Yearly Review 2025, applications by origin 2024; WIPO press annex 5, Madrid applications by origin 2024",
+    "source_url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-901-2025-en-patent-cooperation-treaty-yearly-review-2025.pdf",
+    "source_url_madrid": "https://www.wipo.int/export/sites/www/pressroom/en/documents/pr-services2025-annexes.pdf",
+    "fetched_at": "2026-11-28",
+    "window": "2024",
+    "pct_applications_by_origin": {
+      "CN": 70160,
+      "US": 54087,
+      "JP": 48397,
+      "KR": 23851,
+      "DE": 16721,
+      "FR": 8125,
+      "GB": 5861,
+      "CH": 5324,
+      "IN": 4552,
+      "NL": 4310,
+      "SE": 3762,
+      "IT": 3099,
+      "CA": 2388,
+      "FI": 2004,
+      "TR": 1985,
+      "SG": 1771,
+      "IL": 1715,
+      "AU": 1572,
+      "DK": 1539,
+      "AT": 1532
+    },
+    "madrid_applications_by_origin": {
+      "US": 11270,
+      "DE": 6449,
+      "CN": 5828,
+      "FR": 4211,
+      "GB": 3736,
+      "CH": 3486,
+      "JP": 3028,
+      "IT": 2898,
+      "KR": 2346,
+      "AU": 2011,
+      "TR": 1622,
+      "ES": 1616,
+      "RU": 1474,
+      "NL": 1409,
+      "SG": 981,
+      "CA": 910,
+      "AT": 834,
+      "SE": 764,
+      "BE": 658,
+      "DK": 553,
+      "PL": 534,
+      "IN": 449
+    },
+    "counts": {
+      "CN": 70160,
+      "US": 54087,
+      "JP": 48397,
+      "KR": 23851,
+      "DE": 16721,
+      "FR": 8125,
+      "GB": 5861,
+      "CH": 5324,
+      "IN": 4552,
+      "NL": 4310,
+      "SE": 3762,
+      "IT": 3099,
+      "CA": 2388,
+      "FI": 2004,
+      "TR": 1985,
+      "SG": 1771,
+      "IL": 1715,
+      "AU": 1572,
+      "DK": 1539,
+      "AT": 1532
+    },
+    "note": "counts is the PCT series, kept for the same shape as earlier batches. The canon pool blends sqrt-smoothed PCT (70%) with sqrt-smoothed Madrid trademark filings (30%). Copyright has no country table in this WIPO annex and is not estimated. Hague design filings remain in batch 1 and are not repeated here."
+  },
+  "sipri_peace_research_nobel": {
+    "source": "Nobel Peace Prize organization and research-linked laureates, 1950-2025; standing peace-research institutes",
+    "source_url": "https://www.nobelprize.org/prizes/lists/all-nobel-peace-prizes/",
+    "fetched_at": "2026-11-28",
+    "window": "1950-2025",
+    "laureates": [
+      {
+        "year": 1963,
+        "name": "International Committee of the Red Cross",
+        "cc": [
+          "CH"
+        ]
+      },
+      {
+        "year": 1963,
+        "name": "League of Red Cross Societies",
+        "cc": [
+          "CH"
+        ]
+      },
+      {
+        "year": 1977,
+        "name": "Amnesty International",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 1985,
+        "name": "International Physicians for the Prevention of Nuclear War",
+        "cc": [
+          "US"
+        ]
+      },
+      {
+        "year": 1995,
+        "name": "Pugwash Conferences on Science and World Affairs",
+        "cc": [
+          "CA"
+        ]
+      },
+      {
+        "year": 1995,
+        "name": "Joseph Rotblat",
+        "cc": [
+          "GB"
+        ]
+      },
+      {
+        "year": 1999,
+        "name": "Médecins Sans Frontières",
+        "cc": [
+          "FR"
+        ]
+      },
+      {
+        "year": 2005,
+        "name": "International Atomic Energy Agency",
+        "cc": [
+          "AT"
+        ]
+      },
+      {
+        "year": 2007,
+        "name": "Intergovernmental Panel on Climate Change",
+        "cc": [
+          "CH"
+        ]
+      },
+      {
+        "year": 2012,
+        "name": "European Union",
+        "cc": [
+          "BE"
+        ]
+      },
+      {
+        "year": 2013,
+        "name": "Organisation for the Prohibition of Chemical Weapons",
+        "cc": [
+          "NL"
+        ]
+      },
+      {
+        "year": 2015,
+        "name": "Tunisian National Dialogue Quartet",
+        "cc": [
+          "TN"
+        ]
+      },
+      {
+        "year": 2017,
+        "name": "International Campaign to Abolish Nuclear Weapons",
+        "cc": [
+          "AU"
+        ]
+      },
+      {
+        "year": 2022,
+        "name": "Memorial",
+        "cc": [
+          "RU"
+        ]
+      },
+      {
+        "year": 2022,
+        "name": "Center for Civil Liberties",
+        "cc": [
+          "UA"
+        ]
+      },
+      {
+        "year": 2024,
+        "name": "Nihon Hidankyo",
+        "cc": [
+          "JP"
+        ]
+      }
+    ],
+    "nobel_organization_counts": {
+      "AT": 1.0,
+      "AU": 1.0,
+      "BE": 1.0,
+      "CA": 1.0,
+      "CH": 3.0,
+      "FR": 1.0,
+      "GB": 2.0,
+      "JP": 1.0,
+      "NL": 1.0,
+      "RU": 1.0,
+      "TN": 1.0,
+      "UA": 1.0,
+      "US": 1.0
+    },
+    "institutes": [
+      {
+        "name": "Stockholm International Peace Research Institute",
+        "cc": "SE"
+      },
+      {
+        "name": "Peace Research Institute Oslo",
+        "cc": "NO"
+      },
+      {
+        "name": "United States Institute of Peace",
+        "cc": "US"
+      },
+      {
+        "name": "Peace Research Institute Frankfurt",
+        "cc": "DE"
+      },
+      {
+        "name": "Berghof Foundation",
+        "cc": "DE"
+      },
+      {
+        "name": "swisspeace",
+        "cc": "CH"
+      },
+      {
+        "name": "Toda Peace Institute",
+        "cc": "JP"
+      },
+      {
+        "name": "African Centre for the Constructive Resolution of Disputes",
+        "cc": "ZA"
+      },
+      {
+        "name": "Institute for Economics and Peace",
+        "cc": "AU"
+      },
+      {
+        "name": "Department of Peace Studies, University of Bradford",
+        "cc": "GB"
+      }
+    ],
+    "institute_seats": {
+      "SE": 1,
+      "NO": 1,
+      "US": 1,
+      "DE": 2,
+      "CH": 1,
+      "JP": 1,
+      "ZA": 1,
+      "AU": 1,
+      "GB": 1
+    },
+    "note": "UN organs (UNHCR, UNICEF, ILO, peacekeeping, the UN itself, WFP) are excluded so New York, Geneva or Rome is not scored as a national school. Heads of government are excluded. Rotblat is kept because the prize cites Pugwash as a scientific network. Institute seats are one each."
+  },
+  "ft_global_mba_research_top50": {
+    "source": "Financial Times Global MBA Ranking 2025, faculty research rank, as tabulated by Poets&Quants from the FT research column and confirmed for the top three by the FT news story and UT Austin",
+    "source_url": "https://poetsandquants.com/2025/04/14/the-top-100-business-schools-in-2025-ranked-by-research/4/",
+    "source_url_ft": "https://www.ft.com/content/90728804-2f4d-4ad4-826e-71c58561fc71",
+    "fetched_at": "2026-11-28",
+    "window": "2025",
+    "ranking": [
+      {
+        "rank": 1,
+        "school": "University of Pennsylvania: Wharton",
+        "cc": "US"
+      },
+      {
+        "rank": 2,
+        "school": "Columbia Business School",
+        "cc": "US"
+      },
+      {
+        "rank": 2,
+        "school": "University of Chicago: Booth",
+        "cc": "US"
+      },
+      {
+        "rank": 4,
+        "school": "INSEAD",
+        "cc": "FR"
+      },
+      {
+        "rank": 5,
+        "school": "Harvard Business School",
+        "cc": "US"
+      },
+      {
+        "rank": 6,
+        "school": "University of Texas at Dallas: Jindal",
+        "cc": "US"
+      },
+      {
+        "rank": 7,
+        "school": "Cornell University: Johnson",
+        "cc": "US"
+      },
+      {
+        "rank": 8,
+        "school": "London Business School",
+        "cc": "GB"
+      },
+      {
+        "rank": 9,
+        "school": "University of Washington: Foster",
+        "cc": "US"
+      },
+      {
+        "rank": 10,
+        "school": "University of Texas at Austin: McCombs",
+        "cc": "US"
+      },
+      {
+        "rank": 11,
+        "school": "Duke University: Fuqua",
+        "cc": "US"
+      },
+      {
+        "rank": 12,
+        "school": "University of Toronto: Rotman",
+        "cc": "CA"
+      },
+      {
+        "rank": 13,
+        "school": "UCLA Anderson",
+        "cc": "US"
+      },
+      {
+        "rank": 14,
+        "school": "MIT: Sloan",
+        "cc": "US"
+      },
+      {
+        "rank": 15,
+        "school": "University of Florida: Warrington",
+        "cc": "US"
+      },
+      {
+        "rank": 16,
+        "school": "Washington University: Olin",
+        "cc": "US"
+      },
+      {
+        "rank": 17,
+        "school": "UC Berkeley: Haas",
+        "cc": "US"
+      },
+      {
+        "rank": 18,
+        "school": "HKU Business School",
+        "cc": "HK"
+      },
+      {
+        "rank": 19,
+        "school": "New York University: Stern",
+        "cc": "US"
+      },
+      {
+        "rank": 20,
+        "school": "University of Michigan: Ross",
+        "cc": "US"
+      },
+      {
+        "rank": 21,
+        "school": "University of Southern California: Marshall",
+        "cc": "US"
+      },
+      {
+        "rank": 22,
+        "school": "Dartmouth College: Tuck",
+        "cc": "US"
+      },
+      {
+        "rank": 23,
+        "school": "Rotterdam School of Management, Erasmus University",
+        "cc": "NL"
+      },
+      {
+        "rank": 24,
+        "school": "Imperial College Business School",
+        "cc": "GB"
+      },
+      {
+        "rank": 25,
+        "school": "Northwestern University: Kellogg",
+        "cc": "US"
+      },
+      {
+        "rank": 25,
+        "school": "HKUST Business School",
+        "cc": "HK"
+      },
+      {
+        "rank": 27,
+        "school": "University of Oxford: Saïd",
+        "cc": "GB"
+      },
+      {
+        "rank": 28,
+        "school": "National University of Singapore Business School",
+        "cc": "SG"
+      },
+      {
+        "rank": 29,
+        "school": "IESE Business School",
+        "cc": "ES"
+      },
+      {
+        "rank": 30,
+        "school": "Yale School of Management",
+        "cc": "US"
+      },
+      {
+        "rank": 30,
+        "school": "Texas A&M University: Mays",
+        "cc": "US"
+      },
+      {
+        "rank": 32,
+        "school": "University of North Carolina: Kenan-Flagler",
+        "cc": "US"
+      },
+      {
+        "rank": 32,
+        "school": "CUHK Business School",
+        "cc": "HK"
+      },
+      {
+        "rank": 34,
+        "school": "Arizona State University: WP Carey",
+        "cc": "US"
+      },
+      {
+        "rank": 35,
+        "school": "Warwick Business School",
+        "cc": "GB"
+      },
+      {
+        "rank": 36,
+        "school": "SDA Bocconi",
+        "cc": "IT"
+      },
+      {
+        "rank": 37,
+        "school": "Emory University: Goizueta",
+        "cc": "US"
+      },
+      {
+        "rank": 38,
+        "school": "ESMT Berlin",
+        "cc": "DE"
+      },
+      {
+        "rank": 39,
+        "school": "University of Notre Dame: Mendoza",
+        "cc": "US"
+      },
+      {
+        "rank": 40,
+        "school": "HEC Paris",
+        "cc": "FR"
+      },
+      {
+        "rank": 41,
+        "school": "Georgetown University: McDonough",
+        "cc": "US"
+      },
+      {
+        "rank": 42,
+        "school": "CEIBS",
+        "cc": "CN"
+      },
+      {
+        "rank": 43,
+        "school": "Rice University: Jones",
+        "cc": "US"
+      },
+      {
+        "rank": 43,
+        "school": "University of Georgia: Terry",
+        "cc": "US"
+      },
+      {
+        "rank": 45,
+        "school": "University of California at Irvine: Merage",
+        "cc": "US"
+      },
+      {
+        "rank": 45,
+        "school": "Boston University: Questrom",
+        "cc": "US"
+      },
+      {
+        "rank": 45,
+        "school": "McGill University: Desautels",
+        "cc": "CA"
+      },
+      {
+        "rank": 48,
+        "school": "Copenhagen Business School",
+        "cc": "DK"
+      },
+      {
+        "rank": 49,
+        "school": "IMD",
+        "cc": "CH"
+      },
+      {
+        "rank": 49,
+        "school": "Carnegie Mellon: Tepper",
+        "cc": "US"
+      },
+      {
+        "rank": 49,
+        "school": "Miami Herbert Business School",
+        "cc": "US"
+      }
+    ],
+    "counts": {
+      "US": 32,
+      "FR": 2,
+      "GB": 4,
+      "CA": 2,
+      "HK": 3,
+      "NL": 1,
+      "SG": 1,
+      "ES": 1,
+      "IT": 1,
+      "DE": 1,
+      "CN": 1,
+      "DK": 1,
+      "CH": 1
+    },
+    "total_seats": 51,
+    "note": "One seat per school whose FT research rank is 50 or better. The next published research rank after the three-way tie at 49 is 52, so there is no school at exactly 50. Hong Kong schools stay HK. INSEAD is FR, the country printed in that research table."
+  }
+}

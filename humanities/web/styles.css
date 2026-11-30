@@ -194,7 +194,7 @@ html, body {
 .field-titles {
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 2px;
   min-width: 0;
 }
 
@@ -434,6 +434,8 @@ html, body {
   border-radius: 3px;
   line-height: 1.3;
 }
+
+.tw-mark { display: inline-block; min-width: 1.1em; margin-right: 2px; text-align: center; font-weight: 700; line-height: 1.1; }
 
 .flag-icon-xs {
   width: 15px;
@@ -1210,6 +1212,143 @@ html, body {
   font-weight: 600;
 }
 
+.summary-screen {
+  padding: 28px 40px 42px;
+  gap: 10px;
+}
+
+.summary-screen .summary-title {
+  font-size: 32px;
+  letter-spacing: 0.03em;
+}
+
+.summary-screen .summary-rule {
+  margin: 6px 0 6px;
+}
+
+.summary-screen .summary-sub {
+  font-size: 14px;
+}
+
+.summary-leaders-bar {
+  max-width: 760px;
+  text-align: right;
+}
+
+.atlas-board {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.part-panel {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.part-panel.humanities { flex: 4 1 0; }
+.part-panel.social_sciences { flex: 9 1 0; }
+
+.part-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  color: #f2f5f8;
+  line-height: 1;
+}
+
+.part-meta {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.domain-flow {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 0;
+}
+
+.domain-block {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+
+.domain-name {
+  width: 176px;
+  flex-shrink: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  font-weight: 650;
+  color: var(--dom, #ddd);
+  white-space: nowrap;
+  border-left: 3px solid var(--dom, #888);
+  padding-left: 6px;
+}
+
+.chip-row {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 4px 14px;
+}
+
+.m96 {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
+.m96-idx {
+  width: 16px;
+  flex-shrink: 0;
+  color: var(--dom, #9aa);
+  font-variant-numeric: tabular-nums;
+}
+
+.m96-name {
+  color: #e6ebf1;
+  white-space: nowrap;
+}
+
+.m96-name.gold { color: var(--gold); }
+
+.m96-val {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+  color: #c5ced8;
+}
+
+.m96-pct { font-variant-numeric: tabular-nums; }
+
+.m96 .m-pattern-dot { width: 6px; height: 6px; flex-shrink: 0; }
+
+.m96 .flag-icon-sm {
+  width: 12px;
+  height: 9px;
+  margin-right: 0;
+}
+
 .matrix-grid {
   flex: 1;
   display: grid;
@@ -1277,6 +1416,96 @@ html, body {
 }
 .matrix-cell.top-jp .m-idx {
   color: rgba(212, 149, 90, 0.85);
+}
+
+/* Humanities Top-1 Country Color Coding: GB = Emerald Teal, FR = Royal Violet */
+.matrix-cell.top-gb {
+  background: rgba(78, 224, 176, 0.13);
+  border-color: rgba(78, 224, 176, 0.30);
+  border-left: 3px solid #4EE0B0;
+}
+.matrix-cell.top-gb .m-val,
+.sl-item.top-gb .sl-cnt {
+  color: #6CEAC0;
+}
+.matrix-cell.top-gb .m-idx {
+  color: rgba(108, 234, 192, 0.85);
+}
+
+.matrix-cell.top-fr {
+  background: rgba(166, 124, 224, 0.15);
+  border-color: rgba(166, 124, 224, 0.34);
+  border-left: 3px solid #A67CE0;
+}
+.matrix-cell.top-fr .m-val,
+.sl-item.top-fr .sl-cnt {
+  color: #C39EF2;
+}
+.matrix-cell.top-fr .m-idx {
+  color: rgba(195, 158, 242, 0.85);
+}
+
+/* 4-col (36-field part) & 6-col (72/96-field full) Summary Matrix tuning */
+.matrix-grid.cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 16px;
+}
+
+.matrix-grid.cols-6 {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  column-gap: 9px;
+}
+.matrix-grid.cols-6 .matrix-col {
+  gap: 5px;
+}
+.matrix-grid.cols-6 .matrix-cell {
+  padding: 5px 8px;
+  gap: 5px;
+}
+.matrix-grid.cols-6 .matrix-left {
+  gap: 6px;
+}
+.matrix-grid.cols-6 .m-idx {
+  font-size: 11px;
+}
+.matrix-grid.cols-6 .m-name {
+  font-size: 13px;
+}
+.matrix-grid.cols-6 .m-val {
+  font-size: 12px;
+  white-space: nowrap;
+}
+.matrix-grid.cols-6 .m-top {
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+/* 6x16 (96-field) compact vertical fit */
+.matrix-grid.cols-6.rows-16 .matrix-col {
+  gap: 4px;
+}
+.matrix-grid.cols-6.rows-16 .matrix-cell {
+  padding: 3px 7px;
+  gap: 4px;
+}
+.matrix-grid.cols-6.rows-16 .m-idx {
+  font-size: 10.5px;
+}
+.matrix-grid.cols-6.rows-16 .m-name {
+  font-size: 12.2px;
+}
+.matrix-grid.cols-6.rows-16 .m-val {
+  font-size: 11.4px;
+  line-height: 1.15;
+}
+.matrix-grid.cols-6.rows-16 .m-top {
+  font-size: 9.8px;
+  line-height: 1.12;
+}
+.matrix-grid.cols-6.rows-16 .flag-icon-sm {
+  width: 13px;
+  height: 9px;
+  margin-right: 3px;
 }
 
 @keyframes matrixCellIn {

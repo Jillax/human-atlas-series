@@ -17,22 +17,26 @@ using the V2.0 Multi-Source Composite Quantitative Model (100% real-data driven,
   - 3 Field-Specific Weight Profiles:
       * empirical (实证社科型): 60% Research × 40% Institution & Canon
       * balanced  (双轨均衡型): 50% Research × 50% Institution & Canon
-      * canon     (思想典范型): 35% Research × 65% Institution & Canon
+      * canon     (思想典范型): 30% Research × 70% Institution & Canon
 """
 
 import json
 import re
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from catalog_60 import DOMAIN_COLOR_MAP, DOMAINS_H, FIELDS_H
+from catalog_96 import DOMAINS_H as DOMAINS_96
+from catalog_96 import FIELDS_H as FIELDS_96
 from qs_subject_rankings_2025 import compute_qs_shares
-from canon_prizes_2026 import compute_canon_shares
+from canon_prizes_2026 import compute_canon_shares, get_field_external_tags
 
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS_DIR = ROOT / "scripts"
 WEB_DIR = ROOT / "web"
 CACHE_DIR = WEB_DIR / "data" / "cache_60"
+CACHE_96_DIR = WEB_DIR / "data" / "cache_96_new"
 
 COUNTRY_META = {
     "US": ("美国", "北美"), "GB": ("英国", "欧洲"), "FR": ("法国", "欧洲"), "DE": ("德国", "欧洲"),
@@ -51,8 +55,35 @@ COUNTRY_META = {
     "UA": ("乌克兰", "欧洲"), "MY": ("马来西亚", "亚洲"), "TH": ("泰国", "亚洲"), "SA": ("沙特", "亚洲"),
 }
 
+# ISO-2 codes not already named in COUNTRY_META. Existing rows keep their continent.
+_CONTINENT_MEMBERS = {
+    "北美": (
+        "AG AI AW BB BL BM BQ BS BZ CR CU CW DM DO GD GL GP GT HN HT JM KN KY LC MF MQ MS NI PA PM PR SV SX TC TT VC VG VI"
+    ),
+    "南美": "BO CL EC FK GF GY PY SR UY VE",
+    "欧洲": (
+        "AD AL AX BA BG BY CY EE FO GI GG HR IM IS JE LI LT LU LV MC MD ME MK MT RO RS SJ SK SM VA XK"
+    ),
+    "亚洲": (
+        "AE AF AM AZ BD BH BN BT GE IQ JO KG KH KP KW KZ LA LB LK MM MN MO MV NP OM PH PK PS QA SY TJ TL TM UZ VN YE"
+    ),
+    "大洋洲": "AS CK FJ FM GU KI MH MP NC NR NU PF PG PN PW SB TK TO TV VU WF WS",
+    "非洲": (
+        "AO BF BI BJ BW CD CF CG CI CM CV DJ DZ EH ER ET GA GH GM GN GQ GW KM LR LS LY MA MG ML MR MU MW MZ NA NE RW SC SD SL SN SO SS ST SZ TD TG TN TZ UG ZM ZW"
+    ),
+}
+CONTINENT_BY_CC = {
+    cc: cont
+    for cont, codes in _CONTINENT_MEMBERS.items()
+    for cc in codes.split()
+}
+for _cc, (_name, _cont) in COUNTRY_META.items():
+    CONTINENT_BY_CC[_cc] = _cont
+
+SIX_CONTINENTS = ("北美", "欧洲", "亚洲", "大洋洲", "南美", "非洲")
+
 SMALL_BEACONS = {"NL", "CH", "DK", "IL", "FI", "SE", "NO", "SG", "BE", "AT", "SI"}
-HISTORICAL_CCS = {"SU"}
+HISTORICAL_CCS = {"SU", "YU"}
 
 # Calibrated minimum 75-year Track A (1950-2025 Research) share (%) for the USSR (1950-1991)
 # in core Soviet humanities & social science powerhouse schools where Western English-language
@@ -67,6 +98,13 @@ SOVIET_TRACK_A_FLOOR: dict[str, float] = {
     "neuropsychology-decision":10.0,  # Alexander Luria (Moscow State Univ., founder of modern neuropsychology)
     "musicology-sound":         9.5,  # Shostakovich, Schnittke, Gubaidulina, Moscow/Leningrad Conservatories
     "modern-archaeology":       9.0,  # Soviet Academy of Sciences Archaeology (Novgorod, Altai/Steppe)
+    # Added with the 36-field increment. Applied only when OpenAlex's Russian-language
+    # slice falls below the floor. QS stays 0% for SU.
+    "formal-logic":             9.0,  # Markov, Novikov, Matiyasevich
+    "classics-ancient-history": 7.5,  # Soviet ancient Near East, Byzantium, Scythian history
+    "theatre-dance-performing-arts": 10.5,  # Stanislavski, Vakhtangov, Moscow Art Theatre, ballet
+    "geopolitics-strategic-studies": 8.5,  # Cold-war Soviet grand strategy
+    "cold-war-contemporary-history": 9.0,  # Soviet bloc archives and Cold War historiography
 }
 
 # 3 transparent discipline weight profiles across all 60 fields
@@ -164,13 +202,17 @@ def normalize_shares(raw: dict[str, float]) -> dict[str, float]:
     return {k: (v / total) * 100.0 for k, v in clean.items()}
 
 
-def load_openalex_track(slug: str, soviet_entry: dict | None = None) -> tuple[int, int, dict[str, float]]:
+def load_openalex_track(
+    slug: str,
+    soviet_entry: dict | None = None,
+    cache_dir: Path | None = None,
+) -> tuple[int, int, dict[str, float]]:
     """
-    Load real OpenAlex 1950-2025 country distribution from cache_60/<slug>.json,
-    cleanly transferring 1950-1991 Soviet republic counts to historical `SU`
-    (zero double-counting) and applying transparent floor for 8 core Soviet schools.
+    Load real OpenAlex 1950-2025 country distribution,
+    transferring 1950-1991 Soviet republic counts to historical `SU`
+    (zero double-counting) and applying the Soviet floor where one is set.
     """
-    p = CACHE_DIR / f"{slug}.json"
+    p = (cache_dir or CACHE_DIR) / f"{slug}.json"
     if not p.exists():
         return 0, 0, {}
     raw = json.loads(p.read_text(encoding="utf-8"))
@@ -201,6 +243,20 @@ def load_openalex_track(slug: str, soviet_entry: dict | None = None) -> tuple[in
         shares["SU"] = su_floor
 
     return int(raw.get("total_all_works", 0)), int(raw.get("total_cited15", 0)), shares
+
+
+def _round_continent_shares(raw: dict[str, float]) -> dict[str, float]:
+    """Scale positive continent shares to 100 and round to tenths that sum to 100.0."""
+    total = sum(v for v in raw.values() if v > 0)
+    if total <= 0:
+        return {}
+    tenths = {k: (v / total) * 1000.0 for k, v in raw.items() if v > 0}
+    base = {k: int(v) for k, v in tenths.items()}
+    leftover = 1000 - sum(base.values())
+    order = sorted(tenths, key=lambda k: (tenths[k] - base[k], tenths[k]), reverse=True)
+    for i in range(max(0, leftover)):
+        base[order[i % len(order)]] += 1
+    return {k: base[k] / 10.0 for k, v in base.items() if v > 0}
 
 
 def compute_bins(max_share_pct: float) -> list[list[int]]:
@@ -247,8 +303,20 @@ def classify_pattern(top5: list[dict]) -> tuple[str, str]:
 
 
 def main():
+    legacy = "--legacy60" in sys.argv
+    fields = FIELDS_H if legacy else FIELDS_96
+    domains = DOMAINS_H if legacy else DOMAINS_96
+    enrich_names = ["enrich_01_20.json", "enrich_21_40.json", "enrich_41_60.json"]
+    soviet_names = ["cache_soviet_60.json"]
+    out_name = "full_60_data.json"
+    write_iso = legacy
+    if not legacy:
+        enrich_names.append("enrich_61_96.json")
+        soviet_names.append("cache_soviet_96.json")
+        out_name = "full_96_data.json"
+
     enriched = {}
-    for fname in ("enrich_01_20.json", "enrich_21_40.json", "enrich_41_60.json"):
+    for fname in enrich_names:
         p = SCRIPTS_DIR / fname
         if p.exists():
             enriched.update(json.loads(p.read_text(encoding="utf-8")))
@@ -256,28 +324,33 @@ def main():
     credits_path = WEB_DIR / "data" / "photo_credits.json"
     photo_credits = json.loads(credits_path.read_text(encoding="utf-8")) if credits_path.exists() else {}
 
-    soviet_cache_path = WEB_DIR / "data" / "cache_soviet_60.json"
-    soviet_cache = (
-        json.loads(soviet_cache_path.read_text(encoding="utf-8"))
-        if soviet_cache_path.exists()
-        else {}
-    )
-    print(f"Loaded OpenAlex 1950-1991 Soviet cache for {len(soviet_cache)}/60 fields")
+    soviet_cache = {}
+    for fname in soviet_names:
+        soviet_cache_path = WEB_DIR / "data" / fname
+        if soviet_cache_path.exists():
+            soviet_cache.update(json.loads(soviet_cache_path.read_text(encoding="utf-8")))
+    print(f"Loaded OpenAlex 1950-1991 Soviet cache for {len(soviet_cache)} fields")
 
     fields_out = []
     global_total_works = 0
     top1_counter = Counter()
     pattern_counter = Counter()
 
-    for cfg in FIELDS_H:
+    share_failures = []
+    missing_track_a = []
+    for cfg in fields:
         slug = cfg["slug"]
         item = enriched.get(slug, {})
 
-        profile = FIELD_PROFILES.get(slug, "balanced")
+        if slug in FIELD_PROFILES:
+            profile = FIELD_PROFILES[slug]
+        else:
+            profile = cfg.get("profile", "balanced")
         w_research, w_canon_inst, w_qs_in_b, track_label = PROFILE_META[profile]
 
+        cache_dir = CACHE_DIR if cfg.get("is_legacy_60", True) else CACHE_96_DIR
         # Track A: Real OpenAlex 1950-2025 high-impact works (cited > 15) + 1950-1991 SU transfer
-        total_all, total_c15, track_a = load_openalex_track(slug, soviet_cache.get(slug))
+        total_all, total_c15, track_a = load_openalex_track(slug, soviet_cache.get(slug), cache_dir)
         global_total_works += total_all
 
         # Track B: QS Subject Ranking 2025 (Top 30 1/sqrt(r); SU=0%) + Prizes & Canon Entities (includes SU)
@@ -328,13 +401,22 @@ def main():
             for cc, sh in sorted(track_b.items(), key=lambda x: x[1], reverse=True)[:3]
         ]
 
-        # Continent shares strictly aligned with extant-nation World Map
+        # Six inhabited continents. Unlisted codes are dust and are dropped, then the
+        # six shares are scaled to 100 and rounded so the printed tenths sum to 100.0.
         cont_acc = defaultdict(float)
+        unmapped = 0.0
         for cc, sh in extant_comp.items():
-            cont = COUNTRY_META.get(cc, (cc, "其他"))[1]
-            if cont in ("北美", "欧洲", "亚洲", "大洋洲", "南美", "非洲"):
+            cont = CONTINENT_BY_CC.get(cc)
+            if cont in SIX_CONTINENTS:
                 cont_acc[cont] += sh
-        continents_pct = {k: round(v, 1) for k, v in cont_acc.items()}
+            else:
+                unmapped += sh
+        if unmapped > 0.5:
+            share_failures.append(f"{slug} unmapped-continent={unmapped:.1f}")
+        continents_pct = _round_continent_shares(cont_acc)
+        cont_sum = round(sum(continents_pct.values()), 1)
+        if continents_pct and abs(cont_sum - 100.0) > 0.1:
+            share_failures.append(f"{slug} continents={cont_sum}")
 
         extant_top5 = [
             {
@@ -350,6 +432,12 @@ def main():
         top1_share = top5[0]["share"]
         top3_share = round(sum(x["share"] for x in top5[:3]), 1)
         major_players = sum(1 for _, sh in comp_sorted if sh >= 2.0)
+
+        comp_sum = round(sum(comp.values()), 4)
+        if comp and abs(comp_sum - 100.0) > 0.05:
+            share_failures.append(f"{slug}={comp_sum}")
+        if total_c15 <= 0:
+            missing_track_a.append(slug)
 
         top1_counter[top1_cc] += 1
         pattern_counter[pattern_label] += 1
@@ -379,13 +467,16 @@ def main():
             lw_title = cfg["name_zh"]
         lw_sub = f"{lw_author} ({cc_hint})" if (lw_author and cc_hint) else (lw_author or "标志性代表作")
 
+        ext_tags = get_field_external_tags(slug)
+        track_b_src_label = ("QS·" + "·".join(ext_tags[:2])) if ext_tags else "QS建制与典范"
+
         fields_out.append({
             "index": cfg["index"],
             "slug": slug,
             "name_zh": cfg["name_zh"],
             "name_en": cfg["name_en"],
             "domain_zh": cfg["domain_zh"],
-            "accent": DOMAIN_COLOR_MAP[cfg["domain_zh"]],
+            "accent": cfg.get("domain_color") or DOMAIN_COLOR_MAP[cfg["domain_zh"]],
             "is_gold": top1_share >= 40.0,
             "track_type": "dual",
             "profile": profile,
@@ -393,13 +484,19 @@ def main():
             "weights": {"science": int(round(w_research * 100)), "industry": int(round(w_canon_inst * 100))},
             "pattern_label": pattern_label,
             "pattern_key": pattern_key,
-            "industry_source": f"OpenAlex 研究 {int(round(w_research*100))}% × QS建制与典范 {int(round(w_canon_inst*100))}%",
+            "industry_source": f"OpenAlex {int(round(w_research*100))}% × {track_b_src_label} {int(round(w_canon_inst*100))}%",
             "wipo_pct": None,
             "science_hubs": item.get("science_hubs", []),
             "industry_giants": item.get("industry_giants", []),
             "beacon_titles": item.get("beacon_titles") or ["核心学派与学术重镇", "代表人物与传世名作"],
             "milestones": item.get("milestones", [])[:15],
             "narrative": item.get("narrative", ""),
+            "proposition": item.get("proposition", ""),
+            "pattern_tag": item.get("pattern_tag", ""),
+            "hubs": item.get("hubs", []),
+            "subgroup_zh": cfg.get("subgroup_zh", ""),
+            "part_zh": cfg.get("part_zh", ""),
+            "part_id": cfg.get("part_id", ""),
             "photo": photo_meta,
             "image_motif": "neural",
             "image_caption": cfg["name_en"],
@@ -436,7 +533,7 @@ def main():
             "window": "1950–2026",
             "methodology": "OpenAlex 1950-2025 High-Impact Research × (QS Subject 2025 Top 30 + International Prizes & Post-1950 Canon Entities)",
             "global_total_works": global_total_works,
-            "domains": [{"name_zh": n, "color": c} for n, c in DOMAINS_H],
+            "domains": [{"name_zh": n, "color": c} for n, c in domains],
             "leader_summary": leader_summary,
             "pattern_summary": dict(pattern_counter),
         },
@@ -444,24 +541,31 @@ def main():
         "fields": fields_out,
     }
 
-    out_json = WEB_DIR / "data" / "full_60_data.json"
+    out_json = WEB_DIR / "data" / out_name
     out_json.parent.mkdir(parents=True, exist_ok=True)
     out_json.write_text(json.dumps(out_payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    iso_js_path = WEB_DIR / "js" / "iso_map.js"
-    iso_text = iso_js_path.read_text(encoding="utf-8")
-    all60_js = json.dumps(
-        [{"idx": f["index"], "zh": f["name_zh"], "gold": f["is_gold"]} for f in fields_out],
-        ensure_ascii=False,
-    )
-    iso_text = re.sub(
-        r"window\.ALL_60_FIELDS\s*=\s*\[[\s\S]*?\];",
-        f"window.ALL_60_FIELDS = {all60_js};",
-        iso_text,
-    )
-    iso_js_path.write_text(iso_text, encoding="utf-8")
+    if write_iso:
+        iso_js_path = WEB_DIR / "js" / "iso_map.js"
+        iso_text = iso_js_path.read_text(encoding="utf-8")
+        all60_js = json.dumps(
+            [{"idx": f["index"], "zh": f["name_zh"], "gold": f["is_gold"]} for f in fields_out],
+            ensure_ascii=False,
+        )
+        iso_text = re.sub(
+            r"window\.ALL_60_FIELDS\s*=\s*\[[\s\S]*?\];",
+            f"window.ALL_60_FIELDS = {all60_js};",
+            iso_text,
+        )
+        iso_js_path.write_text(iso_text, encoding="utf-8")
 
     print(f"Built {out_json}: {len(fields_out)} fields | total_works={global_total_works:,}")
+    if share_failures:
+        print("Share sum != 100:", ", ".join(share_failures))
+    else:
+        print("Share conservation: every field sums to 100.0%")
+    if missing_track_a:
+        print("Missing Track A:", ", ".join(missing_track_a))
     print("Top-1 distribution:", leader_summary)
     print("Pattern distribution:", dict(pattern_counter))
     print("\nSample dual-track verification (decimal precision check):")

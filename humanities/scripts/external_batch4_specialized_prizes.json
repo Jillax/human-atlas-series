@@ -1,0 +1,179 @@
+{
+  "_meta": {
+    "batch": "4/4",
+    "rule": "Verified complete laureate tables only. Two or three nationalities on one person are split equally. A joint award to two named people gives each person a full count."
+  },
+  "george_sarton_medal_1955_2025": {
+    "source": "History of Science Society, Sarton Medalists",
+    "source_url": "https://hssonline.org/page/sartonmedal",
+    "window": "1955-2025",
+    "total_laureates": null,
+    "counts": null,
+    "note": "The official HSS list names every medalist, including the years not awarded, but it does not print nationality. Counts are null."
+  },
+  "huxley_memorial_medal_1950_2025": {
+    "source": "Wikipedia, Huxley Memorial Medal and Lecture, nationality column, checked against the RAI prior-recipients list through 2021",
+    "source_url": "https://en.wikipedia.org/wiki/Huxley_Memorial_Medal_and_Lecture",
+    "window": "1950-2021",
+    "total_laureates": 75,
+    "counts": {
+      "GB": 33,
+      "US": 19,
+      "FR": 6,
+      "ZA": 3,
+      "NZ": 2,
+      "DK": 1,
+      "SE": 1,
+      "DE": 1,
+      "IT": 1,
+      "AT": 1,
+      "IN": 1,
+      "CN": 1,
+      "JP": 1,
+      "NO": 1,
+      "NL": 1,
+      "AU": 1,
+      "CA": 1
+    },
+    "note": "The Wikipedia nationality table and the RAI list agree through 2021. For 2022-2025 the RAI announcement pages and the RAI prior-recipients table assign different years to the same names, so those four years are omitted rather than forced into one chronology."
+  },
+  "malinowski_award_1973_2025": {
+    "source": "Wikipedia, Bronislaw Malinowski Award, nationality column, citing the Society for Applied Anthropology recipient list",
+    "source_url": "https://en.wikipedia.org/wiki/Bronislaw_Malinowski_Award",
+    "window": "1973-2025",
+    "total_laureates": 55,
+    "counts": {
+      "US": 42.5,
+      "MX": 4,
+      "GB": 2,
+      "SE": 1,
+      "CN": 1,
+      "ES": 1,
+      "CR": 1,
+      "CO": 1,
+      "ZA": 1,
+      "FI": 0.5
+    },
+    "note": "1998 counts Robert and Beverly Hackenberg as two US laureates. 2002 Pertti Pelto is Finland/USA, split 0.5/0.5. 2018 counts Jorge Durand as Mexico and Douglas Massey as USA, one each, because the row names two people and two countries."
+  },
+  "vautrin_lud_prize_1991_2025": {
+    "source": "Wikipedia, Vautrin Lud Prize recipients table, country column",
+    "source_url": "https://en.wikipedia.org/wiki/Vautrin_Lud_Prize",
+    "window": "1991-2025",
+    "total_laureates": 37,
+    "counts": {
+      "GB": 8,
+      "US": 6.5,
+      "FR": 6.5,
+      "CH": 4,
+      "ES": 2,
+      "CA": 1.5,
+      "SE": 1,
+      "BR": 1,
+      "IE": 1,
+      "NG": 1,
+      "CZ": 1,
+      "SG": 1,
+      "NL": 1,
+      "FI": 1,
+      "CN": 0.5
+    },
+    "note": "A year with two named laureates and two countries counts one person for each country. A single laureate whose country cell joins two countries with a dash, such as France-US or Canada-UK, is split 0.5/0.5. The 2026 laureate is excluded."
+  },
+  "blue_planet_prize_1992_2025": {
+    "source": "Asahi Glass Foundation, Blue Planet Prize laureate list",
+    "source_url": "https://www.af-info.or.jp/en/blueplanet/list.html",
+    "window": "1992-2025",
+    "total_laureates": 73,
+    "counts": {
+      "US": 29.5,
+      "GB": 12,
+      "DE": 3,
+      "SE": 3,
+      "IN": 3,
+      "CH": 3,
+      "JP": 3,
+      "AU": 2.5,
+      "BE": 2,
+      "CA": 2,
+      "BT": 1,
+      "LK": 1,
+      "CR": 1,
+      "FR": 1,
+      "BR": 1,
+      "ID": 1,
+      "NO": 1,
+      "VN": 1,
+      "CN": 1,
+      "RU": 1
+    },
+    "note": "Each named person or institution is one count. Institutions use the country printed by the Foundation (founded in, headquartered in, or secretariat). USA & Australia on one person is split 0.5/0.5. The 2026 laureates are excluded."
+  },
+  "grawemeyer_psychology_2001_2025": {
+    "source": "Wikipedia, Grawemeyer Awards, Psychology section",
+    "source_url": "https://en.wikipedia.org/wiki/Grawemeyer_Award",
+    "window": "2001-2025",
+    "total_laureates": null,
+    "counts": null,
+    "note": "The psychology recipient list names every winner, including joint winners, but it does not print nationality. University affiliation is not used as a substitute. Counts are null."
+  },
+  "templeton_prize_1973_2025": {
+    "source": "Wikipedia, Templeton Prize laureates table",
+    "source_url": "https://en.wikipedia.org/wiki/Templeton_Prize",
+    "window": "1973-2025",
+    "total_laureates": null,
+    "counts": null,
+    "note": "The laureate table has year and name but no nationality column. Counts are null."
+  },
+  "world_press_photo_1955_2025": {
+    "source": "Wikipedia, World Press Photo of the Year, photographer flag",
+    "source_url": "https://en.wikipedia.org/wiki/World_Press_Photo_of_the_Year",
+    "window": "1955-2025",
+    "total_laureates": 72,
+    "counts": {
+      "US": 21,
+      "DK": 6,
+      "JP": 5,
+      "FR": 5,
+      "DE": 3,
+      "GB": 3,
+      "ZA": 3,
+      "CA": 3,
+      "IT": 3,
+      "VE": 2,
+      "ES": 2,
+      "TR": 2,
+      "IN": 2,
+      "SE": 2,
+      "AU": 2,
+      "PS": 2,
+      "CS": 1,
+      "NL": 1,
+      "CL": 1,
+      "DZ": 1,
+      "UA": 1,
+      "IL": 0.5,
+      "AM": 0.5
+    },
+    "note": "Nationality is the flag printed beside the photographer. Two flags on one photographer are split equally. Years the table marks as no award, and 1973, which the table marks as authorship disputed and leaves without a flag, are omitted. 2026 is excluded."
+  },
+  "siemens_music_prize_1974_2025": {
+    "source": "Wikipedia, Ernst von Siemens Music Prize, main prize winners",
+    "source_url": "https://en.wikipedia.org/wiki/Ernst_von_Siemens_Music_Prize",
+    "window": "1974-2025",
+    "total_laureates": null,
+    "counts": null,
+    "note": "The main-prize list names every winner and does not print nationality. Counts are null."
+  },
+  "praemium_imperiale_art_music_1989_2025": {
+    "source": "Wikipedia, Praemium Imperiale table of laureates",
+    "source_url": "https://en.wikipedia.org/wiki/Praemium_Imperiale",
+    "window": "1989-2025",
+    "total_laureates": null,
+    "counts": null,
+    "note": "The table names Painting, Sculpture, and Music laureates through 2026 and does not print nationality. Counts are null for the combined series and for each category.",
+    "painting": null,
+    "sculpture": null,
+    "music": null
+  }
+}

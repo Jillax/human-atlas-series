@@ -5,11 +5,28 @@
     "source_pattern": "https://xuanxiao.org/en/rankings/qs/subject/{slug}/2025",
     "official_page": "https://www.topuniversities.com/university-subject-rankings/philosophy/2025",
     "note": "Each list is the first 30 universities in the XuanXiao table. Tied universities keep the official shared rank. XuanXiao states that it reproduces QS public ranks and scores. The official TopUniversities subject pages are dynamically rendered and did not return the row table in this pass. Philosophy top 10 was cross-checked against the TopUniversities narrative (NYU first; US, UK, Germany, Australia and Canada in the top 10). Hong Kong is HK when the table says Hong Kong rather than China.",
-    "subjects_filled": 23,
+    "subjects_filled": 27,
     "short_lists": {
       "history_of_art": 20
     },
-    "history_of_art_note": "Art History publishes exact ranks through 20. Positions 21-50 are a single band on the XuanXiao table, with no order inside the band, so those universities are not assigned ranks 21-30."
+    "history_of_art_note": "Art History publishes exact ranks through 20. Positions 21-50 are a single band on the XuanXiao table, with no order inside the band, so those universities are not assigned ranks 21-30.",
+    "increment_96": {
+      "added": [
+        "classics_ancient_history",
+        "marketing",
+        "development_studies",
+        "library_information_management"
+      ],
+      "fetched_at": "2026-11-28",
+      "source": "QS World University Rankings by Subject 2025, Top 30 as republished by Qianmu (迁木网)",
+      "sources": {
+        "classics_ancient_history": "http://www.qianmu.org/2025QS古典文学排名",
+        "marketing": "http://www.qianmu.org/2025QS市场营销排名",
+        "development_studies": "http://www.qianmu.org/2025QS发展研究排名",
+        "library_information_management": "http://www.qianmu.org/2025QS图书馆与信息管理排名"
+      },
+      "note": "Ties keep the shared official rank. INSEAD is entered as FR, the country printed on the marketing table. Classics top 3 matches the TopUniversities 2025 narrative (Sapienza, Peking, St Andrews)."
+    }
   },
   "philosophy": [
     {
@@ -3455,6 +3472,614 @@
       "rank": 30,
       "univ": "UCLouvain",
       "cc": "BE"
+    }
+  ],
+  "classics_ancient_history": [
+    {
+      "rank": 1,
+      "univ": "Sapienza University of Rome",
+      "cc": "IT"
+    },
+    {
+      "rank": 2,
+      "univ": "Peking University",
+      "cc": "CN"
+    },
+    {
+      "rank": 3,
+      "univ": "University of St Andrews",
+      "cc": "GB"
+    },
+    {
+      "rank": 4,
+      "univ": "University of Oxford",
+      "cc": "GB"
+    },
+    {
+      "rank": 5,
+      "univ": "University of Cambridge",
+      "cc": "GB"
+    },
+    {
+      "rank": 6,
+      "univ": "Leiden University",
+      "cc": "NL"
+    },
+    {
+      "rank": 7,
+      "univ": "Ruprecht-Karls-Universität Heidelberg",
+      "cc": "DE"
+    },
+    {
+      "rank": 8,
+      "univ": "Scuola Normale Superiore di Pisa",
+      "cc": "IT"
+    },
+    {
+      "rank": 9,
+      "univ": "Durham University",
+      "cc": "GB"
+    },
+    {
+      "rank": 10,
+      "univ": "Humboldt-Universität zu Berlin",
+      "cc": "DE"
+    },
+    {
+      "rank": 11,
+      "univ": "Harvard University",
+      "cc": "US"
+    },
+    {
+      "rank": 11,
+      "univ": "KU Leuven",
+      "cc": "BE"
+    },
+    {
+      "rank": 13,
+      "univ": "King's College London",
+      "cc": "GB"
+    },
+    {
+      "rank": 14,
+      "univ": "Ludwig-Maximilians-Universität München",
+      "cc": "DE"
+    },
+    {
+      "rank": 15,
+      "univ": "Yale University",
+      "cc": "US"
+    },
+    {
+      "rank": 16,
+      "univ": "Nanjing University",
+      "cc": "CN"
+    },
+    {
+      "rank": 17,
+      "univ": "UCL",
+      "cc": "GB"
+    },
+    {
+      "rank": 18,
+      "univ": "Princeton University",
+      "cc": "US"
+    },
+    {
+      "rank": 19,
+      "univ": "National Taiwan University (NTU)",
+      "cc": "TW"
+    },
+    {
+      "rank": 20,
+      "univ": "University of California, Berkeley (UCB)",
+      "cc": "US"
+    },
+    {
+      "rank": 21,
+      "univ": "Kyoto University",
+      "cc": "JP"
+    },
+    {
+      "rank": 22,
+      "univ": "Fudan University",
+      "cc": "CN"
+    },
+    {
+      "rank": 22,
+      "univ": "Université Paris 1 Panthéon-Sorbonne",
+      "cc": "FR"
+    },
+    {
+      "rank": 24,
+      "univ": "Freie Universität Berlin",
+      "cc": "DE"
+    },
+    {
+      "rank": 25,
+      "univ": "Alma Mater Studiorum - University of Bologna",
+      "cc": "IT"
+    },
+    {
+      "rank": 25,
+      "univ": "University of Geneva",
+      "cc": "CH"
+    },
+    {
+      "rank": 27,
+      "univ": "Université catholique de Louvain (UCLouvain)",
+      "cc": "BE"
+    },
+    {
+      "rank": 28,
+      "univ": "The University of Edinburgh",
+      "cc": "GB"
+    },
+    {
+      "rank": 29,
+      "univ": "University of Pisa",
+      "cc": "IT"
+    },
+    {
+      "rank": 30,
+      "univ": "Beijing Normal University",
+      "cc": "CN"
+    }
+  ],
+  "marketing": [
+    {
+      "rank": 1,
+      "univ": "University of Cambridge",
+      "cc": "GB"
+    },
+    {
+      "rank": 1,
+      "univ": "University of Pennsylvania",
+      "cc": "US"
+    },
+    {
+      "rank": 3,
+      "univ": "Massachusetts Institute of Technology (MIT)",
+      "cc": "US"
+    },
+    {
+      "rank": 4,
+      "univ": "Stanford University",
+      "cc": "US"
+    },
+    {
+      "rank": 5,
+      "univ": "Northwestern University",
+      "cc": "US"
+    },
+    {
+      "rank": 6,
+      "univ": "National University of Singapore (NUS)",
+      "cc": "SG"
+    },
+    {
+      "rank": 7,
+      "univ": "Università Commerciale Luigi Bocconi",
+      "cc": "IT"
+    },
+    {
+      "rank": 8,
+      "univ": "London Business School",
+      "cc": "GB"
+    },
+    {
+      "rank": 9,
+      "univ": "HEC Paris",
+      "cc": "FR"
+    },
+    {
+      "rank": 10,
+      "univ": "INSEAD",
+      "cc": "FR"
+    },
+    {
+      "rank": 11,
+      "univ": "Columbia University",
+      "cc": "US"
+    },
+    {
+      "rank": 12,
+      "univ": "Erasmus University Rotterdam",
+      "cc": "NL"
+    },
+    {
+      "rank": 13,
+      "univ": "Nanyang Technological University, Singapore (NTU)",
+      "cc": "SG"
+    },
+    {
+      "rank": 14,
+      "univ": "University of California, Berkeley (UCB)",
+      "cc": "US"
+    },
+    {
+      "rank": 15,
+      "univ": "New York University (NYU)",
+      "cc": "US"
+    },
+    {
+      "rank": 16,
+      "univ": "Yale University",
+      "cc": "US"
+    },
+    {
+      "rank": 17,
+      "univ": "The University of Hong Kong",
+      "cc": "HK"
+    },
+    {
+      "rank": 18,
+      "univ": "The London School of Economics and Political Science (LSE)",
+      "cc": "GB"
+    },
+    {
+      "rank": 18,
+      "univ": "University of St.Gallen (HSG)",
+      "cc": "CH"
+    },
+    {
+      "rank": 20,
+      "univ": "Duke University",
+      "cc": "US"
+    },
+    {
+      "rank": 20,
+      "univ": "The University of New South Wales (UNSW Sydney)",
+      "cc": "AU"
+    },
+    {
+      "rank": 22,
+      "univ": "The Hong Kong Polytechnic University",
+      "cc": "HK"
+    },
+    {
+      "rank": 23,
+      "univ": "Copenhagen Business School",
+      "cc": "DK"
+    },
+    {
+      "rank": 23,
+      "univ": "Universitat Ramon Llull",
+      "cc": "ES"
+    },
+    {
+      "rank": 25,
+      "univ": "Tecnológico de Monterrey",
+      "cc": "MX"
+    },
+    {
+      "rank": 26,
+      "univ": "Tsinghua University",
+      "cc": "CN"
+    },
+    {
+      "rank": 27,
+      "univ": "The University of Manchester",
+      "cc": "GB"
+    },
+    {
+      "rank": 28,
+      "univ": "Korea University",
+      "cc": "KR"
+    },
+    {
+      "rank": 29,
+      "univ": "The Hong Kong University of Science and Technology",
+      "cc": "HK"
+    },
+    {
+      "rank": 30,
+      "univ": "University of British Columbia",
+      "cc": "CA"
+    }
+  ],
+  "development_studies": [
+    {
+      "rank": 1,
+      "univ": "University of Sussex",
+      "cc": "GB"
+    },
+    {
+      "rank": 2,
+      "univ": "University of Oxford",
+      "cc": "GB"
+    },
+    {
+      "rank": 3,
+      "univ": "The London School of Economics and Political Science (LSE)",
+      "cc": "GB"
+    },
+    {
+      "rank": 4,
+      "univ": "Harvard University",
+      "cc": "US"
+    },
+    {
+      "rank": 5,
+      "univ": "SOAS University of London",
+      "cc": "GB"
+    },
+    {
+      "rank": 6,
+      "univ": "University of Cambridge",
+      "cc": "GB"
+    },
+    {
+      "rank": 7,
+      "univ": "University of California, Berkeley (UCB)",
+      "cc": "US"
+    },
+    {
+      "rank": 8,
+      "univ": "Stanford University",
+      "cc": "US"
+    },
+    {
+      "rank": 8,
+      "univ": "Wageningen University & Research",
+      "cc": "NL"
+    },
+    {
+      "rank": 10,
+      "univ": "The Australian National University",
+      "cc": "AU"
+    },
+    {
+      "rank": 11,
+      "univ": "The University of Manchester",
+      "cc": "GB"
+    },
+    {
+      "rank": 12,
+      "univ": "UCL",
+      "cc": "GB"
+    },
+    {
+      "rank": 13,
+      "univ": "University of California, Los Angeles (UCLA)",
+      "cc": "US"
+    },
+    {
+      "rank": 14,
+      "univ": "Columbia University",
+      "cc": "US"
+    },
+    {
+      "rank": 15,
+      "univ": "University of Cape Town",
+      "cc": "ZA"
+    },
+    {
+      "rank": 16,
+      "univ": "University of East Anglia (UEA)",
+      "cc": "GB"
+    },
+    {
+      "rank": 17,
+      "univ": "Duke University",
+      "cc": "US"
+    },
+    {
+      "rank": 17,
+      "univ": "University of Chicago",
+      "cc": "US"
+    },
+    {
+      "rank": 19,
+      "univ": "Johns Hopkins University",
+      "cc": "US"
+    },
+    {
+      "rank": 20,
+      "univ": "Princeton University",
+      "cc": "US"
+    },
+    {
+      "rank": 21,
+      "univ": "The University of Tokyo",
+      "cc": "JP"
+    },
+    {
+      "rank": 22,
+      "univ": "University of Leeds",
+      "cc": "GB"
+    },
+    {
+      "rank": 23,
+      "univ": "Cornell University",
+      "cc": "US"
+    },
+    {
+      "rank": 24,
+      "univ": "Pontificia Universidad Católica de Chile (UC)",
+      "cc": "CL"
+    },
+    {
+      "rank": 25,
+      "univ": "Université Paris 1 Panthéon-Sorbonne",
+      "cc": "FR"
+    },
+    {
+      "rank": 26,
+      "univ": "Universidad Nacional Autónoma de México (UNAM)",
+      "cc": "MX"
+    },
+    {
+      "rank": 27,
+      "univ": "University of British Columbia",
+      "cc": "CA"
+    },
+    {
+      "rank": 28,
+      "univ": "Erasmus University Rotterdam",
+      "cc": "NL"
+    },
+    {
+      "rank": 29,
+      "univ": "Fudan University",
+      "cc": "CN"
+    },
+    {
+      "rank": 29,
+      "univ": "Jawaharlal Nehru University",
+      "cc": "IN"
+    }
+  ],
+  "library_information_management": [
+    {
+      "rank": 1,
+      "univ": "The University of Sheffield",
+      "cc": "GB"
+    },
+    {
+      "rank": 2,
+      "univ": "University of Washington",
+      "cc": "US"
+    },
+    {
+      "rank": 3,
+      "univ": "Nanyang Technological University, Singapore (NTU)",
+      "cc": "SG"
+    },
+    {
+      "rank": 4,
+      "univ": "University of North Carolina, Chapel Hill",
+      "cc": "US"
+    },
+    {
+      "rank": 5,
+      "univ": "University of Texas at Austin",
+      "cc": "US"
+    },
+    {
+      "rank": 6,
+      "univ": "University of Illinois at Urbana-Champaign",
+      "cc": "US"
+    },
+    {
+      "rank": 7,
+      "univ": "Indiana University Bloomington",
+      "cc": "US"
+    },
+    {
+      "rank": 8,
+      "univ": "University of British Columbia",
+      "cc": "CA"
+    },
+    {
+      "rank": 9,
+      "univ": "University of Maryland, College Park",
+      "cc": "US"
+    },
+    {
+      "rank": 10,
+      "univ": "University of California, Berkeley (UCB)",
+      "cc": "US"
+    },
+    {
+      "rank": 11,
+      "univ": "Wuhan University",
+      "cc": "CN"
+    },
+    {
+      "rank": 12,
+      "univ": "UCL",
+      "cc": "GB"
+    },
+    {
+      "rank": 13,
+      "univ": "Peking University",
+      "cc": "CN"
+    },
+    {
+      "rank": 14,
+      "univ": "Syracuse University",
+      "cc": "US"
+    },
+    {
+      "rank": 15,
+      "univ": "University of Toronto",
+      "cc": "CA"
+    },
+    {
+      "rank": 16,
+      "univ": "University of Michigan-Ann Arbor",
+      "cc": "US"
+    },
+    {
+      "rank": 17,
+      "univ": "Rutgers University–New Brunswick",
+      "cc": "US"
+    },
+    {
+      "rank": 18,
+      "univ": "Loughborough University",
+      "cc": "GB"
+    },
+    {
+      "rank": 19,
+      "univ": "The University of Hong Kong",
+      "cc": "HK"
+    },
+    {
+      "rank": 20,
+      "univ": "The University of Manchester",
+      "cc": "GB"
+    },
+    {
+      "rank": 21,
+      "univ": "The University of Sydney",
+      "cc": "AU"
+    },
+    {
+      "rank": 22,
+      "univ": "McGill University",
+      "cc": "CA"
+    },
+    {
+      "rank": 23,
+      "univ": "Fudan University",
+      "cc": "CN"
+    },
+    {
+      "rank": 24,
+      "univ": "The University of Arizona",
+      "cc": "US"
+    },
+    {
+      "rank": 25,
+      "univ": "Nanjing University",
+      "cc": "CN"
+    },
+    {
+      "rank": 26,
+      "univ": "University of Strathclyde",
+      "cc": "GB"
+    },
+    {
+      "rank": 27,
+      "univ": "Tampere University",
+      "cc": "FI"
+    },
+    {
+      "rank": 28,
+      "univ": "University of Amsterdam",
+      "cc": "NL"
+    },
+    {
+      "rank": 29,
+      "univ": "Universiti Malaya (UM)",
+      "cc": "MY"
+    },
+    {
+      "rank": 30,
+      "univ": "Yonsei University",
+      "cc": "KR"
     }
   ]
 }

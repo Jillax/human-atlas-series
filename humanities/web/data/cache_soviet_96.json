@@ -1,0 +1,261 @@
+{
+  "cold-war-contemporary-history": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 110,
+    "focus_school": false
+  },
+  "formal-logic": {
+    "soviet_1950_1991_total": 3,
+    "soviet_1950_1991_by_cc": {
+      "RU": 3
+    },
+    "soviet_all_1950_1991": 108,
+    "focus_school": true
+  },
+  "classics-ancient-history": {
+    "soviet_1950_1991_total": 4,
+    "soviet_1950_1991_by_cc": {
+      "RU": 4
+    },
+    "soviet_all_1950_1991": 26,
+    "focus_school": true
+  },
+  "sociolinguistics-pragmatics": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 5,
+    "focus_school": false
+  },
+  "computational-corpus-linguistics": {
+    "soviet_1950_1991_total": 3,
+    "soviet_1950_1991_by_cc": {
+      "RU": 3
+    },
+    "soviet_all_1950_1991": 14,
+    "focus_school": false
+  },
+  "applied-linguistics-sla": {
+    "soviet_1950_1991_total": 6,
+    "soviet_1950_1991_by_cc": {
+      "LT": 3,
+      "RU": 3
+    },
+    "soviet_all_1950_1991": 402,
+    "focus_school": false
+  },
+  "public-economics-taxation": {
+    "soviet_1950_1991_total": 2,
+    "soviet_1950_1991_by_cc": {
+      "RU": 2
+    },
+    "soviet_all_1950_1991": 3,
+    "focus_school": false
+  },
+  "visual-design-photo-fashion": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "AZ": 1
+    },
+    "soviet_all_1950_1991": 19,
+    "focus_school": false
+  },
+  "theatre-dance-performing-arts": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 5,
+    "focus_school": true
+  },
+  "aesthetics-art-theory": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 21,
+    "focus_school": false
+  },
+  "environmental-climate-economics": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 11,
+    "focus_school": false
+  },
+  "labor-economics-human-capital": {
+    "soviet_1950_1991_total": 2,
+    "soviet_1950_1991_by_cc": {
+      "RU": 2
+    },
+    "soviet_all_1950_1991": 19,
+    "focus_school": false
+  },
+  "marketing-consumer-behavior": {
+    "soviet_1950_1991_total": 2,
+    "soviet_1950_1991_by_cc": {
+      "LV": 2
+    },
+    "soviet_all_1950_1991": 13,
+    "focus_school": false
+  },
+  "organizational-behavior-theory": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 7,
+    "focus_school": false
+  },
+  "accounting-corporate-governance": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 24,
+    "focus_school": false
+  },
+  "innovation-entrepreneurship": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 7,
+    "focus_school": false
+  },
+  "operations-supply-chain": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 5,
+    "focus_school": false
+  },
+  "geopolitics-strategic-studies": {
+    "soviet_1950_1991_total": 3,
+    "soviet_1950_1991_by_cc": {
+      "RU": 3
+    },
+    "soviet_all_1950_1991": 79,
+    "focus_school": true
+  },
+  "global-governance-orgs": {
+    "soviet_1950_1991_total": 7,
+    "soviet_1950_1991_by_cc": {
+      "RU": 6,
+      "LT": 1
+    },
+    "soviet_all_1950_1991": 188,
+    "focus_school": false
+  },
+  "peace-conflict-studies": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 6,
+    "focus_school": false
+  },
+  "civil-commercial-corporate-law": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 3,
+    "focus_school": false
+  },
+  "constitutional-admin-law": {
+    "soviet_1950_1991_total": 2,
+    "soviet_1950_1991_by_cc": {
+      "RU": 2
+    },
+    "soviet_all_1950_1991": 39,
+    "focus_school": false
+  },
+  "intellectual-property-law": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 11,
+    "focus_school": false
+  },
+  "criminal-law-criminology": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 18,
+    "focus_school": false
+  },
+  "social-policy-welfare-work": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 24,
+    "focus_school": false
+  },
+  "medical-sociology-health-humanities": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 2,
+    "focus_school": false
+  },
+  "human-economic-geography": {
+    "soviet_1950_1991_total": 12,
+    "soviet_1950_1991_by_cc": {
+      "RU": 11,
+      "UA": 2
+    },
+    "soviet_all_1950_1991": 456,
+    "focus_school": false
+  },
+  "migration-mobility-geography": {
+    "soviet_1950_1991_total": 1,
+    "soviet_1950_1991_by_cc": {
+      "RU": 1
+    },
+    "soviet_all_1950_1991": 11,
+    "focus_school": false
+  },
+  "area-studies-civilizations": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 3,
+    "focus_school": false
+  },
+  "education-philosophy-curriculum": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 81,
+    "focus_school": false
+  },
+  "personality-psychometrics": {
+    "soviet_1950_1991_total": 9,
+    "soviet_1950_1991_by_cc": {
+      "RU": 8,
+      "EE": 1
+    },
+    "soviet_all_1950_1991": 50,
+    "focus_school": false
+  },
+  "higher-education-studies": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 30,
+    "focus_school": false
+  },
+  "comparative-education-policy": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 10,
+    "focus_school": false
+  },
+  "strategic-comm-advertising-pr": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 1,
+    "focus_school": false
+  },
+  "learning-sciences-edtech": {
+    "soviet_1950_1991_total": 0,
+    "soviet_1950_1991_by_cc": {},
+    "soviet_all_1950_1991": 2,
+    "focus_school": false
+  },
+  "library-info-scientometrics": {
+    "soviet_1950_1991_total": 9,
+    "soviet_1950_1991_by_cc": {
+      "RU": 6,
+      "BY": 1,
+      "EE": 1,
+      "UA": 1
+    },
+    "soviet_all_1950_1991": 94,
+    "focus_school": false
+  }
+}

@@ -358,5 +358,221 @@
     "title": "Eixample aire.jpg",
     "artist": "Alhzeiia",
     "license": "CC BY-SA 2.0"
+  },
+  "formal-logic": {
+    "file": "./assets/photos/formal-logic.jpg",
+    "title": "Campus WU LC D1 TC DSC 1440w.jpg",
+    "artist": "P e z i",
+    "license": "CC BY-SA 3.0"
+  },
+  "classics-ancient-history": {
+    "file": "./assets/photos/classics-ancient-history.jpg",
+    "title": "Parthenon ancient & Pericles, Maxime Collignon.jpg",
+    "artist": "Maxime Collignon",
+    "license": "Public domain"
+  },
+  "cold-war-contemporary-history": {
+    "file": "./assets/photos/cold-war-contemporary-history.jpg",
+    "title": "Berlin Wall near East Side Gallery.JPG",
+    "artist": "Pudelek (Marcin Szala)",
+    "license": "CC BY-SA 3.0"
+  },
+  "sociolinguistics-pragmatics": {
+    "file": "./assets/photos/sociolinguistics-pragmatics.jpg",
+    "title": "Harvard University (7180414738).jpg",
+    "artist": "InSapphoWeTrust from Los Angeles, California, USA",
+    "license": "CC BY-SA 2.0"
+  },
+  "applied-linguistics-sla": {
+    "file": "./assets/photos/applied-linguistics-sla.jpg",
+    "title": "PyCon Asia Pacific in a seminar room at Singapore Management University - 20100610-01.jpg",
+    "artist": "Malcolm Tredinnick",
+    "license": "CC BY 2.0"
+  },
+  "computational-corpus-linguistics": {
+    "file": "./assets/photos/computational-corpus-linguistics.jpg",
+    "title": "4 folios of the Yumbanlol (Yumpanlol) - 6th century Classical Meitei language copper manuscript text - in Meetei script - works on husband-wife relationship & instructions to run a household in Ancient Kangleipak civilisation state.jpg",
+    "artist": "Original author : unknown",
+    "license": "Public domain"
+  },
+  "aesthetics-art-theory": {
+    "file": "./assets/photos/aesthetics-art-theory.jpg",
+    "title": "Ceiling of the Salon Denon, Louvre 2011.jpg",
+    "artist": "Charles Louis Müller",
+    "license": "CC BY-SA 2.0"
+  },
+  "visual-design-photo-fashion": {
+    "file": "./assets/photos/visual-design-photo-fashion.jpg",
+    "title": "At Victoria and Albert Museum 2024 001.jpg",
+    "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+    "license": "CC BY-SA 4.0"
+  },
+  "theatre-dance-performing-arts": {
+    "file": "./assets/photos/theatre-dance-performing-arts.jpg",
+    "title": "Royal Opera House - Bow Street, London - Floral Hall (6446851355).jpg",
+    "artist": "Elliott Brown from Birmingham, United Kingdom",
+    "license": "CC BY 2.0"
+  },
+  "public-economics-taxation": {
+    "file": "./assets/photos/public-economics-taxation.jpg",
+    "title": "Us-treasury-building.jpg",
+    "artist": "MeanieHyaena",
+    "license": "CC BY 4.0"
+  },
+  "labor-economics-human-capital": {
+    "file": "./assets/photos/labor-economics-human-capital.jpg",
+    "title": "History and development of Artificial Stones.jpg",
+    "artist": "Fabio Pani",
+    "license": "CC BY 2.0"
+  },
+  "environmental-climate-economics": {
+    "file": "./assets/photos/environmental-climate-economics.jpg",
+    "title": "Coastal Virginia Offshore Wind 17.jpg",
+    "artist": "BOEM-OPA",
+    "license": "CC BY-SA 2.0"
+  },
+  "organizational-behavior-theory": {
+    "file": "./assets/photos/organizational-behavior-theory.jpg",
+    "title": "Harvard Business School - Baker Library (4719147430).jpg",
+    "artist": "Roger W from Sarasota, Florida, U.S.A.",
+    "license": "CC BY-SA 2.0"
+  },
+  "marketing-consumer-behavior": {
+    "file": "./assets/photos/marketing-consumer-behavior.jpg",
+    "title": "Times Square Ball from above.jpg",
+    "artist": "Anthony Quintano",
+    "license": "CC BY 2.0"
+  },
+  "accounting-corporate-governance": {
+    "file": "./assets/photos/accounting-corporate-governance.jpg",
+    "title": "Roy Thompson Hall on Night of Debate Between Party Leaders Prior to Election, Toronto, Ontario (21814253216).jpg",
+    "artist": "Ken Lund from Reno, Nevada, USA",
+    "license": "CC BY-SA 2.0"
+  },
+  "operations-supply-chain": {
+    "file": "./assets/photos/operations-supply-chain.jpg",
+    "title": "9-028 Rotterdam ECT.jpg",
+    "artist": "Wikimedia Commons",
+    "license": "CC BY 1.0"
+  },
+  "innovation-entrepreneurship": {
+    "file": "./assets/photos/innovation-entrepreneurship.jpg",
+    "title": "Yasha Levine on Pirate TV.jpg",
+    "artist": "Ed Mays",
+    "license": "CC BY 3.0"
+  },
+  "geopolitics-strategic-studies": {
+    "file": "./assets/photos/geopolitics-strategic-studies.jpg",
+    "title": "Shamika Sirimanne at Review of Maritime Transport 2024 - Press conference.jpg",
+    "artist": "UN Trade and Development (UNCTAD)",
+    "license": "CC BY-SA 2.0"
+  },
+  "global-governance-orgs": {
+    "file": "./assets/photos/global-governance-orgs.jpg",
+    "title": "Geneva Ministerial Conference 18-20 May 1998 (9305956531).jpg",
+    "artist": "World Trade Organization from Switzerland",
+    "license": "CC BY-SA 2.0"
+  },
+  "peace-conflict-studies": {
+    "file": "./assets/photos/peace-conflict-studies.jpg",
+    "title": "Oslo City Hall (Oslo rådhus) (29252545274).jpg",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "license": "CC BY 2.0"
+  },
+  "constitutional-admin-law": {
+    "file": "./assets/photos/constitutional-admin-law.jpg",
+    "title": "Supreme Court Of The United States (193413861).jpeg",
+    "artist": "Jesse Collins",
+    "license": "CC BY 3.0"
+  },
+  "civil-commercial-corporate-law": {
+    "file": "./assets/photos/civil-commercial-corporate-law.jpg",
+    "title": "Law Courts during blue hour, Christchurch, New Zealand.jpg",
+    "artist": "Michal Klajban",
+    "license": "CC BY-SA 4.0"
+  },
+  "intellectual-property-law": {
+    "file": "./assets/photos/intellectual-property-law.jpg",
+    "title": "070 World Intellectual Property Organization WIPO in Geneva, Switzerland - HDR.jpg",
+    "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "license": "CC BY 3.0"
+  },
+  "criminal-law-criminology": {
+    "file": "./assets/photos/criminal-law-criminology.jpg",
+    "title": "Central Criminal Court of England and Wales (The Old Bailey) Ceiling.jpg",
+    "artist": "Michael D Beckwith",
+    "license": "CC0"
+  },
+  "social-policy-welfare-work": {
+    "file": "./assets/photos/social-policy-welfare-work.jpg",
+    "title": "Stockholm August 2020 - Kastellet, Vasa Museum, and Nordic Museum.jpg",
+    "artist": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0"
+  },
+  "medical-sociology-health-humanities": {
+    "file": "./assets/photos/medical-sociology-health-humanities.jpg",
+    "title": "World Health Organisation headquarters, Geneva, north and west sides 2007.jpg",
+    "artist": "Yann Forget",
+    "license": "CC BY-SA 3.0"
+  },
+  "human-economic-geography": {
+    "file": "./assets/photos/human-economic-geography.jpg",
+    "title": "Aerial image of the headquarters of the European Patent Office in the center of Munich, Germany.jpg",
+    "artist": "Carsten Steger",
+    "license": "CC BY-SA 4.0"
+  },
+  "migration-mobility-geography": {
+    "file": "./assets/photos/migration-mobility-geography.jpg",
+    "title": "Fukuoka Airport International Terminal Departure Floor.jpg",
+    "artist": "Chihaya Sta",
+    "license": "CC BY-SA 4.0"
+  },
+  "area-studies-civilizations": {
+    "file": "./assets/photos/area-studies-civilizations.jpg",
+    "title": "SOAS Entance 2016.jpg",
+    "artist": "BabelStone",
+    "license": "CC BY-SA 3.0"
+  },
+  "personality-psychometrics": {
+    "file": "./assets/photos/personality-psychometrics.jpg",
+    "title": "Northrop University of Minnesota view east.jpg",
+    "artist": "Runner1928",
+    "license": "CC BY-SA 3.0"
+  },
+  "education-philosophy-curriculum": {
+    "file": "./assets/photos/education-philosophy-curriculum.jpg",
+    "title": "Collegiate Gothic - New York, NY - Columbia University (Teachers College - Thompson Hall) (6).jpg",
+    "artist": "Bmzuckerman",
+    "license": "CC BY 4.0"
+  },
+  "higher-education-studies": {
+    "file": "./assets/photos/higher-education-studies.jpg",
+    "title": "Berlin, Mitte, Luisenstrasse, Campus Nord, Haus 6.jpg",
+    "artist": "Jörg Zägel",
+    "license": "CC BY-SA 3.0"
+  },
+  "comparative-education-policy": {
+    "file": "./assets/photos/comparative-education-policy.jpg",
+    "title": "University of Helsinki, Faculty of Behavioural Sciences.JPG",
+    "artist": "Óðinn",
+    "license": "CC BY-SA 2.5 ca"
+  },
+  "learning-sciences-edtech": {
+    "file": "./assets/photos/learning-sciences-edtech.jpg",
+    "title": "Education Lecture Hall, Arizona State University, Gammage Parkway, Tempe, AZ.jpg",
+    "artist": "w_lemay",
+    "license": "CC BY-SA 2.0"
+  },
+  "strategic-comm-advertising-pr": {
+    "file": "./assets/photos/strategic-comm-advertising-pr.jpg",
+    "title": "New York City (New York, USA), Empire State Building -- 2012 -- 6440.jpg",
+    "artist": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0"
+  },
+  "library-info-scientometrics": {
+    "file": "./assets/photos/library-info-scientometrics.jpg",
+    "title": "LOC Main Reading Room Highsmith.jpg",
+    "artist": "Carol M. Highsmith",
+    "license": "Public domain"
   }
 }

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>人类现代人文社科实力图谱 (1950–2026) · 60 大领域全景图鉴</title>
+  <link rel="stylesheet" href="./styles.css?v=6" />
+</head>
+<body>
+  <div class="viewport">
+    <main id="stage" class="stage"></main>
+  </div>
+
+  <nav id="preview-hud" class="preview-hud" aria-label="Slide controls">
+    <button class="hud-btn" id="btn-prev" title="上一屏 (←)">← 上一屏</button>
+    <div class="hud-sep"></div>
+    <select id="slide-select" class="hud-select" aria-label="选择页面"></select>
+    <span id="slide-counter" class="hud-counter tabular">1 / 62</span>
+    <div class="hud-sep"></div>
+    <button class="hud-btn" id="btn-next" title="下一屏 (→)">下一屏 →</button>
+    <button class="hud-btn" id="btn-play" title="自动轮播 10s (Space)">▶ 自动播放</button>
+    <button class="hud-btn" id="btn-hide" title="隐藏控制栏 (H)">隐藏栏</button>
+  </nav>
+
+  <script src="./vendor/d3.v7.min.js"></script>
+  <script src="./vendor/topojson-client.min.js"></script>
+  <script src="./js/iso_map.js?v=3"></script>
+  <script src="./js/illustrations.js?v=3"></script>
+  <script src="./app.js?v=7"></script>
+</body>
+</html>

@@ -42,13 +42,10 @@
   window.addEventListener("resize", fitStage);
   fitStage();
 
-  // Prefer full 60-field dataset; fallback to MVP if still generating
   async function loadDataset() {
-    try {
-      const r = await fetch("./data/full_60_data.json", { cache: "no-store" });
-      if (r.ok) return await r.json();
-    } catch (_) {}
-    return await fetch("./data/mvp_data.json", { cache: "no-store" }).then((r) => r.json());
+    const r = await fetch("./data/full_96_data.json", { cache: "no-store" });
+    if (!r.ok) throw new Error("full_96_data.json missing");
+    return await r.json();
   }
 
   const [data, worldStandard] = await Promise.all([
@@ -59,6 +56,16 @@
   const worldFeatures = worldStandard.features;
   const nineDashFeatures = worldStandard.nine_dash || [];
 
+  const partParam = params.get("part");
+  if (partParam === "humanities" || partParam === "social_sciences") {
+    data.fields = data.fields.filter((f) => {
+      if (f.part_id) return f.part_id === partParam;
+      const zh = f.part_zh || "";
+      return partParam === "humanities" ? zh.includes("上篇") : zh.includes("下篇");
+    });
+  }
+  const domainCount = new Set(data.fields.map((f) => f.domain_zh)).size;
+
   const slides = [
     { type: "intro", label: "00 · 片头总览" },
     ...data.fields.map((f) => ({
@@ -66,7 +73,7 @@
       field: f,
       label: `${f.index} · ${f.name_zh}${f.is_gold ? " ★" : ""}`,
     })),
-    { type: "summary", label: `${String(data.fields.length + 1).padStart(2, "0")} · 全领域总表 (60)` },
+    { type: "summary", label: `${String(data.fields.length + 1).padStart(2, "0")} · 全领域总表 (${data.fields.length})` },
     { type: "outro", label: `${String(data.fields.length + 2).padStart(2, "0")} · 片尾说明` },
   ];
 
@@ -81,8 +88,18 @@
 
   const fmtInt = (n) => (n == null ? "—" : Number(n).toLocaleString("en-US"));
 
-  // Sensitive / special regions stay text-only (no flag icon)
-  const NO_FLAG_CODES = new Set(["TW", "HK", "MO", "PS"]);
+  // No flag file is shipped for these. A short text mark is shown in every flag slot.
+  const NO_FLAG_MARKS = {
+    TW: "台", // 中国台湾
+    HK: "港", // 中国香港
+    MO: "澳", // 中国澳门
+  };
+  const NO_FLAG_CODES = new Set(Object.keys(NO_FLAG_MARKS));
+  const TEXT_ONLY_LABELS = {
+    "中台": "台", "中国台湾": "台", "台湾": "台",
+    "中国香港": "港", "香港": "港",
+    "中国澳门": "澳", "澳门": "澳",
+  };
   const ZH_TO_CC = {
     "中国": "CN", "美国": "US", "日本": "JP", "韩国": "KR", "德国": "DE",
     "法国": "FR", "英国": "GB", "瑞士": "CH", "芬兰": "FI", "瑞典": "SE",
@@ -96,7 +113,7 @@
     "匈牙利": "HU", "印度尼西亚": "ID", "印尼": "ID", "爱尔兰": "IE", "冰岛": "IS",
     "肯尼亚": "KE", "墨西哥": "MX", "马来西亚": "MY", "尼日利亚": "NG", "波兰": "PL",
     "葡萄牙": "PT", "沙特阿拉伯": "SA", "沙特": "SA", "泰国": "TH", "土耳其": "TR",
-    "乌克兰": "UA", "南非": "ZA",
+    "乌克兰": "UA", "南非": "ZA", "巴勒斯坦": "PS", "巴勒": "PS",
   };
 
   const SHORT_ZH_TO_CC = {
@@ -111,16 +128,29 @@
     "爱沙": "EE", "印尼": "ID", "肯": "KE", "尼": "NG", "纽": "NZ", "新西": "NZ",
   };
 
+  function flagMark(label) {
+    return `<span class="tw-mark" aria-hidden="true">${label}</span>`;
+  }
+
   function beaconFlagsHTML(ccLabel, itemName = "") {
     if (!ccLabel) return "";
     const parts = ccLabel.split("/").map((s) => s.trim()).filter(Boolean);
     const icons = [];
     for (const p of parts) {
+      if (TEXT_ONLY_LABELS[p]) {
+        icons.push(flagMark(TEXT_ONLY_LABELS[p]));
+        if (icons.length >= 2) break;
+        continue;
+      }
       let code = SHORT_ZH_TO_CC[p] || ZH_TO_CC[p];
       if (p === "新" && /Rocket Lab|蒂斯/i.test(itemName)) code = "NZ";
       if (p === "爱" && /塔尔图/i.test(itemName)) code = "EE";
-      if (!code || NO_FLAG_CODES.has(code)) continue;
-      icons.push(`<img class="flag-icon-xs" src="./assets/flags/${code.toLowerCase()}.svg" alt="" onerror="this.style.display='none'" />`);
+      if (!code) continue;
+      if (NO_FLAG_MARKS[code]) {
+        icons.push(flagMark(NO_FLAG_MARKS[code]));
+      } else {
+        icons.push(`<img class="flag-icon-xs" src="./assets/flags/${code.toLowerCase()}.svg" alt="" onerror="this.style.display='none'" />`);
+      }
       if (icons.length >= 2) break;
     }
     return icons.join("");
@@ -129,7 +159,7 @@
   function flagImg(cc, small = false) {
     if (!cc) return "";
     const up = cc.toUpperCase();
-    if (NO_FLAG_CODES.has(up)) return "";
+    if (NO_FLAG_MARKS[up]) return flagMark(NO_FLAG_MARKS[up]);
     const cls = small ? "flag-icon-sm" : "flag-icon";
     return `<img class="${cls}" src="./assets/flags/${up.toLowerCase()}.svg" alt="" onerror="this.style.display='none'" />`;
   }
@@ -201,7 +231,7 @@
           <div class="intro-title">人类现代人文社科实力图谱</div>
           <div class="gold-rule"></div>
           <div class="intro-funnel tabular">
-            横跨 <strong>${data.meta.window}</strong> 七十五年现代人文社科文明史，覆盖 <strong>8 大核心板块 × ${data.fields.length} 个经典学科</strong>。<br/>
+            横跨 <strong>${data.meta.window}</strong> 现代人文社科文明史，覆盖 <strong>${domainCount} 族 × ${data.fields.length} 个领域</strong>。<br/>
             融合 <strong>OpenAlex 全球高被引学术研究</strong> 与 <strong>QS 顶尖学科建制 × 国际最高奖项与思想典范</strong>，<br/>
             以「学术研究 × 建制典范」多源复合量化指数还原真实的多元人文社科世界。
           </div>
@@ -360,7 +390,7 @@
     const kpi3Label = realityKpi ? realityKpi.label : (hasWipoVol ? "国际专利动能" : "全球协作广度");
     const kpi3Sub = realityKpi
       ? realityKpi.sub
-      : (hasWipoVol ? `${f.wipo_pct.year} · ${f.wipo_pct.wipo_name.split(" ")[0]}` : "1950–2024 参与国别");
+      : (hasWipoVol ? `${f.wipo_pct.year} · ${f.wipo_pct.wipo_name.split(" ")[0]}` : "1950–2025 参与国别");
 
     const CONTINENT_NAMES = ["北美", "欧洲", "亚洲", "大洋洲", "南美", "非洲"];
     const contMap = f.continents || {};
@@ -774,6 +804,16 @@
           .attr("font-weight", "500")
           .text(`Top 1 · ${top1.name}`);
       } else {
+        const mark = NO_FLAG_MARKS[top1Cc];
+        if (mark) {
+          centerG.append("text")
+            .attr("y", -14)
+            .attr("text-anchor", "middle")
+            .attr("fill", "#fff")
+            .attr("font-size", "13px")
+            .attr("font-weight", "700")
+            .text(mark);
+        }
         centerG
           .append("text")
           .attr("y", 4)
@@ -821,19 +861,25 @@
   }
 
   // ==================== RENDER OUTRO SUMMARY (V4.0 DUAL-TRACK) ====================
+  function groupByDomain(list) {
+    const order = [];
+    const map = new Map();
+    for (const f of list) {
+      if (!map.has(f.domain_zh)) {
+        map.set(f.domain_zh, []);
+        order.push(f.domain_zh);
+      }
+      map.get(f.domain_zh).push(f);
+    }
+    return order.map((name) => ({
+      name,
+      color: map.get(name)[0].accent,
+      items: map.get(name),
+    }));
+  }
+
   function renderSummary() {
     stage.style.setProperty("--accent", "#f0b94b");
-    const liveByIndex = new Map(data.fields.map((f) => [f.index, f]));
-
-    const items = window.ALL_60_FIELDS.map((item) => {
-      const live = liveByIndex.get(item.idx);
-      return { ...item, live };
-    });
-
-    const cols = [];
-    for (let c = 0; c < 5; c++) {
-      cols.push(items.slice(c * 12, (c + 1) * 12));
-    }
 
     const patternColors = {
       "us-lead": "#4A90E2",
@@ -847,11 +893,20 @@
     const top1Class = (cc) => {
       if (cc === "US") return "top-us";
       if (cc === "CN") return "top-cn";
+      if (cc === "GB") return "top-gb";
+      if (cc === "FR") return "top-fr";
       if (cc === "JP") return "top-jp";
       return "top-other";
     };
 
-    const leaderSummary = data.meta.leader_summary || [];
+    const leaderCounts = new Map();
+    for (const f of data.fields) {
+      const cc = f.kpis.top_country_cc;
+      const prev = leaderCounts.get(cc) || { cc, name_zh: f.kpis.top_country_zh, count: 0 };
+      prev.count += 1;
+      leaderCounts.set(cc, prev);
+    }
+    const leaderSummary = [...leaderCounts.values()].sort((a, b) => b.count - a.count);
     const leadersBarHTML = leaderSummary
       .map(
         (x, i) =>
@@ -859,13 +914,35 @@
       )
       .join('<span style="color:var(--border-subtle)">|</span>');
 
+    // Mirror Video 1 (Tech) card matrix:
+    //   96 fields -> 6 cols x 16 rows (cols-6 rows-16)
+    //   60 fields -> 5 cols x 12 rows (default 5 cols)
+    //   36 fields -> 4 cols x 9 rows  (cols-4)
+    const total = data.fields.length;
+    let colsCount = 6;
+    if (total <= 36) colsCount = 4;
+    else if (total <= 60) colsCount = 5;
+    const perCol = Math.ceil(total / colsCount);
+    const cols = [];
+    for (let c = 0; c < colsCount; c++) {
+      cols.push(data.fields.slice(c * perCol, (c + 1) * perCol));
+    }
+    const gridMod =
+      colsCount === 6 && perCol > 12
+        ? " cols-6 rows-16"
+        : colsCount === 6
+          ? " cols-6"
+          : colsCount === 4
+            ? " cols-4"
+            : "";
+
     stage.innerHTML = `
       <div class="summary-screen">
         <div class="summary-header anim-header">
           <div>
-            <div class="summary-title">人类现代人文社科史 · 60 领域全景总表</div>
+            <div class="summary-title">人类现代人文社科史 · ${total} 领域全景总表</div>
             <div class="summary-rule"></div>
-            <div class="summary-sub">8 大核心板块 × 60 经典学科 · 1950–2026 全球学术研究(OpenAlex) × 学科建制与思想典范(QS + 国际大奖) 双轨量化版图</div>
+            <div class="summary-sub">${domainCount} 族 × ${total} 领域 · 1950–2026 全球学术研究(OpenAlex) × 学科建制与思想典范(QS + 国际大奖)</div>
           </div>
           <div class="summary-leaders-bar anim-patent tabular">
             <span style="color:var(--text-muted);font-size:13px;">双轨 Top 1 分布：</span>
@@ -873,31 +950,26 @@
           </div>
         </div>
 
-        <div class="matrix-grid tabular">
+        <div class="matrix-grid${gridMod} tabular">
           ${cols
             .map(
               (col, colIdx) => `
               <div class="matrix-col">
                 ${col
-                  .map((item, rowIdx) => {
-                    const live = item.live;
-                    const topCc = live ? live.kpis.top_country_cc : "";
+                  .map((f, rowIdx) => {
+                    const topCc = f.kpis.top_country_cc;
                     const cls = top1Class(topCc);
-                    const pColor = live ? patternColors[live.pattern_key] || "#6CE0A6" : "#464d56";
-                    const delay = ((0.14 + colIdx * 0.085 + rowIdx * 0.028) * animScale).toFixed(2);
+                    const pColor = patternColors[f.pattern_key] || "#6CE0A6";
+                    const delay = ((0.12 + colIdx * 0.075 + rowIdx * 0.022) * animScale).toFixed(2);
                     return `
                       <div class="matrix-cell anim-matrix-cell ${cls}" style="animation-delay:${delay}s">
                         <div class="matrix-left">
-                          <span class="m-idx">${item.idx}</span>
-                          <span class="m-name ${item.gold ? "gold" : ""}">${item.zh}</span>
+                          <span class="m-idx">${f.index}</span>
+                          <span class="m-name ${f.is_gold ? "gold" : ""}">${f.name_zh}</span>
                         </div>
                         <div class="matrix-right">
-                          ${
-                            live
-                              ? `<div class="m-val">${flagImg(topCc, true)}${live.kpis.top_country_zh} ${live.kpis.top_country_share.toFixed(0)}%</div>
-                                 <div class="m-top"><span class="m-pattern-dot" style="background:${pColor}"></span>${live.pattern_label}</div>`
-                              : `<div class="m-val pending">待拉取</div>`
-                          }
+                          <div class="m-val">${flagImg(topCc, true)}${f.kpis.top_country_zh} ${f.kpis.top_country_share.toFixed(0)}%</div>
+                          <div class="m-top"><span class="m-pattern-dot" style="background:${pColor}"></span>${f.pattern_label}</div>
                         </div>
                       </div>`;
                   })
@@ -926,7 +998,7 @@
           <div class="outro-kicker">EPILOGUE · METHODOLOGY &amp; CREDITS</div>
           <div class="outro-title">制作说明与致谢</div>
           <div class="outro-rule"></div>
-          <div class="outro-sub">《人类现代人文社科实力图谱 (1950–2026)》 · 8 大板块 × ${data.fields.length} 个经典学科 · 姊妹篇双轨版图</div>
+          <div class="outro-sub">《人类现代人文社科实力图谱 (1950–2026)》 · ${domainCount} 族 × ${data.fields.length} 领域 · 双轨版图</div>
         </div>
 
         <div class="outro-cards">
@@ -934,7 +1006,7 @@
             <div class="outro-card-tag">01 · 多源复合量化模型</div>
             <div class="outro-card-title">全球学术研究 × 学科建制与思想典范</div>
             <ul class="outro-list">
-              <li><b>学术研究轨（OpenAlex 1950–2025）</b>：为 60 领域精准绑定官方 Topic，统计高被引论文与专著（被引 &gt;15）的作者机构国别真实分布。</li>
+              <li><b>学术研究轨（OpenAlex 1950–2025）</b>：为 ${data.fields.length} 个领域绑定主题，统计高被引论文与专著的作者机构国别。本地刊自引偏高的领域提高到被引 &gt;50。</li>
               <li><b>建制典范轨（QS 2025 × 国际大奖与典范库）</b>：45% 取自 QS 2025 世界大学学科排名 Top 30 逆平方根衰减席位，55% 取自诺贝尔经济/文学奖、普利兹克奖、三大电影节、霍尔堡/伯格鲁恩/Skytte 奖及战后思想史实体计数。</li>
               <li><b>三档学科权重</b>：实证社科型（60/40）、双轨均衡型（50/50）、思想与审美典范型（30/70），所有份额均由真实数据精确计算至 0.1%。</li>
             </ul>
@@ -946,7 +1018,7 @@
             <ul class="outro-list">
               <li><b>破除单一英语中心偏差与苏联历史校准</b>：针对非英语专著与冷战期俄语学派低估，切分 OpenAlex 1950–1991 苏联时期文献并校准国际大奖归属；「苏联 (50–91)」独立计入环状图与典范坐标，世界地图严守现存主权国界。</li>
               <li><b>重镇与大师双榜</b>：每页右下角同步呈现「核心学派与学术重镇」及「代表人物与传世名作」，帮助观众快速建立学科谱系坐标。</li>
-              <li><b>视觉编码</b>：8 大核心板块采用「一族一色」统一主题色，地图严守国家标准国界与南海十段线规范。</li>
+              <li><b>视觉编码</b>：${domainCount} 族采用「一族一色」，地图严守国家标准国界与南海十段线规范。</li>
             </ul>
           </div>
 
@@ -955,8 +1027,8 @@
             <div class="outro-card-title">向开放知识与创作者社区致敬</div>
             <ul class="outro-list">
               <li><b>学科史料与参考</b>：诺贝尔经济学/文学奖、普利兹克建筑奖、国际社会学/哲学/史学学会公开名录与权威学科史综述。</li>
-              <li><b>实拍影像许可</b>：全片 60 个领域封面实拍图均采用 Wikimedia Commons 开放许可（CC BY / CC BY-SA / Public Domain），左下角保留原作者署名。</li>
-              <li><b>姊妹篇联动</b>：本片与《人类现代科技史实力图谱 (1950–2026)》采用完全对称的 8 板块 × 60 领域结构。</li>
+              <li><b>实拍影像许可</b>：领域封面实拍图采用 Wikimedia Commons 开放许可（CC BY / CC BY-SA / Public Domain），并保留原作者署名。</li>
+              <li><b>分类</b>：参照 OECD FOS 与国标 GB/T 13745，涵盖上篇人文与艺术 36 领域、下篇社会科学 60 领域。</li>
             </ul>
           </div>
         </div>

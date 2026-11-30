@@ -1,0 +1,2047 @@
+{
+  "formal-logic": [
+    {
+      "id": "T10258",
+      "name": "Philosophy and Theoretical Science",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 191620,
+      "query": "modal logic"
+    },
+    {
+      "id": "T11010",
+      "name": "Logic, Reasoning, and Knowledge",
+      "field_id": "17",
+      "field_name": "Computer Science",
+      "works_count": 113499,
+      "query": "modal logic"
+    },
+    {
+      "id": "T11727",
+      "name": "Advanced Algebra and Logic",
+      "field_id": "17",
+      "field_name": "Computer Science",
+      "works_count": 73006,
+      "query": "modal logic"
+    }
+  ],
+  "classics-ancient-history": [
+    {
+      "id": "T10165",
+      "name": "Classical Antiquity Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 1080120,
+      "query": "epigraphy"
+    },
+    {
+      "id": "T14386",
+      "name": "Libraries, Manuscripts, and Books",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 772141,
+      "query": "ancient history"
+    },
+    {
+      "id": "T13068",
+      "name": "Ancient Mediterranean Archaeology and History",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 311399,
+      "query": "ancient history"
+    },
+    {
+      "id": "T12307",
+      "name": "Ancient Near East History",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 292898,
+      "query": "ancient history"
+    },
+    {
+      "id": "T12170",
+      "name": "History and Theory of Mathematics",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 216829,
+      "query": "ancient history"
+    },
+    {
+      "id": "T12324",
+      "name": "History of Medicine Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 165665,
+      "query": "ancient history"
+    },
+    {
+      "id": "T12447",
+      "name": "Spider Taxonomy and Behavior Studies",
+      "field_id": "11",
+      "field_name": "Agricultural and Biological Sciences",
+      "works_count": 161715,
+      "query": "ancient history"
+    },
+    {
+      "id": "T11857",
+      "name": "Archaeology of Roman Hispania and Gaul",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 121004,
+      "query": "ancient history"
+    }
+  ],
+  "sociolinguistics-pragmatics": [
+    {
+      "id": "T10034",
+      "name": "Syntax, Semantics, Linguistic Variation",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 602737,
+      "query": "pragmatics"
+    },
+    {
+      "id": "T13727",
+      "name": "Linguistic and Sociocultural Studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 181736,
+      "query": "language policy"
+    },
+    {
+      "id": "T12283",
+      "name": "Latin American history and culture",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 165827,
+      "query": "language policy"
+    },
+    {
+      "id": "T12119",
+      "name": "Linguistics and Discourse Analysis",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 136805,
+      "query": "pragmatics"
+    },
+    {
+      "id": "T10265",
+      "name": "Multilingual Education and Policy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 136550,
+      "query": "language policy"
+    },
+    {
+      "id": "T10383",
+      "name": "Language, Discourse, Communication Strategies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 118577,
+      "query": "pragmatics"
+    },
+    {
+      "id": "T12542",
+      "name": "Second Language Learning and Teaching",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 104505,
+      "query": "language policy"
+    },
+    {
+      "id": "T12341",
+      "name": "Spanish Linguistics and Language Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 98249,
+      "query": "pragmatics"
+    }
+  ],
+  "cold-war-contemporary-history": [
+    {
+      "id": "T11198",
+      "name": "Japanese History and Culture",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 1103170,
+      "query": "postwar history"
+    },
+    {
+      "id": "T11563",
+      "name": "Indian and Buddhist Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 474559,
+      "query": "contemporary history"
+    },
+    {
+      "id": "T14170",
+      "name": "Classical Studies and Philology",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 361433,
+      "query": "contemporary history"
+    },
+    {
+      "id": "T12909",
+      "name": "French Historical and Cultural Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 213556,
+      "query": "postwar history"
+    },
+    {
+      "id": "T12886",
+      "name": "Historical and Cultural Studies of Poland",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 162502,
+      "query": "diplomatic history"
+    },
+    {
+      "id": "T11717",
+      "name": "Postcolonial and Cultural Literary Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 136031,
+      "query": "contemporary history"
+    },
+    {
+      "id": "T12764",
+      "name": "Polish Historical and Cultural Studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 127085,
+      "query": "postwar history"
+    },
+    {
+      "id": "T10011",
+      "name": "Literature: history, themes, analysis",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 105187,
+      "query": "contemporary history"
+    }
+  ],
+  "computational-corpus-linguistics": [
+    {
+      "id": "T10759",
+      "name": "Translation Studies and Practices",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 442271,
+      "query": "corpus linguistics"
+    },
+    {
+      "id": "T10181",
+      "name": "Natural Language Processing Techniques",
+      "field_id": "17",
+      "field_name": "Computer Science",
+      "works_count": 202934,
+      "query": "computational linguistics"
+    },
+    {
+      "id": "T11587",
+      "name": "Second Language Acquisition and Learning",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 108289,
+      "query": "corpus linguistics"
+    },
+    {
+      "id": "T12881",
+      "name": "linguistics and terminology studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 96462,
+      "query": "corpus linguistics"
+    },
+    {
+      "id": "T10366",
+      "name": "Discourse Analysis in Language Studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 78337,
+      "query": "corpus linguistics"
+    },
+    {
+      "id": "T13623",
+      "name": "Linguistic Studies and Language Acquisition",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 22196,
+      "query": "corpus linguistics"
+    }
+  ],
+  "applied-linguistics-sla": [
+    {
+      "id": "T10021",
+      "name": "EFL/ESL Teaching and Learning",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 650501,
+      "query": "second language acquisition"
+    },
+    {
+      "id": "T12353",
+      "name": "Lexicography and Language Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 522283,
+      "query": "bilingualism"
+    },
+    {
+      "id": "T13260",
+      "name": "Linguistics and Language Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 218915,
+      "query": "bilingualism"
+    },
+    {
+      "id": "T10403",
+      "name": "Phonetics and Phonology Research",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 216869,
+      "query": "second language acquisition"
+    },
+    {
+      "id": "T10730",
+      "name": "Language Development and Disorders",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 171154,
+      "query": "bilingualism"
+    },
+    {
+      "id": "T10265",
+      "name": "Multilingual Education and Policy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 136550,
+      "query": "bilingualism"
+    },
+    {
+      "id": "T14081",
+      "name": "Linguistic Education and Pedagogy",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 112753,
+      "query": "language teaching"
+    },
+    {
+      "id": "T13156",
+      "name": "Historical Linguistics and Language Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 108393,
+      "query": "applied linguistics"
+    }
+  ],
+  "visual-design-photo-fashion": [
+    {
+      "id": "T14475",
+      "name": "History of Science and Medicine",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 742759,
+      "query": "history of photography"
+    },
+    {
+      "id": "T13268",
+      "name": "Photographic and Visual Arts",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 591947,
+      "query": "history of photography"
+    },
+    {
+      "id": "T12514",
+      "name": "Fashion and Cultural Textiles",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 215525,
+      "query": "history of photography"
+    },
+    {
+      "id": "T14395",
+      "name": "African history and culture studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 186224,
+      "query": "history of photography"
+    },
+    {
+      "id": "T12632",
+      "name": "Visual Culture and Art Theory",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 169349,
+      "query": "history of photography"
+    },
+    {
+      "id": "T14254",
+      "name": "Digital Media and Visual Art",
+      "field_id": "17",
+      "field_name": "Computer Science",
+      "works_count": 109308,
+      "query": "graphic design"
+    },
+    {
+      "id": "T13025",
+      "name": "American History and Culture",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 107208,
+      "query": "history of photography"
+    },
+    {
+      "id": "T12868",
+      "name": "Photography and Visual Culture",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 97248,
+      "query": "history of photography"
+    }
+  ],
+  "aesthetics-art-theory": [
+    {
+      "id": "T11893",
+      "name": "German Literature and Culture Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 883661,
+      "query": "aesthetics"
+    },
+    {
+      "id": "T12398",
+      "name": "Poetry Analysis and Criticism",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 632272,
+      "query": "aesthetics"
+    },
+    {
+      "id": "T11391",
+      "name": "Theatre and Performance Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 609871,
+      "query": "art theory"
+    },
+    {
+      "id": "T12444",
+      "name": "Art, Politics, and Modernism",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 301841,
+      "query": "aesthetics"
+    },
+    {
+      "id": "T14469",
+      "name": "Renaissance Literature and Culture",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 296418,
+      "query": "philosophy of art"
+    },
+    {
+      "id": "T12632",
+      "name": "Visual Culture and Art Theory",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 169349,
+      "query": "art theory"
+    },
+    {
+      "id": "T14322",
+      "name": "Art, Aesthetics, and Perception",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 145283,
+      "query": "aesthetics"
+    },
+    {
+      "id": "T13133",
+      "name": "Architecture and Art History Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 124982,
+      "query": "art theory"
+    }
+  ],
+  "theatre-dance-performing-arts": [
+    {
+      "id": "T10941",
+      "name": "Musicology and Musical Analysis",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 1701346,
+      "query": "performance studies"
+    },
+    {
+      "id": "T11391",
+      "name": "Theatre and Performance Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 609871,
+      "query": "theatre studies"
+    },
+    {
+      "id": "T12179",
+      "name": "Art Education and Development",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 206605,
+      "query": "performance studies"
+    },
+    {
+      "id": "T10192",
+      "name": "Catalytic Processes in Materials Science",
+      "field_id": "25",
+      "field_name": "Materials Science",
+      "works_count": 136807,
+      "query": "performance studies"
+    },
+    {
+      "id": "T11040",
+      "name": "Personality Traits and Psychology",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 111297,
+      "query": "performance studies"
+    },
+    {
+      "id": "T13860",
+      "name": "Arts and Performance Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 97064,
+      "query": "theatre studies"
+    },
+    {
+      "id": "T12022",
+      "name": "Hydraulic flow and structures",
+      "field_id": "22",
+      "field_name": "Engineering",
+      "works_count": 95355,
+      "query": "performance studies"
+    },
+    {
+      "id": "T12054",
+      "name": "Menstrual Health and Disorders",
+      "field_id": "27",
+      "field_name": "Medicine",
+      "works_count": 56396,
+      "query": "performance studies"
+    }
+  ],
+  "labor-economics-human-capital": [
+    {
+      "id": "T10006",
+      "name": "Job Satisfaction and Organizational Behavior",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 217834,
+      "query": "human capital"
+    },
+    {
+      "id": "T10208",
+      "name": "Labor market dynamics and wage inequality",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 212667,
+      "query": "labor economics"
+    },
+    {
+      "id": "T11743",
+      "name": "Political Economy and Marxism",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 181849,
+      "query": "labor economics"
+    },
+    {
+      "id": "T10349",
+      "name": "Migration and Labor Dynamics",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 167959,
+      "query": "human capital"
+    },
+    {
+      "id": "T11742",
+      "name": "Economic Theory and Policy",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 144894,
+      "query": "labor economics"
+    },
+    {
+      "id": "T11014",
+      "name": "Agglomeration and Urban Systems",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 142964,
+      "query": "human capital"
+    },
+    {
+      "id": "T10393",
+      "name": "Economic Growth and Productivity",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 134825,
+      "query": "human capital"
+    },
+    {
+      "id": "T11544",
+      "name": "Gender, Labor, and Family Dynamics",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 106739,
+      "query": "labor economics"
+    }
+  ],
+  "environmental-climate-economics": [
+    {
+      "id": "T11805",
+      "name": "Farm Economics and Agricultural Markets",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 328211,
+      "query": "environmental economics"
+    },
+    {
+      "id": "T10471",
+      "name": "Climate Change Policy and Economics",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 172792,
+      "query": "climate change economics"
+    },
+    {
+      "id": "T13557",
+      "name": "Environmental and sustainability education",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 119025,
+      "query": "environmental economics"
+    },
+    {
+      "id": "T12883",
+      "name": "Sustainable Development and Green Economy",
+      "field_id": "23",
+      "field_name": "Environmental Science",
+      "works_count": 112793,
+      "query": "environmental economics"
+    },
+    {
+      "id": "T10841",
+      "name": "Economic and Environmental Valuation",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 67447,
+      "query": "environmental economics"
+    },
+    {
+      "id": "T13146",
+      "name": "Sustainable Finance and Green Bonds",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 55655,
+      "query": "carbon pricing"
+    },
+    {
+      "id": "T13186",
+      "name": "Russia and Soviet political economy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 46924,
+      "query": "environmental economics"
+    },
+    {
+      "id": "T12013",
+      "name": "Sustainability Indicators and Natural Capital",
+      "field_id": "23",
+      "field_name": "Environmental Science",
+      "works_count": 45009,
+      "query": "environmental economics"
+    }
+  ],
+  "organizational-behavior-theory": [
+    {
+      "id": "T14309",
+      "name": "Employee Performance and Management",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 318602,
+      "query": "organizational culture"
+    },
+    {
+      "id": "T10395",
+      "name": "Construction Project Management and Performance",
+      "field_id": "18",
+      "field_name": "Decision Sciences",
+      "works_count": 265603,
+      "query": "leadership management"
+    },
+    {
+      "id": "T11120",
+      "name": "Nonprofit Sector and Volunteering",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 237224,
+      "query": "organizational behavior"
+    },
+    {
+      "id": "T10006",
+      "name": "Job Satisfaction and Organizational Behavior",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 217834,
+      "query": "organizational behavior"
+    },
+    {
+      "id": "T10115",
+      "name": "Corporate Social Responsibility Reporting",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 199084,
+      "query": "organizational behavior"
+    },
+    {
+      "id": "T12751",
+      "name": "Leadership and Management in Organizations",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 178852,
+      "query": "leadership management"
+    },
+    {
+      "id": "T12952",
+      "name": "School Leadership and Teacher Performance",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 171163,
+      "query": "leadership management"
+    },
+    {
+      "id": "T10734",
+      "name": "Information and Cyber Security",
+      "field_id": "17",
+      "field_name": "Computer Science",
+      "works_count": 158201,
+      "query": "organizational behavior"
+    }
+  ],
+  "marketing-consumer-behavior": [
+    {
+      "id": "T13355",
+      "name": "Marketing and Advertising Strategies",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 348782,
+      "query": "marketing strategy"
+    },
+    {
+      "id": "T14244",
+      "name": "Consumer Behavior and Marketing Influence",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 187558,
+      "query": "consumer behavior"
+    },
+    {
+      "id": "T11898",
+      "name": "Economics of Agriculture and Food Markets",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 147616,
+      "query": "pricing marketing"
+    },
+    {
+      "id": "T10880",
+      "name": "Environmental Sustainability in Business",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 132450,
+      "query": "marketing strategy"
+    },
+    {
+      "id": "T11161",
+      "name": "Consumer Market Behavior and Pricing",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 131557,
+      "query": "marketing strategy"
+    },
+    {
+      "id": "T10145",
+      "name": "Consumer Behavior in Brand Consumption and Identification",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 127627,
+      "query": "consumer behavior"
+    },
+    {
+      "id": "T11536",
+      "name": "Consumer Retail Behavior Studies",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 112537,
+      "query": "marketing strategy"
+    },
+    {
+      "id": "T14405",
+      "name": "Fisheries and Aquaculture Studies",
+      "field_id": "11",
+      "field_name": "Agricultural and Biological Sciences",
+      "works_count": 95679,
+      "query": "pricing marketing"
+    }
+  ],
+  "operations-supply-chain": [
+    {
+      "id": "T10395",
+      "name": "Construction Project Management and Performance",
+      "field_id": "18",
+      "field_name": "Decision Sciences",
+      "works_count": 265603,
+      "query": "supply chain management"
+    },
+    {
+      "id": "T10270",
+      "name": "Blockchain Technology Applications and Security",
+      "field_id": "17",
+      "field_name": "Computer Science",
+      "works_count": 164174,
+      "query": "supply chain management"
+    },
+    {
+      "id": "T10328",
+      "name": "Supply Chain and Inventory Management",
+      "field_id": "18",
+      "field_name": "Decision Sciences",
+      "works_count": 161739,
+      "query": "supply chain management"
+    },
+    {
+      "id": "T13706",
+      "name": "Management and Optimization Techniques",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 157782,
+      "query": "operations management"
+    },
+    {
+      "id": "T11223",
+      "name": "Maritime Ports and Logistics",
+      "field_id": "22",
+      "field_name": "Engineering",
+      "works_count": 145858,
+      "query": "operations management"
+    },
+    {
+      "id": "T10164",
+      "name": "Quality and Supply Management",
+      "field_id": "22",
+      "field_name": "Engineering",
+      "works_count": 142580,
+      "query": "supply chain management"
+    },
+    {
+      "id": "T10969",
+      "name": "Water resources management and optimization",
+      "field_id": "23",
+      "field_name": "Environmental Science",
+      "works_count": 124180,
+      "query": "operations management"
+    },
+    {
+      "id": "T10539",
+      "name": "Sustainable Supply Chain Management",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 110579,
+      "query": "supply chain management"
+    }
+  ],
+  "accounting-corporate-governance": [
+    {
+      "id": "T10019",
+      "name": "Corporate Finance and Governance",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 319623,
+      "query": "corporate governance"
+    },
+    {
+      "id": "T10081",
+      "name": "Auditing, Earnings Management, Governance",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 240209,
+      "query": "financial accounting"
+    },
+    {
+      "id": "T13366",
+      "name": "Accounting Theory and Financial Reporting",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 226613,
+      "query": "financial accounting"
+    },
+    {
+      "id": "T10797",
+      "name": "Accounting and Organizational Management",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 215851,
+      "query": "financial accounting"
+    },
+    {
+      "id": "T12123",
+      "name": "Financial Analysis and Corporate Governance",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 200998,
+      "query": "financial accounting"
+    },
+    {
+      "id": "T10503",
+      "name": "Global Financial Crisis and Policies",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 193223,
+      "query": "financial accounting"
+    },
+    {
+      "id": "T14102",
+      "name": "Corporate Governance and Law",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 145958,
+      "query": "corporate governance"
+    },
+    {
+      "id": "T12509",
+      "name": "Corporate Insolvency and Governance",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 145810,
+      "query": "corporate governance"
+    }
+  ],
+  "public-economics-taxation": [
+    {
+      "id": "T10698",
+      "name": "Transportation Planning and Optimization",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 254652,
+      "query": "public choice"
+    },
+    {
+      "id": "T12244",
+      "name": "Healthcare Education and Workforce Issues",
+      "field_id": "29",
+      "field_name": "Nursing",
+      "works_count": 48276,
+      "query": "public choice"
+    },
+    {
+      "id": "T11770",
+      "name": "Fiscal Policy and Economic Growth",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 42507,
+      "query": "optimal taxation"
+    },
+    {
+      "id": "T12947",
+      "name": "Health, psychology, and well-being",
+      "field_id": "36",
+      "field_name": "Health Professions",
+      "works_count": 23758,
+      "query": "public choice"
+    },
+    {
+      "id": "T13594",
+      "name": "Healthcare innovation and challenges",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 15847,
+      "query": "public choice"
+    }
+  ],
+  "geopolitics-strategic-studies": [
+    {
+      "id": "T10053",
+      "name": "International Relations and Foreign Policy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 450435,
+      "query": "security studies"
+    },
+    {
+      "id": "T12717",
+      "name": "Space exploration and regulation",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 99740,
+      "query": "geopolitics"
+    },
+    {
+      "id": "T13120",
+      "name": "Nuclear Issues and Defense",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 87280,
+      "query": "nuclear deterrence"
+    },
+    {
+      "id": "T12572",
+      "name": "Intelligence, Security, War Strategy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 83054,
+      "query": "security studies"
+    },
+    {
+      "id": "T13137",
+      "name": "Strategic Planning and Analysis",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 67254,
+      "query": "strategic studies"
+    },
+    {
+      "id": "T13369",
+      "name": "European and Russian Geopolitical Military Strategies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 65167,
+      "query": "geopolitics"
+    },
+    {
+      "id": "T10119",
+      "name": "Sustainability and Climate Change Governance",
+      "field_id": "23",
+      "field_name": "Environmental Science",
+      "works_count": 57769,
+      "query": "strategic studies"
+    },
+    {
+      "id": "T14349",
+      "name": "Global Political and Economic Relations",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 55786,
+      "query": "geopolitics"
+    }
+  ],
+  "innovation-entrepreneurship": [
+    {
+      "id": "T14185",
+      "name": "Research, Science, and Academia",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 357853,
+      "query": "innovation management"
+    },
+    {
+      "id": "T10058",
+      "name": "Entrepreneurship Studies and Influences",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 306538,
+      "query": "entrepreneurship"
+    },
+    {
+      "id": "T10415",
+      "name": "International Business and FDI",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 290798,
+      "query": "entrepreneurship"
+    },
+    {
+      "id": "T10395",
+      "name": "Construction Project Management and Performance",
+      "field_id": "18",
+      "field_name": "Decision Sciences",
+      "works_count": 265603,
+      "query": "innovation management"
+    },
+    {
+      "id": "T13151",
+      "name": "Corporate Strategy and Business Model Case Studies",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 224259,
+      "query": "entrepreneurship"
+    },
+    {
+      "id": "T10003",
+      "name": "Innovation and Knowledge Management",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 151029,
+      "query": "innovation management"
+    },
+    {
+      "id": "T10672",
+      "name": "Design Education and Practice",
+      "field_id": "22",
+      "field_name": "Engineering",
+      "works_count": 134337,
+      "query": "innovation management"
+    },
+    {
+      "id": "T10880",
+      "name": "Environmental Sustainability in Business",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 132450,
+      "query": "innovation management"
+    }
+  ],
+  "global-governance-orgs": [
+    {
+      "id": "T10053",
+      "name": "International Relations and Foreign Policy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 450435,
+      "query": "global governance"
+    },
+    {
+      "id": "T13570",
+      "name": "Historical Education Studies Worldwide",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 425350,
+      "query": "international organizations"
+    },
+    {
+      "id": "T10749",
+      "name": "International Law and Human Rights",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 278282,
+      "query": "global governance"
+    },
+    {
+      "id": "T11168",
+      "name": "International Development and Aid",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 202638,
+      "query": "multilateralism"
+    },
+    {
+      "id": "T13291",
+      "name": "Political Theory and Democracy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 202038,
+      "query": "global governance"
+    },
+    {
+      "id": "T10503",
+      "name": "Global Financial Crisis and Policies",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 193223,
+      "query": "international regimes"
+    },
+    {
+      "id": "T10907",
+      "name": "International Student and Expatriate Challenges",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 107170,
+      "query": "international organizations"
+    },
+    {
+      "id": "T10070",
+      "name": "Political Conflict and Governance",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 97766,
+      "query": "global governance"
+    }
+  ],
+  "peace-conflict-studies": [
+    {
+      "id": "T12765",
+      "name": "Race, History, and American Society",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 217698,
+      "query": "civil war studies"
+    },
+    {
+      "id": "T11489",
+      "name": "Air Traffic Management and Optimization",
+      "field_id": "22",
+      "field_name": "Engineering",
+      "works_count": 80379,
+      "query": "conflict resolution"
+    },
+    {
+      "id": "T13191",
+      "name": "Dispute Resolution and Class Actions",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 80073,
+      "query": "conflict resolution"
+    },
+    {
+      "id": "T11696",
+      "name": "Conflict Management and Negotiation",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 75978,
+      "query": "conflict resolution"
+    },
+    {
+      "id": "T14022",
+      "name": "Cultural and Religious Practices in Indonesia",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 70385,
+      "query": "conflict resolution"
+    },
+    {
+      "id": "T12263",
+      "name": "Peacebuilding and International Security",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 64130,
+      "query": "peacekeeping"
+    },
+    {
+      "id": "T11776",
+      "name": "Irish and British Studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 58111,
+      "query": "civil war studies"
+    },
+    {
+      "id": "T14086",
+      "name": "Military and Defense Studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 57641,
+      "query": "peacekeeping"
+    }
+  ],
+  "civil-commercial-corporate-law": [
+    {
+      "id": "T13376",
+      "name": "Criminal Law and Policy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 466929,
+      "query": "corporate law"
+    },
+    {
+      "id": "T12982",
+      "name": "Legal principles and applications",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 437261,
+      "query": "contract law"
+    },
+    {
+      "id": "T14003",
+      "name": "Labor Law and Work Dynamics",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 369769,
+      "query": "contract law"
+    },
+    {
+      "id": "T13096",
+      "name": "Family and Matrimonial Law",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 329019,
+      "query": "commercial law"
+    },
+    {
+      "id": "T14030",
+      "name": "Taxation and Legal Issues",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 318440,
+      "query": "corporate law"
+    },
+    {
+      "id": "T11662",
+      "name": "Legal Cases and Commentary",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 218001,
+      "query": "contract law"
+    },
+    {
+      "id": "T12394",
+      "name": "Insurance and Financial Risk Management",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 183386,
+      "query": "contract law"
+    },
+    {
+      "id": "T14102",
+      "name": "Corporate Governance and Law",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 145958,
+      "query": "corporate law"
+    }
+  ],
+  "constitutional-admin-law": [
+    {
+      "id": "T13376",
+      "name": "Criminal Law and Policy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 466929,
+      "query": "constitutional law"
+    },
+    {
+      "id": "T12986",
+      "name": "Administrative Law and Governance",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 453561,
+      "query": "constitutional law"
+    },
+    {
+      "id": "T14115",
+      "name": "Legal processes and jurisprudence",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 350294,
+      "query": "judicial review"
+    },
+    {
+      "id": "T13988",
+      "name": "Public Administration and Governance",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 211339,
+      "query": "constitutional law"
+    },
+    {
+      "id": "T13445",
+      "name": "American Constitutional Law and Politics",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 199791,
+      "query": "constitutional law"
+    },
+    {
+      "id": "T10802",
+      "name": "Judicial and Constitutional Studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 176942,
+      "query": "judicial review"
+    },
+    {
+      "id": "T12148",
+      "name": "Brazilian Legal Issues",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 149431,
+      "query": "constitutional law"
+    },
+    {
+      "id": "T12332",
+      "name": "Comparative constitutional jurisprudence studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 141330,
+      "query": "judicial review"
+    }
+  ],
+  "intellectual-property-law": [
+    {
+      "id": "T13842",
+      "name": "Intellectual Property Law",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 299015,
+      "query": "intellectual property law"
+    },
+    {
+      "id": "T11662",
+      "name": "Legal Cases and Commentary",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 218001,
+      "query": "copyright law"
+    },
+    {
+      "id": "T14291",
+      "name": "Indonesian Legal and Regulatory Studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 122077,
+      "query": "intellectual property law"
+    },
+    {
+      "id": "T10856",
+      "name": "Intellectual Property and Patents",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 117104,
+      "query": "intellectual property law"
+    },
+    {
+      "id": "T13138",
+      "name": "Legal and Constitutional Studies",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 90219,
+      "query": "intellectual property law"
+    },
+    {
+      "id": "T14457",
+      "name": "Intellectual Property Rights and Media",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 41066,
+      "query": "intellectual property law"
+    },
+    {
+      "id": "T12933",
+      "name": "Franchising Strategies and Performance",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 30221,
+      "query": "trademark law"
+    },
+    {
+      "id": "T13075",
+      "name": "Legal Systems and Judicial Processes",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 28632,
+      "query": "intellectual property law"
+    }
+  ],
+  "criminal-law-criminology": [
+    {
+      "id": "T13376",
+      "name": "Criminal Law and Policy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 466929,
+      "query": "criminal justice"
+    },
+    {
+      "id": "T14115",
+      "name": "Legal processes and jurisprudence",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 350294,
+      "query": "criminal justice"
+    },
+    {
+      "id": "T13739",
+      "name": "Medieval and Early Modern Justice",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 322032,
+      "query": "criminal justice"
+    },
+    {
+      "id": "T10749",
+      "name": "International Law and Human Rights",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 278282,
+      "query": "criminal law"
+    },
+    {
+      "id": "T12736",
+      "name": "Criminal Justice and Penology",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 268882,
+      "query": "criminology"
+    },
+    {
+      "id": "T10574",
+      "name": "Crime Patterns and Interventions",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 155151,
+      "query": "criminology"
+    },
+    {
+      "id": "T10318",
+      "name": "Criminal Justice and Corrections Analysis",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 125070,
+      "query": "criminal justice"
+    },
+    {
+      "id": "T11838",
+      "name": "Crime, Illicit Activities, and Governance",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 124822,
+      "query": "criminal law"
+    }
+  ],
+  "medical-sociology-health-humanities": [
+    {
+      "id": "T10368",
+      "name": "Dental Health and Care Utilization",
+      "field_id": "35",
+      "field_name": "Dentistry",
+      "works_count": 215633,
+      "query": "social determinants of health"
+    },
+    {
+      "id": "T10327",
+      "name": "Adolescent Sexual and Reproductive Health",
+      "field_id": "27",
+      "field_name": "Medicine",
+      "works_count": 132159,
+      "query": "health inequalities"
+    },
+    {
+      "id": "T10318",
+      "name": "Criminal Justice and Corrections Analysis",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 125070,
+      "query": "health inequalities"
+    },
+    {
+      "id": "T12041",
+      "name": "Public Health Policies and Education",
+      "field_id": "27",
+      "field_name": "Medicine",
+      "works_count": 115291,
+      "query": "social determinants of health"
+    },
+    {
+      "id": "T10209",
+      "name": "Global Maternal and Child Health",
+      "field_id": "27",
+      "field_name": "Medicine",
+      "works_count": 90383,
+      "query": "health inequalities"
+    },
+    {
+      "id": "T12741",
+      "name": "Maternal and Neonatal Healthcare",
+      "field_id": "27",
+      "field_name": "Medicine",
+      "works_count": 85951,
+      "query": "health inequalities"
+    },
+    {
+      "id": "T14511",
+      "name": "Medicine, History, and Philosophy",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 72925,
+      "query": "social determinants of health"
+    },
+    {
+      "id": "T10235",
+      "name": "Health disparities and outcomes",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 67775,
+      "query": "health inequalities"
+    }
+  ],
+  "social-policy-welfare-work": [
+    {
+      "id": "T14003",
+      "name": "Labor Law and Work Dynamics",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 369769,
+      "query": "social protection"
+    },
+    {
+      "id": "T13096",
+      "name": "Family and Matrimonial Law",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 329019,
+      "query": "social protection"
+    },
+    {
+      "id": "T10443",
+      "name": "Social Policy and Reform Studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 177796,
+      "query": "welfare state"
+    },
+    {
+      "id": "T13911",
+      "name": "Employment, Labor, and Gender Studies",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 151891,
+      "query": "social policy"
+    },
+    {
+      "id": "T10726",
+      "name": "Career Development and Diversity",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 151329,
+      "query": "social work"
+    },
+    {
+      "id": "T11028",
+      "name": "Social Work Education and Practice",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 144098,
+      "query": "social work"
+    },
+    {
+      "id": "T10226",
+      "name": "Land Use and Ecosystem Services",
+      "field_id": "23",
+      "field_name": "Environmental Science",
+      "works_count": 129943,
+      "query": "social policy"
+    },
+    {
+      "id": "T10838",
+      "name": "Animal Behavior and Welfare Studies",
+      "field_id": "11",
+      "field_name": "Agricultural and Biological Sciences",
+      "works_count": 108724,
+      "query": "welfare state"
+    }
+  ],
+  "human-economic-geography": [
+    {
+      "id": "T10895",
+      "name": "Species Distribution and Climate Change",
+      "field_id": "23",
+      "field_name": "Environmental Science",
+      "works_count": 1594651,
+      "query": "human geography"
+    },
+    {
+      "id": "T13854",
+      "name": "Historical Geography and Cartography",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 428187,
+      "query": "spatial analysis"
+    },
+    {
+      "id": "T10370",
+      "name": "Traffic and Road Safety",
+      "field_id": "22",
+      "field_name": "Engineering",
+      "works_count": 273672,
+      "query": "spatial analysis"
+    },
+    {
+      "id": "T11014",
+      "name": "Agglomeration and Urban Systems",
+      "field_id": "20",
+      "field_name": "Economics, Econometrics and Finance",
+      "works_count": 142964,
+      "query": "economic geography"
+    },
+    {
+      "id": "T10226",
+      "name": "Land Use and Ecosystem Services",
+      "field_id": "23",
+      "field_name": "Environmental Science",
+      "works_count": 129943,
+      "query": "spatial analysis"
+    },
+    {
+      "id": "T12853",
+      "name": "Historical Geography and Geographical Thought",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 118832,
+      "query": "human geography"
+    },
+    {
+      "id": "T10799",
+      "name": "Data Visualization and Analytics",
+      "field_id": "17",
+      "field_name": "Computer Science",
+      "works_count": 102212,
+      "query": "spatial analysis"
+    },
+    {
+      "id": "T13003",
+      "name": "Regional Development and Environment",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 85555,
+      "query": "regional development"
+    }
+  ],
+  "migration-mobility-geography": [
+    {
+      "id": "T10749",
+      "name": "International Law and Human Rights",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 278282,
+      "query": "transnationalism"
+    },
+    {
+      "id": "T12471",
+      "name": "History of Science and Natural History",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 211237,
+      "query": "transnationalism"
+    },
+    {
+      "id": "T10349",
+      "name": "Migration and Labor Dynamics",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 167959,
+      "query": "international migration"
+    },
+    {
+      "id": "T13337",
+      "name": "Korean Peninsula Historical and Political Studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 161149,
+      "query": "international migration"
+    },
+    {
+      "id": "T11648",
+      "name": "Diaspora, migration, transnational identity",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 154169,
+      "query": "transnationalism"
+    },
+    {
+      "id": "T11717",
+      "name": "Postcolonial and Cultural Literary Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 136031,
+      "query": "diaspora studies"
+    },
+    {
+      "id": "T12323",
+      "name": "Asian American and Pacific Histories",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 94521,
+      "query": "transnationalism"
+    },
+    {
+      "id": "T12949",
+      "name": "South Asian Studies and Diaspora",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 93135,
+      "query": "diaspora studies"
+    }
+  ],
+  "area-studies-civilizations": [
+    {
+      "id": "T11563",
+      "name": "Indian and Buddhist Studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 474559,
+      "query": "east asian studies"
+    },
+    {
+      "id": "T10130",
+      "name": "Mathematics Education and Teaching Techniques",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 354859,
+      "query": "area studies"
+    },
+    {
+      "id": "T10304",
+      "name": "Geometric and Algebraic Topology",
+      "field_id": "26",
+      "field_name": "Mathematics",
+      "works_count": 94394,
+      "query": "area studies"
+    },
+    {
+      "id": "T13801",
+      "name": "Urban Arborization and Environmental Studies",
+      "field_id": "23",
+      "field_name": "Environmental Science",
+      "works_count": 71256,
+      "query": "area studies"
+    },
+    {
+      "id": "T11630",
+      "name": "Petroleum Processing and Analysis",
+      "field_id": "16",
+      "field_name": "Chemistry",
+      "works_count": 70250,
+      "query": "area studies"
+    },
+    {
+      "id": "T11149",
+      "name": "Veterinary Oncology Research",
+      "field_id": "34",
+      "field_name": "Veterinary",
+      "works_count": 58557,
+      "query": "area studies"
+    },
+    {
+      "id": "T11750",
+      "name": "Phytoplasmas and Hemiptera pathogens",
+      "field_id": "11",
+      "field_name": "Agricultural and Biological Sciences",
+      "works_count": 28475,
+      "query": "area studies"
+    },
+    {
+      "id": "T13818",
+      "name": "Cultural Studies and Colonialism",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 21414,
+      "query": "area studies"
+    }
+  ],
+  "personality-psychometrics": [
+    {
+      "id": "T10467",
+      "name": "Psychometric Methodologies and Testing",
+      "field_id": "18",
+      "field_name": "Decision Sciences",
+      "works_count": 170036,
+      "query": "psychometrics"
+    },
+    {
+      "id": "T10316",
+      "name": "Sleep and related disorders",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 148912,
+      "query": "psychometrics"
+    },
+    {
+      "id": "T10853",
+      "name": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 128706,
+      "query": "psychometrics"
+    },
+    {
+      "id": "T10242",
+      "name": "Posttraumatic Stress Disorder Research",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 119229,
+      "query": "psychometrics"
+    },
+    {
+      "id": "T11040",
+      "name": "Personality Traits and Psychology",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 111297,
+      "query": "personality psychology"
+    },
+    {
+      "id": "T11079",
+      "name": "Creativity in Education and Neuroscience",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 105296,
+      "query": "personality psychology"
+    },
+    {
+      "id": "T10565",
+      "name": "Psychopathy, Forensic Psychiatry, Sexual Offending",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 95578,
+      "query": "personality psychology"
+    },
+    {
+      "id": "T12848",
+      "name": "Psychological Testing and Assessment",
+      "field_id": "32",
+      "field_name": "Psychology",
+      "works_count": 93502,
+      "query": "personality psychology"
+    }
+  ],
+  "education-philosophy-curriculum": [
+    {
+      "id": "T13570",
+      "name": "Historical Education Studies Worldwide",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 425350,
+      "query": "philosophy of education"
+    },
+    {
+      "id": "T13519",
+      "name": "Historical Architecture and Urbanism",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 197604,
+      "query": "philosophy of education"
+    },
+    {
+      "id": "T12998",
+      "name": "Education and Islamic Studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 184953,
+      "query": "philosophy of education"
+    },
+    {
+      "id": "T14024",
+      "name": "Education, Philosophy, and Society",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 81139,
+      "query": "philosophy of education"
+    },
+    {
+      "id": "T13712",
+      "name": "Kantian Philosophy and Modern Interpretations",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 75703,
+      "query": "philosophy of education"
+    },
+    {
+      "id": "T12133",
+      "name": "Pragmatism in Philosophy and Education",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 41759,
+      "query": "philosophy of education"
+    },
+    {
+      "id": "T12160",
+      "name": "African cultural and philosophical studies",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 25510,
+      "query": "philosophy of education"
+    },
+    {
+      "id": "T12469",
+      "name": "Chaos, Complexity, and Education",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 22570,
+      "query": "philosophy of education"
+    }
+  ],
+  "higher-education-studies": [
+    {
+      "id": "T10546",
+      "name": "Higher Education Governance and Development",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 386178,
+      "query": "academic governance"
+    }
+  ],
+  "comparative-education-policy": [],
+  "learning-sciences-edtech": [],
+  "strategic-comm-advertising-pr": [],
+  "library-info-scientometrics": [
+    {
+      "id": "T13673",
+      "name": "Library Services and Librarianship",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 379504,
+      "query": "information science"
+    },
+    {
+      "id": "T10102",
+      "name": "scientometrics and bibliometrics research",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 204488,
+      "query": "bibliometrics"
+    },
+    {
+      "id": "T10712",
+      "name": "Library Science and Information Literacy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 195128,
+      "query": "information science"
+    },
+    {
+      "id": "T10778",
+      "name": "Philosophy of Biology and Scientific Explanation",
+      "field_id": "12",
+      "field_name": "Arts and Humanities",
+      "works_count": 140091,
+      "query": "information science"
+    },
+    {
+      "id": "T10757",
+      "name": "Geographic Information Systems Studies",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 118745,
+      "query": "information science"
+    },
+    {
+      "id": "T14330",
+      "name": "Library Science and Information Systems",
+      "field_id": "17",
+      "field_name": "Computer Science",
+      "works_count": 86709,
+      "query": "information science"
+    },
+    {
+      "id": "T13166",
+      "name": "Information Science, Archives and Information Policy",
+      "field_id": "33",
+      "field_name": "Social Sciences",
+      "works_count": 61709,
+      "query": "information science"
+    },
+    {
+      "id": "T11024",
+      "name": "Information Systems Theories and Implementation",
+      "field_id": "14",
+      "field_name": "Business, Management and Accounting",
+      "works_count": 35617,
+      "query": "information science"
+    }
+  ]
+}

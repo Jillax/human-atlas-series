@@ -42,7 +42,7 @@ window.ALL_60_FIELDS = [
   { idx: "07", zh: "精密测量与原子计时", domain: "数理基石与宇宙", gold: false, slug: "metrology-horology" },
   { idx: "08", zh: "应用数学与复杂系统", domain: "数理基石与宇宙", gold: false, slug: "applied-math" },
   { idx: "09", zh: "人工智能与大模型", domain: "算力与数字智能", gold: false, slug: "ai-ml" },
-  { idx: "10", zh: "计算机视觉与空间计算", domain: "算力与数字智能", gold: false, slug: "cv-graphics" },
+  { idx: "10", zh: "计算机视觉与计算机图形学", domain: "算力与数字智能", gold: false, slug: "cv-graphics" },
   { idx: "11", zh: "操作系统与基础软件", domain: "算力与数字智能", gold: true, slug: "software-systems" },
   { idx: "12", zh: "云计算与数据中心", domain: "算力与数字智能", gold: true, slug: "cloud-computing" },
   { idx: "13", zh: "工业软件与 EDA/CAD", domain: "算力与数字智能", gold: true, slug: "industrial-software" },

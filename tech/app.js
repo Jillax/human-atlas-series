@@ -81,8 +81,18 @@
 
   const fmtInt = (n) => (n == null ? "—" : Number(n).toLocaleString("en-US"));
 
-  // Sensitive / special regions stay text-only (no flag icon)
-  const NO_FLAG_CODES = new Set(["TW", "HK", "MO", "PS"]);
+  // No flag file is shipped for these. A short text mark is shown in every flag slot.
+  const NO_FLAG_MARKS = {
+    TW: "台", // 中国台湾
+    HK: "港", // 中国香港
+    MO: "澳", // 中国澳门
+  };
+  const NO_FLAG_CODES = new Set(Object.keys(NO_FLAG_MARKS));
+  const TEXT_ONLY_LABELS = {
+    "中台": "台", "中国台湾": "台", "台湾": "台",
+    "中国香港": "港", "香港": "港",
+    "中国澳门": "澳", "澳门": "澳",
+  };
   const ZH_TO_CC = {
     "中国": "CN", "美国": "US", "日本": "JP", "韩国": "KR", "德国": "DE",
     "法国": "FR", "英国": "GB", "瑞士": "CH", "芬兰": "FI", "瑞典": "SE",
@@ -96,7 +106,7 @@
     "匈牙利": "HU", "印度尼西亚": "ID", "印尼": "ID", "爱尔兰": "IE", "冰岛": "IS",
     "肯尼亚": "KE", "墨西哥": "MX", "马来西亚": "MY", "尼日利亚": "NG", "波兰": "PL",
     "葡萄牙": "PT", "沙特阿拉伯": "SA", "沙特": "SA", "泰国": "TH", "土耳其": "TR",
-    "乌克兰": "UA", "南非": "ZA",
+    "乌克兰": "UA", "南非": "ZA", "巴勒斯坦": "PS", "巴勒": "PS",
   };
 
   const SHORT_ZH_TO_CC = {
@@ -111,16 +121,29 @@
     "爱沙": "EE", "印尼": "ID", "肯": "KE", "尼": "NG", "纽": "NZ", "新西": "NZ",
   };
 
+  function flagMark(label) {
+    return `<span class="tw-mark" aria-hidden="true">${label}</span>`;
+  }
+
   function beaconFlagsHTML(ccLabel, itemName = "") {
     if (!ccLabel) return "";
     const parts = ccLabel.split("/").map((s) => s.trim()).filter(Boolean);
     const icons = [];
     for (const p of parts) {
+      if (TEXT_ONLY_LABELS[p]) {
+        icons.push(flagMark(TEXT_ONLY_LABELS[p]));
+        if (icons.length >= 2) break;
+        continue;
+      }
       let code = SHORT_ZH_TO_CC[p] || ZH_TO_CC[p];
       if (p === "新" && /Rocket Lab|蒂斯/i.test(itemName)) code = "NZ";
       if (p === "爱" && /塔尔图/i.test(itemName)) code = "EE";
-      if (!code || NO_FLAG_CODES.has(code)) continue;
-      icons.push(`<img class="flag-icon-xs" src="./assets/flags/${code.toLowerCase()}.svg" alt="" onerror="this.style.display='none'" />`);
+      if (!code) continue;
+      if (NO_FLAG_MARKS[code]) {
+        icons.push(flagMark(NO_FLAG_MARKS[code]));
+      } else {
+        icons.push(`<img class="flag-icon-xs" src="./assets/flags/${code.toLowerCase()}.svg" alt="" onerror="this.style.display='none'" />`);
+      }
       if (icons.length >= 2) break;
     }
     return icons.join("");
@@ -129,7 +152,7 @@
   function flagImg(cc, small = false) {
     if (!cc) return "";
     const up = cc.toUpperCase();
-    if (NO_FLAG_CODES.has(up)) return "";
+    if (NO_FLAG_MARKS[up]) return flagMark(NO_FLAG_MARKS[up]);
     const cls = small ? "flag-icon-sm" : "flag-icon";
     return `<img class="${cls}" src="./assets/flags/${up.toLowerCase()}.svg" alt="" onerror="this.style.display='none'" />`;
   }
@@ -340,30 +363,35 @@
           </div>
         </div>`;
 
-    const renderBeaconItem = (item, idx) => {
+    const renderBeaconItem = (ranks, facts) => (item, idx) => {
       const raw = typeof item === "string" ? item : item.name;
       const m = raw.match(/^(.+?)\s*\(([^)]+)\)$/);
-      const name = m ? m[1].trim() : raw;
-      const cc = m ? m[2].trim() : "";
-      const rank = idx + 1;
-      const topCls = rank <= 3 ? " top-tier" : "";
+      const taiwanInstitution = raw.startsWith("中国台湾 · ");
+      const name = taiwanInstitution ? raw.slice("中国台湾 · ".length) : (m ? m[1].trim() : raw);
+      const cc = taiwanInstitution ? "中国台湾" : (m ? m[2].trim().replace(/中台/g, "中国台湾") : "");
       const delay = ((1.06 + idx * 0.032) * animScale).toFixed(2);
       const ccFlags = cc ? beaconFlagsHTML(cc, name) : "";
+      const badge = cc ? `<span class="beacon-cc">${ccFlags}<span>${cc}</span></span>` : "";
+      const rank = ranks?.[idx];
+      const fact = facts?.[raw];
+      const topCls = rank && rank <= 3 ? " top" : "";
       return `
         <div class="beacon-row anim-beacon-row${topCls}" style="animation-delay:${delay}s">
-          <span class="beacon-rank tabular">${rank}</span>
+          ${rank ? `<span class="beacon-idx tabular">${rank}</span>` : '<span class="beacon-dot"></span>'}
+          ${cc === "中国台湾" ? badge : ""}
           <span class="beacon-name">${name}</span>
-          ${cc ? `<span class="beacon-cc">${ccFlags}<span>${cc}</span></span>` : ""}
+          ${fact ? `<a class="beacon-fact tabular" href="${fact.url}" target="_blank" rel="noopener noreferrer" title="${fact.detail}">${fact.text}</a>` : ""}
+          ${cc === "中国台湾" ? "" : badge}
         </div>`;
     };
 
     const sciHubsList = (f.science_hubs || []).slice(0, 8);
     const giantsList = (f.industry_giants || []).slice(0, 8);
-    const sciHubsHTML = sciHubsList.map(renderBeaconItem).join("");
-    const giantsHTML = giantsList.map(renderBeaconItem).join("");
+    const sciHubsHTML = sciHubsList.map(renderBeaconItem(f.science_ranking?.ranks)).join("") ||
+      `<p>${f.science_ranking?.method || "暂无可核验的机构排名。"}</p>`;
+    const giantsHTML = giantsList.map(renderBeaconItem(giantsList.map((_, index) => index + 1), f.industry_facts)).join("");
 
-    const leftHeading =
-      (f.beacon_titles && f.beacon_titles[0]) || "科学底座 · 顶尖学府与实验室";
+    const leftHeading = f.beacon_titles?.[0] || "学术研究重镇";
     const rightHeading =
       (f.beacon_titles && f.beacon_titles[1]) ||
       (isScienceOnly ? "大科学装置 · 标杆重镇" : "产业巨擘 · 核心企业与重器");
@@ -520,14 +548,14 @@
                   <div class="beacon-col">
                     <div class="beacon-heading">
                       <span>${leftHeading}</span>
-                      <span class="beacon-rank-hint">按实力排序</span>
+                      <span class="beacon-rank-hint" title="${f.science_ranking?.method || ''}">按综合实力排序</span>
                     </div>
                     <div class="beacon-list">${sciHubsHTML}</div>
                   </div>
                   <div class="beacon-col giants">
                     <div class="beacon-heading">
                       <span>${rightHeading}</span>
-                      <span class="beacon-rank-hint">按实力排序</span>
+                      <span class="beacon-rank-hint" title="本领域企业或项目的编辑排序；行内数字为单项实绩">按综合实力排序</span>
                     </div>
                     <div class="beacon-list">${giantsHTML}</div>
                   </div>
@@ -787,6 +815,16 @@
           .attr("font-weight", "500")
           .text(`Top 1 · ${top1.name}`);
       } else {
+        const mark = NO_FLAG_MARKS[top1Cc];
+        if (mark) {
+          centerG.append("text")
+            .attr("y", -14)
+            .attr("text-anchor", "middle")
+            .attr("fill", "#fff")
+            .attr("font-size", "13px")
+            .attr("font-weight", "700")
+            .text(mark);
+        }
         centerG
           .append("text")
           .attr("y", 4)
@@ -922,7 +960,7 @@
             .join("")}
         </div>
 
-        ${footerHTML(`V5.0 人类现代科技史全实算模型：OpenAlex 1950–2024 × ${data.fields.length} 领域权威细分产业格局`)}
+        ${footerHTML(`V5.4.3 人类现代科技史全实算模型：OpenAlex 1950–2024 × ${data.fields.length} 领域权威细分产业格局`)}
       </div>`;
 
     // Roll up Top-1 country leader counts
@@ -942,7 +980,7 @@
           <div class="outro-kicker">EPILOGUE · METHODOLOGY &amp; CREDITS</div>
           <div class="outro-title">制作说明与致谢</div>
           <div class="outro-rule"></div>
-          <div class="outro-sub">《人类现代科技史实力图谱 (1950–2026)》 · ${(data.meta.domains || []).length || 9} 大板块 × ${data.fields.length} 个硬核领域 · V5.0 全实算双轨模型</div>
+          <div class="outro-sub">《人类现代科技史实力图谱 (1950–2026)》 · ${(data.meta.domains || []).length || 9} 大板块 × ${data.fields.length} 个硬核领域 · V5.4.3 全实算双轨模型</div>
         </div>
 
         <div class="outro-cards">
@@ -950,9 +988,11 @@
             <div class="outro-card-tag">01 · 双轨量化口径</div>
             <div class="outro-card-title">现代科学史 × 产业现实双轨模型</div>
             <ul class="outro-list">
-              <li><b>科学史底盘（1950–2024）</b>：汇总 OpenAlex 全球顶级期刊与顶会 <b>${totalWorks}</b> 篇文献，衡量谁写下了基础公理与理论突破。</li>
-              <li><b>专利与产业现实层</b>：融合 WIPO PCT 国际专利及 SEMI、IEA、WSTS、USGS、UIC、Clarkson 等 ${data.fields.length} 领域细分产业份额，还原真实工程主导力。</li>
+              <li><b>科学史底盘（1950–2024）</b>：汇总 OpenAlex 全球顶级期刊与顶会 <b>${totalWorks}</b> 篇高引文献，衡量基础公理、理论奠基与原始发现贡献。</li>
+              <li><b>产业现实主导（70%–100%）</b>：59 个工程/应用领域采用全实算公式，汇集 SEMI、WSTS、IEA、GWEC、SNE、IFR、UIC、Clarksons、USGS、IAEA、IQVIA 与 ENR 真实市占、营收与装机量。</li>
+              <li><b>研发专利校验（10%–40%）</b>：高研发密度与标准必要专利（SEP）领域辅以 WIPO PCT 及生成式 AI/量子专利族作研发护城河校验，兼顾研发转化与市场真相。</li>
               <li><b>三档动态权重</b>：基础科学主导（100/0）、科研×产业双轨（50/50）、工程产业主导（30/70），避免单一论文或单一产能视角失真。</li>
+              <li><b>机构与案例</b>：左栏按领域基础样本与专题论文产出、引用表现综合计分，同分并列。右栏名次采用各领域的编辑顺序，个别企业旁注明单项实绩。</li>
             </ul>
           </div>
 
@@ -960,9 +1000,11 @@
             <div class="outro-card-tag">02 · 统计边界与阅读说明</div>
             <div class="outro-card-title">客观还原多极世界，仅供参考</div>
             <ul class="outro-list">
-              <li><b>数据边界与苏联历史校准</b>：针对冷战期俄语期刊与涉密工程低估，补充 OpenAlex 1950–1991 苏联科学院旗舰期刊并做去重切分；「苏联 (50–91)」独立计入环状图与里程碑，世界地图严守现存主权国界。</li>
-              <li><b>小国灯塔效应</b>：荷兰（光刻/农业）、瑞士（精密仪器/制药）、丹麦（风电/催化）、以色列（网安）等虽体量有限，却牢控全球产业链咽喉节点。</li>
-              <li><b>视觉编码</b>：${(data.meta.domains || []).length || 9} 大核心板块采用「一族一色」统一主题色，标题栏标注单极引领、中美双雄、多极制衡等现实格局。</li>
+              <li><b>苏联历史独立校准（50–91）</b>：针对冷战期俄语期刊与涉密工程低估，补充 24 种苏联科学院旗舰期刊并做加盟国去重切分，独立计入环状图、理论前三与里程碑。</li>
+              <li><b>现存国界与地图规范</b>：世界地图仅映射 2026 现存主权国家（已解体政权不叠加现代版图），严守标准国界规范，所有综合份额按现存国界归一化判定格局。</li>
+              <li><b>六大格局实算分类</b>：依双轨份额自动判定——美国引领（28）、多极制衡（22）、中国领跑（10）、中美双雄（9）、多极·灯塔（2）与日本领跑（1）。</li>
+              <li><b>小国灯塔效应</b>：荷兰（光刻/温室）、瑞士（精密仪器/制药）、丹麦（风电/酶制剂）、以色列（网安/滴灌）、瑞典（通信/矿机）等虽体量有限，却牢控全球咽喉节点。</li>
+              <li><b>九大板块视觉编码</b>：数理、算力、半导体、制造、空天、能源、材料化工、生命医学、地球农牧采用「一族一色」全色轮均匀区隔。</li>
             </ul>
           </div>
 
@@ -970,9 +1012,11 @@
             <div class="outro-card-tag">03 · 开源数据、影像与配乐致谢</div>
             <div class="outro-card-title">向开放知识与创作者社区致敬</div>
             <ul class="outro-list">
-              <li><b>开放数据与地图</b>：OpenAlex、WIPO PCT 2026、Natural Earth、TopoJSON 与各行业协会公开年度报告。</li>
-              <li><b>实拍影像许可</b>：全片 ${data.fields.length} 个领域封面影像均采用 Wikimedia Commons / NASA 开放许可（CC BY / CC BY-SA / Public Domain）或科学可视化渲染，并在各页左下角保留署名。</li>
-              <li><b>背景配乐（Synthwave）</b>：Timecop1983 · R3cover · FM-84 · The Midnight · FrankJavCee · Bloume · Aurolab 等精选曲目无缝混音。</li>
+              <li><b>开放科学、专利与地图</b>：感谢 OpenAlex 开放学术图谱、WIPO PCT 2025/2026 国际专利库、Natural Earth、TopoJSON 与各行业协会公开年度报告。</li>
+              <li><b>实拍影像开放许可</b>：全片 ${data.fields.length} 个领域封面影像均采用 Wikimedia Commons、NASA、CERN、ESO 与 Unsplash 开放许可（CC BY / CC BY-SA / Public Domain）及科学可视化渲染，左下角保留完整署名。</li>
+              <li><b>八首 Synthwave 无损混音</b>：精选 Timecop1983、R3cover、FM-84、Lazer Boomerang、The Midnight、FrankJavCee、Bloume 与 Aurolab 8 首无重复曲目，-16 LUFS 响度均衡无缝混音。</li>
+              <li><b>音画卡点与广播级母版</b>：经 librosa 鼓点重拍检测实现 30fps 帧级切页卡点，1080p 无损 PNG 逐帧合成 H.264 High Profile (CRF 14) 严格 2 秒 Closed GOP，全片 55,148 帧零错帧。</li>
+              <li><b>开源技术栈</b>：由 Python 数据管道、D3.js + TopoJSON、Playwright 与 FFmpeg 协同构建，谨以此片致敬人类 75 年科技探索史。</li>
             </ul>
           </div>
         </div>

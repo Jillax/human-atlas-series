@@ -1,0 +1,301 @@
+{
+  "mathematics": [
+    "number theory",
+    "algebraic geometry",
+    "partial differential equations"
+  ],
+  "particle-nuclear": [
+    "particle physics",
+    "nuclear physics"
+  ],
+  "condensed-matter": [
+    "condensed matter",
+    "quantum materials"
+  ],
+  "astronomy": [
+    "galaxy formation",
+    "exoplanet"
+  ],
+  "quantum-tech": [
+    "quantum computing",
+    "quantum communication"
+  ],
+  "optics-photonics": [
+    "nonlinear optics",
+    "laser spectroscopy"
+  ],
+  "metrology-horology": [
+    "atomic clock",
+    "frequency metrology"
+  ],
+  "applied-math": [
+    "numerical analysis",
+    "stochastic optimization",
+    "complex systems"
+  ],
+  "ai-ml": [
+    "machine learning",
+    "large language models"
+  ],
+  "cv-graphics": [
+    "computer vision",
+    "computer graphics"
+  ],
+  "software-systems": [
+    "operating systems",
+    "database systems"
+  ],
+  "cloud-computing": [
+    "cloud computing",
+    "data center"
+  ],
+  "industrial-software": [
+    "electronic design automation",
+    "logic synthesis",
+    "computer aided engineering"
+  ],
+  "hpc": [
+    "high performance computing",
+    "supercomputing"
+  ],
+  "telecom-5g": [
+    "wireless communication",
+    "5G networks"
+  ],
+  "cybersecurity": [
+    "cryptography",
+    "computer security"
+  ],
+  "semiconductors": [
+    "integrated circuit design",
+    "CMOS circuit"
+  ],
+  "photolithography": [
+    "extreme ultraviolet lithography",
+    "semiconductor manufacturing equipment"
+  ],
+  "packaging-power-semi": [
+    "advanced packaging",
+    "chiplet",
+    "power semiconductor",
+    "power electronic devices"
+  ],
+  "displays": [
+    "display technology",
+    "organic light emitting diode"
+  ],
+  "sensors-mems": [
+    "microelectromechanical systems",
+    "MEMS sensors"
+  ],
+  "silicon-photonics": [
+    "silicon photonics",
+    "optical interconnect"
+  ],
+  "electronic-materials": [
+    "photoresist",
+    "semiconductor materials"
+  ],
+  "rf-radar": [
+    "radio frequency circuits",
+    "radar signal processing"
+  ],
+  "robotics": [
+    "industrial robots",
+    "embodied intelligence"
+  ],
+  "cnc-machine-tools": [
+    "machine tool",
+    "precision machining"
+  ],
+  "industrial-automation": [
+    "industrial automation",
+    "industrial process control"
+  ],
+  "additive-mfg": [
+    "additive manufacturing",
+    "3D printing"
+  ],
+  "aero-engines": [
+    "gas turbine",
+    "aero engine"
+  ],
+  "mechanical-thermal": [
+    "thermal engineering",
+    "mechanical engineering"
+  ],
+  "civil-megastructures": [
+    "structural engineering",
+    "bridge engineering"
+  ],
+  "mining-geo": [
+    "mining engineering",
+    "mineral processing"
+  ],
+  "spaceflight": [
+    "launch vehicle",
+    "satellite constellation"
+  ],
+  "gnss-remote-sensing": [
+    "satellite navigation",
+    "satellite remote sensing"
+  ],
+  "aeronautics": [
+    "aircraft design",
+    "aircraft aerodynamics"
+  ],
+  "drones-low-altitude": [
+    "unmanned aerial vehicle",
+    "urban air mobility"
+  ],
+  "ev-autonomous": [
+    "electric vehicles",
+    "autonomous driving"
+  ],
+  "high-speed-rail": [
+    "high speed rail",
+    "high speed train"
+  ],
+  "shipbuilding-marine": [
+    "naval architecture",
+    "ship hydrodynamics",
+    "ship resistance",
+    "offshore structures"
+  ],
+  "oceanography": [
+    "deep sea exploration",
+    "ocean circulation"
+  ],
+  "oil-gas": [
+    "petroleum engineering",
+    "offshore drilling"
+  ],
+  "batteries": [
+    "lithium ion batteries",
+    "electrochemical energy storage"
+  ],
+  "solar-pv": [
+    "photovoltaic cells",
+    "solar power"
+  ],
+  "wind-hydro": [
+    "wind turbines",
+    "hydropower"
+  ],
+  "uhv-smart-grid": [
+    "ultra high voltage transmission",
+    "smart grid"
+  ],
+  "nuclear-fission": [
+    "nuclear reactor",
+    "small modular reactor"
+  ],
+  "nuclear-fusion": [
+    "magnetic confinement fusion",
+    "inertial confinement fusion"
+  ],
+  "hydrogen": [
+    "hydrogen energy",
+    "geothermal energy",
+    "long duration energy storage"
+  ],
+  "organic-inorganic-chem": [
+    "organic synthesis",
+    "inorganic chemistry"
+  ],
+  "analytical-physical-chem": [
+    "analytical chemistry",
+    "physical chemistry"
+  ],
+  "polymers": [
+    "polymer science",
+    "engineering thermoplastics"
+  ],
+  "metallurgy": [
+    "physical metallurgy",
+    "high strength steel",
+    "superalloys"
+  ],
+  "ceramics-glass": [
+    "advanced ceramics",
+    "specialty glass",
+    "glass ceramics",
+    "silicon nitride ceramics"
+  ],
+  "nanotech": [
+    "nanomaterials",
+    "metamaterials"
+  ],
+  "rare-earths": [
+    "rare earth separation",
+    "rare earth metallurgy"
+  ],
+  "chem-engineering": [
+    "chemical engineering",
+    "industrial catalysis"
+  ],
+  "gene-editing": [
+    "gene editing",
+    "synthetic biology"
+  ],
+  "biopharma-vaccines": [
+    "biopharmaceuticals",
+    "vaccine development"
+  ],
+  "bioinformatics": [
+    "drug discovery machine learning",
+    "bioinformatics"
+  ],
+  "oncology": [
+    "precision oncology",
+    "cancer therapy"
+  ],
+  "immunology-id": [
+    "immunology",
+    "infectious disease"
+  ],
+  "neuroscience": [
+    "neuroscience",
+    "neural circuits"
+  ],
+  "bci-hci": [
+    "brain computer interface",
+    "neural engineering"
+  ],
+  "medtech-imaging": [
+    "medical imaging",
+    "medical devices"
+  ],
+  "climate-meteorology": [
+    "climate change",
+    "weather forecasting"
+  ],
+  "geology-seismology": [
+    "seismology",
+    "earth interior"
+  ],
+  "polar-water": [
+    "polar science",
+    "water resources"
+  ],
+  "env-carbon": [
+    "carbon capture",
+    "environmental engineering"
+  ],
+  "crop-science": [
+    "plant breeding",
+    "crop science"
+  ],
+  "precision-agri": [
+    "precision agriculture",
+    "agricultural robotics"
+  ],
+  "livestock-aquaculture": [
+    "animal breeding",
+    "aquaculture"
+  ],
+  "food-science": [
+    "food engineering",
+    "food biotechnology"
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "mathematics": [
+    "0003-486X",
+    "Annals of Mathematics"
+  ],
+  "particle-nuclear": [
+    "0556-2821",
+    "Physical Review D"
+  ],
+  "condensed-matter": [
+    "1098-0121",
+    "Physical Review B"
+  ],
+  "astronomy": [
+    "0004-637X",
+    "Astrophysical Journal"
+  ],
+  "quantum-tech": [
+    "2058-9565",
+    "Quantum Science and Technology"
+  ],
+  "optics-photonics": [
+    "0146-9592",
+    "Optics Letters"
+  ],
+  "metrology-horology": [
+    "0026-1394",
+    "Metrologia"
+  ],
+  "applied-math": [
+    "0036-1399",
+    "SIAM Journal on Applied Mathematics"
+  ],
+  "ai-ml": [
+    "0004-3702",
+    "Artificial Intelligence"
+  ],
+  "cv-graphics": [
+    "0162-8828",
+    "Pattern Analysis and Machine Intelligence"
+  ],
+  "software-systems": [
+    "0734-2071",
+    "Transactions on Computer Systems"
+  ],
+  "cloud-computing": [
+    "2168-7161",
+    "Cloud Computing"
+  ],
+  "industrial-software": [
+    "0278-0070",
+    "Computer-Aided Design of Integrated Circuits"
+  ],
+  "hpc": [
+    "1045-9219",
+    "Parallel and Distributed Systems"
+  ],
+  "telecom-5g": [
+    "1536-1276",
+    "Wireless Communications"
+  ],
+  "cybersecurity": [
+    "1545-5971",
+    "Dependable and Secure Computing"
+  ],
+  "semiconductors": [
+    "0018-9200",
+    "Solid-State Circuits"
+  ],
+  "photolithography": [
+    "1932-5150",
+    "Micro/Nanolithography"
+  ],
+  "packaging-power-semi": [
+    "2156-3950",
+    "Components, Packaging and Manufacturing Technology"
+  ],
+  "displays": [
+    "1551-319X",
+    "Display Technology"
+  ],
+  "sensors-mems": [
+    "1057-7157",
+    "Microelectromechanical Systems"
+  ],
+  "silicon-photonics": [
+    "0733-8724",
+    "Lightwave Technology"
+  ],
+  "electronic-materials": [
+    "0897-4756",
+    "Chemistry of Materials"
+  ],
+  "rf-radar": [
+    "0018-9480",
+    "Microwave Theory and Techniques"
+  ],
+  "robotics": [
+    "1552-3098",
+    "Robotics"
+  ],
+  "cnc-machine-tools": [
+    "0890-6955",
+    "Machine Tools and Manufacture"
+  ],
+  "industrial-automation": [
+    "1545-5955",
+    "Automation Science and Engineering"
+  ],
+  "additive-mfg": [
+    "2214-8604",
+    "Additive Manufacturing"
+  ],
+  "aero-engines": [
+    "0889-504X",
+    "Turbomachinery"
+  ],
+  "mechanical-thermal": [
+    "0017-9310",
+    "Heat and Mass Transfer"
+  ],
+  "civil-megastructures": [
+    "0141-0296",
+    "Engineering Structures"
+  ],
+  "mining-geo": [
+    "0892-6875",
+    "Minerals Engineering"
+  ],
+  "spaceflight": [
+    "0094-5765",
+    "Acta Astronautica"
+  ],
+  "gnss-remote-sensing": [
+    "0196-2892",
+    "Geoscience and Remote Sensing"
+  ],
+  "aeronautics": [
+    "0001-1452",
+    "AIAA Journal"
+  ],
+  "drones-low-altitude": [
+    "2504-446X",
+    "Drones"
+  ],
+  "ev-autonomous": [
+    "0018-9545",
+    "Vehicular Technology"
+  ],
+  "high-speed-rail": [
+    "0042-3114",
+    "Vehicle System Dynamics"
+  ],
+  "shipbuilding-marine": [
+    "0951-8339",
+    "Marine Structures"
+  ],
+  "oceanography": [
+    "0967-0637",
+    "Deep Sea Research"
+  ],
+  "oil-gas": [
+    "0920-4105",
+    "Petroleum Science and Engineering"
+  ],
+  "batteries": [
+    "0378-7753",
+    "Power Sources"
+  ],
+  "solar-pv": [
+    "0927-0248",
+    "Solar Energy Materials and Solar Cells"
+  ],
+  "wind-hydro": [
+    "0960-1481",
+    "Renewable Energy"
+  ],
+  "uhv-smart-grid": [
+    "1949-3053",
+    "Smart Grid"
+  ],
+  "nuclear-fission": [
+    "0029-5493",
+    "Nuclear Engineering and Design"
+  ],
+  "nuclear-fusion": [
+    "0029-5515",
+    "Nuclear Fusion"
+  ],
+  "hydrogen": [
+    "0360-3199",
+    "Hydrogen Energy"
+  ],
+  "organic-inorganic-chem": [
+    "0022-3263",
+    "Organic Chemistry"
+  ],
+  "analytical-physical-chem": [
+    "0003-2700",
+    "Analytical Chemistry"
+  ],
+  "polymers": [
+    "0032-3861",
+    "Polymer"
+  ],
+  "metallurgy": [
+    "1359-6454",
+    "Acta Materialia"
+  ],
+  "ceramics-glass": [
+    "0955-2219",
+    "European Ceramic Society"
+  ],
+  "nanotech": [
+    "0957-4484",
+    "Nanotechnology"
+  ],
+  "rare-earths": [
+    "1002-0721",
+    "Rare Earths"
+  ],
+  "chem-engineering": [
+    "0009-2509",
+    "Chemical Engineering Science"
+  ],
+  "gene-editing": [
+    "2161-5063",
+    "ACS Synthetic Biology"
+  ],
+  "biopharma-vaccines": [
+    "0264-410X",
+    "Vaccine"
+  ],
+  "bioinformatics": [
+    "1367-4803",
+    "Bioinformatics"
+  ],
+  "oncology": [
+    "1078-0432",
+    "Clinical Cancer Research"
+  ],
+  "immunology-id": [
+    "0014-2980",
+    "European Journal of Immunology"
+  ],
+  "neuroscience": [
+    "0270-6474",
+    "Neuroscience"
+  ],
+  "bci-hci": [
+    "1741-2560",
+    "Neural Engineering"
+  ],
+  "medtech-imaging": [
+    "0278-0062",
+    "Medical Imaging"
+  ],
+  "climate-meteorology": [
+    "0894-8755",
+    "Climate"
+  ],
+  "geology-seismology": [
+    "0956-540X",
+    "Geophysical Journal International"
+  ],
+  "polar-water": [
+    "0043-1397",
+    "Water Resources Research"
+  ],
+  "env-carbon": [
+    "0013-936X",
+    "Environmental Science"
+  ],
+  "crop-science": [
+    "0011-183X",
+    "Crop Science"
+  ],
+  "precision-agri": [
+    "1385-2256",
+    "Precision Agriculture"
+  ],
+  "livestock-aquaculture": [
+    "0044-8486",
+    "Aquaculture"
+  ],
+  "food-science": [
+    "0260-8774",
+    "Food Engineering"
+  ]
+}

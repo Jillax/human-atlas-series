@@ -1,0 +1,261 @@
+127.0.0.1 - - [28/Nov/2026 23:06:10] "GET /index.html?export=1&slide=0&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:10] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:10] "GET /js/provinces_meta.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:10] "GET /js/illustrations.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:10] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:10] "GET /vendor/d3.v7.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:10] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:10] "GET /vendor/china-provinces-standard.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:11] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:12] "GET /index.html?export=1&slide=1&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:12] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:12] "GET /assets/photos/grain-seeds.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:13] "GET /index.html?export=1&slide=2&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:13] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:13] "GET /assets/photos/vegetables-fruits.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:14] "GET /index.html?export=1&slide=3&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:14] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:14] "GET /assets/photos/livestock-dairy.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:15] "GET /index.html?export=1&slide=4&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:15] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:15] "GET /assets/photos/marine-fishery.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:16] "GET /index.html?export=1&slide=5&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:16] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:16] "GET /assets/photos/tea-specialty.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:17] "GET /index.html?export=1&slide=6&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:17] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:17] "GET /assets/photos/cotton-sugar-oil.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:18] "GET /index.html?export=1&slide=7&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:18] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:18] "GET /assets/photos/forestry-bamboo.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:18] "GET /index.html?export=1&slide=8&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:18] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:18] "GET /assets/photos/coal-energy.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:19] "GET /index.html?export=1&slide=9&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:19] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:19] "GET /assets/photos/oil-gas.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:20] "GET /index.html?export=1&slide=10&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:20] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:20] "GET /assets/photos/rare-earth-minerals.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:21] "GET /index.html?export=1&slide=11&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:21] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:21] "GET /assets/photos/hydropower.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:22] "GET /index.html?export=1&slide=12&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:22] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:22] "GET /assets/photos/solar-pv.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:23] "GET /index.html?export=1&slide=13&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:23] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:23] "GET /assets/photos/wind-power.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:24] "GET /index.html?export=1&slide=14&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:24] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:24] "GET /assets/photos/nuclear-uhv.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:25] "GET /index.html?export=1&slide=15&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:25] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:25] "GET /assets/photos/steel-special.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:25] "GET /index.html?export=1&slide=16&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:25] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:26] "GET /assets/photos/petrochem-fine.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:26] "GET /index.html?export=1&slide=17&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:26] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:26] "GET /assets/photos/cement-glass.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:27] "GET /index.html?export=1&slide=18&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:27] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:27] "GET /assets/photos/aluminum-copper.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:28] "GET /index.html?export=1&slide=19&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:28] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:28] "GET /assets/photos/lithium-battery.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:29] "GET /index.html?export=1&slide=20&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:29] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:29] "GET /assets/photos/advanced-materials.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:30] "GET /index.html?export=1&slide=21&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:30] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:30] "GET /assets/photos/rubber-tires.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:31] "GET /index.html?export=1&slide=22&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:31] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:31] "GET /assets/photos/paper-packaging.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:31] "GET /index.html?export=1&slide=23&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:31] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:31] "GET /assets/photos/cnc-machine-tools.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:32] "GET /index.html?export=1&slide=24&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:32] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:32] "GET /assets/photos/construction-machinery.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:33] "GET /index.html?export=1&slide=25&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:33] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:33] "GET /assets/photos/industrial-robotics.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:34] "GET /index.html?export=1&slide=26&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:34] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:34] "GET /assets/photos/power-turbines.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:35] "GET /index.html?export=1&slide=27&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:35] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:35] "GET /assets/photos/laser-additive.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:36] "GET /index.html?export=1&slide=28&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:36] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:36] "GET /assets/photos/instruments-sensors.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:37] "GET /index.html?export=1&slide=29&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:37] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:37] "GET /assets/photos/agri-machinery.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:38] "GET /index.html?export=1&slide=30&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:38] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:38] "GET /assets/photos/general-machinery.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:38] "GET /index.html?export=1&slide=31&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:38] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:38] "GET /assets/photos/nev-auto.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:39] "GET /index.html?export=1&slide=32&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:39] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:39] "GET /assets/photos/auto-parts-adas.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:40] "GET /index.html?export=1&slide=33&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:40] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:40] "GET /assets/photos/high-speed-rail.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:41] "GET /index.html?export=1&slide=34&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:41] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:41] "GET /assets/photos/shipbuilding-marine.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:42] "GET /index.html?export=1&slide=35&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:42] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:42] "GET /assets/photos/aviation-c919.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:43] "GET /index.html?export=1&slide=36&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:43] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:43] "GET /assets/photos/commercial-space.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:44] "GET /index.html?export=1&slide=37&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:44] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:44] "GET /assets/photos/uav-low-altitude.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:45] "GET /index.html?export=1&slide=38&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:45] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:45] "GET /assets/photos/semiconductors.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:46] "GET /index.html?export=1&slide=39&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:46] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:46] "GET /assets/photos/display-opto.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:47] "GET /index.html?export=1&slide=40&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:47] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:47] "GET /assets/photos/consumer-electronics.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:47] "GET /index.html?export=1&slide=41&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:47] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:47] "GET /assets/photos/telecom-5g.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:48] "GET /index.html?export=1&slide=42&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:48] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:48] "GET /assets/photos/compute-east-west.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:49] "GET /index.html?export=1&slide=43&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:49] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:49] "GET /assets/photos/ai-software.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:50] "GET /index.html?export=1&slide=44&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:50] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:50] "GET /assets/photos/ecommerce-platforms.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:51] "GET /index.html?export=1&slide=45&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:51] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:51] "GET /assets/photos/textile-apparel.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:52] "GET /index.html?export=1&slide=46&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:52] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:52] "GET /assets/photos/smart-appliances.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:52] "GET /index.html?export=1&slide=47&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:52] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:53] "GET /assets/photos/furniture-home.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:53] "GET /index.html?export=1&slide=48&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:53] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:53] "GET /assets/photos/smallgoods-toys.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:54] "GET /index.html?export=1&slide=49&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:54] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:54] "GET /assets/photos/food-beverages.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:55] "GET /index.html?export=1&slide=50&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:55] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:55] "GET /assets/photos/baijiu-brewing.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:56] "GET /index.html?export=1&slide=51&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:56] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:56] "GET /assets/photos/biopharma.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:57] "GET /index.html?export=1&slide=52&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:57] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:57] "GET /assets/photos/tcm-herbs.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:58] "GET /index.html?export=1&slide=53&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:58] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:58] "GET /assets/photos/medical-devices.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:59] "GET /index.html?export=1&slide=54&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:59] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:59] "GET /assets/photos/finance-capital.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:59] "GET /index.html?export=1&slide=55&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:59] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:06:59] "GET /assets/photos/ports-shipping.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:00] "GET /index.html?export=1&slide=56&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:00] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:00] "GET /assets/photos/express-logistics.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:01] "GET /index.html?export=1&slide=57&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:01] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:01] "GET /assets/photos/mega-infrastructure.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:02] "GET /index.html?export=1&slide=58&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:02] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:02] "GET /assets/photos/expo-dutyfree.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:03] "GET /index.html?export=1&slide=59&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:03] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:03] "GET /assets/photos/culture-tourism.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:04] "GET /index.html?export=1&slide=60&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:04] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:04] "GET /assets/photos/film-gaming.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:05] "GET /index.html?export=1&slide=61&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:05] "GET /data/full_60_data.json HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:06] "GET /index.html?export=1&slide=62&animscale=0.02 HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 23:07:06] "GET /data/full_60_data.json HTTP/1.1" 200 -
+=== DATA SANITY CHECK (60 industries) ===
+  01 粮食主产与现代种业  | Top1: 黑龙江 11.3% | CR3: 28.9% | 7.065亿吨 | 全球:1位 | 黑豫鲁皖蒙粮食主产
+  02 蔬菜瓜果与设施农业  | Top1: 山东 10.8% | CR3: 26.8% | 12.008亿吨 | 全球:8.611398亿吨 | 鲁豫桂冀果蔬主产带
+  03 畜牧养殖与肉蛋奶   | Top1: 四川  7.7% | CR3: 22.0% | 38726.5亿元 | 全球:101.3 | 川鲁豫冀湘畜牧主产
+  04 海洋渔业与水产养殖  | Top1: 广东 13.1% | CR3: 38.7% | 7357.6万吨 | 全球:6060.0万吨 | 粤鲁闽浙水产主产带
+  05 茶叶与特色经济作物  | Top1: 福建 14.3% | CR3: 38.9% | 349.9138万吨 | 全球:4.78% | 闽滇川黔鄂茶叶主产
+  06 棉花糖料与油料作物  | Top1: 新疆 92.3% | CR3: 95.9% | 616.4万吨 | 全球:92.2% | 新疆棉花一产独大
+  07 现代林业与竹木加工  | Top1: 广西 10.2% | CR3: 26.9% | 10.49619651万亿元 | 全球:10.187321845406265% | 桂粤闽赣林草产业带
+  08 煤炭开采与现代煤化工 | Top1: 内蒙古 27.2% | CR3: 70.3% | 47.81亿吨 | 全球:1位 | 蒙晋陕新煤炭四极
+  09 油气开采与油气炼化  | Top1: 新疆 11.8% | CR3: 30.9% | 7.084339999999999亿吨 | 全球:2464.51亿方 | 开采西北炼化沿海
+  10 稀土锂钨与战略矿产  | Top1: 福建 20.5% | CR3: 56.4% | 1726.03亿元 | 全球:16个 | 闽蒙川样本营收居前
+  11 水力发电与西电东送  | Top1: 四川 28.4% | CR3: 60.7% | 14256.8亿千瓦时 | 全球:1位 | 川滇鄂西南水电带
+  12 光伏制造与硅料全链  | Top1: 江苏 26.9% | CR3: 49.9% | 9396.22亿元 | 全球:65个 | 苏浙赣样本营收居前
+  13 风电装备与海上风电  | Top1: 内蒙古 17.6% | CR3: 31.9% | 9360.5亿千瓦时 | 全球:31个 | 蒙新冀代表指标居前
+  14 核电运营与特高压电网 | Top1: 广东 28.2% | CR3: 63.4% | 4446.77亿千瓦时 | 全球:8个 | 粤闽浙代表指标居前
+  15 钢铁冶炼与特种钢材  | Top1: 河北 19.9% | CR3: 39.0% | 10.051亿吨 | 全球:53.3% | 冀苏鲁辽钢铁主产
+  16 石油化工与精细化工  | Top1: 江苏 18.4% | CR3: 45.7% | 3493.4万吨 | 全球:1位 | 苏粤辽浙乙烯沿海
+  17 水泥玻璃与绿色建材  | Top1: 河北  9.8% | CR3: 27.0% | 18.25亿吨 | 全球:1位 | 冀粤鄂鲁水泥玻璃
+  18 铜铝冶炼与轻量化合金 | Top1: 江西 19.6% | CR3: 44.7% | 26342.37亿元 | 全球:46个 | 赣闽京样本营收居前
+  19 动力与储能锂电池   | Top1: 福建 56.6% | CR3: 90.2% | 6390.89亿元 | 全球:33个 | 闽粤皖样本营收居前
+  20 化工新材料与碳纤维  | Top1: 广东 44.3% | CR3: 74.8% | 1915.79亿元 | 全球:57个 | 粤鲁苏样本营收居前
+  21 橡胶轮胎与橡塑制品  | Top1: 山东 25.6% | CR3: 59.8% | 4722.68亿元 | 全球:132个 | 鲁粤浙样本营收居前
+  22 现代造纸与绿色包装  | Top1: 山东 16.9% | CR3: 45.4% | 1.585亿吨 | 全球:1位 | 鲁粤浙苏造纸集聚
+  23 工业母机与数控机床  | Top1: 浙江 27.8% | CR3: 66.2% | 69.5万台 | 全球:1位 | 浙粤鲁苏机床产量
+  24 工程机械与矿山装备  | Top1: 江苏 29.1% | CR3: 68.1% | 3677.21亿元 | 全球:33个 | 苏京湘样本营收居前
+  25 工业机器人与智能产线 | Top1: 江苏 26.8% | CR3: 62.5% | 283.93亿元 | 全球:20个 | 苏粤辽样本营收居前
+  26 发电装备与重型燃机  | Top1: 四川 19.7% | CR3: 44.4% | 2.84亿千瓦 | 全球:1位 | 川沪黑京发电装备
+  27 激光加工与增材制造  | Top1: 广东 58.0% | CR3: 97.2% | 438.07亿元 | 全球:13个 | 粤鄂陕样本营收居前
+  28 仪器仪表与工业传感器 | Top1: 浙江 43.9% | CR3: 71.3% | 28923.2万台 | 全球:22个 | 浙粤鲁代表指标居前
+  29 农业机械与智慧农机  | Top1: 山东 46.0% | CR3: 93.8% | 34.8万台 | 全球:1位 | 鲁豫苏拖拉机主产
+  30 通用机械与泵阀电梯  | Top1: 上海 25.2% | CR3: 57.0% | 8981.55亿元 | 全球:252个 | 沪浙苏样本营收居前
+  31 汽车制造与新能源汽车 | Top1: 广东 18.1% | CR3: 34.4% | 3155.9万辆 | 全球:34.0% | 粤皖渝苏汽车集群
+  32 汽车零部件与智能驾驶 | Top1: 山东 23.2% | CR3: 61.4% | 13875.1亿元 | 全球:245个 | 鲁浙沪样本营收居前
+  33 轨道交通与高铁装备  | Top1: 陕西 36.2% | CR3: 75.9% | 947.0辆 | 全球:6个 | 陕辽湘代表指标居前
+  34 船舶制造与海洋工程  | Top1: 江苏 42.9% | CR3: 68.7% | 4011.35万载重吨 | 全球:20个 | 苏浙鲁代表指标居前
+  35 航空制造与民用大飞机 | Top1: 陕西 50.6% | CR3: 74.8% | 3309.26亿元 | 全球:48个 | 陕鲁京样本营收居前
+  36 商业航天与卫星应用  | Top1: 北京 82.7% | CR3: 98.4% | 132.5亿元 | 全球:6个 | 京豫湘样本营收居前
+  37 无人机与低空经济   | Top1: 浙江 68.9% | CR3: 100.0% | 37.26亿元 | 全球:3个 | 浙川样本营收居前
+  38 集成电路与半导体全链 | Top1: 台湾 71.0% | CR3: 82.2% | 18449.21亿元 | 全球:356个 | 台苏沪样本营收居前
+  39 新型显示与光学光电  | Top1: 广东 33.6% | CR3: 80.0% | 9482.76亿元 | 全球:203个 | 粤台京样本营收居前
+  40 消费电子与智能终端  | Top1: 广东 33.6% | CR3: 56.0% | 12.47亿台 | 全球:1位 | 粤渝赣川智能终端
+  41 通信设备与5G光通信 | Top1: 广东 28.7% | CR3: 54.3% | 21.143万亿元 | 全球:9031.5亿元 | 粤苏浙川电子制造
+  42 算力中心与东数西算  | Top1: 上海 41.8% | CR3: 82.9% | 406.34亿元 | 全球:10个 | 沪京闽样本营收居前
+  43 人工智能与基础软件  | Top1: 北京 22.8% | CR3: 50.8% | 13.651万亿元 | 全球:1.695万亿元 | 京粤苏鲁软件高地
+  44 互联网平台与跨境电商 | Top1: 广东 13.9% | CR3: 38.1% | 38.65万亿元 | 全球:1位 | 粤京沪鲁电商销售
+  45 纺织化纤与鞋服箱包  | Top1: 浙江 33.3% | CR3: 66.4% | 7910.8万吨 | 全球:1位 | 浙苏闽化纤织造带
+  46 智能家电与厨卫生态  | Top1: 广东 31.4% | CR3: 63.1% | 2.66亿台 | 全球:1位 | 粤皖苏浙家电制造
+  47 定制家居与家具制造  | Top1: 浙江 46.7% | CR3: 89.8% | 1294.58亿元 | 全球:28个 | 浙粤苏样本营收居前
+  48 日用轻工与小商品集群 | Top1: 上海 41.2% | CR3: 88.3% | 588.68亿元 | 全球:22个 | 沪粤浙样本营收居前
+  49 食品饮料与休闲预制菜 | Top1: 上海 16.5% | CR3: 42.3% | 18812.8亿元 | 全球:190个 | 沪川粤样本营收居前
+  50 名优白酒与酿酒产业  | Top1: 贵州 33.3% | CR3: 66.1% | 5228.52亿元 | 全球:36个 | 贵川苏样本营收居前
+  51 生物医药与创新药研发 | Top1: 浙江 20.0% | CR3: 40.8% | 6320.23亿元 | 全球:208个 | 浙沪苏样本营收居前
+  52 中医药与道地药材   | Top1: 广东 32.8% | CR3: 53.2% | 3460.47亿元 | 全球:66个 | 粤云津样本营收居前
+  53 高端医疗器械与影像  | Top1: 广东 29.1% | CR3: 56.5% | 2406.09亿元 | 全球:129个 | 粤鲁沪样本营收居前
+  54 金融中心与资本市场  | Top1: 广东 12.1% | CR3: 29.1% | 9.56万亿元 | 全球:1位 | 粤苏京沪港金融极
+  55 港口航运与集装箱贸易 | Top1: 广东 22.8% | CR3: 53.3% | 3.545亿标箱 | 全球:1位 | 粤沪浙鲁苏集装箱
+  56 快递物流与航空货运  | Top1: 广东 24.3% | CR3: 50.6% | 1750.8亿件 | 全球:1位 | 粤浙苏冀鲁快递带
+  57 建筑工程与超级基建  | Top1: 江苏 12.3% | CR3: 28.2% | 32.13万亿元 | 全球:1位 | 苏粤浙鄂建筑大省
+  58 商贸会展与免税零售  | Top1: 北京 75.6% | CR3: 90.2% | 754.85亿元 | 全球:7个 | 京港粤样本营收居前
+  59 文化旅游与演艺文旅  | Top1: 北京 29.1% | CR3: 58.8% | 889.53亿元 | 全球:35个 | 京沪澳样本营收居前
+  60 影视动漫与数字游戏  | Top1: 浙江 32.6% | CR3: 72.1% | 1206.31亿元 | 全球:42个 | 浙京皖样本营收居前
+
+Detected 63 slides. Running full overflow audit...
+
+=== FULL 63-SLIDE QA SUMMARY ===
+Total Slides Audited : 63
+JS Console Errors    : 0
+Container Overflows  : 0

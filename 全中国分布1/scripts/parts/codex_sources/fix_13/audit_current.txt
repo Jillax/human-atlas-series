@@ -1,0 +1,99 @@
+=== RECENTLY MODIFIED FILES (TOP 15) ===
+  11-28 23:08 |     7709B | scripts\parts\codex_fix_13_research_status.json
+  11-28 23:08 |     2683B | scripts\audit_codex_data.py
+  11-28 23:04 |      828B | scripts\parts\codex_fix_13_acceptance.json
+  11-28 23:04 |   485092B | web\data\full_60_data.json
+  11-28 23:04 |        4B | scripts\parts\codex_fix_13.json
+  11-28 23:04 |   468174B | scripts\parts\codex_fix_13_before.json
+  11-28 23:04 |     1996B | scripts\audit_fix_13.py
+  11-28 23:04 |     9296B | scripts\build_60_data.py
+  11-28 23:03 |    20408B | scripts\parts\codex_sources\nbs_api\monthly_89a2b3c43fbe40f0afeb5c47e505a827.json
+  11-28 23:03 |    20414B | scripts\parts\codex_sources\nbs_api\monthly_99807a2c306d45c8a7427e6549b41e45.json
+  11-28 23:03 |      304B | scripts\parts\codex_sources\fix_13\query_食品制造.json
+  11-28 23:03 |      286B | scripts\parts\codex_sources\fix_13\query_文教.json
+  11-28 23:03 |      286B | scripts\parts\codex_sources\fix_13\query_饮料.json
+  11-28 23:03 |      295B | scripts\parts\codex_sources\fix_13\query_中成药.json
+  11-28 23:03 |      286B | scripts\parts\codex_sources\fix_13\query_家具.json
+
+=== QUANT OVERRIDE COVERAGE ===
+  grok_quant_1.json       :  4 keys -> ['cotton-sugar-oil', 'grain-seeds', 'coal-energy', 'hydropower']
+  grok_quant_2.json       :  7 keys -> ['steel-special', 'petrochem-fine', 'cement-glass', 'paper-packaging', 'cnc-machine-tools', 'power-turbines']
+  grok_quant_3.json       :  6 keys -> ['nev-auto', 'consumer-electronics', 'textile-apparel', 'ai-software', 'telecom-5g', 'ecommerce-platforms']
+  grok_quant_4.json       :  5 keys -> ['smart-appliances', 'finance-capital', 'ports-shipping', 'express-logistics', 'mega-infrastructure']
+  codex_quant.json        : 38 keys -> ['tea-specialty', 'forestry-bamboo', 'livestock-dairy', 'marine-fishery', 'vegetables-fruits', 'oil-gas']
+  codex_fix_13.json       :  0 keys -> []
+
+=== FULL_60_DATA.JSON AUDIT (60 fields) ===
+  01 [grok_quant_1.json] 粮食主产与现代种业   | Top1:黑龙江 11.3% | 省数:31 | 2024统计局分省粮食产量占比
+  02 [codex_quant.json ] 蔬菜瓜果与设施农业   | Top1:山东  10.8% | 省数:31 | 2024年蔬菜水果合计产量占比
+  03 [codex_quant.json ] 畜牧养殖与肉蛋奶    | Top1:四川   7.7% | 省数:31 | 2024年鉴31省畜牧产值构成
+  04 [codex_quant.json ] 海洋渔业与水产养殖   | Top1:广东  13.1% | 省数:31 | 2024年鉴分省水产品总产量
+  05 [codex_quant.json ] 茶叶与特色经济作物   | Top1:福建  14.3% | 省数:19 | 2024茶叶流通协会干毛茶产量
+  06 [grok_quant_1.json] 棉花糖料与油料作物   | Top1:新疆  92.3% | 省数:12 | 2024统计局分省棉花产量
+  07 [codex_quant.json ] 现代林业与竹木加工   | Top1:广西  10.2% | 省数:31 | 2024林草全产业总产值占比
+  08 [grok_quant_1.json] 煤炭开采与现代煤化工  | Top1:内蒙古 27.2% | 省数:23 | 2024年鉴分省原煤产量占比
+  09 [codex_quant.json ] 油气开采与油气炼化   | Top1:新疆  11.8% | 省数:30 | 2024原油天然气炼油三项等权指数
+  10 [codex_quant.json ] 稀土锂钨与战略矿产   | Top1:福建  20.5% | 省数:10 | 2024样本营收·现注册地及总部（16项）
+  11 [grok_quant_1.json] 水力发电与西电东送   | Top1:四川  28.4% | 省数:29 | 2024年鉴分省水力发电量占比
+  12 [codex_quant.json ] 光伏制造与硅料全链   | Top1:江苏  26.9% | 省数:21 | 2024样本营收·现注册地及总部（65项）
+  13 [codex_quant.json ] 风电装备与海上风电   | Top1:内蒙古 17.6% | 省数:31 | 2024代表指标·规模以上工业风力发电量
+  14 [codex_quant.json ] 核电运营与特高压电网  | Top1:广东  28.2% | 省数: 8 | 2024代表指标·协会所列核电机组发电量
+  15 [grok_quant_2.json] 钢铁冶炼与特种钢材   | Top1:河北  19.9% | 省数:28 | 2024年鉴分省粗钢产量占比
+  16 [grok_quant_2.json] 石油化工与精细化工   | Top1:江苏  18.4% | 省数:19 | 2024年鉴分省乙烯产量
+  17 [grok_quant_2.json] 水泥玻璃与绿色建材   | Top1:河北   9.8% | 省数:31 | 2024水泥与平板玻璃占比均权
+  18 [codex_quant.json ] 铜铝冶炼与轻量化合金  | Top1:江西  19.6% | 省数:17 | 2024样本营收·现注册地及总部（46项）
+  19 [codex_quant.json ] 动力与储能锂电池    | Top1:福建  56.6% | 省数:13 | 2024样本营收·现注册地及总部（33项）
+  20 [codex_quant.json ] 化工新材料与碳纤维   | Top1:广东  44.3% | 省数:13 | 2024样本营收·现注册地及总部（57项）
+  21 [codex_quant.json ] 橡胶轮胎与橡塑制品   | Top1:山东  25.6% | 省数:18 | 2024样本营收·现注册地及总部（132项）
+  22 [grok_quant_2.json] 现代造纸与绿色包装   | Top1:山东  16.9% | 省数:29 | 2024年鉴机制纸及纸板产量
+  23 [grok_quant_2.json] 工业母机与数控机床   | Top1:浙江  27.8% | 省数:24 | 2024年鉴金属切削机床产量
+  24 [codex_quant.json ] 工程机械与矿山装备   | Top1:江苏  29.1% | 省数:12 | 2024样本营收·现注册地及总部（33项）
+  25 [codex_quant.json ] 工业机器人与智能产线  | Top1:江苏  26.8% | 省数:11 | 2024样本营收·现注册地及总部（20项）
+  26 [grok_quant_2.json] 发电装备与重型燃机   | Top1:四川  19.7% | 省数:28 | 2024年鉴发电机组产量占比
+  27 [codex_quant.json ] 激光加工与增材制造   | Top1:广东  58.0% | 省数: 5 | 2024样本营收·现注册地及总部（13项）
+  28 [codex_quant.json ] 仪器仪表与工业传感器  | Top1:浙江  43.9% | 省数:22 | 2024代表指标·电工仪器仪表产量
+  29 [grok_quant_2.json] 农业机械与智慧农机   | Top1:山东  46.0% | 省数:12 | 2024年鉴大中型拖拉机产量
+  30 [codex_quant.json ] 通用机械与泵阀电梯   | Top1:上海  25.2% | 省数:24 | 2024样本营收·现注册地及总部（252项）
+  31 [grok_quant_3.json] 汽车制造与新能源汽车  | Top1:广东  18.1% | 省数:28 | 2024年鉴分省汽车总产量占比
+  32 [codex_quant.json ] 汽车零部件与智能驾驶  | Top1:山东  23.2% | 省数:22 | 2024样本营收·现注册地及总部（245项）
+  33 [codex_quant.json ] 轨道交通与高铁装备   | Top1:陕西  36.2% | 省数: 6 | 2024代表指标·铁路机车产量
+  34 [codex_quant.json ] 船舶制造与海洋工程   | Top1:江苏  42.9% | 省数:20 | 2024代表指标·民用钢质船舶产量
+  35 [codex_quant.json ] 航空制造与民用大飞机  | Top1:陕西  50.6% | 省数:13 | 2024样本营收·现注册地及总部（48项）
+  36 [codex_quant.json ] 商业航天与卫星应用   | Top1:北京  82.7% | 省数: 4 | 2024样本营收·现注册地及总部（6项）
+  37 [codex_quant.json ] 无人机与低空经济    | Top1:浙江  68.9% | 省数: 2 | 2024样本营收·现注册地及总部（3项）
+  38 [codex_quant.json ] 集成电路与半导体全链  | Top1:台湾  71.0% | 省数:20 | 2024样本营收·现注册地及总部（356项）
+  39 [codex_quant.json ] 新型显示与光学光电   | Top1:广东  33.6% | 省数:17 | 2024样本营收·现注册地及总部（203项）
+  40 [grok_quant_3.json] 消费电子与智能终端   | Top1:广东  33.6% | 省数:17 | 2024智能手机与微机占比均权
+  41 [grok_quant_3.json] 通信设备与5G光通信  | Top1:广东  28.7% | 省数:30 | 2024电子信息制造业营收
+  42 [codex_quant.json ] 算力中心与东数西算   | Top1:上海  41.8% | 省数: 5 | 2024样本营收·现注册地及总部（10项）
+  43 [grok_quant_3.json] 人工智能与基础软件   | Top1:北京  22.8% | 省数:29 | 2024工信部软件业务收入
+  44 [grok_quant_3.json] 互联网平台与跨境电商  | Top1:广东  13.9% | 省数:31 | 2024年鉴企业电商销售额占比
+  45 [grok_quant_3.json] 纺织化纤与鞋服箱包   | Top1:浙江  33.3% | 省数:22 | 2024布与化学纤维占比均权
+  46 [grok_quant_4.json] 智能家电与厨卫生态   | Top1:广东  31.4% | 省数:21 | 2024空调冰箱洗衣机彩电均权
+  47 [codex_quant.json ] 定制家居与家具制造   | Top1:浙江  46.7% | 省数: 8 | 2024样本营收·现注册地及总部（28项）
+  48 [codex_quant.json ] 日用轻工与小商品集群  | Top1:上海  41.2% | 省数: 6 | 2024样本营收·现注册地及总部（22项）
+  49 [codex_quant.json ] 食品饮料与休闲预制菜  | Top1:上海  16.5% | 省数:28 | 2024样本营收·现注册地及总部（190项）
+  50 [codex_quant.json ] 名优白酒与酿酒产业   | Top1:贵州  33.3% | 省数:20 | 2024样本营收·现注册地及总部（36项）
+  51 [codex_quant.json ] 生物医药与创新药研发  | Top1:浙江  20.0% | 省数:26 | 2024样本营收·现注册地及总部（208项）
+  52 [codex_quant.json ] 中医药与道地药材    | Top1:广东  32.8% | 省数:26 | 2024样本营收·现注册地及总部（66项）
+  53 [codex_quant.json ] 高端医疗器械与影像   | Top1:广东  29.1% | 省数:20 | 2024样本营收·现注册地及总部（129项）
+  54 [grok_quant_4.json] 金融中心与资本市场   | Top1:广东  12.1% | 省数:32 | 2024金融业增加值并含香港
+  55 [grok_quant_4.json] 港口航运与集装箱贸易  | Top1:广东  22.8% | 省数:19 | 2025主要港口集装箱吞吐量
+  56 [grok_quant_4.json] 快递物流与航空货运   | Top1:广东  24.3% | 省数:31 | 2024邮政局分省快递业务量
+  57 [grok_quant_4.json] 建筑工程与超级基建   | Top1:江苏  12.3% | 省数:31 | 2024年鉴建筑业总产值占比
+  58 [codex_quant.json ] 商贸会展与免税零售   | Top1:北京  75.6% | 省数: 6 | 2024样本营收·现注册地及总部（7项）
+  59 [codex_quant.json ] 文化旅游与演艺文旅   | Top1:北京  29.1% | 省数:19 | 2024样本营收·现注册地及总部（35项）
+  60 [codex_quant.json ] 影视动漫与数字游戏   | Top1:浙江  32.6% | 省数:13 | 2024样本营收·现注册地及总部（42项）
+
+=== SUMMARY ===
+Entries with quant overrides : 60 / 60
+Anomalies detected           : 7
+  ! 27 激光加工与增材制造: provs=5, reg_sum=100.0%, top1=广东 58.0%
+  ! 33 轨道交通与高铁装备: provs=6, reg_sum=100.0%, top1=陕西 36.2%
+  ! 36 商业航天与卫星应用: provs=4, reg_sum=100.0%, top1=北京 82.7%
+  ! 37 无人机与低空经济: provs=2, reg_sum=100.0%, top1=浙江 68.9%
+  ! 42 算力中心与东数西算: provs=5, reg_sum=100.0%, top1=上海 41.8%
+  ! 48 日用轻工与小商品集群: provs=6, reg_sum=100.0%, top1=上海 41.2%
+  ! 58 商贸会展与免税零售: provs=6, reg_sum=100.0%, top1=北京 75.6%
+Still on INITIAL quant (0):
+  

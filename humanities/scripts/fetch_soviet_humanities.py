@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE_DIR = ROOT / "web" / "data" / "cache_60"
 OUT_PATH = ROOT / "web" / "data" / "cache_soviet_60.json"
 
-API_KEY = os.environ.get("OPENALEX_API_KEY", "AzsOghZekjkTmaqfmZPnTJ").strip()
+API_KEY = os.environ.get("OPENALEX_API_KEY", "").strip()
 PROXIES = {"http": "http://127.0.0.1:7897", "https": "http://127.0.0.1:7897"}
 HEADERS = {"User-Agent": "HumanitiesAtlas/2.1-Soviet (mailto:research@example.org)"}
 

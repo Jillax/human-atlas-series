@@ -29,3 +29,6 @@ venv/
 Thumbs.db
 *.tmp
 *.bak
+
+# Session jars
+*.cookies

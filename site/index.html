@@ -513,7 +513,7 @@
         <span class="stat-pill">总企划 <strong>3 部</strong></span>
         <span class="stat-pill">已上线网页版 <strong style="color: var(--emerald);">1 部</strong></span>
         <span class="stat-pill">正在施工中 <strong style="color: var(--amber);">2 部</strong></span>
-        <span class="stat-pill">最近同步 <strong>2026-11-27</strong></span>
+        <span class="stat-pill">最近同步 <strong>2026-11-30</strong></span>
       </div>
     </header>
 
@@ -526,7 +526,7 @@
             <h2>《人类现代科技史实力图谱 (1950–2026)》</h2>
           </div>
           <div class="badge-group">
-            <span class="badge badge-ver">v5.1.0</span>
+            <span class="badge badge-ver">v5.4.6</span>
             <span class="badge badge-done">✅ 网页版已完工</span>
           </div>
         </div>
@@ -537,7 +537,7 @@
 
         <div class="progress-wrap">
           <div class="progress-head">
-            <span>网页版 &amp; 成片进度（v5.1）</span>
+            <span>网页版 &amp; 成片进度（v5.4.6）</span>
             <span class="tabular">100% · 75/75 页成片已压制</span>
           </div>
           <div class="progress-track">
@@ -548,6 +548,7 @@
         <div class="meta-chips">
           <span class="chip">75 页交互图谱</span>
           <span class="chip">8 大板块 × 72 领域</span>
+          <span class="chip">2026-11-29 院校硬指标重排</span>
           <span class="chip">支持键盘 ← → 翻页 / 自动轮播</span>
           <span class="chip">自适应桌面与手机屏幕</span>
         </div>
@@ -572,24 +573,24 @@
         </div>
 
         <p class="subtitle">
-          第一部科技史的姊妹篇，采用「博物馆特展画册」视觉美学，构建 8 大板块 × 60 个人文社科领域的 V2.0 多源复合量化模型。
+          第一部科技史的姊妹篇。目录已扩为 13 个学科族 × 96 个领域，页面读取全量 96 领域复合数据；成片与对外浏览仍未开放。
         </p>
 
         <div class="progress-wrap">
           <div class="progress-head">
             <span>当前施工进度（v0.5.0-dev）</span>
-            <span class="tabular">75% · 数据模型就绪</span>
+            <span class="tabular">80% · 96 领域数据已合成</span>
           </div>
           <div class="progress-track">
-            <div class="progress-fill" style="width: 75%;"></div>
+            <div class="progress-fill" style="width: 80%;"></div>
           </div>
         </div>
 
         <ul class="checklist">
           <li><span>✅</span><span>V2.0 双轨复合量化模型（OpenAlex + QS 2025 + 诺贝尔/普利兹克等国际荣誉）</span></li>
           <li><span>✅</span><span>苏联人文社科历史切片校准（1950–1991）</span></li>
-          <li><span>⏳</span><span>全量 60 领域 Playwright 排版溢出自动化巡检</span></li>
-          <li><span>⏳</span><span>新古典 / 极简室内乐 BGM 选曲、响度均衡与 1080p 成片压制</span></li>
+          <li><span>✅</span><span>目录扩至 13 族 × 96 领域，并合成 full_96_data.json</span></li>
+          <li><span>⏳</span><span>全量页面巡检、BGM 与 1080p 成片仍未完成</span></li>
         </ul>
 
         <div class="actions">
@@ -617,17 +618,17 @@
         <div class="progress-wrap">
           <div class="progress-head">
             <span>当前施工进度（v0.4.0-dev）</span>
-            <span class="tabular">65% · 年鉴实据核验中</span>
+            <span class="tabular">85% · 60 页来源已齐，成片未开始</span>
           </div>
           <div class="progress-track">
-            <div class="progress-fill" style="width: 65%;"></div>
+            <div class="progress-fill" style="width: 85%;"></div>
           </div>
         </div>
 
         <ul class="checklist">
           <li><span>✅</span><span>56 → 60 核心产业扩展与 34 省级行政区份额归一化</span></li>
-          <li><span>🔄</span><span>国家统计年鉴 / 行业公报 OCR 交叉核验进行中</span></li>
-          <li><span>🔄</span><span>低质或图文不符实拍配图全面替换</span></li>
+          <li><span>✅</span><span>60 个专题页均有可追溯来源；其中 32 项为已标明的代表口径，不是全行业分省官方统计</span></li>
+          <li><span>✅</span><span>2026-11-29 统一里程碑、区域分工、产业集群与代表主体的页面结构</span></li>
           <li><span>⏳</span><span>BGM 选曲混音、30fps 节拍对齐与 1080p 成片压制</span></li>
         </ul>
 
@@ -657,12 +658,48 @@
 
     <footer>
       <span>人类图谱系列 · 数据可视化纪录片网页馆</span>
-      <span>GitHub Pages 静态托管 · 同步本地语义化版本日志</span>
+      <span>制作 Jillax · 协作 Cursor、OpenAI Codex、Gemini</span>
     </footer>
   </div>
 
   <script>
     const RELEASES = [
+      {
+        proj: "tech",
+        projName: "01 全球科技",
+        ver: "v5.4.6",
+        date: "2026-11-29",
+        title: "院校硬指标重排并重新封装 75 页成片",
+        notes: [
+          "72 个领域页左栏院校按 OpenAlex 等硬指标重排，标注仍为「代表性重镇」",
+          "精密测量、氢能、分析化学等榜单改用可核对的机构口径",
+          "沿用已补洞的 Synthwave 母带，重新渲染并封装 v5.4.6 成片"
+        ]
+      },
+      {
+        proj: "humanities",
+        projName: "02 人文社科",
+        ver: "v0.5.0-dev",
+        date: "2026-11-29",
+        title: "🚧 目录扩至 13 族 × 96 领域",
+        notes: [
+          "合成 full_96_data.json，浏览器入口改读 96 领域数据",
+          "保留 OpenAlex、QS 2025 与国际荣誉的复合口径",
+          "全量巡检、BGM 与 1080p 成片仍未完成，网页馆暂不开放"
+        ]
+      },
+      {
+        proj: "china",
+        projName: "03 中国产业",
+        ver: "v0.4.0-dev",
+        date: "2026-11-29",
+        title: "🚧 60 个专题页来源补齐并统一版式",
+        notes: [
+          "剩余 32 项按可追溯的代表口径补齐，页面写明样本与范围差异",
+          "该状态不表示 60 个复合产业都已取得全口径分省官方统计",
+          "片头、总览与专题页统一为 8 大板块 × 60 个专题；成片尚未开始"
+        ]
+      },
       {
         proj: "tech",
         projName: "01 全球科技",

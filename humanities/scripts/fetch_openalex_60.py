@@ -19,7 +19,7 @@ SCRIPTS_DIR = ROOT / "scripts"
 CACHE_DIR = ROOT / "web" / "data" / "cache_60"
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
-API_KEY = os.environ.get("OPENALEX_API_KEY", "AzsOghZekjkTmaqfmZPnTJ").strip()
+API_KEY = os.environ.get("OPENALEX_API_KEY", "").strip()
 PROXIES = {"http": "http://127.0.0.1:7897", "https": "http://127.0.0.1:7897"}
 HEADERS = {"User-Agent": "HumanitiesAtlas/2.0 (mailto:research@example.org)"}
 

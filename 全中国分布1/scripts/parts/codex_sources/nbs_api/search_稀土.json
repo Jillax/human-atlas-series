@@ -1,0 +1,55 @@
+{
+  "data": {
+    "types": [
+      {
+        "name": "年度数据",
+        "code": "3",
+        "dtType": "YY"
+      }
+    ],
+    "data": [
+      {
+        "explain": null,
+        "indic_id": "ac561ef510094a43afd7baaf058b1e98",
+        "ek": "118020251229|9a217af735814896a45325facca87f24",
+        "type_text": "年度数据",
+        "show_name": "28章无机化学品；贵金属、稀土金属、放射性元素及其同位素的有机及无机化合物进口额 (百万美元) ",
+        "i": "9a217af735814896a45325facca87f24",
+        "type_value": "3",
+        "da_name": "全国",
+        "dt": "2024",
+        "dt_name": "2024年",
+        "treeinfo_globalid": "69c574ab128a44e595cc0b24502b771b.884c062607104a91967b22742537f44f.64784aef51644d03a9224fd35ac9f064.e02c18932767496a927358e8ca0b8fd0.de17e7945bd74992abe7f6a2be7e4fdb",
+        "i_name": "进口总额(美元)",
+        "dt_type": "YY",
+        "da": "000000000000",
+        "value": "19151.00",
+        "ek_name": "进口总额(美元)_28章\n无机化学品；贵金属、稀土金属、放射性元素及其同位素的有机及无机化合物",
+        "cid": "de17e7945bd74992abe7f6a2be7e4fdb"
+      },
+      {
+        "explain": null,
+        "indic_id": "80929efe49264f55b32a7dfa32282304",
+        "ek": "118020251229|b92700c6d4ba4eb4a173ec34f6dfde62",
+        "type_text": "年度数据",
+        "show_name": "28章无机化学品；贵金属、稀土金属、放射性元素及其同位素的有机及无机化合物出口额 (百万美元) ",
+        "i": "b92700c6d4ba4eb4a173ec34f6dfde62",
+        "type_value": "3",
+        "da_name": "全国",
+        "dt": "2024",
+        "dt_name": "2024年",
+        "treeinfo_globalid": "69c574ab128a44e595cc0b24502b771b.884c062607104a91967b22742537f44f.64784aef51644d03a9224fd35ac9f064.e02c18932767496a927358e8ca0b8fd0.011d2aed536f4c359f353f5ff9459d7e",
+        "i_name": "出口总额(美元)",
+        "dt_type": "YY",
+        "da": "000000000000",
+        "value": "26502.00",
+        "ek_name": "出口总额(美元)_28章\n无机化学品；贵金属、稀土金属、放射性元素及其同位素的有机及无机化合物",
+        "cid": "011d2aed536f4c359f353f5ff9459d7e"
+      }
+    ],
+    "count": 2
+  },
+  "success": true,
+  "state": 20000,
+  "message": "成功"
+}

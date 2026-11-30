@@ -1,0 +1,112 @@
+{
+  "data": {
+    "types": [
+      {
+        "name": "年度数据",
+        "code": "3",
+        "dtType": "YY"
+      }
+    ],
+    "data": [
+      {
+        "explain": null,
+        "indic_id": "1c6b78e1873a44cc998aa7e46ae2376f",
+        "ek": "100710339991|3d35bf2d09aa4e35b11d22ba1d2f783f",
+        "type_text": "年度数据",
+        "show_name": "中药材市场摊位数 (个) ",
+        "i": "3d35bf2d09aa4e35b11d22ba1d2f783f",
+        "type_value": "3",
+        "da_name": "全国",
+        "dt": "2024",
+        "dt_name": "2024年",
+        "treeinfo_globalid": "69c574ab128a44e595cc0b24502b771b.884c062607104a91967b22742537f44f.abb115f16fde4032aae7e3d160e50290.deef2b9c15d3419b9c6ede257f59e82a.6c552b39c2d2455f88f5dca319b8f359",
+        "i_name": "亿元以上商品交易摊位数",
+        "dt_type": "YY",
+        "da": "000000000000",
+        "value": "52996",
+        "ek_name": "亿元以上商品交易摊位数_中药材市场",
+        "cid": "6c552b39c2d2455f88f5dca319b8f359"
+      },
+      {
+        "explain": "中药材市场指经营中药材为主。",
+        "indic_id": "d714c3f0d77244daa31d2d001cf9b14a",
+        "ek": "100710339991|e1ca87444f5f49a3a78ef03c12dd0ce4",
+        "type_text": "年度数据",
+        "show_name": "中药材市场数量 (个) ",
+        "i": "e1ca87444f5f49a3a78ef03c12dd0ce4",
+        "type_value": "3",
+        "da_name": "全国",
+        "dt": "2024",
+        "dt_name": "2024年",
+        "treeinfo_globalid": "69c574ab128a44e595cc0b24502b771b.884c062607104a91967b22742537f44f.abb115f16fde4032aae7e3d160e50290.deef2b9c15d3419b9c6ede257f59e82a.d1c69fdc8bf54bc5bf3a1c9348485422",
+        "i_name": "亿元以上商品交易市场数",
+        "dt_type": "YY",
+        "da": "000000000000",
+        "value": "19",
+        "ek_name": "亿元以上商品交易市场数_中药材市场",
+        "cid": "d1c69fdc8bf54bc5bf3a1c9348485422"
+      },
+      {
+        "explain": "商品交易市场年末营业面积指市场经营场地、仓库等营业用建筑面积，不包括为市场经营提供服务的办公室和附设的旅馆、招待所、餐馆、停车场等的面积，按年末实际面积统计。",
+        "indic_id": "d7aaaa0d86484f7db087e76a9e8c364d",
+        "ek": "100710339991|ec12beccfd584f44b4f0ddc924585ecc",
+        "type_text": "年度数据",
+        "show_name": "中药材市场营业面积 (万平方米) ",
+        "i": "ec12beccfd584f44b4f0ddc924585ecc",
+        "type_value": "3",
+        "da_name": "全国",
+        "dt": "2024",
+        "dt_name": "2024年",
+        "treeinfo_globalid": "69c574ab128a44e595cc0b24502b771b.884c062607104a91967b22742537f44f.abb115f16fde4032aae7e3d160e50290.deef2b9c15d3419b9c6ede257f59e82a.5043e24c727749509ede1215ec8dca39",
+        "i_name": "亿元以上商品交易市场营业面积",
+        "dt_type": "YY",
+        "da": "000000000000",
+        "value": "312.44",
+        "ek_name": "亿元以上商品交易市场营业面积_中药材市场",
+        "cid": "5043e24c727749509ede1215ec8dca39"
+      },
+      {
+        "explain": "成交额指该市场所有摊位的全年商品交易额之合计。",
+        "indic_id": "91637e5fe1ae4ceab17dc7c720240cb1",
+        "ek": "100710339991-6132800000001|61930872b4c64fbb94675d53747f79bd",
+        "type_text": "年度数据",
+        "show_name": "中药材市场成交额 (亿元) ",
+        "i": "61930872b4c64fbb94675d53747f79bd",
+        "type_value": "3",
+        "da_name": "全国",
+        "dt": "2024",
+        "dt_name": "2024年",
+        "treeinfo_globalid": "69c574ab128a44e595cc0b24502b771b.884c062607104a91967b22742537f44f.abb115f16fde4032aae7e3d160e50290.deef2b9c15d3419b9c6ede257f59e82a.c1db418d818c4dbf8019670228f1ca6b",
+        "i_name": "商品交易市场成交额",
+        "dt_type": "YY",
+        "da": "000000000000",
+        "value": "2017.79",
+        "ek_name": "商品交易市场成交额_中药材市场_亿元以上市场",
+        "cid": "c1db418d818c4dbf8019670228f1ca6b"
+      },
+      {
+        "explain": "成交额指该市场所有摊位的全年商品交易额之合计。",
+        "indic_id": "bdfcd534b5334a46854f9dce8927579a",
+        "ek": "100710339991-117300151579-6132800000001|61930872b4c64fbb94675d53747f79bd",
+        "type_text": "年度数据",
+        "show_name": "中药材批发市场成交额 (亿元) ",
+        "i": "61930872b4c64fbb94675d53747f79bd",
+        "type_value": "3",
+        "da_name": "全国",
+        "dt": "2024",
+        "dt_name": "2024年",
+        "treeinfo_globalid": "69c574ab128a44e595cc0b24502b771b.884c062607104a91967b22742537f44f.abb115f16fde4032aae7e3d160e50290.deef2b9c15d3419b9c6ede257f59e82a.9d7a95a61cea4dd0b6bee04b161d115d",
+        "i_name": "商品交易市场成交额",
+        "dt_type": "YY",
+        "da": "000000000000",
+        "value": "2017.79",
+        "ek_name": "商品交易市场成交额_中药材市场_批发市场_亿元以上市场",
+        "cid": "9d7a95a61cea4dd0b6bee04b161d115d"
+      }
+    ],
+    "count": 5
+  },
+  "success": true,
+  "state": 20000,
+  "message": "成功"
+}

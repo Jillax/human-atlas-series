@@ -1,0 +1,16 @@
+{
+  "data": {
+    "types": [
+      {
+        "name": "分省月度数据",
+        "code": "4",
+        "dtType": "MM"
+      }
+    ],
+    "data": [],
+    "count": 35
+  },
+  "success": true,
+  "state": 20000,
+  "message": "成功"
+}

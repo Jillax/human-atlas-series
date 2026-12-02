@@ -2,7 +2,7 @@
 from collections import defaultdict
 import json
 from pathlib import Path
-from institution_composite import QUERIES, CACHE, title_matches
+from institution_composite import QUERIES, CACHE, title_matches, is_rare_earth_processing
 
 # These journals focus on the whole domain or a named part of it. A broad or
 # adjacent journal only contributes when the title also matches the field.
@@ -17,32 +17,8 @@ neuroscience bci-hci medtech-imaging climate-meteorology geology-seismology pola
 crop-science precision-agri livestock-aquaculture food-science cnc-machine-tools""".split())
 
 
-# A venue can provide a narrow replacement for a demonstrably over-broad
-# baseline. Separate those papers from verification by a stable DOI split.
-DEDICATED_BASELINES = {"cloud-computing", "telecom-5g", "semiconductors", "rf-radar"}
-def dedicated_training(slug, doi):
-    import hashlib
-    return slug in DEDICATED_BASELINES and hashlib.sha256(doi.lower().encode()).digest()[0] % 2 == 0
+FOCUSED_BASELINES = {"cloud-computing", "telecom-5g", "semiconductors", "rf-radar", "rare-earths"}
 
-
-def dedicated_baseline(slug, meta, match, eligible):
-    venue = json.loads((CACHE.parent/"review_venues"/f"{slug}.json").read_bytes())
-    counts = defaultdict(float)
-    matched = 0
-    topic_dois = {r[0].lower() for i in range(len(QUERIES[slug])) for r in
-                  json.loads((CACHE/f"{slug}_{i}.json").read_bytes())["records"]}
-    for doi,title,year,addresses in venue["records"]:
-        if not dedicated_training(slug,doi) or doi.lower() in topic_dois:
-            continue
-        ids = {iid for address in addresses for iid in match(address) if eligible(iid)}
-        if ids:
-            matched += 1
-            for iid in ids:
-                counts[iid] += 1/len(ids)
-    if matched < 25:
-        raise ValueError(f"{slug}: insufficient specialist baseline")
-    return ({iid:(meta[iid]["display_name"],meta[iid]["country_code"],n) for iid,n in counts.items()},
-            f"{venue['journal']} 1995–2025 高引用署名样本；按 DOI 固定分半，排除专题重复 DOI，计分组可识别 {matched} 篇")
 
 def review(slug, match):
     terms = QUERIES[slug]
@@ -54,9 +30,12 @@ def review(slug, match):
     if slug == "aero-engines":
         for p in (CACHE.parent/"turbine_venues").glob("*.json"):
             excluded.update(r[0].lower() for r in json.loads(p.read_bytes())["records"])
-    if slug in DEDICATED_BASELINES:
+    if slug in FOCUSED_BASELINES - {"rare-earths"}:
+        # Older builds used half this journal as a baseline. Leave those
+        # records out of the comparison to keep the review set longitudinally comparable.
+        from hashlib import sha256
         venue_rows = json.loads((CACHE.parent/"review_venues"/f"{slug}.json").read_bytes())["records"]
-        excluded.update(doi.lower() for doi, *_ in venue_rows if dedicated_training(slug, doi))
+        excluded.update(doi.lower() for doi, *_ in venue_rows if sha256(doi.lower().encode()).digest()[0] % 2 == 0)
     docs = {}
     for i, query in enumerate(terms):
         for folder in ("review_topics", "review_continuation"):
@@ -82,5 +61,25 @@ def review(slug, match):
         for address in addresses:
             for iid in match(address):
                 support[iid][doi] = dict(doi=doi,title=title,affiliation=address,source=origin,year=year)
-    return support, len(docs), venue["expected"]
+    indexed_dois = set()
+    for file in sorted((CACHE.parent / "review_openalex_works" / slug).glob("*.json")):
+        snap = json.loads(file.read_bytes())
+        for work in snap["works"]:
+            doi = work["doi"].removeprefix("https://doi.org/").lower()
+            title = work["title"]
+            on_topic = any(title_matches(title,query,slug) for query in terms)
+            if slug == "rare-earths":
+                on_topic = on_topic or is_rare_earth_processing(title)
+            if doi in excluded or not on_topic:
+                continue
+            for author in work["authorships"]:
+                affiliation = "; ".join(author.get("raw_affiliation_strings", []))
+                for inst in author["institutions"]:
+                    iid = inst["id"].split("/")[-1]
+                    if iid not in snap["institutions"]:
+                        continue
+                    support[iid].setdefault(doi, dict(doi=doi,title=title,affiliation=affiliation,
+                        source="OpenAlex 机构标识",year=work["publication_year"],institution_id=iid))
+                    indexed_dois.add(doi)
+    return support, len(docs.keys() | indexed_dois), venue["expected"]
 

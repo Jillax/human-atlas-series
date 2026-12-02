@@ -1,0 +1,131 @@
+{
+  "source": "https://voteview.com/articles/data_help_votes",
+  "caucuses": [
+    {
+      "caucus_id": "cbc",
+      "congress": 119,
+      "house_members_in_voteview": 56,
+      "senate_members_in_voteview": 4,
+      "matched_without_icpsr": 0,
+      "house": {
+        "rice": 0.9419,
+        "contested_votes": 490
+      },
+      "senate": {
+        "rice": null,
+        "contested_votes": 0
+      },
+      "rice": 0.9419,
+      "binding_rule": false,
+      "note": "莱斯指数只在胜方不足 80% 的记名表决上计算，并且只数 Yea/Nay。没有把章程加分算进去。"
+    },
+    {
+      "caucus_id": "ndc",
+      "congress": 119,
+      "house_members_in_voteview": 114,
+      "senate_members_in_voteview": 0,
+      "matched_without_icpsr": 0,
+      "house": {
+        "rice": 0.894,
+        "contested_votes": 490
+      },
+      "senate": {
+        "rice": null,
+        "contested_votes": 0
+      },
+      "rice": 0.894,
+      "binding_rule": false,
+      "note": "莱斯指数只在胜方不足 80% 的记名表决上计算，并且只数 Yea/Nay。没有把章程加分算进去。"
+    },
+    {
+      "caucus_id": "psc",
+      "congress": 119,
+      "house_members_in_voteview": 43,
+      "senate_members_in_voteview": 0,
+      "matched_without_icpsr": 0,
+      "house": {
+        "rice": 0.2165,
+        "contested_votes": 490
+      },
+      "senate": {
+        "rice": null,
+        "contested_votes": 0
+      },
+      "rice": 0.2165,
+      "binding_rule": false,
+      "note": "莱斯指数只在胜方不足 80% 的记名表决上计算，并且只数 Yea/Nay。没有把章程加分算进去。"
+    },
+    {
+      "caucus_id": "equality",
+      "congress": 119,
+      "house_members_in_voteview": 188,
+      "senate_members_in_voteview": 0,
+      "matched_without_icpsr": 0,
+      "house": {
+        "rice": 0.9039,
+        "contested_votes": 490
+      },
+      "senate": {
+        "rice": null,
+        "contested_votes": 0
+      },
+      "rice": 0.9039,
+      "binding_rule": false,
+      "note": "莱斯指数只在胜方不足 80% 的记名表决上计算，并且只数 Yea/Nay。没有把章程加分算进去。"
+    },
+    {
+      "caucus_id": "labor",
+      "congress": 119,
+      "house_members_in_voteview": 124,
+      "senate_members_in_voteview": 0,
+      "matched_without_icpsr": 0,
+      "house": {
+        "rice": 0.9191,
+        "contested_votes": 490
+      },
+      "senate": {
+        "rice": null,
+        "contested_votes": 0
+      },
+      "rice": 0.9191,
+      "binding_rule": false,
+      "note": "莱斯指数只在胜方不足 80% 的记名表决上计算，并且只数 Yea/Nay。没有把章程加分算进去。"
+    },
+    {
+      "caucus_id": "rsc",
+      "congress": 119,
+      "house_members_in_voteview": 172,
+      "senate_members_in_voteview": 1,
+      "matched_without_icpsr": 0,
+      "house": {
+        "rice": 0.9513,
+        "contested_votes": 490
+      },
+      "senate": {
+        "rice": null,
+        "contested_votes": 0
+      },
+      "rice": 0.9513,
+      "binding_rule": false,
+      "note": "莱斯指数只在胜方不足 80% 的记名表决上计算，并且只数 Yea/Nay。没有把章程加分算进去。"
+    },
+    {
+      "caucus_id": "hfc",
+      "congress": 119,
+      "house_members_in_voteview": 34,
+      "senate_members_in_voteview": 0,
+      "matched_without_icpsr": 0,
+      "house": {
+        "rice": 0.9605,
+        "contested_votes": 490
+      },
+      "senate": {
+        "rice": null,
+        "contested_votes": 0
+      },
+      "rice": 0.9605,
+      "binding_rule": false,
+      "note": "莱斯指数只在胜方不足 80% 的记名表决上计算，并且只数 Yea/Nay。没有把章程加分算进去。"
+    }
+  ]
+}

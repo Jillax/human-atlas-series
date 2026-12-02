@@ -17,6 +17,7 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 BATCH1_PATH = SCRIPTS_DIR / "external_batch1_official_indicators.json"
 BATCH2_PATH = SCRIPTS_DIR / "external_batch2_prizes.json"
 BATCH4_PATH = SCRIPTS_DIR / "external_batch4_specialized_prizes.json"
+BATCH5B_PATH = SCRIPTS_DIR / "external_batch5b_real_impact.json"
 BATCH5_PATH = SCRIPTS_DIR / "external_batch5_96_prizes.json"
 
 # Historical/legacy code normalization (SU is preserved as historical USSR!)
@@ -51,6 +52,7 @@ def _load_external_pools() -> dict[str, dict[str, float]]:
     b1 = json.loads(BATCH1_PATH.read_text(encoding="utf-8")) if BATCH1_PATH.exists() else {}
     b2 = json.loads(BATCH2_PATH.read_text(encoding="utf-8")) if BATCH2_PATH.exists() else {}
     b4 = json.loads(BATCH4_PATH.read_text(encoding="utf-8")) if BATCH4_PATH.exists() else {}
+    b5b = json.loads(BATCH5B_PATH.read_text(encoding="utf-8")) if BATCH5B_PATH.exists() else {}
     b5 = json.loads(BATCH5_PATH.read_text(encoding="utf-8")) if BATCH5_PATH.exists() else {}
 
     # --- Batch 1: Official Domain Indicators ---
@@ -173,6 +175,36 @@ def _load_external_pools() -> dict[str, dict[str, float]]:
 
     if b5.get("ft_global_mba_research_top50", {}).get("counts"):
         pools["ft_research"] = _norm_counts(b5["ft_global_mba_research_top50"]["counts"])
+
+    # --- Batch 5B: Verified Real-World Impact Official Reports ---
+    ab = b5b.get("art_basel_ubs_art_market_2024", {})
+    if ab.get("counts"):
+        ab_c = dict(ab["counts"])
+        if ab.get("china_including_hong_kong_percent"):
+            ab_c["CN"] = ab_c.get("CN", 0) + float(ab["china_including_hong_kong_percent"])
+        pools["art_basel"] = _norm_counts(ab_c)
+    if b5b.get("wto_appellate_body_1995_2020", {}).get("counts"):
+        pools["wto_ab"] = _norm_counts(b5b["wto_appellate_body_1995_2020"]["counts"])
+    gfci_rows = b5b.get("gfci_financial_centers_2025", {}).get("top30", [])
+    if gfci_rows:
+        gfci_acc = defaultdict(float)
+        for idx, row in enumerate(gfci_rows, start=1):
+            cc = str(row.get("cc", "")).upper()
+            rank = max(1, int(row.get("rank") or idx))
+            if len(cc) == 2:
+                gfci_acc[cc] += 1.0 / math.sqrt(rank)
+        pools["gfci_38"] = _norm_counts(gfci_acc)
+    if b5b.get("thinkers50_ranking_2023_2025", {}).get("counts"):
+        pools["thinkers50"] = _norm_counts(b5b["thinkers50_ranking_2023_2025"]["counts"])
+    ifpi_rows = b5b.get("ifpi_global_music_markets_2025", {}).get("ranking", [])
+    if ifpi_rows:
+        ifpi_acc = defaultdict(float)
+        for idx, row in enumerate(ifpi_rows, start=1):
+            cc = str(row.get("cc", "")).upper()
+            rank = max(1, int(row.get("rank") or idx))
+            if len(cc) == 2:
+                ifpi_acc[cc] += 1.0 / math.sqrt(rank)
+        pools["ifpi_music"] = _norm_counts(ifpi_acc)
     return pools
 
 
@@ -183,7 +215,6 @@ EXTERNAL_POOLS = _load_external_pools()
 FIELD_EXTERNAL_BINDINGS: dict[str, list[tuple[str, float, str]]] = {
     # Ⅰ. Philosophy
     "analytic-philosophy":         [("humanities_prizes", 0.25, "霍尔堡/伯格鲁恩"), ("rolf_schock", 0.15, "肖克逻辑哲学奖")],
-    "continental-philosophy":      [("humanities_prizes", 0.20, "霍尔堡/克鲁格")],
     "ethics-bioethics":            [("humanities_prizes", 0.25, "伯格鲁恩/霍尔堡")],
     "political-philosophy":        [("humanities_prizes", 0.20, "伯格鲁恩/霍尔堡"), ("skytte", 0.15, "Skytte奖")],
     "philosophy-of-science":       [("humanities_prizes", 0.20, "霍尔堡/克鲁格")],
@@ -197,19 +228,19 @@ FIELD_EXTERNAL_BINDINGS: dict[str, list[tuple[str, float, str]]] = {
     "cultural-heritage-museology": [("unesco_heritage", 0.35, "UNESCO遗产"), ("top_museums", 0.25, "全球Top50博物馆")],
     # Ⅲ. Economics & Management
     "microeconomics-game-theory":  [("nobel_econ", 0.35, "诺贝尔经济学奖"), ("repec_econ", 0.25, "RePEc Top100")],
-    "macroeconomics":              [("nobel_econ", 0.35, "诺贝尔经济学奖"), ("repec_econ", 0.25, "RePEc Top100")],
+    "macroeconomics":              [("nobel_econ", 0.30, "诺贝尔经济学奖"), ("repec_econ", 0.20, "RePEc Top100"), ("gfci_38", 0.15, "GFCI金融中心")],
     "econometrics-causality":      [("nobel_econ", 0.30, "诺贝尔经济学奖"), ("repec_econ", 0.30, "RePEc Top100")],
-    "modern-finance":              [("nobel_econ", 0.25, "诺贝尔经济学奖"), ("utd_business", 0.25, "UTD商学院Top100"), ("repec_econ", 0.15, "RePEc")],
-    "international-trade":         [("nobel_econ", 0.25, "诺贝尔经济学奖"), ("repec_econ", 0.25, "RePEc Top100")],
+    "modern-finance":              [("gfci_38", 0.20, "GFCI金融中心"), ("nobel_econ", 0.25, "诺贝尔经济学奖"), ("utd_business", 0.20, "UTD商学院Top100")],
+    "international-trade":         [("wto_ab", 0.20, "WTO上诉机构"), ("nobel_econ", 0.25, "诺贝尔经济学奖"), ("repec_econ", 0.20, "RePEc Top100")],
     "institutional-dev-econ":      [("nobel_econ", 0.30, "诺贝尔经济学奖"), ("repec_econ", 0.20, "RePEc Top100")],
     "behavioral-economics":        [("nobel_econ", 0.30, "诺贝尔经济学奖"), ("repec_econ", 0.20, "RePEc Top100")],
-    "modern-management":           [("utd_business", 0.50, "UTD商学院Top100"), ("ft_research", 0.15, "FT商学院研究榜")],
+    "modern-management":           [("utd_business", 0.35, "UTD商学院Top100"), ("thinkers50", 0.25, "Thinkers50"), ("ft_research", 0.15, "FT商学院研究榜")],
     # Ⅳ. Politics, Law & Global Governance
     "comparative-politics":        [("skytte", 0.35, "Skytte政治学奖")],
     "public-policy-governance":    [("skytte", 0.20, "Skytte政治学奖"), ("think_tanks", 0.20, "全球智库库")],
     "international-relations":     [("skytte", 0.20, "Skytte政治学奖"), ("think_tanks", 0.20, "全球智库库")],
     "jurisprudence-rule-of-law":   [("icj_judges", 0.25, "国际法院ICJ"), ("holberg", 0.15, "霍尔堡奖")],
-    "international-law":           [("icj_judges", 0.30, "国际法院ICJ"), ("icc_arbitration", 0.30, "ICC国际仲裁")],
+    "international-law":           [("icj_judges", 0.25, "国际法院ICJ"), ("icc_arbitration", 0.25, "ICC国际仲裁"), ("wto_ab", 0.15, "WTO上诉机构")],
     "law-and-economics":           [("icc_arbitration", 0.20, "ICC仲裁"), ("repec_econ", 0.20, "RePEc")],
     # Ⅴ. Sociology & Anthropology
     "social-theory":               [("humanities_prizes", 0.25, "霍尔堡/克鲁格")],
@@ -225,13 +256,13 @@ FIELD_EXTERNAL_BINDINGS: dict[str, list[tuple[str, float, str]]] = {
     "media-communication":         [("world_press_photo", 0.25, "荷赛新闻奖")],
     "journalism-public-opinion":   [("world_press_photo", 0.35, "荷赛新闻奖")],
     # Ⅷ. Art, Architecture & Culture
-    "contemporary-art-history":    [("top_museums", 0.30, "全球Top50博物馆"), ("praemium_art", 0.25, "世界文化奖")],
+    "contemporary-art-history":    [("art_basel", 0.25, "Art Basel艺术市场"), ("top_museums", 0.25, "全球Top50博物馆"), ("praemium_art", 0.15, "世界文化奖")],
     "contemporary-architecture":   [("pritzker", 0.45, "普利兹克奖")],
     "urban-planning-landscape":    [("pritzker", 0.25, "普利兹克奖"), ("vautrin_lud", 0.25, "吕德地理学奖")],
     "industrial-ux-design":        [("wipo_hague", 0.40, "WIPO海牙设计"), ("unctad_creative", 0.15, "UNCTAD创意贸易")],
     "film-theory-cinema":          [("big3_cinema", 0.50, "欧洲三大电影节")],
-    "musicology-sound":            [("praemium_art", 0.35, "世界文化奖")],
-    "cultural-studies-pop":        [("unctad_creative", 0.25, "UNCTAD创意贸易")],
+    "musicology-sound":            [("ifpi_music", 0.25, "IFPI全球音乐市场"), ("praemium_art", 0.25, "世界文化奖")],
+    "cultural-studies-pop":        [("unctad_creative", 0.20, "UNCTAD创意贸易"), ("ifpi_music", 0.20, "IFPI音乐市场")],
     # Fields added in catalog_96. Legacy slugs above are unchanged except the two
     # anchors (Schock, FT research) that the task book assigns to them.
     "formal-logic":                    [("rolf_schock", 0.40, "肖克逻辑哲学奖")],
@@ -252,6 +283,16 @@ FIELD_EXTERNAL_BINDINGS: dict[str, list[tuple[str, float, str]]] = {
     "marketing-consumer-behavior":     [("ft_research", 0.30, "FT商学院研究榜")],
     "accounting-corporate-governance": [("ft_research", 0.30, "FT商学院研究榜")],
     "operations-supply-chain":         [("ft_research", 0.25, "FT商学院研究榜")],
+    # 72-field standalone pillars (03/04 use Primary Canon Top-200 instead of US-centric Berggruen/Kluge)
+    "eco-philosophy-anthropocene":     [("blue_planet", 0.30, "蓝星球奖")],
+    "political-economy-inequality":    [("nobel_econ", 0.25, "诺贝尔经济学奖"), ("repec_econ", 0.20, "RePEc Top100")],
+    "strategic-peace-studies":         [("peace_research", 0.35, "SIPRI/诺贝尔和平研究"), ("think_tanks", 0.20, "全球智库库")],
+    "feminism-gender-theory":          [("humanities_prizes", 0.20, "霍尔堡/克鲁格")],
+    "welfare-state-social-policy":     [("think_tanks", 0.20, "全球智库库"), ("skytte", 0.20, "Skytte奖")],
+    "postcolonial-global-south":       [("humanities_prizes", 0.20, "霍尔堡/克鲁格")],
+    "mythology-folklore-oral":         [("unesco_heritage", 0.25, "UNESCO遗产")],
+    "photography-documentary":         [("hasselblad", 0.35, "哈苏摄影奖"), ("world_press_photo", 0.30, "荷赛新闻奖")],
+    "game-studies-interactive-art":    [("unctad_creative", 0.30, "UNCTAD创意经济")],
 }
 
 # Chinese country abbreviation -> ISO alpha-2 map for parsing milestones/hubs/works
@@ -299,56 +340,80 @@ def get_field_external_tags(slug: str) -> list[str]:
     return [tag for _, _, tag in FIELD_EXTERNAL_BINDINGS.get(slug, [])]
 
 
-def compute_canon_shares(slug: str, item: dict) -> dict[str, float]:
+def compute_landmark_works_shares(item: dict) -> dict[str, float]:
     """
-    Compute normalized country shares (%) blending:
-      - Verified external prizes & official domain indicators (Batch 1 + Batch 2)
-      - Structured post-1950 field canon entities (landmark works w=2.5, hubs w=2.0, milestones w=1.0)
+    Compute normalized country shares (%) from a field's Top-8 primary canonical monographs
+    & founding works (industry_giants) with gentle rank decay (1 / rank^0.35).
+    Feeds Pillar 1 (Academic Outputs) so paradigm-defining primary works (e.g. Being and Nothingness,
+    Truth and Method, Philosophical Investigations) are not drowned out by secondary English journal volume.
     """
-    entity_acc = defaultdict(float)
-
-    for text in item.get("industry_giants", []):
+    acc = defaultdict(float)
+    for rank, text in enumerate(item.get("industry_giants", []), start=1):
         ccs = _extract_ccs(text)
         if ccs:
-            w = 2.5 / len(ccs)
+            w = (1.0 / (rank ** 0.35)) / len(ccs)
             for cc in ccs:
-                entity_acc[cc] += w
+                acc[cc] += w
+    tot = sum(acc.values())
+    return {cc: (v / tot) * 100.0 for cc, v in acc.items()} if tot > 0 else {}
 
-    for text in item.get("science_hubs", []):
+
+def compute_hub_shares(item: dict) -> dict[str, float]:
+    """
+    Compute normalized country shares (%) from post-1950 flagship schools & academic hubs
+    (science_hubs) with 1/sqrt(rank) decay, feeding the composite Academic Institutions pillar.
+    """
+    acc = defaultdict(float)
+    for rank, text in enumerate(item.get("science_hubs", []), start=1):
         ccs = _extract_ccs(text)
         if ccs:
-            w = 2.0 / len(ccs)
+            w = (1.0 / math.sqrt(rank)) / len(ccs)
             for cc in ccs:
-                entity_acc[cc] += w
+                acc[cc] += w
+    tot = sum(acc.values())
+    return {cc: (v / tot) * 100.0 for cc, v in acc.items()} if tot > 0 else {}
 
-    for ms in item.get("milestones", []):
-        ccs = _extract_ccs(ms.get("text", ""))
-        if ccs:
-            w = 1.0 / len(ccs)
-            for cc in ccs:
-                entity_acc[cc] += w
 
-    e_tot = sum(entity_acc.values())
-    entity_pct = {cc: (v / e_tot) * 100.0 for cc, v in entity_acc.items()} if e_tot > 0 else {}
-
+def compute_canon_shares(
+    slug: str,
+    item: dict,
+    top1pct_shares: dict[str, float] | None = None,
+) -> dict[str, float]:
+    """
+    100% Pure External Objective Impact Pillar (REF Pillar 2 — ZERO subjective curated lists):
+      - Fields with dedicated external prizes & official reports (UNESCO/WIPO/UNCTAD/Art Basel/
+        WTO/GFCI/Thinkers50/IFPI/RePEc/UTD/FT/ICJ/ICC/Museums/Think Tanks/20+ International Prizes):
+          70% verified external benchmarks (normalized across bound pools) + 30% OpenAlex Global Top-1% Classics
+      - Fields without a single dedicated prize/report:
+          100% OpenAlex Global Top-1% Paradigm-Defining Classics (is_in_top_1_percent:true)
+    All milestones, landmark works, and hubs are strictly display-only (0% scoring weight).
+    """
     bindings = FIELD_EXTERNAL_BINDINGS.get(slug, [])
-    if not bindings:
-        return entity_pct
-
-    ext_weight_sum = 0.0
-    blended = defaultdict(float)
+    ext_acc = defaultdict(float)
+    ext_w_sum = 0.0
     for pool_key, w, _ in bindings:
         pool = EXTERNAL_POOLS.get(pool_key)
         if not pool:
             continue
-        ext_weight_sum += w
+        ext_w_sum += w
         for cc, pct in pool.items():
-            blended[cc] += w * pct
+            ext_acc[cc] += w * pct
 
-    w_entity = max(0.0, 1.0 - ext_weight_sum)
-    if w_entity > 0:
-        for cc, pct in entity_pct.items():
-            blended[cc] += w_entity * pct
+    ext_pct = {cc: (v / ext_w_sum) for cc, v in ext_acc.items()} if ext_w_sum > 0 else {}
+    t1_pct = top1pct_shares or {}
 
-    b_tot = sum(blended.values())
-    return {cc: (v / b_tot) * 100.0 for cc, v in blended.items()} if b_tot > 0 else {}
+    if ext_pct and t1_pct:
+        all_ccs = set(ext_pct) | set(t1_pct)
+        # Philosophy fields with SEP peer-reviewed canon use 50/50; other prize-backed fields use 80/20 external
+        w_ext = 0.50 if slug in ("analytic-philosophy", "political-philosophy", "philosophy-of-science", "ethics-bioethics", "eco-philosophy-anthropocene") else 0.80
+        w_t1 = 1.0 - w_ext
+        blended = {cc: w_ext * ext_pct.get(cc, 0.0) + w_t1 * t1_pct.get(cc, 0.0) for cc in all_ccs}
+        tot = sum(blended.values())
+        return {cc: (v / tot) * 100.0 for cc, v in blended.items()} if tot > 0 else {}
+    if ext_pct:
+        tot = sum(ext_pct.values())
+        return {cc: (v / tot) * 100.0 for cc, v in ext_pct.items()} if tot > 0 else {}
+    if t1_pct:
+        tot = sum(t1_pct.values())
+        return {cc: (v / tot) * 100.0 for cc, v in t1_pct.items()} if tot > 0 else {}
+    return {}

@@ -1,0 +1,1738 @@
+{
+  "analytic-philosophy": {
+    "entries": [
+      "analysis",
+      "logic-classical",
+      "wittgenstein",
+      "meaning"
+    ],
+    "shares": {
+      "US": 54.83,
+      "GB": 23.28,
+      "DE": 9.83,
+      "AU": 5.13,
+      "NZ": 2.29,
+      "NO": 1.79,
+      "FR": 1.35,
+      "CA": 0.84,
+      "CH": 0.67
+    },
+    "top10_authors": [
+      {
+        "author": "Donald Davidson",
+        "cc": "US",
+        "weight": 34.0
+      },
+      {
+        "author": "David Lewis",
+        "cc": "GB",
+        "weight": 26.4
+      },
+      {
+        "author": "Scott Soames",
+        "cc": "US",
+        "weight": 23.6
+      },
+      {
+        "author": "Gottlob Frege",
+        "cc": "DE",
+        "weight": 20.9
+      },
+      {
+        "author": "Stewart Shapiro",
+        "cc": "US",
+        "weight": 14.0
+      },
+      {
+        "author": "Willard Van Orman Quine",
+        "cc": "US",
+        "weight": 11.2
+      },
+      {
+        "author": "Michael Beaney",
+        "cc": "GB",
+        "weight": 9.4
+      },
+      {
+        "author": "John Hawthorne",
+        "cc": "AU",
+        "weight": 8.8
+      },
+      {
+        "author": "Ludwig Wittgenstein",
+        "cc": "GB",
+        "weight": 8.5
+      },
+      {
+        "author": "David J. Chalmers",
+        "cc": "NZ",
+        "weight": 7.2
+      }
+    ]
+  },
+  "continental-philosophy": {
+    "entries": [
+      "existentialism",
+      "phenomenology",
+      "hermeneutics"
+    ],
+    "shares": {
+      "DE": 44.18,
+      "FR": 33.0,
+      "US": 12.0,
+      "IT": 3.88,
+      "CA": 2.57,
+      "GB": 1.49,
+      "AU": 1.19,
+      "DK": 0.67,
+      "NO": 0.59,
+      "NL": 0.42
+    },
+    "top10_authors": [
+      {
+        "author": "Martin Heidegger",
+        "cc": "DE",
+        "weight": 47.7
+      },
+      {
+        "author": "Hans-Georg Gadamer",
+        "cc": "DE",
+        "weight": 45.5
+      },
+      {
+        "author": "Jean-Paul Sartre",
+        "cc": "FR",
+        "weight": 45.5
+      },
+      {
+        "author": "Edmund Husserl",
+        "cc": "DE",
+        "weight": 30.2
+      },
+      {
+        "author": "Simone de Beauvoir",
+        "cc": "FR",
+        "weight": 28.9
+      },
+      {
+        "author": "Friedrich Nietzsche",
+        "cc": "DE",
+        "weight": 25.8
+      },
+      {
+        "author": "Paul Ricoeur",
+        "cc": "FR",
+        "weight": 23.2
+      },
+      {
+        "author": "Gianni Vattimo",
+        "cc": "IT",
+        "weight": 15.6
+      },
+      {
+        "author": "Günter Figal",
+        "cc": "DE",
+        "weight": 12.3
+      },
+      {
+        "author": "Jacques Derrida",
+        "cc": "FR",
+        "weight": 12.3
+      }
+    ]
+  },
+  "postmodern-french-theory": {
+    "entries": [
+      "postmodernism",
+      "foucault",
+      "derrida",
+      "deleuze"
+    ],
+    "shares": {
+      "FR": 36.24,
+      "DE": 28.76,
+      "US": 16.57,
+      "GB": 5.23,
+      "IT": 4.31,
+      "CA": 3.76,
+      "SU": 2.7,
+      "NL": 1.21,
+      "AU": 1.21
+    },
+    "top10_authors": [
+      {
+        "author": "Friedrich Nietzsche",
+        "cc": "DE",
+        "weight": 34.9
+      },
+      {
+        "author": "Martin Heidegger",
+        "cc": "DE",
+        "weight": 34.4
+      },
+      {
+        "author": "Jacques Derrida",
+        "cc": "FR",
+        "weight": 31.0
+      },
+      {
+        "author": "Michel Foucault",
+        "cc": "FR",
+        "weight": 17.3
+      },
+      {
+        "author": "Gilles Deleuze",
+        "cc": "FR",
+        "weight": 15.8
+      },
+      {
+        "author": "James Williams",
+        "cc": "US",
+        "weight": 8.5
+      },
+      {
+        "author": "Jeffrey Bell",
+        "cc": "US",
+        "weight": 8.4
+      },
+      {
+        "author": "Mario Perniola",
+        "cc": "IT",
+        "weight": 7.9
+      },
+      {
+        "author": "Elizabeth Grosz",
+        "cc": "US",
+        "weight": 7.8
+      },
+      {
+        "author": "Jean Baudrillard",
+        "cc": "FR",
+        "weight": 7.7
+      }
+    ]
+  },
+  "marxist-critical-philosophy": {
+    "entries": [
+      "critical-theory",
+      "marxism-analytical",
+      "habermas",
+      "adorno"
+    ],
+    "shares": {
+      "US": 46.64,
+      "DE": 42.29,
+      "CA": 3.77,
+      "GB": 2.9,
+      "BE": 1.47,
+      "IE": 1.03,
+      "HU": 0.98,
+      "MX": 0.51,
+      "NO": 0.42
+    },
+    "top10_authors": [
+      {
+        "author": "Jürgen Habermas",
+        "cc": "DE",
+        "weight": 124.9
+      },
+      {
+        "author": "Theodor W. Adorno",
+        "cc": "DE",
+        "weight": 117.0
+      },
+      {
+        "author": "Axel Honneth",
+        "cc": "DE",
+        "weight": 84.9
+      },
+      {
+        "author": "John E. Roemer",
+        "cc": "US",
+        "weight": 72.1
+      },
+      {
+        "author": "Nancy Fraser",
+        "cc": "US",
+        "weight": 59.8
+      },
+      {
+        "author": "Erik Olin Wright",
+        "cc": "US",
+        "weight": 51.1
+      },
+      {
+        "author": "Amy Allen",
+        "cc": "US",
+        "weight": 48.5
+      },
+      {
+        "author": "Jon Elster",
+        "cc": "US",
+        "weight": 47.8
+      },
+      {
+        "author": "Max Horkheimer",
+        "cc": "DE",
+        "weight": 41.4
+      },
+      {
+        "author": "Seyla Benhabib",
+        "cc": "US",
+        "weight": 36.1
+      }
+    ]
+  },
+  "political-philosophy": {
+    "entries": [
+      "justice-distributive",
+      "rawls",
+      "liberalism",
+      "republicanism"
+    ],
+    "shares": {
+      "US": 64.73,
+      "GB": 23.82,
+      "CA": 4.26,
+      "FR": 1.84,
+      "IL": 1.09,
+      "SU": 0.96,
+      "ES": 0.96,
+      "PL": 0.78,
+      "SG": 0.78,
+      "NZ": 0.78
+    },
+    "top10_authors": [
+      {
+        "author": "Philip Pettit",
+        "cc": "US",
+        "weight": 60.6
+      },
+      {
+        "author": "John Rawls",
+        "cc": "US",
+        "weight": 54.0
+      },
+      {
+        "author": "Gerald F. Gaus",
+        "cc": "US",
+        "weight": 35.0
+      },
+      {
+        "author": "Quentin Skinner",
+        "cc": "GB",
+        "weight": 27.2
+      },
+      {
+        "author": "Ronald Dworkin",
+        "cc": "GB",
+        "weight": 13.8
+      },
+      {
+        "author": "Cécile Laborde",
+        "cc": "GB",
+        "weight": 11.8
+      },
+      {
+        "author": "Maurizio Viroli",
+        "cc": "US",
+        "weight": 11.6
+      },
+      {
+        "author": "Robert Nozick",
+        "cc": "US",
+        "weight": 10.5
+      },
+      {
+        "author": "Charles Larmore",
+        "cc": "US",
+        "weight": 10.2
+      },
+      {
+        "author": "David Miller",
+        "cc": "US",
+        "weight": 9.9
+      }
+    ]
+  },
+  "philosophy-of-science": {
+    "entries": [
+      "scientific-realism",
+      "scientific-progress",
+      "cognitive-science",
+      "consciousness"
+    ],
+    "shares": {
+      "US": 42.53,
+      "GB": 17.28,
+      "FI": 14.9,
+      "NZ": 7.55,
+      "GR": 5.91,
+      "IS": 4.05,
+      "DK": 2.65,
+      "CA": 2.25,
+      "IT": 0.96,
+      "DE": 0.96,
+      "KR": 0.96
+    },
+    "top10_authors": [
+      {
+        "author": "Ilkka Niiniluoto",
+        "cc": "FI",
+        "weight": 58.7
+      },
+      {
+        "author": "Larry Laudan",
+        "cc": "US",
+        "weight": 32.1
+      },
+      {
+        "author": "Stathis Psillos",
+        "cc": "GR",
+        "weight": 23.3
+      },
+      {
+        "author": "Alexander Bird",
+        "cc": "GB",
+        "weight": 21.4
+      },
+      {
+        "author": "Hilary Putnam",
+        "cc": "US",
+        "weight": 21.1
+      },
+      {
+        "author": "Anjan Chakravartty",
+        "cc": "US",
+        "weight": 20.9
+      },
+      {
+        "author": "Finnur Dellsén",
+        "cc": "IS",
+        "weight": 16.0
+      },
+      {
+        "author": "Peter Lipton",
+        "cc": "US",
+        "weight": 13.2
+      },
+      {
+        "author": "Karl Popper",
+        "cc": "GB",
+        "weight": 12.0
+      },
+      {
+        "author": "Richard N. Boyd",
+        "cc": "US",
+        "weight": 11.2
+      }
+    ]
+  },
+  "ethics-bioethics": {
+    "entries": [
+      "ethics-virtue",
+      "consequentialism",
+      "ethics-deontological",
+      "ethics-ai"
+    ],
+    "shares": {
+      "US": 47.57,
+      "GB": 17.72,
+      "DE": 14.24,
+      "AT": 4.62,
+      "IE": 4.34,
+      "AU": 2.47,
+      "FR": 2.41,
+      "SU": 2.12,
+      "NZ": 2.1,
+      "CA": 1.61,
+      "NL": 0.79
+    },
+    "top10_authors": [
+      {
+        "author": "Vincent C. Müller",
+        "cc": "DE",
+        "weight": 55.9
+      },
+      {
+        "author": "Luciano Floridi",
+        "cc": "GB",
+        "weight": 33.4
+      },
+      {
+        "author": "Larry Alexander",
+        "cc": "US",
+        "weight": 28.5
+      },
+      {
+        "author": "Julia Annas",
+        "cc": "US",
+        "weight": 26.5
+      },
+      {
+        "author": "Mark Coeckelbergh",
+        "cc": "AT",
+        "weight": 24.6
+      },
+      {
+        "author": "John Danaher",
+        "cc": "IE",
+        "weight": 23.1
+      },
+      {
+        "author": "Philippa Foot",
+        "cc": "US",
+        "weight": 20.3
+      },
+      {
+        "author": "Michael Slote",
+        "cc": "US",
+        "weight": 19.9
+      },
+      {
+        "author": "Nick Bostrom",
+        "cc": "GB",
+        "weight": 18.2
+      },
+      {
+        "author": "Bernard Williams",
+        "cc": "US",
+        "weight": 17.8
+      }
+    ]
+  },
+  "east-asian-philosophy": {
+    "entries": [
+      "chinese-metaphysics",
+      "chinese-epistemology",
+      "chinese-social-political",
+      "song-ming-confucianism",
+      "japanese-philosophy",
+      "kyoto-school",
+      "korean-philosophy",
+      "confucius",
+      "daoism"
+    ],
+    "shares": {
+      "JP": 57.8,
+      "US": 29.65,
+      "DE": 4.27,
+      "SI": 2.62,
+      "CN": 2.26,
+      "AU": 1.86,
+      "IE": 0.99,
+      "GB": 0.56
+    },
+    "top10_authors": [
+      {
+        "author": "Shizuteru Ueda",
+        "cc": "JP",
+        "weight": 123.0
+      },
+      {
+        "author": "Kitarō Nishida",
+        "cc": "JP",
+        "weight": 98.6
+      },
+      {
+        "author": "Keiji Nishitani",
+        "cc": "JP",
+        "weight": 72.3
+      },
+      {
+        "author": "Ryōsuke Ōhashi",
+        "cc": "JP",
+        "weight": 56.4
+      },
+      {
+        "author": "Masakatsu Fujita",
+        "cc": "JP",
+        "weight": 55.3
+      },
+      {
+        "author": "Philip J. Ivanhoe",
+        "cc": "US",
+        "weight": 39.3
+      },
+      {
+        "author": "Justin Tiwald",
+        "cc": "US",
+        "weight": 37.1
+      },
+      {
+        "author": "Brook Ziporyn",
+        "cc": "US",
+        "weight": 28.1
+      },
+      {
+        "author": "Hajime Tanabe",
+        "cc": "JP",
+        "weight": 25.9
+      },
+      {
+        "author": "Stephen C. Angle",
+        "cc": "US",
+        "weight": 23.7
+      }
+    ]
+  },
+  "eco-philosophy-anthropocene": {
+    "entries": [
+      "ethics-environmental",
+      "ecology"
+    ],
+    "shares": {
+      "US": 56.15,
+      "CA": 12.36,
+      "AU": 10.18,
+      "GB": 8.92,
+      "DE": 4.48,
+      "NZ": 4.19,
+      "FR": 3.71
+    },
+    "top10_authors": [
+      {
+        "author": "James Justus",
+        "cc": "US",
+        "weight": 24.8
+      },
+      {
+        "author": "Richard Levins",
+        "cc": "US",
+        "weight": 12.0
+      },
+      {
+        "author": "Stefan Linquist",
+        "cc": "CA",
+        "weight": 11.8
+      },
+      {
+        "author": "Ranajit Guha",
+        "cc": "GB",
+        "weight": 9.2
+      },
+      {
+        "author": "Daniel Simberloff",
+        "cc": "US",
+        "weight": 7.8
+      },
+      {
+        "author": "Kurt Jax",
+        "cc": "DE",
+        "weight": 6.3
+      },
+      {
+        "author": "Simon A. Levin",
+        "cc": "US",
+        "weight": 6.3
+      },
+      {
+        "author": "Carlos Santana",
+        "cc": "US",
+        "weight": 6.2
+      },
+      {
+        "author": "Peter Singer",
+        "cc": "AU",
+        "weight": 5.9
+      },
+      {
+        "author": "Steven Vogel",
+        "cc": "US",
+        "weight": 5.9
+      }
+    ]
+  },
+  "comparative-religion-myth": {
+    "entries": [
+      "philosophy-religion",
+      "religious-pluralism"
+    ],
+    "shares": {
+      "US": 61.86,
+      "GB": 32.39,
+      "SE": 2.0,
+      "AU": 1.94,
+      "IN": 0.92,
+      "NZ": 0.88
+    },
+    "top10_authors": [
+      {
+        "author": "John Hick",
+        "cc": "GB",
+        "weight": 69.3
+      },
+      {
+        "author": "Charles Taliaferro",
+        "cc": "US",
+        "weight": 57.5
+      },
+      {
+        "author": "Alvin Plantinga",
+        "cc": "US",
+        "weight": 36.8
+      },
+      {
+        "author": "Richard Swinburne",
+        "cc": "GB",
+        "weight": 26.0
+      },
+      {
+        "author": "Michael Bergmann",
+        "cc": "US",
+        "weight": 24.6
+      },
+      {
+        "author": "C. Stephen Evans",
+        "cc": "US",
+        "weight": 11.9
+      },
+      {
+        "author": "Linda Trinkaus Zagzebski",
+        "cc": "US",
+        "weight": 11.8
+      },
+      {
+        "author": "William Lane Craig",
+        "cc": "US",
+        "weight": 10.5
+      },
+      {
+        "author": "Keith Ward",
+        "cc": "GB",
+        "weight": 10.5
+      },
+      {
+        "author": "Imran Aijaz",
+        "cc": "US",
+        "weight": 10.4
+      }
+    ]
+  },
+  "political-economy-inequality": {
+    "entries": [
+      "egalitarianism",
+      "justice-global"
+    ],
+    "shares": {
+      "US": 51.11,
+      "GB": 13.12,
+      "DE": 8.84,
+      "NZ": 6.32,
+      "CA": 4.38,
+      "AU": 4.09,
+      "BE": 3.65,
+      "DK": 3.6,
+      "NO": 1.47,
+      "ES": 1.29,
+      "IT": 1.23,
+      "ZA": 0.89
+    },
+    "top10_authors": [
+      {
+        "author": "Nicole Hassoun",
+        "cc": "US",
+        "weight": 36.4
+      },
+      {
+        "author": "Gillian Brock",
+        "cc": "NZ",
+        "weight": 33.8
+      },
+      {
+        "author": "Elizabeth S. Anderson",
+        "cc": "US",
+        "weight": 33.4
+      },
+      {
+        "author": "David Miller",
+        "cc": "US",
+        "weight": 25.5
+      },
+      {
+        "author": "Karl Marx",
+        "cc": "DE",
+        "weight": 23.7
+      },
+      {
+        "author": "Darrel Moellendorf",
+        "cc": "DE",
+        "weight": 23.6
+      },
+      {
+        "author": "Amartya Sen",
+        "cc": "US",
+        "weight": 21.3
+      },
+      {
+        "author": "John Rawls",
+        "cc": "US",
+        "weight": 19.6
+      },
+      {
+        "author": "Martha Nussbaum",
+        "cc": "US",
+        "weight": 19.2
+      },
+      {
+        "author": "Simon Caney",
+        "cc": "GB",
+        "weight": 17.1
+      }
+    ]
+  },
+  "jurisprudence-rule-of-law": {
+    "entries": [
+      "legal-positivism",
+      "constitutionalism",
+      "rule-of-law"
+    ],
+    "shares": {
+      "US": 62.58,
+      "GB": 19.97,
+      "IL": 10.41,
+      "FR": 3.44,
+      "CA": 2.62,
+      "CH": 0.98
+    },
+    "top10_authors": [
+      {
+        "author": "Jeremy Waldron",
+        "cc": "US",
+        "weight": 58.6
+      },
+      {
+        "author": "Ronald Dworkin",
+        "cc": "GB",
+        "weight": 32.1
+      },
+      {
+        "author": "Joseph Raz",
+        "cc": "IL",
+        "weight": 25.7
+      },
+      {
+        "author": "Lon L. Fuller",
+        "cc": "US",
+        "weight": 21.2
+      },
+      {
+        "author": "H. L. A. Hart",
+        "cc": "GB",
+        "weight": 13.3
+      },
+      {
+        "author": "Hans Kelsen",
+        "cc": "US",
+        "weight": 12.3
+      },
+      {
+        "author": "Keith Whittington",
+        "cc": "US",
+        "weight": 11.9
+      },
+      {
+        "author": "Jeremy Bentham",
+        "cc": "FR",
+        "weight": 10.8
+      },
+      {
+        "author": "Mark Greenberg",
+        "cc": "US",
+        "weight": 10.1
+      },
+      {
+        "author": "Mark Tushnet",
+        "cc": "US",
+        "weight": 8.4
+      }
+    ]
+  },
+  "international-law": {
+    "entries": [
+      "international-justice",
+      "sovereignty"
+    ],
+    "shares": {
+      "US": 52.56,
+      "GB": 18.44,
+      "CA": 11.21,
+      "DE": 7.15,
+      "AU": 3.89,
+      "NZ": 3.89,
+      "IT": 1.2,
+      "SU": 0.85,
+      "BE": 0.81
+    },
+    "top10_authors": [
+      {
+        "author": "John Rawls",
+        "cc": "US",
+        "weight": 27.4
+      },
+      {
+        "author": "Michael Blake",
+        "cc": "CA",
+        "weight": 17.7
+      },
+      {
+        "author": "Simon Caney",
+        "cc": "GB",
+        "weight": 11.2
+      },
+      {
+        "author": "Leif Wenar",
+        "cc": "US",
+        "weight": 10.5
+      },
+      {
+        "author": "Joshua Cohen",
+        "cc": "US",
+        "weight": 10.2
+      },
+      {
+        "author": "Gillian Brock",
+        "cc": "NZ",
+        "weight": 9.5
+      },
+      {
+        "author": "Brian Barry",
+        "cc": "GB",
+        "weight": 8.4
+      },
+      {
+        "author": "Darrel Moellendorf",
+        "cc": "DE",
+        "weight": 8.4
+      },
+      {
+        "author": "Thomas Pogge",
+        "cc": "US",
+        "weight": 7.9
+      },
+      {
+        "author": "David Miller",
+        "cc": "US",
+        "weight": 7.2
+      }
+    ]
+  },
+  "criminal-law-criminology": {
+    "entries": [
+      "legal-punishment",
+      "criminal-law"
+    ],
+    "shares": {
+      "US": 48.96,
+      "GB": 37.3,
+      "AU": 7.08,
+      "FR": 2.22,
+      "SU": 2.22,
+      "IL": 2.22
+    },
+    "top10_authors": [
+      {
+        "author": "John Gardner",
+        "cc": "GB",
+        "weight": 20.5
+      },
+      {
+        "author": "Joel Feinberg",
+        "cc": "US",
+        "weight": 18.0
+      },
+      {
+        "author": "H. L. A. Hart",
+        "cc": "GB",
+        "weight": 16.3
+      },
+      {
+        "author": "Mark A. Davis",
+        "cc": "US",
+        "weight": 11.8
+      },
+      {
+        "author": "Larry Alexander",
+        "cc": "US",
+        "weight": 7.7
+      },
+      {
+        "author": "John Braithwaite",
+        "cc": "AU",
+        "weight": 5.2
+      },
+      {
+        "author": "Leslie Green",
+        "cc": "US",
+        "weight": 4.2
+      },
+      {
+        "author": "A. Ellis",
+        "cc": "US",
+        "weight": 3.4
+      },
+      {
+        "author": "G. Johnstone",
+        "cc": "GB",
+        "weight": 3.4
+      },
+      {
+        "author": "Philip Pettit",
+        "cc": "US",
+        "weight": 2.8
+      }
+    ]
+  },
+  "social-theory": {
+    "entries": [
+      "social-ontology",
+      "social-norms"
+    ],
+    "shares": {
+      "US": 56.98,
+      "GB": 22.98,
+      "FR": 6.05,
+      "CA": 2.85,
+      "FI": 2.56,
+      "DE": 2.15,
+      "AU": 1.98,
+      "PT": 1.49,
+      "TR": 1.49,
+      "AT": 1.49
+    },
+    "top10_authors": [
+      {
+        "author": "Cristina Bicchieri",
+        "cc": "US",
+        "weight": 62.4
+      },
+      {
+        "author": "Brian Epstein",
+        "cc": "GB",
+        "weight": 35.6
+      },
+      {
+        "author": "Sally Haslanger",
+        "cc": "US",
+        "weight": 27.2
+      },
+      {
+        "author": "Margaret Gilbert",
+        "cc": "US",
+        "weight": 21.4
+      },
+      {
+        "author": "Christian List",
+        "cc": "GB",
+        "weight": 20.4
+      },
+      {
+        "author": "Michel Foucault",
+        "cc": "FR",
+        "weight": 16.8
+      },
+      {
+        "author": "Raimo Tuomela",
+        "cc": "FI",
+        "weight": 12.3
+      },
+      {
+        "author": "Philip Pettit",
+        "cc": "US",
+        "weight": 11.3
+      },
+      {
+        "author": "Francesco Guala",
+        "cc": "GB",
+        "weight": 11.2
+      },
+      {
+        "author": "Judith Butler",
+        "cc": "US",
+        "weight": 11.2
+      }
+    ]
+  },
+  "feminism-gender-theory": {
+    "entries": [
+      "feminism-topics",
+      "feminist-philosophy",
+      "feminism-gender"
+    ],
+    "shares": {
+      "US": 84.0,
+      "FR": 5.2,
+      "GB": 4.84,
+      "AU": 2.6,
+      "CA": 2.6,
+      "NZ": 0.76
+    },
+    "top10_authors": [
+      {
+        "author": "Sally Haslanger",
+        "cc": "US",
+        "weight": 40.8
+      },
+      {
+        "author": "Judith Butler",
+        "cc": "US",
+        "weight": 28.8
+      },
+      {
+        "author": "Anne Fausto-Sterling",
+        "cc": "US",
+        "weight": 19.8
+      },
+      {
+        "author": "Charlotte Witt",
+        "cc": "US",
+        "weight": 13.1
+      },
+      {
+        "author": "Alison Stone",
+        "cc": "GB",
+        "weight": 8.7
+      },
+      {
+        "author": "Robin A. Dembroff",
+        "cc": "US",
+        "weight": 7.4
+      },
+      {
+        "author": "Alex Byrne",
+        "cc": "US",
+        "weight": 7.0
+      },
+      {
+        "author": "Marilyn Frye",
+        "cc": "US",
+        "weight": 5.8
+      },
+      {
+        "author": "Maurice Hamington",
+        "cc": "US",
+        "weight": 5.1
+      },
+      {
+        "author": "Virginia Held",
+        "cc": "US",
+        "weight": 5.1
+      }
+    ]
+  },
+  "postcolonial-global-south": {
+    "entries": [
+      "colonialism",
+      "latin-american-philosophy",
+      "africana"
+    ],
+    "shares": {
+      "US": 81.57,
+      "MX": 5.39,
+      "ES": 2.71,
+      "SU": 1.81,
+      "CL": 1.76,
+      "DE": 1.28,
+      "FR": 1.23,
+      "BE": 1.14,
+      "IN": 1.11,
+      "GB": 1.02,
+      "CA": 0.97
+    },
+    "top10_authors": [
+      {
+        "author": "Jorge J. E. Gracia",
+        "cc": "US",
+        "weight": 30.6
+      },
+      {
+        "author": "Booker T. Washington",
+        "cc": "US",
+        "weight": 12.9
+      },
+      {
+        "author": "Frederick Douglass",
+        "cc": "US",
+        "weight": 12.3
+      },
+      {
+        "author": "Marcus Garvey",
+        "cc": "US",
+        "weight": 12.3
+      },
+      {
+        "author": "Ofelia Schutte",
+        "cc": "US",
+        "weight": 9.2
+      },
+      {
+        "author": "Alexander Crummell",
+        "cc": "US",
+        "weight": 8.8
+      },
+      {
+        "author": "Kwasi Wiredu",
+        "cc": "US",
+        "weight": 8.4
+      },
+      {
+        "author": "Carlos Sánchez",
+        "cc": "ES",
+        "weight": 7.8
+      },
+      {
+        "author": "Robert Gooding-Williams",
+        "cc": "US",
+        "weight": 7.8
+      },
+      {
+        "author": "Emmanuel Chukwudi Eze",
+        "cc": "US",
+        "weight": 7.2
+      }
+    ]
+  },
+  "cognitive-revolution": {
+    "entries": [
+      "cognitive-science",
+      "computational-mind"
+    ],
+    "shares": {
+      "US": 69.5,
+      "NZ": 12.6,
+      "GB": 9.7,
+      "IL": 5.5,
+      "DE": 0.94,
+      "SE": 0.94,
+      "AU": 0.83
+    },
+    "top10_authors": [
+      {
+        "author": "Janet Dean Fodor",
+        "cc": "US",
+        "weight": 59.2
+      },
+      {
+        "author": "Tyler Burge",
+        "cc": "US",
+        "weight": 37.1
+      },
+      {
+        "author": "David J. Chalmers",
+        "cc": "NZ",
+        "weight": 32.0
+      },
+      {
+        "author": "Ned Block",
+        "cc": "US",
+        "weight": 23.1
+      },
+      {
+        "author": "Hilary Putnam",
+        "cc": "US",
+        "weight": 19.2
+      },
+      {
+        "author": "Oron Shagrir",
+        "cc": "IL",
+        "weight": 14.0
+      },
+      {
+        "author": "David Lewis",
+        "cc": "GB",
+        "weight": 11.9
+      },
+      {
+        "author": "Daniel Dennett",
+        "cc": "US",
+        "weight": 8.8
+      },
+      {
+        "author": "A. Clark",
+        "cc": "GB",
+        "weight": 5.4
+      },
+      {
+        "author": "Steven Pinker",
+        "cc": "US",
+        "weight": 4.8
+      }
+    ]
+  },
+  "education-university-system": {
+    "entries": [
+      "education-philosophy"
+    ],
+    "shares": {
+      "US": 83.54,
+      "GB": 10.52,
+      "FR": 2.2,
+      "AU": 1.93,
+      "IS": 1.81
+    },
+    "top10_authors": [
+      {
+        "author": "Harry Brighouse",
+        "cc": "US",
+        "weight": 79.3
+      },
+      {
+        "author": "Meira Levinson",
+        "cc": "US",
+        "weight": 47.7
+      },
+      {
+        "author": "Catherine Z. Elgin",
+        "cc": "US",
+        "weight": 28.8
+      },
+      {
+        "author": "Eamonn Callan",
+        "cc": "US",
+        "weight": 19.2
+      },
+      {
+        "author": "Amy Gutmann",
+        "cc": "US",
+        "weight": 19.2
+      },
+      {
+        "author": "Gina Schouten",
+        "cc": "US",
+        "weight": 17.8
+      },
+      {
+        "author": "Elizabeth S. Anderson",
+        "cc": "US",
+        "weight": 15.4
+      },
+      {
+        "author": "David Archard",
+        "cc": "GB",
+        "weight": 13.0
+      },
+      {
+        "author": "James G. Dwyer",
+        "cc": "US",
+        "weight": 12.8
+      },
+      {
+        "author": "Philip Kitcher",
+        "cc": "US",
+        "weight": 12.8
+      }
+    ]
+  },
+  "modern-linguistics": {
+    "entries": [
+      "linguistics",
+      "pragmatics"
+    ],
+    "shares": {
+      "US": 77.68,
+      "GB": 9.85,
+      "ES": 5.1,
+      "AT": 3.15,
+      "NO": 1.5,
+      "CA": 1.37,
+      "FI": 0.74,
+      "DE": 0.61
+    },
+    "top10_authors": [
+      {
+        "author": "Noam Chomsky",
+        "cc": "US",
+        "weight": 68.4
+      },
+      {
+        "author": "Kent Bach",
+        "cc": "US",
+        "weight": 35.5
+      },
+      {
+        "author": "Kepa Korta",
+        "cc": "ES",
+        "weight": 23.5
+      },
+      {
+        "author": "Geoffrey K. Pullum",
+        "cc": "US",
+        "weight": 23.1
+      },
+      {
+        "author": "Robyn Carston",
+        "cc": "GB",
+        "weight": 20.6
+      },
+      {
+        "author": "John Searle",
+        "cc": "US",
+        "weight": 18.9
+      },
+      {
+        "author": "François Recanati",
+        "cc": "US",
+        "weight": 14.7
+      },
+      {
+        "author": "Dan Sperber",
+        "cc": "AT",
+        "weight": 14.5
+      },
+      {
+        "author": "John Perry",
+        "cc": "US",
+        "weight": 12.3
+      },
+      {
+        "author": "Leonard Bloomfield",
+        "cc": "US",
+        "weight": 10.7
+      }
+    ]
+  },
+  "literary-theory": {
+    "entries": [
+      "aesthetic-concept",
+      "fiction"
+    ],
+    "shares": {
+      "GB": 70.2,
+      "US": 22.67,
+      "AU": 2.77,
+      "SU": 1.23,
+      "CA": 1.21,
+      "IT": 0.98,
+      "DE": 0.95
+    },
+    "top10_authors": [
+      {
+        "author": "Gregory Currie",
+        "cc": "GB",
+        "weight": 39.8
+      },
+      {
+        "author": "David Lewis",
+        "cc": "GB",
+        "weight": 30.5
+      },
+      {
+        "author": "James Shelley",
+        "cc": "GB",
+        "weight": 28.6
+      },
+      {
+        "author": "David Davies",
+        "cc": "GB",
+        "weight": 21.4
+      },
+      {
+        "author": "George Dickie",
+        "cc": "GB",
+        "weight": 20.2
+      },
+      {
+        "author": "Malcolm Budd",
+        "cc": "GB",
+        "weight": 15.4
+      },
+      {
+        "author": "Peter Lamarque",
+        "cc": "GB",
+        "weight": 15.1
+      },
+      {
+        "author": "Noël Carroll",
+        "cc": "US",
+        "weight": 14.0
+      },
+      {
+        "author": "Jerrold Levinson",
+        "cc": "US",
+        "weight": 13.3
+      },
+      {
+        "author": "Kathleen Stock",
+        "cc": "GB",
+        "weight": 11.5
+      }
+    ]
+  },
+  "contemporary-art-history": {
+    "entries": [
+      "aesthetics-existentialist",
+      "art-definition",
+      "aesthetic-judgment"
+    ],
+    "shares": {
+      "FR": 59.19,
+      "US": 19.41,
+      "GB": 13.94,
+      "IE": 1.56,
+      "SU": 1.41,
+      "DE": 0.94,
+      "NZ": 0.69,
+      "PL": 0.55,
+      "AT": 0.55,
+      "NO": 0.55,
+      "AU": 0.49,
+      "IL": 0.44,
+      "BE": 0.28
+    },
+    "top10_authors": [
+      {
+        "author": "Jean-Paul Sartre",
+        "cc": "FR",
+        "weight": 122.2
+      },
+      {
+        "author": "Albert Camus",
+        "cc": "FR",
+        "weight": 67.6
+      },
+      {
+        "author": "Maurice Merleau-Ponty",
+        "cc": "FR",
+        "weight": 65.3
+      },
+      {
+        "author": "Gabriel Marcel",
+        "cc": "FR",
+        "weight": 54.0
+      },
+      {
+        "author": "Simone de Beauvoir",
+        "cc": "FR",
+        "weight": 42.8
+      },
+      {
+        "author": "Stephen Davies",
+        "cc": "US",
+        "weight": 25.5
+      },
+      {
+        "author": "George Dickie",
+        "cc": "GB",
+        "weight": 23.8
+      },
+      {
+        "author": "Nick Zangwill",
+        "cc": "GB",
+        "weight": 23.5
+      },
+      {
+        "author": "Jerrold Levinson",
+        "cc": "US",
+        "weight": 20.8
+      },
+      {
+        "author": "Peter Kivy",
+        "cc": "US",
+        "weight": 12.6
+      }
+    ]
+  },
+  "film-theory-cinema": {
+    "entries": [
+      "film"
+    ],
+    "shares": {
+      "CA": 32.13,
+      "US": 29.05,
+      "GB": 17.96,
+      "FR": 9.56,
+      "AU": 7.53,
+      "RU": 3.76
+    },
+    "top10_authors": [
+      {
+        "author": "Murray Smith",
+        "cc": "CA",
+        "weight": 7.2
+      },
+      {
+        "author": "George M. Wilson",
+        "cc": "CA",
+        "weight": 6.3
+      },
+      {
+        "author": "Robert Sinnerbrink",
+        "cc": "AU",
+        "weight": 3.4
+      },
+      {
+        "author": "André Bazin",
+        "cc": "FR",
+        "weight": 3.3
+      },
+      {
+        "author": "Rudolf Arnheim",
+        "cc": "US",
+        "weight": 2.9
+      },
+      {
+        "author": "Hugo Münsterberg",
+        "cc": "US",
+        "weight": 2.9
+      },
+      {
+        "author": "Gregory Currie",
+        "cc": "GB",
+        "weight": 2.4
+      },
+      {
+        "author": "Seymour Chatman",
+        "cc": "US",
+        "weight": 2.1
+      },
+      {
+        "author": "David Bordwell",
+        "cc": "US",
+        "weight": 1.7
+      },
+      {
+        "author": "Sergei Eisenstein",
+        "cc": "RU",
+        "weight": 1.7
+      }
+    ]
+  },
+  "musicology-sound": {
+    "entries": [
+      "music"
+    ],
+    "shares": {
+      "US": 79.88,
+      "GB": 17.57,
+      "NZ": 0.54,
+      "AT": 0.47,
+      "ES": 0.38,
+      "JM": 0.38,
+      "CA": 0.38,
+      "PL": 0.38
+    },
+    "top10_authors": [
+      {
+        "author": "Jerrold Levinson",
+        "cc": "US",
+        "weight": 99.6
+      },
+      {
+        "author": "Stephen Davies",
+        "cc": "US",
+        "weight": 79.8
+      },
+      {
+        "author": "Peter Kivy",
+        "cc": "US",
+        "weight": 68.8
+      },
+      {
+        "author": "Andrew Kania",
+        "cc": "US",
+        "weight": 32.0
+      },
+      {
+        "author": "David Davies",
+        "cc": "GB",
+        "weight": 24.9
+      },
+      {
+        "author": "Theodore Gracyk",
+        "cc": "US",
+        "weight": 19.2
+      },
+      {
+        "author": "Malcolm Budd",
+        "cc": "GB",
+        "weight": 14.6
+      },
+      {
+        "author": "Roger Scruton",
+        "cc": "GB",
+        "weight": 13.9
+      },
+      {
+        "author": "Garry L. Hagberg",
+        "cc": "US",
+        "weight": 11.9
+      },
+      {
+        "author": "Philip Alperson",
+        "cc": "US",
+        "weight": 10.4
+      }
+    ]
+  },
+  "contemporary-architecture": {
+    "entries": [
+      "architecture"
+    ],
+    "shares": {
+      "US": 45.54,
+      "GB": 19.6,
+      "CN": 8.07,
+      "FR": 6.44,
+      "CA": 5.6,
+      "DE": 4.75,
+      "IT": 3.56,
+      "PL": 1.47,
+      "NO": 1.4,
+      "NZ": 1.19,
+      "EE": 1.19,
+      "SU": 1.19
+    },
+    "top10_authors": [
+      {
+        "author": "Stephen Davies",
+        "cc": "US",
+        "weight": 9.6
+      },
+      {
+        "author": "Allen Carlson",
+        "cc": "US",
+        "weight": 9.2
+      },
+      {
+        "author": "Roger Scruton",
+        "cc": "GB",
+        "weight": 8.0
+      },
+      {
+        "author": "Nelson Goodman",
+        "cc": "US",
+        "weight": 6.8
+      },
+      {
+        "author": "Rafael De Clercq",
+        "cc": "CN",
+        "weight": 6.3
+      },
+      {
+        "author": "Andrea Sauchelli",
+        "cc": "CN",
+        "weight": 5.2
+      },
+      {
+        "author": "Charles Jencks",
+        "cc": "US",
+        "weight": 5.1
+      },
+      {
+        "author": "Christian Wolff",
+        "cc": "DE",
+        "weight": 5.1
+      },
+      {
+        "author": "Christopher Alexander",
+        "cc": "US",
+        "weight": 4.8
+      },
+      {
+        "author": "Gordon Graham",
+        "cc": "CA",
+        "weight": 4.2
+      }
+    ]
+  }
+}

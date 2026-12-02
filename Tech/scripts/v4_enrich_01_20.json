@@ -85,7 +85,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · mathematics (T1(Elite+Top10%+>50), n=5223)；专题检索 number theory / algebraic geometry / partial differential equations，可识别署名 349/581 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · mathematics (T1(Elite+Top10%+>50), n=5223)；专题检索 number theory / algebraic geometry / partial differential equations，可识别署名 347/578 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -103,15 +103,15 @@
       "MIT 麻省理工学院 (美)",
       "UTokyo 东京大学 (日)",
       "LBNL 劳伦斯伯克利实验室 (美)",
-      "CERN 欧洲核子研究中心 (瑞士)",
       "ANL 阿贡国家实验室 (美)",
-      "INFN 意大利国家核物理研究所 (意)",
+      "CERN 欧洲核子研究中心 (瑞士)",
       "JINR 联合核研究所 (俄)",
-      "BNL 布鲁克海文国家实验室 (美)"
+      "BNL 布鲁克海文国家实验室 (美)",
+      "UC Berkeley 加州大学伯克利分校 (美)"
     ],
     "industry_giants": [
       "LHC 大型强子对撞机 (欧)",
-      "Super-Kamiokande 超级神冈中微子探测器 (日)",
+      "Super-K 超级神冈中微子探测器 (日)",
       "RHIC 相对论重离子对撞机 (美)",
       "JUNO 江门中微子实验 (中)",
       "SuperKEKB 正负电子对撞机 (日)",
@@ -183,7 +183,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · particle-nuclear (T1(Elite+Top10%+>50), n=11680)；专题检索 particle physics / nuclear physics，可识别署名 233/392 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · particle-nuclear (T1(Elite+Top10%+>50), n=11680)；专题检索 particle physics / nuclear physics，可识别署名 230/387 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -200,12 +200,12 @@
     "science_hubs": [
       "UTokyo 东京大学 (日)",
       "MIT 麻省理工学院 (美)",
-      "UCSB 加州大学圣塔芭芭拉 (美)",
       "Princeton 普林斯顿大学 (美)",
       "Stanford 斯坦福大学 (美)",
       "CAS IOP 中科院物理研究所 (中)",
       "LANL 洛斯阿拉莫斯实验室 (美)",
-      "Harvard 哈佛大学 (美)"
+      "Harvard 哈佛大学 (美)",
+      "BNL 布鲁克海文国家实验室 (美)"
     ],
     "industry_giants": [
       "MPI-FKF 马普固体物理研究所 (德)",
@@ -281,7 +281,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · condensed-matter (T1(Elite+Top10%+>50), n=17086)；专题检索 condensed matter / quantum materials，可识别署名 316/423 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · condensed-matter (T1(Elite+Top10%+>50), n=17086)；专题检索 condensed matter / quantum materials，可识别署名 317/420 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -379,7 +379,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · astronomy (T1(Elite+Top10%+>50), n=42922)；专题检索 galaxy formation / exoplanet，可识别署名 369/466 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · astronomy (T1(Elite+Top10%+>50), n=42922)；专题检索 galaxy formation / exoplanet，可识别署名 368/465 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -401,7 +401,7 @@
       "NIST 美国国家标准技术院 (美)",
       "LANL 洛斯阿拉莫斯实验室 (美)",
       "Maryland 马里兰大学 (美)",
-      "UChicago 芝加哥大学 (美)"
+      "ÖAW 奥地利科学院 (奥)"
     ],
     "industry_giants": [
       "Google Quantum AI 谷歌量子 (美)",
@@ -477,7 +477,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · quantum-tech (T1(Elite+Top10%+>50), n=695)；专题检索 quantum computing / quantum communication，可识别署名 301/497 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · quantum-tech (T1(Elite+Top10%+>50), n=695)；专题检索 quantum computing / quantum communication，可识别署名 299/493 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -575,7 +575,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · optics-photonics (T1(Elite+Top10%+>50), n=17336)；专题检索 nonlinear optics / laser spectroscopy，可识别署名 354/498 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · optics-photonics (T1(Elite+Top10%+>50), n=17336)；专题检索 nonlinear optics / laser spectroscopy，可识别署名 346/487 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -593,11 +593,11 @@
       "NIST 美国国家标准技术院 (美)",
       "NPL 英国国家物理实验室 (英)",
       "PTB 德国联邦物理技术院 (德)",
-      "NIM 中国计量科学研究院 (中)",
-      "CAS IOP 中科院物理研究所 (中)",
       "INRIM 意大利计量院 (意)",
+      "NIM 中国计量科学研究院 (中)",
       "CU Boulder 科罗拉多大学博尔德 (美)",
-      "BIPM 国际计量局 (法)"
+      "BIPM 国际计量局 (法)",
+      "Paris Observatory 巴黎天文台 (法)"
     ],
     "industry_giants": [
       "Keyence 基恩士 (日)",
@@ -673,7 +673,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · metrology-horology (T1(Elite+Top10%+>50), n=321)；专题检索 atomic clock / frequency metrology，可识别署名 97/112 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · metrology-horology (T1(Elite+Top10%+>50), n=321)；专题检索 atomic clock / frequency metrology，可识别署名 95/111 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -688,14 +688,14 @@
   },
   "ai-ml": {
     "science_hubs": [
-      "Stanford 斯坦福大学 (美)",
-      "MIT 麻省理工学院 (美)",
-      "CMU 卡内基梅隆大学 (美)",
-      "Oxford 牛津大学 (英)",
       "Tsinghua 清华大学 (中)",
-      "Harvard 哈佛大学 (美)",
-      "UC Berkeley 加州大学伯克利分校 (美)",
-      "Toronto 多伦多大学 (加)"
+      "CMU 卡内基梅隆大学 (美)",
+      "Stanford 斯坦福大学 (美)",
+      "Peking University 北京大学 (中)",
+      "MIT 麻省理工学院 (美)",
+      "Nanjing University 南京大学 (中)",
+      "UW 华盛顿大学 (美)",
+      "SJTU 上海交通大学 (中)"
     ],
     "industry_giants": [
       "OpenAI 开放人工智能 (美)",
@@ -771,7 +771,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · ai-ml (T1(Elite+Top10%+>50), n=1478)；专题检索 machine learning / large language models，可识别署名 316/500 篇；基础样本权重 50%",
+      "method": "CSRankings 2016–2026 缓存，按作者折算篇数之和；会议类别 aaai, acl, emnlp, iclr, icml, ijcai, naacl, nips；专题检索 machine learning / large language models，可识别署名 315/494 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -786,14 +786,14 @@
   },
   "cv-graphics": {
     "science_hubs": [
-      "MIT 麻省理工学院 (美)",
-      "ETH 苏黎世联邦理工 (瑞士)",
-      "Maryland 马里兰大学 (美)",
+      "Zhejiang University 浙江大学 (中)",
+      "Peking University 北京大学 (中)",
+      "SJTU 上海交通大学 (中)",
       "Tsinghua 清华大学 (中)",
-      "CMU 卡内基梅隆大学 (美)",
-      "Stanford 斯坦福大学 (美)",
+      "UW 华盛顿大学 (美)",
       "NTU 南洋理工大学 (新)",
-      "Zhejiang University 浙江大学 (中)"
+      "Stanford 斯坦福大学 (美)",
+      "SNU 首尔国立大学 (韩)"
     ],
     "industry_giants": [
       "NVIDIA 英伟达 (美)",
@@ -869,7 +869,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · cv-graphics (T1(Elite+Top10%+>50), n=3469)；专题检索 computer vision / computer graphics，可识别署名 180/429 篇；基础样本权重 50%",
+      "method": "CSRankings 2016–2026 缓存，按作者折算篇数之和；会议类别 cvpr, eccv, eurographics, iccv, siggraph, siggraph-asia, vis, vr；专题检索 computer vision / computer graphics，可识别署名 178/426 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -884,14 +884,14 @@
   },
   "software-systems": {
     "science_hubs": [
-      "CMU 卡内基梅隆大学 (美)",
-      "UIUC 伊利诺伊大学厄巴纳－香槟分校 (美)",
-      "UC Berkeley 加州大学伯克利分校 (美)",
-      "Ohio State 俄亥俄州立大学 (美)",
-      "MIT 麻省理工学院 (美)",
-      "Stanford 斯坦福大学 (美)",
+      "Tsinghua 清华大学 (中)",
+      "NUS 新加坡国立大学 (新)",
+      "SJTU 上海交通大学 (中)",
       "HUST 华中科技大学 (中)",
-      "ASU 亚利桑那州立大学 (美)"
+      "CMU 卡内基梅隆大学 (美)",
+      "Nanjing University 南京大学 (中)",
+      "Zhejiang University 浙江大学 (中)",
+      "Peking University 北京大学 (中)"
     ],
     "industry_giants": [
       "Microsoft 微软 (美)",
@@ -968,7 +968,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · software-systems (T1(Elite+Top10%+>50), n=1719)；专题检索 operating systems / database systems，可识别署名 216/433 篇；基础样本权重 50%",
+      "method": "CSRankings 2016–2026 缓存，按作者折算篇数之和；会议类别 asplos, eurosys, fast, fse, icse, osdi, pldi, popl, sigmod, sosp, usenixatc, vldb；专题检索 operating systems / database systems，可识别署名 215/431 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -983,14 +983,14 @@
   },
   "industrial-software": {
     "science_hubs": [
-      "NTU Taiwan 台湾大学 (中)",
-      "Silesian Tech 西里西亚工业大学 (波)",
+      "Peking University 北京大学 (中)",
+      "SJTU 上海交通大学 (中)",
       "Tsinghua 清华大学 (中)",
+      "TUM 慕尼黑工业大学 (德)",
       "Michigan 密歇根大学 (美)",
-      "Florida 佛罗里达大学 (美)",
-      "Fudan 复旦大学 (中)",
-      "KTH 瑞典皇家理工 (瑞典)",
-      "Peking University 北京大学 (中)"
+      "中国台湾 · NTU Taiwan 台湾大学",
+      "Duke 杜克大学 (美)",
+      "Georgia Tech 佐治亚理工学院 (美)"
     ],
     "industry_giants": [
       "Synopsys 新思科技 (美)",
@@ -1067,7 +1067,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "本领域 Crossref 标题专题样本；专题检索 electronic design automation / logic synthesis / computer aided engineering，可识别署名 107/180 篇；基础样本权重 0%",
+      "method": "CSRankings 2016–2026 缓存，按作者折算篇数之和；会议类别 cav, dac, emsoft, iccad；专题检索 electronic design automation / logic synthesis / computer aided engineering，可识别署名 104/174 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1083,13 +1083,13 @@
   "hpc": {
     "science_hubs": [
       "UIUC 伊利诺伊大学厄巴纳－香槟分校 (美)",
+      "Georgia Tech 佐治亚理工学院 (美)",
       "ORNL 橡树岭国家实验室 (美)",
-      "UC Berkeley 加州大学伯克利分校 (美)",
-      "UT Austin 德州大学奥斯汀 (美)",
-      "CMU 卡内基梅隆大学 (美)",
-      "MIT 麻省理工学院 (美)",
-      "Stanford 斯坦福大学 (美)",
-      "SNU 首尔国立大学 (韩)"
+      "Penn State 宾夕法尼亚州立大学 (美)",
+      "UChicago 芝加哥大学 (美)",
+      "Beihang 北京航空航天大学 (中)",
+      "ANL 阿贡国家实验室 (美)",
+      "Peking University 北京大学 (中)"
     ],
     "industry_giants": [
       "NVIDIA 英伟达 (美)",
@@ -1165,7 +1165,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · hpc (T1(Elite+Top10%+>50), n=357)；专题检索 high performance computing / supercomputing，可识别署名 165/275 篇；基础样本权重 50%",
+      "method": "CSRankings 2016–2026 缓存，按作者折算篇数之和；会议类别 hpca, hpdc, ics, isca, micro, sc；专题检索 high performance computing / supercomputing，可识别署名 167/275 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1180,14 +1180,14 @@
   },
   "telecom-5g": {
     "science_hubs": [
-      "MIT 麻省理工学院 (美)",
       "BUPT 北京邮电大学 (中)",
+      "Waterloo 滑铁卢大学 (加)",
+      "HKUST 香港科技大学 (中)",
+      "SJTU 上海交通大学 (中)",
+      "Tsinghua 清华大学 (中)",
+      "Zhejiang University 浙江大学 (中)",
       "Princeton 普林斯顿大学 (美)",
-      "USC 南加州大学 (美)",
-      "UIUC 伊利诺伊大学厄巴纳－香槟分校 (美)",
-      "UC Berkeley 加州大学伯克利分校 (美)",
-      "Stanford 斯坦福大学 (美)",
-      "Waterloo 滑铁卢大学 (加)"
+      "Xidian University 西安电子科技大学 (中)"
     ],
     "industry_giants": [
       "Huawei 华为 (中)",
@@ -1263,7 +1263,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · telecom-5g (T1(Elite+Top10%+>50), n=2887)；专题检索 wireless communication / 5G networks，可识别署名 284/500 篇；基础样本权重 50%",
+      "method": "OpenAlex 1990-2015 领域题名基线（n=2879，作者机构分组）；实际主题式 \"wireless communication\" OR \"mobile communication\" OR \"cellular network\" OR \"wireless network\"；专题检索 wireless communication / 5G networks，可识别署名 281/494 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1279,13 +1279,13 @@
   "cybersecurity": {
     "science_hubs": [
       "ETH 苏黎世联邦理工 (瑞士)",
-      "TAU 特拉维夫大学 (以)",
-      "CISPA 德国信息安全中心 (德)",
       "Tsinghua 清华大学 (中)",
       "Georgia Tech 佐治亚理工学院 (美)",
+      "TAU 特拉维夫大学 (以)",
       "Zhejiang University 浙江大学 (中)",
       "UW 华盛顿大学 (美)",
-      "SJTU 上海交通大学 (中)"
+      "SJTU 上海交通大学 (中)",
+      "TU Darmstadt 达姆施塔特工业大学 (德)"
     ],
     "industry_giants": [
       "Microsoft 微软安全 (美)",
@@ -1361,7 +1361,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "CSRankings 2016–2026 缓存，按作者折算篇数之和；会议类别 ccs, crypto, eurocrypt, ndss, oakland, usenixsec；专题检索 cryptography / computer security，可识别署名 157/429 篇；基础样本权重 50%",
+      "method": "CSRankings 2016–2026 缓存，按作者折算篇数之和；会议类别 ccs, crypto, eurocrypt, ndss, oakland, usenixsec；专题检索 cryptography / computer security，可识别署名 156/428 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1376,14 +1376,14 @@
   },
   "bci-hci": {
     "science_hubs": [
-      "UCSD 加州大学圣迭戈 (美)",
       "NTU 南洋理工大学 (新)",
+      "UCSD 加州大学圣迭戈 (美)",
       "NUS 新加坡国立大学 (新)",
       "Tsinghua 清华大学 (中)",
-      "NP 义安理工学院 (新)",
+      "University of Pittsburgh 匹兹堡大学 (美)",
       "TU Graz 格拉茨工业大学 (奥)",
-      "MGH 麻省总医院 (美)",
-      "University of Pittsburgh 匹兹堡大学 (美)"
+      "KSU 沙特国王大学 (沙)",
+      "MGH 麻省总医院 (美)"
     ],
     "industry_giants": [
       "Neuralink 脑机接口 (美)",
@@ -1518,7 +1518,7 @@
     "narrative_plus": "大脑神经元电信号是人类意识与运动意图的终极载体，脑机接口与神经工程正打通生物神经系统与外部数字世界的双向通道。从侵入式微电极阵列、血管介入支架电极到高通量柔性神经探针，配合低功耗生物相容封装与实时神经解码算法，意念控物、失语重建与截瘫运动功能恢复正加速从实验室走向临床。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · bci-hci (T2(GlobalTop1%+>50), n=799)；专题检索 brain computer interface / neural engineering，可识别署名 236/409 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · bci-hci (T2(GlobalTop1%+>50), n=799)；专题检索 brain computer interface / neural engineering，可识别署名 233/405 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1533,14 +1533,14 @@
   },
   "semiconductors": {
     "science_hubs": [
-      "Stanford 斯坦福大学 (美)",
       "MIT 麻省理工学院 (美)",
-      "NYCU 阳明交通大学 (中国台湾)",
-      "UC Berkeley 加州大学伯克利分校 (美)",
-      "IME 微电子研究院 (新)",
-      "SNU 首尔国立大学 (韩)",
+      "UESTC 电子科技大学 (中)",
+      "Georgia Tech 佐治亚理工学院 (美)",
       "EPFL 洛桑联邦理工 (瑞士)",
-      "UESTC 电子科技大学 (中)"
+      "Tianjin University 天津大学 (中)",
+      "SKKU 成均馆大学 (韩)",
+      "HIT 哈尔滨工业大学 (中)",
+      "SEU 东南大学 (中)"
     ],
     "industry_giants": [
       "NVIDIA 英伟达 (美)",
@@ -1616,7 +1616,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · semiconductors (T1(Elite+Top10%+>50), n=3479)；专题检索 integrated circuit design / CMOS circuit，可识别署名 145/270 篇；基础样本权重 50%",
+      "method": "OpenAlex 1980-2015 领域题名基线（n=1015，作者机构分组）；实际主题式 \"integrated circuit\" OR \"CMOS circuit\" OR \"analog CMOS\" OR \"VLSI circuit\" OR \"chip design\"；专题检索 integrated circuit design / CMOS circuit，可识别署名 144/268 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1638,14 +1638,14 @@
   },
   "photolithography": {
     "science_hubs": [
-      "MIT 麻省理工学院 (美)",
-      "PSI 保罗·谢勒研究所 (瑞士)",
-      "KU Leuven 鲁汶大学 (比)",
-      "BIT 北京理工大学 (中)",
-      "Cornell 康奈尔大学 (美)",
       "Wisconsin–Madison 威斯康星大学麦迪逊 (美)",
-      "Stanford 斯坦福大学 (美)",
-      "Tokyo Tech 东京工业大学 (日)"
+      "PSI 保罗·谢勒研究所 (瑞士)",
+      "UC Berkeley 加州大学伯克利分校 (美)",
+      "Sandia 桑迪亚国家实验室 (美)",
+      "LBNL 劳伦斯伯克利实验室 (美)",
+      "SKKU 成均馆大学 (韩)",
+      "LLNL 劳伦斯利弗莫尔实验室 (美)",
+      "ASET 超先进电子技术开发机构 (日)"
     ],
     "industry_giants": [
       "ASML 阿斯麦 (荷)",
@@ -1721,7 +1721,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · photolithography (T1(Elite+Top10%+>50), n=157)；专题检索 extreme ultraviolet lithography / semiconductor manufacturing equipment，可识别署名 84/165 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · photolithography (T1(Elite+Top10%+>50), n=157)；专题检索 extreme ultraviolet lithography / semiconductor manufacturing equipment / EUV lithography / optical lithography / semiconductor lithography / photoresist lithography，可识别署名 256/451 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1736,14 +1736,14 @@
   },
   "packaging-power-semi": {
     "science_hubs": [
+      "Xidian University 西安电子科技大学 (中)",
       "SJTU 上海交通大学 (中)",
-      "XJTU 西安交通大学 (中)",
-      "Nanjing University 南京大学 (中)",
-      "Peking University 北京大学 (中)",
       "Georgia Tech 佐治亚理工学院 (美)",
+      "Tsinghua 清华大学 (中)",
       "Zhejiang University 浙江大学 (中)",
-      "Fudan 复旦大学 (中)",
-      "Soochow 苏州大学 (中)"
+      "Hanyang University 汉阳大学 (韩)",
+      "NCEPU 华北电力大学 (中)",
+      "Peking University 北京大学 (中)"
     ],
     "industry_giants": [
       "TSMC 台积电先进封装 (中台)",
@@ -1820,7 +1820,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 2016–2025 · packaging-power-semi (top1%, n=947)；封装、碳化硅与宽禁带词汇合并搜索，各子题权重未知；专题检索 advanced packaging / chiplet / power semiconductor / power electronic devices，可识别署名 269/522 篇；基础样本权重 50%",
+      "method": "按本领域专题样本计分；专题检索 advanced packaging / chiplet / power semiconductor / power electronic devices，可识别署名 267/514 篇；基础样本权重 0%",
       "ranks": [
         1,
         2,
@@ -1835,11 +1835,11 @@
   },
   "displays": {
     "science_hubs": [
-      "NTHU 台湾清华大学 (中)",
+      "中国台湾 · NTHU 台湾清华大学",
       "Tsinghua 清华大学 (中)",
       "SCUT 华南理工大学 (中)",
       "Cambridge 剑桥大学 (英)",
-      "NTU Taiwan 台湾大学 (中)",
+      "中国台湾 · NTU Taiwan 台湾大学",
       "St Andrews 圣安德鲁斯大学 (英)",
       "Jilin University 吉林大学 (中)",
       "Kyushu University 九州大学 (日)"
@@ -1918,7 +1918,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · displays (T1(Elite+Top10%+>50), n=647)；专题检索 display technology / organic light emitting diode，可识别署名 156/370 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · displays (T1(Elite+Top10%+>50), n=647)；专题检索 display technology / organic light emitting diode，可识别署名 150/364 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1935,11 +1935,11 @@
     "science_hubs": [
       "SEU 东南大学 (中)",
       "Wuhan University 武汉大学 (中)",
-      "University of Calgary 卡尔加里大学 (加)",
       "North University of China 中北大学 (中)",
       "KTH 瑞典皇家理工 (瑞典)",
       "University of Twente 特温特大学 (荷)",
       "Stanford 斯坦福大学 (美)",
+      "Tsinghua 清华大学 (中)",
       "Waterloo 滑铁卢大学 (加)"
     ],
     "industry_giants": [
@@ -2016,7 +2016,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · sensors-mems (T2(GlobalTop1%+>50), n=246)；专题检索 microelectromechanical systems / MEMS sensors，可识别署名 290/440 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · sensors-mems (T2(GlobalTop1%+>50), n=246)；专题检索 microelectromechanical systems / MEMS sensors，可识别署名 283/429 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,

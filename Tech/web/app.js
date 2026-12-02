@@ -363,7 +363,7 @@
           </div>
         </div>`;
 
-    const renderBeaconItem = (ranks, facts) => (item, idx) => {
+    const renderBeaconItem = (ranks, facts, roles) => (item, idx) => {
       const raw = typeof item === "string" ? item : item.name;
       const m = raw.match(/^(.+?)\s*\(([^)]+)\)$/);
       const taiwanInstitution = raw.startsWith("中国台湾 · ");
@@ -371,17 +371,20 @@
       const cc = taiwanInstitution ? "中国台湾" : (m ? m[2].trim().replace(/中台/g, "中国台湾") : "");
       const delay = ((1.06 + idx * 0.032) * animScale).toFixed(2);
       const ccFlags = cc ? beaconFlagsHTML(cc, name) : "";
-      const badge = cc ? `<span class="beacon-cc">${ccFlags}<span>${cc}</span></span>` : "";
+      const badge = cc === "中国台湾"
+        ? `<span class="beacon-cc" title="中国台湾">台</span>`
+        : cc ? `<span class="beacon-cc">${ccFlags}<span>${cc}</span></span>` : "";
       const rank = ranks?.[idx];
       const fact = facts?.[raw];
+      const role = roles?.[raw];
       const topCls = rank && rank <= 3 ? " top" : "";
       return `
         <div class="beacon-row anim-beacon-row${topCls}" style="animation-delay:${delay}s">
           ${rank ? `<span class="beacon-idx tabular">${rank}</span>` : '<span class="beacon-dot"></span>'}
-          ${cc === "中国台湾" ? badge : ""}
           <span class="beacon-name">${name}</span>
-          ${fact ? `<a class="beacon-fact tabular" href="${fact.url}" target="_blank" rel="noopener noreferrer" title="${fact.detail}">${fact.text}</a>` : ""}
-          ${cc === "中国台湾" ? "" : badge}
+          ${fact ? `<a class="beacon-fact" href="${fact.url}" target="_blank" rel="noopener noreferrer" title="${fact.detail}">${role || fact.text}</a>`
+            : role ? `<span class="beacon-role" title="${role}">${role}</span>` : ""}
+          ${badge}
         </div>`;
     };
 
@@ -389,7 +392,7 @@
     const giantsList = (f.industry_giants || []).slice(0, 8);
     const sciHubsHTML = sciHubsList.map(renderBeaconItem(f.science_ranking?.ranks)).join("") ||
       `<p>${f.science_ranking?.method || "暂无可核验的机构排名。"}</p>`;
-    const giantsHTML = giantsList.map(renderBeaconItem(giantsList.map((_, index) => index + 1), f.industry_facts)).join("");
+    const giantsHTML = giantsList.map(renderBeaconItem(giantsList.map((_, index) => index + 1), f.industry_facts, f.industry_roles)).join("");
 
     const leftHeading = f.beacon_titles?.[0] || "学术研究重镇";
     const rightHeading =
@@ -555,7 +558,7 @@
                   <div class="beacon-col giants">
                     <div class="beacon-heading">
                       <span>${rightHeading}</span>
-                      <span class="beacon-rank-hint" title="本领域企业或项目的编辑排序；行内数字为单项实绩">按综合实力排序</span>
+                      <span class="beacon-rank-hint" title="本领域企业或项目的编辑排序，行内短语说明其技术专长或产业地位">按综合实力排序</span>
                     </div>
                     <div class="beacon-list">${giantsHTML}</div>
                   </div>
@@ -992,7 +995,7 @@
               <li><b>产业现实主导（70%–100%）</b>：59 个工程/应用领域采用全实算公式，汇集 SEMI、WSTS、IEA、GWEC、SNE、IFR、UIC、Clarksons、USGS、IAEA、IQVIA 与 ENR 真实市占、营收与装机量。</li>
               <li><b>研发专利校验（10%–40%）</b>：高研发密度与标准必要专利（SEP）领域辅以 WIPO PCT 及生成式 AI/量子专利族作研发护城河校验，兼顾研发转化与市场真相。</li>
               <li><b>三档动态权重</b>：基础科学主导（100/0）、科研×产业双轨（50/50）、工程产业主导（30/70），避免单一论文或单一产能视角失真。</li>
-              <li><b>机构与案例</b>：左栏按领域基础样本与专题论文产出、引用表现综合计分，同分并列。右栏名次采用各领域的编辑顺序，个别企业旁注明单项实绩。</li>
+              <li><b>机构与案例</b>：左栏按领域基础样本与专题论文产出、引用表现综合计分，同分并列。右栏名次采用各领域的编辑顺序，行内短语说明技术专长或产业地位，部分条目可点击查阅来源。</li>
             </ul>
           </div>
 

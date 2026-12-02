@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>原型 C · 位次概率山脊 & 冲稳保扫描线 | 人类图谱系列</title>
+<style>
+  :root {
+    --bg-outer: #060708;
+    --bg-stage: #0d0f10;
+    --bg-panel: #131618;
+    --bg-card: #181c1f;
+    --border-subtle: rgba(240, 185, 75, 0.14);
+    --border-strong: rgba(240, 185, 75, 0.36);
+
+    --text-primary: #f3eee4;
+    --text-secondary: #a39e93;
+    --text-muted: #676560;
+
+    --gold: #f0b94b;
+    --gold-soft: rgba(240, 185, 75, 0.16);
+    --reach: #ee6b6e;
+    --reach-soft: rgba(238, 107, 110, 0.16);
+    --match: #f0b94b;
+    --match-soft: rgba(240, 185, 75, 0.16);
+    --safety: #4ee0b0;
+    --safety-soft: rgba(78, 224, 176, 0.16);
+    --dim-ridge: #3b4046;
+
+    --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html, body {
+    width: 100%;
+    height: 100%;
+    background: var(--bg-outer);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    overflow: hidden;
+    user-select: none;
+  }
+
+  #viewport {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  #stage {
+    width: 1920px;
+    height: 1080px;
+    position: relative;
+    background:
+      radial-gradient(ellipse 900px 620px at 34% 48%, rgba(240, 185, 75, 0.055) 0%, transparent 72%),
+      radial-gradient(ellipse 700px 500px at 84% 25%, rgba(78, 224, 176, 0.035) 0%, transparent 70%),
+      var(--bg-stage);
+    border: 1px solid rgba(240, 185, 75, 0.12);
+    transform-origin: center center;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 30px 100px rgba(0, 0, 0, 0.75);
+  }
+
+  /* Subtle decorative corner brackets */
+  #stage::before,
+  #stage::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    inset: 14px;
+    border: 1px solid rgba(240, 185, 75, 0.06);
+  }
+
+  /* ==================== HEADER ==================== */
+  .header {
+    height: 106px;
+    padding: 20px 36px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border-subtle);
+    background: linear-gradient(180deg, rgba(240, 185, 75, 0.04) 0%, rgba(13, 15, 16, 0) 100%);
+    position: relative;
+    z-index: 10;
+  }
+
+  .title-block {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    color: var(--gold);
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+
+  .eyebrow-pill {
+    padding: 2px 10px;
+    border: 1px solid rgba(240, 185, 75, 0.4);
+    border-radius: 2px;
+    background: rgba(240, 185, 75, 0.08);
+    letter-spacing: 0.12em;
+  }
+
+  .main-title {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--text-primary);
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+  }
+
+  .main-title .accent {
+    color: var(--gold);
+  }
+
+  .main-title .sub-tag {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--text-secondary);
+    letter-spacing: 0.06em;
+    padding-left: 14px;
+    border-left: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  .header-controls {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .bpm-meter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 14px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border-subtle);
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--text-secondary);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .bpm-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 8px var(--gold);
+    transition: transform 0.08s ease-out, opacity 0.08s ease-out;
+  }
+
+  .bpm-dot.pulse {
+    transform: scale(1.65);
+    box-shadow: 0 0 18px var(--gold);
+  }
+
+  .bpm-bars {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    height: 14px;
+  }
+
+  .bpm-bar {
+    width: 3px;
+    height: 4px;
+    background: rgba(240, 185, 75, 0.35);
+    border-radius: 1px;
+    transition: height 0.1s ease-out, background 0.1s ease-out;
+  }
+
+  .bpm-bar.active {
+    height: 14px;
+    background: var(--gold);
+  }
+
+  .slider-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 16px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border-subtle);
+    border-radius: 4px;
+  }
+
+  .slider-label {
+    font-size: 13px;
+    color: var(--text-secondary);
+    white-space: nowrap;
+  }
+
+  input[type="range"]#rankSlider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 190px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.14);
+    border-radius: 2px;
+    outline: none;
+    cursor: pointer;
+  }
+
+  input[type="range"]#rankSlider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 10px rgba(240, 185, 75, 0.7);
+    cursor: pointer;
+  }
+
+  .btn {
+    padding: 8px 16px;
+    background: rgba(240, 185, 75, 0.1);
+    border: 1px solid rgba(240, 185, 75, 0.45);
+    color: var(--gold);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+
+  .btn:hover {
+    background: rgba(240, 185, 75, 0.22);
+  }
+
+  .btn.paused {
+    color: var(--text-secondary);
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  /* ==================== MAIN BODY ==================== */
+  .main-body {
+    flex: 1;
+    display: flex;
+    padding: 16px 36px 14px;
+    gap: 24px;
+    min-height: 0;
+  }
+
+  /* LEFT 68%: RIDGELINE ARENA */
+  .left-pane {
+    flex: 0 0 68%;
+    display: flex;
+    flex-direction: column;
+    background: rgba(19, 22, 24, 0.72);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .pane-topbar {
+    height: 46px;
+    padding: 0 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    background: rgba(255, 255, 255, 0.015);
+  }
+
+  .pane-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    letter-spacing: 0.08em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .pane-label::before {
+    content: "";
+    width: 4px;
+    height: 14px;
+    background: var(--gold);
+    border-radius: 1px;
+  }
+
+  .axis-hint {
+    font-size: 12px;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    letter-spacing: 0.04em;
+  }
+
+  .chart-wrap {
+    flex: 1;
+    position: relative;
+    min-height: 0;
+  }
+
+  #ridgeSvg {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  /* Tooltip */
+  #tooltip {
+    position: absolute;
+    pointer-events: none;
+    z-index: 50;
+    min-width: 260px;
+    padding: 14px 16px;
+    background: rgba(14, 17, 19, 0.96);
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.75);
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.14s ease, transform 0.14s ease;
+    font-variant-numeric: tabular-nums;
+  }
+
+  #tooltip.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .tt-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .tt-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .tt-tag {
+    font-size: 11px;
+    padding: 2px 7px;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+
+  .tt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 14px;
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  .tt-grid b {
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+    font-weight: 600;
+  }
+
+  .tt-note {
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px dashed rgba(255, 255, 255, 0.1);
+    font-size: 12px;
+    color: var(--gold);
+  }
+
+  /* RIGHT 32%: GOLDEN PORTFOLIO PANEL */
+  .right-pane {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+  }
+
+  /* Editorial Flash Quote Card */
+  .quote-card {
+    padding: 18px 22px;
+    background: linear-gradient(135deg, rgba(240, 185, 75, 0.14) 0%, rgba(19, 22, 24, 0.92) 72%);
+    border: 1px solid var(--border-strong);
+    border-left: 4px solid var(--gold);
+    border-radius: 6px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .quote-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+
+  .quote-kicker {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--gold);
+    letter-spacing: 0.14em;
+    font-weight: 600;
+  }
+
+  .quote-score {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--text-primary);
+    background: rgba(0, 0, 0, 0.35);
+    padding: 3px 10px;
+    border-radius: 3px;
+    border: 1px solid rgba(240, 185, 75, 0.25);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .quote-text {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: var(--text-primary);
+    line-height: 1.3;
+    transition: opacity 0.22s ease, transform 0.22s ease;
+  }
+
+  .quote-text.flash {
+    animation: quoteFlash 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  @keyframes quoteFlash {
+    0% { opacity: 0.15; transform: translateY(8px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Portfolio Box */
+  .portfolio-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: rgba(19, 22, 24, 0.78);
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+    overflow: hidden;
+    min-height: 0;
+  }
+
+  .portfolio-header {
+    height: 46px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .portfolio-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-primary);
+    letter-spacing: 0.06em;
+  }
+
+  .portfolio-count {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .portfolio-sections {
+    flex: 1;
+    padding: 14px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    overflow: hidden;
+  }
+
+  .bucket {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .bucket-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding-bottom: 4px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .bucket-head .left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .bucket-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+  }
+
+  .bucket.reach .bucket-head { color: var(--reach); }
+  .bucket.reach .bucket-dot { background: var(--reach); box-shadow: 0 0 8px var(--reach); }
+
+  .bucket.match .bucket-head { color: var(--match); }
+  .bucket.match .bucket-dot { background: var(--match); box-shadow: 0 0 8px var(--match); }
+
+  .bucket.safety .bucket-head { color: var(--safety); }
+  .bucket.safety .bucket-dot { background: var(--safety); box-shadow: 0 0 8px var(--safety); }
+
+  .bucket-sub {
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+
+  .card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .school-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 13px;
+    background: var(--bg-card);
+    border-radius: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-left-width: 3px;
+    transition: transform 0.2s ease, background 0.2s ease;
+    animation: cardIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes cardIn {
+    0% { opacity: 0; transform: translateX(10px); }
+    100% { opacity: 1; transform: translateX(0); }
+  }
+
+  .bucket.reach .school-card { border-left-color: var(--reach); background: linear-gradient(90deg, rgba(238,107,110,0.09) 0%, var(--bg-card) 55%); }
+  .bucket.match .school-card { border-left-color: var(--match); background: linear-gradient(90deg, rgba(240,185,75,0.09) 0%, var(--bg-card) 55%); }
+  .bucket.safety .school-card { border-left-color: var(--safety); background: linear-gradient(90deg, rgba(78,224,176,0.09) 0%, var(--bg-card) 55%); }
+
+  .card-left {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+  }
+
+  .card-title-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .card-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .mini-badge {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 2px;
+    font-family: var(--font-mono);
+    letter-spacing: 0.03em;
+  }
+
+  .badge-985 { background: rgba(240, 185, 75, 0.18); color: #f6cc70; border: 1px solid rgba(240, 185, 75, 0.35); }
+  .badge-211 { background: rgba(78, 224, 176, 0.14); color: #7ae8c3; border: 1px solid rgba(78, 224, 176, 0.3); }
+  .badge-syl { background: rgba(120, 180, 255, 0.14); color: #96c5ff; border: 1px solid rgba(120, 180, 255, 0.3); }
+  .badge-sf  { background: rgba(255, 255, 255, 0.08); color: #c7c3ba; border: 1px solid rgba(255, 255, 255, 0.18); }
+
+  .grade-pill {
+    font-size: 11px;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    color: var(--gold);
+  }
+
+  .card-meta {
+    font-size: 12px;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .card-risk {
+    color: var(--text-muted);
+  }
+
+  .card-risk.warn {
+    color: #f39a7d;
+  }
+
+  .card-right {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3px;
+    flex-shrink: 0;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .prob-val {
+    font-family: var(--font-mono);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .bucket.reach .prob-val { color: var(--reach); }
+  .bucket.match .prob-val { color: var(--match); }
+  .bucket.safety .prob-val { color: var(--safety); }
+
+  .prob-lbl {
+    font-size: 10px;
+    color: var(--text-muted);
+    letter-spacing: 0.06em;
+  }
+
+  .empty-slot {
+    padding: 10px 12px;
+    border: 1px dashed rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    font-size: 12px;
+    color: var(--text-muted);
+    text-align: center;
+  }
+
+  /* Summary Metrics Strip */
+  .summary-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .stat-tile {
+    padding: 12px 14px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border-subtle);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stat-k {
+    font-size: 11px;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+  }
+
+  .stat-v {
+    font-family: var(--font-mono);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .stat-v.gold { color: var(--gold); }
+  .stat-v.teal { color: var(--safety); }
+
+  /* ==================== FOOTER ==================== */
+  .footer {
+    height: 48px;
+    padding: 0 36px;
+    border-top: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(10, 12, 13, 0.85);
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+
+  .legend-group {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .legend-swatch {
+    width: 14px;
+    height: 4px;
+    border-radius: 2px;
+  }
+
+  .stops-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .stop-pill {
+    padding: 4px 12px;
+    border-radius: 3px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--text-secondary);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stop-pill:hover {
+    border-color: rgba(240, 185, 75, 0.5);
+    color: var(--text-primary);
+  }
+
+  .stop-pill.active {
+    background: rgba(240, 185, 75, 0.18);
+    border-color: var(--gold);
+    color: var(--gold);
+    font-weight: 700;
+  }
+
+  .footer-note {
+    color: var(--text-muted);
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+    <!-- HEADER -->
+    <header class="header">
+      <div class="title-block">
+        <div class="eyebrow">
+          <span class="eyebrow-pill">PROTOTYPE C · 实战博弈视角</span>
+          <span>人类图谱系列 · 高考志愿决策引擎</span>
+        </div>
+        <div class="main-title">
+          <span>位次概率山脊 <span class="accent">&amp;「冲稳保」扫描线</span></span>
+          <span class="sub-tag">计算机科学与技术 · 2022–2025 四年全省位次波动带</span>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="bpm-meter" title="模拟 120 BPM 节拍驱动">
+          <div class="bpm-dot" id="bpmDot"></div>
+          <span id="bpmText">120 BPM · BEAT 1/8</span>
+          <div class="bpm-bars" id="bpmBars">
+            <div class="bpm-bar"></div>
+            <div class="bpm-bar"></div>
+            <div class="bpm-bar"></div>
+            <div class="bpm-bar"></div>
+          </div>
+        </div>
+
+        <div class="slider-box">
+          <span class="slider-label">手动扫描位次</span>
+          <input type="range" id="rankSlider" min="0" max="1000" value="440" />
+        </div>
+
+        <button class="btn" id="playBtn">⏸ 暂停节拍 (Space)</button>
+      </div>
+    </header>
+
+    <!-- MAIN BODY -->
+    <main class="main-body">
+      <!-- LEFT 68%: RIDGELINE SVG -->
+      <section class="left-pane">
+        <div class="pane-topbar">
+          <div class="pane-label">16 所代表高校 · 近四年投档位次核密度山脊（越靠左门槛越高，波峰越宽 = 大小年波动越大）</div>
+          <div class="axis-hint">LOG SCALE · TOP 0.1% → TOP 8.0%</div>
+        </div>
+        <div class="chart-wrap" id="chartWrap">
+          <svg id="ridgeSvg" viewBox="0 0 1244 832" preserveAspectRatio="none"></svg>
+          <div id="tooltip"></div>
+        </div>
+      </section>
+
+      <!-- RIGHT 32%: DYNAMIC PORTFOLIO -->
+      <aside class="right-pane">
+        <div class="quote-card">
+          <div class="quote-top">
+            <span class="quote-kicker" id="quoteKicker">SCAN TARGET · TOP 1.5%</span>
+            <span class="quote-score" id="quoteScore">全省 Top 1.5% ≈ 约 642 分</span>
+          </div>
+          <div class="quote-text" id="quoteText">前 1.5%：两电一邮黄金带</div>
+        </div>
+
+        <div class="portfolio-panel">
+          <div class="portfolio-header">
+            <span class="portfolio-title">当前位次 · 冲稳保黄金志愿单</span>
+            <span class="portfolio-count" id="portfolioCount">命中 7 所代表院校</span>
+          </div>
+
+          <div class="portfolio-sections">
+            <div class="bucket reach">
+              <div class="bucket-head">
+                <span class="left"><span class="bucket-dot"></span>冲刺志愿 · REACH</span>
+                <span class="bucket-sub">录取概率 18%–48%</span>
+              </div>
+              <div class="card-list" id="reachList"></div>
+            </div>
+
+            <div class="bucket match">
+              <div class="bucket-head">
+                <span class="left"><span class="bucket-dot"></span>稳妥志愿 · MATCH</span>
+                <span class="bucket-sub">录取概率 52%–86%</span>
+              </div>
+              <div class="card-list" id="matchList"></div>
+            </div>
+
+            <div class="bucket safety">
+              <div class="bucket-head">
+                <span class="left"><span class="bucket-dot"></span>保底志愿 · SAFETY</span>
+                <span class="bucket-sub">录取概率 90%+</span>
+              </div>
+              <div class="card-list" id="safetyList"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="summary-strip">
+          <div class="stat-tile">
+            <span class="stat-k">黄金志愿覆盖</span>
+            <span class="stat-v gold" id="statCoverage">7 校</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-k">命中均值保研率</span>
+            <span class="stat-v teal" id="statBaoyan">21.4%</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-k">大小年风险警报</span>
+            <span class="stat-v" id="statRisk">2 校波动</span>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="legend-group">
+        <div class="legend-item">
+          <span class="legend-swatch" style="background: var(--reach); box-shadow: 0 0 8px var(--reach);"></span>
+          <span>冲刺（绯红 · 需搏小年）</span>
+        </div>
+        <div class="legend-item">
+          <span class="legend-swatch" style="background: var(--match); box-shadow: 0 0 8px var(--match);"></span>
+          <span>稳妥（鎏金 · 核心区间）</span>
+        </div>
+        <div class="legend-item">
+          <span class="legend-swatch" style="background: var(--safety); box-shadow: 0 0 8px var(--safety);"></span>
+          <span>保底（青瓷 · 极稳托底）</span>
+        </div>
+        <div class="legend-item">
+          <span class="legend-swatch" style="background: rgba(255,255,255,0.35);"></span>
+          <span>菱形点 = 四年中位位次</span>
+        </div>
+      </div>
+
+      <div class="stops-nav" id="stopsNav">
+        <button class="stop-pill" data-idx="0">① Top 0.5%</button>
+        <button class="stop-pill active" data-idx="1">② Top 1.5%</button>
+        <button class="stop-pill" data-idx="2">③ Top 3.5%</button>
+        <button class="stop-pill" data-idx="3">④ Top 6.5%</button>
+      </div>
+
+      <div class="footer-note">位次百分位跨省归一化模型 · 样例数据仅供视觉原型评审</div>
+    </footer>
+  </div>
+</div>
+
+<script>
+(() => {
+  // ==================== 1. SAMPLE DATA (16 UNIVERSITIES · CS) ====================
+  const SCHOOLS = [
+    { name: "浙江大学",       tier: "985",   grade: "A+", baoyan: 38, city: "杭州", min: 0.14, med: 0.19, max: 0.26, risk: "极稳 · 华五标杆",       warn: false },
+    { name: "南京大学",       tier: "985",   grade: "A",  baoyan: 41, city: "南京", min: 0.21, med: 0.30, max: 0.45, risk: "极稳 · 保研率顶流",     warn: false },
+    { name: "北京航空航天大学", tier: "985",   grade: "A",  baoyan: 36, city: "北京", min: 0.32, med: 0.44, max: 0.62, risk: "稳健 · 航科旗舰",       warn: false },
+    { name: "哈尔滨工业大学",  tier: "985",   grade: "A",  baoyan: 34, city: "哈尔滨", min: 0.41, med: 0.55, max: 0.78, risk: "轻度大小年",           warn: false },
+    { name: "华中科技大学",    tier: "985",   grade: "A",  baoyan: 28, city: "武汉", min: 0.50, med: 0.69, max: 0.94, risk: "稳健 · 大厂直通车",     warn: false },
+    { name: "电子科技大学",    tier: "985",   grade: "A",  baoyan: 27, city: "成都", min: 0.78, med: 1.05, max: 1.44, risk: "稳健 · 成电王牌",       warn: false },
+    { name: "北京邮电大学",    tier: "211",   grade: "A",  baoyan: 24, city: "北京", min: 0.94, med: 1.32, max: 1.88, risk: "大小年波动大 · 信息黄埔", warn: true  },
+    { name: "西安电子科技大学", tier: "211",   grade: "A-", baoyan: 22, city: "西安", min: 1.24, med: 1.66, max: 2.32, risk: "稳健 · 华为核心校",     warn: false },
+    { name: "南京航空航天大学", tier: "211",   grade: "B+", baoyan: 19, city: "南京", min: 1.54, med: 2.08, max: 2.76, risk: "稳健 · 长三角热门",     warn: false },
+    { name: "合肥工业大学",    tier: "211",   grade: "B+", baoyan: 17, city: "合肥", min: 2.08, med: 2.82, max: 3.92, risk: "大小年波动大 · 性价比高", warn: true  },
+    { name: "苏州大学",       tier: "211",   grade: "B",  baoyan: 14, city: "苏州", min: 2.52, med: 3.26, max: 4.30, risk: "稳健 · 地域强溢价",     warn: false },
+    { name: "南京邮电大学",    tier: "双一流", grade: "B+", baoyan: 12, city: "南京", min: 2.92, med: 3.74, max: 4.92, risk: "稳健 · 强行业双一流",   warn: false },
+    { name: "杭州电子科技大学", tier: "双非",   grade: "B+", baoyan: 8,  city: "杭州", min: 3.26, med: 4.28, max: 5.75, risk: "大小年波动大 · 互联网重镇", warn: true },
+    { name: "深圳大学",       tier: "双非",   grade: "B",  baoyan: 7,  city: "深圳", min: 3.60, med: 4.82, max: 6.45, risk: "大小年波动大 · 湾区大厂", warn: true  },
+    { name: "重庆邮电大学",    tier: "双非",   grade: "B+", baoyan: 6,  city: "重庆", min: 5.15, med: 6.58, max: 7.55, risk: "稳健 · 西南通信王",     warn: false },
+    { name: "桂林电子科技大学", tier: "双非",   grade: "B-", baoyan: 4,  city: "桂林", min: 7.05, med: 7.52, max: 7.95, risk: "极稳 · 压线保底王",     warn: false }
+  ];
+
+  // 4 Beat-Synced Showcase Stops
+  const STOPS = [
+    { p: 0.5, score: 668, quote: "前 0.5%：华五航邮巅峰博弈" },
+    { p: 1.5, score: 642, quote: "前 1.5%：两电一邮黄金带" },
+    { p: 3.5, score: 608, quote: "前 3.5%：强211与硬核双非交锋" },
+    { p: 6.5, score: 576, quote: "前 6.5%：通信特色校保底捡漏" }
+  ];
+
+  // ==================== 2. LOG SCALE & MATH HELPERS ====================
+  const P_MIN = 0.1;
+  const P_MAX = 8.0;
+  const LOG_MIN = Math.log10(P_MIN);
+  const LOG_MAX = Math.log10(P_MAX);
+
+  const SVG_W = 1244;
+  const SVG_H = 832;
+  const MARGIN = { top: 64, right: 44, bottom: 42, left: 264 };
+  const PLOT_W = SVG_W - MARGIN.left - MARGIN.right;
+  const PLOT_H = SVG_H - MARGIN.top - MARGIN.bottom;
+  const ROW_H = PLOT_H / SCHOOLS.length;
+
+  function pToX(p) {
+    const clamped = Math.max(P_MIN, Math.min(P_MAX, p));
+    const t = (Math.log10(clamped) - LOG_MIN) / (LOG_MAX - LOG_MIN);
+    return MARGIN.left + t * PLOT_W;
+  }
+
+  function sliderToP(val) {
+    const t = val / 1000;
+    return Math.pow(10, LOG_MIN + t * (LOG_MAX - LOG_MIN));
+  }
+
+  function pToSlider(p) {
+    const t = (Math.log10(Math.max(P_MIN, Math.min(P_MAX, p))) - LOG_MIN) / (LOG_MAX - LOG_MIN);
+    return Math.round(t * 1000);
+  }
+
+  function estimateScore(p) {
+    // Smooth realistic mapping for typical 750-scale science/physics province
+    const score = 696 - 48.5 * Math.log10(p * 10) - 5.2 * Math.pow(Math.log10(p * 10), 1.45);
+    return Math.round(Math.max(545, Math.min(698, score)));
+  }
+
+  function classifySchool(school, p) {
+    // Smaller p = better candidate rank
+    if (p > school.max * 1.16) {
+      return { status: "high", prob: 5, label: "门槛偏高" };
+    }
+    if (p > school.med) {
+      // Reach zone: med < p <= max * 1.16
+      const ratio = (p - school.med) / (school.max * 1.16 - school.med);
+      const prob = Math.round(48 - ratio * 30);
+      return { status: "reach", prob, label: "冲" };
+    }
+    if (p >= school.min * 0.92) {
+      // Match zone: min*0.92 <= p <= med
+      const ratio = (school.med - p) / Math.max(0.01, school.med - school.min * 0.92);
+      const prob = Math.round(56 + ratio * 29);
+      return { status: "match", prob, label: "稳" };
+    }
+    if (p >= school.min * 0.42) {
+      // Safety zone
+      const ratio = (school.min * 0.92 - p) / Math.max(0.01, school.min * 0.92 - school.min * 0.42);
+      const prob = Math.round(90 + ratio * 8);
+      return { status: "safety", prob, label: "保" };
+    }
+    return { status: "low", prob: 99, label: "保底过剩" };
+  }
+
+  const STATUS_COLOR = {
+    reach:  "#ee6b6e",
+    match:  "#f0b94b",
+    safety: "#4ee0b0",
+    high:   "#3d4248",
+    low:    "#2f4340"
+  };
+
+  function tierClass(tier) {
+    if (tier === "985") return "badge-985";
+    if (tier === "211") return "badge-211";
+    if (tier === "双一流") return "badge-syl";
+    return "badge-sf";
+  }
+
+  // ==================== 3. BUILD SVG RIDGELINE CHART ====================
+  const svgNS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs = {}, parent = null) {
+    const node = document.createElementNS(svgNS, tag);
+    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+    if (parent) parent.appendChild(node);
+    return node;
+  }
+
+  const svg = document.getElementById("ridgeSvg");
+  const defs = el("defs", {}, svg);
+
+  // Gradients for each semantic status
+  const gradConfigs = [
+    { id: "grad-reach",  c1: "#ee6b6e", o1: 0.56, o2: 0.04 },
+    { id: "grad-match",  c1: "#f0b94b", o1: 0.56, o2: 0.05 },
+    { id: "grad-safety", c1: "#4ee0b0", o1: 0.50, o2: 0.04 },
+    { id: "grad-high",   c1: "#58606a", o1: 0.20, o2: 0.02 },
+    { id: "grad-low",    c1: "#3c5854", o1: 0.22, o2: 0.02 }
+  ];
+  gradConfigs.forEach(g => {
+    const lg = el("linearGradient", { id: g.id, x1: "0%", y1: "0%", x2: "0%", y2: "100%" }, defs);
+    el("stop", { offset: "0%", "stop-color": g.c1, "stop-opacity": g.o1 }, lg);
+    el("stop", { offset: "100%", "stop-color": g.c1, "stop-opacity": g.o2 }, lg);
+  });
+
+  // Scanline glow filter
+  const glowFilter = el("filter", { id: "goldGlow", x: "-40%", y: "-5%", width: "180%", height: "110%" }, defs);
+  el("feGaussianBlur", { stdDeviation: "4", result: "blur" }, glowFilter);
+  const merge = el("feMerge", {}, glowFilter);
+  el("feMergeNode", { in: "blur" }, merge);
+  el("feMergeNode", { in: "SourceGraphic" }, merge);
+
+  // Scanline beam gradient
+  const beamGrad = el("linearGradient", { id: "scanBeam", x1: "0%", y1: "0%", x2: "100%", y2: "0%" }, defs);
+  el("stop", { offset: "0%", "stop-color": "#f0b94b", "stop-opacity": "0" }, beamGrad);
+  el("stop", { offset: "50%", "stop-color": "#f0b94b", "stop-opacity": "0.14" }, beamGrad);
+  el("stop", { offset: "100%", "stop-color": "#f0b94b", "stop-opacity": "0" }, beamGrad);
+
+  // Grid & X-axis layer
+  const gridLayer = el("g", { id: "gridLayer" }, svg);
+  const TICKS = [0.1, 0.2, 0.3, 0.5, 1.0, 1.5, 2.5, 3.5, 5.0, 8.0];
+  TICKS.forEach(t => {
+    const x = pToX(t);
+    const isMajor = [0.1, 0.5, 1.5, 3.5, 8.0].includes(t);
+    el("line", {
+      x1: x, y1: MARGIN.top - 10, x2: x, y2: SVG_H - MARGIN.bottom,
+      stroke: isMajor ? "rgba(240, 185, 75, 0.13)" : "rgba(255, 255, 255, 0.04)",
+      "stroke-dasharray": isMajor ? "none" : "3,4",
+      "stroke-width": isMajor ? 1 : 1
+    }, gridLayer);
+
+    const lbl = el("text", {
+      x, y: SVG_H - 16,
+      "text-anchor": "middle",
+      fill: isMajor ? "#b9b2a4" : "#65635d",
+      "font-size": isMajor ? "12" : "11",
+      "font-family": "var(--font-mono)",
+      "font-weight": isMajor ? "600" : "400"
+    }, gridLayer);
+    lbl.textContent = `Top ${t}%`;
+  });
+
+  // Left divider line
+  el("line", {
+    x1: MARGIN.left, y1: MARGIN.top - 10, x2: MARGIN.left, y2: SVG_H - MARGIN.bottom,
+    stroke: "rgba(240, 185, 75, 0.22)", "stroke-width": 1
+  }, gridLayer);
+
+  // Build Ridgeline rows
+  const rowsLayer = el("g", { id: "rowsLayer" }, svg);
+  const rowRefs = [];
+
+  function buildRidgePath(school, baseY, peakH) {
+    const xMin = pToX(school.min);
+    const xMed = pToX(school.med);
+    const xMax = pToX(school.max);
+    // Asymmetric Gaussian / KDE curve in log-space for organic ridgeline shape
+    const sigL = Math.max(18, (xMed - xMin) / 1.95);
+    const sigR = Math.max(18, (xMax - xMed) / 1.95);
+    const leftBound = Math.max(MARGIN.left + 2, xMin - sigL * 1.35);
+    const rightBound = Math.min(SVG_W - MARGIN.right - 2, xMax + sigR * 1.35);
+
+    const steps = 44;
+    let dArea = `M ${leftBound.toFixed(1)} ${baseY.toFixed(1)}`;
+    let dLine = "";
+    for (let i = 0; i <= steps; i++) {
+      const x = leftBound + (rightBound - leftBound) * (i / steps);
+      const sig = x < xMed ? sigL : sigR;
+      const z = (x - xMed) / sig;
+      // Smooth bell + subtle shoulder for realistic multi-year kernel density feel
+      const yVal = Math.exp(-0.5 * z * z);
+      const y = baseY - yVal * peakH;
+      dArea += ` L ${x.toFixed(1)} ${y.toFixed(1)}`;
+      dLine += (i === 0 ? `M ` : ` L `) + `${x.toFixed(1)} ${y.toFixed(1)}`;
+    }
+    dArea += ` L ${rightBound.toFixed(1)} ${baseY.toFixed(1)} Z`;
+    return { dArea, dLine, xMin, xMed, xMax, rightBound };
+  }
+
+  SCHOOLS.forEach((s, idx) => {
+    const baseY = MARGIN.top + (idx + 1) * ROW_H - 7;
+    const peakH = ROW_H * 0.92;
+    const g = el("g", { class: "ridge-row", "data-idx": idx, style: "cursor: pointer;" }, rowsLayer);
+
+    // Subtle alternating row hover band
+    const bgRect = el("rect", {
+      x: 10, y: baseY - ROW_H + 7, width: SVG_W - 20, height: ROW_H,
+      fill: idx % 2 === 0 ? "rgba(255,255,255,0.012)" : "transparent",
+      rx: 3
+    }, g);
+
+    // Baseline
+    el("line", {
+      x1: MARGIN.left, y1: baseY, x2: SVG_W - MARGIN.right, y2: baseY,
+      stroke: "rgba(255, 255, 255, 0.055)", "stroke-width": 1
+    }, g);
+
+    // Left School Metadata
+    const labelY = baseY - 10;
+    const tierColor = s.tier === "985" ? "#f0b94b" : (s.tier === "211" ? "#4ee0b0" : (s.tier === "双一流" ? "#8abfff" : "#9c988f"));
+    el("rect", {
+      x: 18, y: labelY - 11, width: 38, height: 15, rx: 2,
+      fill: "rgba(255,255,255,0.05)", stroke: tierColor, "stroke-opacity": 0.45, "stroke-width": 0.8
+    }, g);
+    const tierTxt = el("text", {
+      x: 37, y: labelY, "text-anchor": "middle", fill: tierColor,
+      "font-size": "10", "font-family": "var(--font-mono)", "font-weight": "700"
+    }, g);
+    tierTxt.textContent = s.tier;
+
+    const nameTxt = el("text", {
+      x: 64, y: labelY + 1, fill: "#d8d3c8",
+      "font-size": "14", "font-weight": "600", "letter-spacing": "0.02em"
+    }, g);
+    nameTxt.textContent = s.name;
+
+    const gradeTxt = el("text", {
+      x: 214, y: labelY + 1, "text-anchor": "end", fill: "#f0b94b",
+      "font-size": "12", "font-family": "var(--font-mono)", "font-weight": "700"
+    }, g);
+    gradeTxt.textContent = s.grade;
+
+    const cityTxt = el("text", {
+      x: 252, y: labelY + 1, "text-anchor": "end", fill: "#7a7770",
+      "font-size": "11"
+    }, g);
+    cityTxt.textContent = s.city;
+
+    // Ridgeline geometry
+    const geom = buildRidgePath(s, baseY, peakH);
+    const areaPath = el("path", { d: geom.dArea, fill: "url(#grad-high)" }, g);
+    const strokePath = el("path", { d: geom.dLine, fill: "none", stroke: "#58606a", "stroke-width": 1.8 }, g);
+
+    // Min / Max whisker ticks
+    el("line", { x1: geom.xMin, y1: baseY - 3, x2: geom.xMin, y2: baseY + 3, stroke: "rgba(255,255,255,0.28)", "stroke-width": 1 }, g);
+    el("line", { x1: geom.xMax, y1: baseY - 3, x2: geom.xMax, y2: baseY + 3, stroke: "rgba(255,255,255,0.28)", "stroke-width": 1 }, g);
+
+    // Median diamond marker
+    const medDot = el("polygon", {
+      points: `${geom.xMed},${baseY - 4} ${geom.xMed + 4},${baseY} ${geom.xMed},${baseY + 4} ${geom.xMed - 4},${baseY}`,
+      fill: "#a0a5ac"
+    }, g);
+
+    // Inline status tag next to ridgeline
+    const tagGroup = el("g", { opacity: 0 }, g);
+    const tagBg = el("rect", {
+      x: Math.min(SVG_W - 108, geom.rightBound + 6), y: baseY - 21,
+      width: 62, height: 18, rx: 3, fill: "rgba(13,15,16,0.9)", stroke: "#f0b94b", "stroke-width": 1
+    }, tagGroup);
+    const tagTxt = el("text", {
+      x: Math.min(SVG_W - 108, geom.rightBound + 6) + 31, y: baseY - 8.5,
+      "text-anchor": "middle", fill: "#f0b94b",
+      "font-size": "11", "font-family": "var(--font-mono)", "font-weight": "700"
+    }, tagGroup);
+
+    // Hover interaction
+    g.addEventListener("mouseenter", (e) => {
+      bgRect.setAttribute("fill", "rgba(240, 185, 75, 0.08)");
+      showTooltip(s, idx, e);
+    });
+    g.addEventListener("mousemove", (e) => moveTooltip(e));
+    g.addEventListener("mouseleave", () => {
+      bgRect.setAttribute("fill", idx % 2 === 0 ? "rgba(255,255,255,0.012)" : "transparent");
+      hideTooltip();
+    });
+
+    rowRefs.push({ s, g, bgRect, nameTxt, areaPath, strokePath, medDot, tagGroup, tagBg, tagTxt, baseY });
+  });
+
+  // ==================== 4. GOLDEN SCANLINE LAYER ====================
+  const scanLayer = el("g", { id: "scanLayer", style: "pointer-events: none;" }, svg);
+  const scanBeam = el("rect", {
+    x: 0, y: MARGIN.top - 12, width: 64, height: PLOT_H + 12,
+    fill: "url(#scanBeam)"
+  }, scanLayer);
+  const scanLine = el("line", {
+    x1: 0, y1: MARGIN.top - 14, x2: 0, y2: SVG_H - MARGIN.bottom,
+    stroke: "#f0b94b", "stroke-width": 2.4, filter: "url(#goldGlow)"
+  }, scanLayer);
+
+  // Floating HUD Pill at top of scanline
+  const hudGroup = el("g", { id: "scanHud" }, scanLayer);
+  const hudRect = el("rect", {
+    x: -116, y: 12, width: 232, height: 34, rx: 4,
+    fill: "#181510", stroke: "#f0b94b", "stroke-width": 1.5, filter: "url(#goldGlow)"
+  }, hudGroup);
+  const hudTriangle = el("polygon", {
+    points: "-7,46 7,46 0,53", fill: "#f0b94b"
+  }, hudGroup);
+  const hudText = el("text", {
+    x: 0, y: 33.5, "text-anchor": "middle", fill: "#f8d483",
+    "font-size": "13.5", "font-family": "var(--font-mono)", "font-weight": "700"
+  }, hudGroup);
+
+  // ==================== 5. TOOLTIP LOGIC ====================
+  const tooltip = document.getElementById("tooltip");
+  const chartWrap = document.getElementById("chartWrap");
+  let currentP = 1.5;
+
+  function showTooltip(s, idx, e) {
+    const res = classifySchool(s, currentP);
+    const col = STATUS_COLOR[res.status];
+    tooltip.innerHTML = `
+      <div class="tt-head">
+        <span class="tt-name">${s.name}</span>
+        <span class="tt-tag" style="background:${col}24; color:${col}; border:1px solid ${col}66;">${res.label} · ${res.prob}%</span>
+      </div>
+      <div class="tt-grid">
+        <span>院校层次 <b>${s.tier}</b></span>
+        <span>学科评估 <b>${s.grade}</b></span>
+        <span>保研率 <b>${s.baoyan}%</b></span>
+        <span>所在城市 <b>${s.city}</b></span>
+        <span>四年最高 <b>Top ${s.min.toFixed(2)}%</b></span>
+        <span>四年最低 <b>Top ${s.max.toFixed(2)}%</b></span>
+      </div>
+      <div class="tt-note">◆ ${s.risk}</div>
+    `;
+    tooltip.classList.add("visible");
+    moveTooltip(e);
+  }
+
+  function moveTooltip(e) {
+    const rect = chartWrap.getBoundingClientRect();
+    const scaleX = chartWrap.offsetWidth / rect.width;
+    const scaleY = chartWrap.offsetHeight / rect.height;
+    let x = (e.clientX - rect.left) * scaleX + 18;
+    let y = (e.clientY - rect.top) * scaleY - 30;
+    if (x + 280 > chartWrap.offsetWidth) x -= 300;
+    if (y + 165 > chartWrap.offsetHeight) y = chartWrap.offsetHeight - 175;
+    if (y < 10) y = 10;
+    tooltip.style.left = `${x}px`;
+    tooltip.style.top = `${y}px`;
+  }
+
+  function hideTooltip() {
+    tooltip.classList.remove("visible");
+  }
+
+  // ==================== 6. RENDER STATE FOR PERCENTILE p ====================
+  const reachList = document.getElementById("reachList");
+  const matchList = document.getElementById("matchList");
+  const safetyList = document.getElementById("safetyList");
+  const quoteKicker = document.getElementById("quoteKicker");
+  const quoteScore = document.getElementById("quoteScore");
+  const quoteText = document.getElementById("quoteText");
+  const portfolioCount = document.getElementById("portfolioCount");
+  const statCoverage = document.getElementById("statCoverage");
+  const statBaoyan = document.getElementById("statBaoyan");
+  const statRisk = document.getElementById("statRisk");
+  const rankSlider = document.getElementById("rankSlider");
+
+  let lastPortfolioKey = "";
+
+  function renderAt(p, forceCards = false, customQuote = null) {
+    currentP = p;
+    const x = pToX(p);
+    const estScore = estimateScore(p);
+
+    // Move scanline & HUD
+    scanLine.setAttribute("x1", x);
+    scanLine.setAttribute("x2", x);
+    scanBeam.setAttribute("x", x - 32);
+
+    const hudX = Math.max(MARGIN.left + 116, Math.min(SVG_W - 126, x));
+    hudGroup.setAttribute("transform", `translate(${hudX}, 0)`);
+    hudText.textContent = `Top ${p < 1 ? p.toFixed(2) : p.toFixed(1)}%  ≈ 约 ${estScore} 分`;
+
+    // Update each ridgeline color
+    const buckets = { reach: [], match: [], safety: [] };
+    rowRefs.forEach(ref => {
+      const res = classifySchool(ref.s, p);
+      const col = STATUS_COLOR[res.status];
+      const active = res.status === "reach" || res.status === "match" || res.status === "safety";
+
+      ref.areaPath.setAttribute("fill", `url(#grad-${res.status})`);
+      ref.strokePath.setAttribute("stroke", col);
+      ref.strokePath.setAttribute("stroke-width", active ? "2.4" : "1.2");
+      ref.strokePath.setAttribute("stroke-opacity", active ? "1" : "0.45");
+      ref.medDot.setAttribute("fill", active ? col : "#5d6269");
+      ref.nameTxt.setAttribute("fill", active ? "#f5f0e6" : "#7e7b74");
+      ref.nameTxt.setAttribute("font-weight", active ? "700" : "500");
+
+      if (active) {
+        ref.tagGroup.setAttribute("opacity", "1");
+        ref.tagBg.setAttribute("stroke", col);
+        ref.tagTxt.setAttribute("fill", col);
+        ref.tagTxt.textContent = `${res.label} ${res.prob}%`;
+        buckets[res.status].push({ ...ref.s, prob: res.prob });
+      } else {
+        ref.tagGroup.setAttribute("opacity", "0");
+      }
+    });
+
+    // Update Header / Quote telemetry
+    quoteKicker.textContent = `SCAN TARGET · TOP ${p < 1 ? p.toFixed(2) : p.toFixed(1)}%`;
+    quoteScore.textContent = `全省 Top ${p < 1 ? p.toFixed(2) : p.toFixed(1)}% ≈ 约 ${estScore} 分`;
+
+    if (customQuote) {
+      quoteText.textContent = customQuote;
+      quoteText.classList.remove("flash");
+      void quoteText.offsetWidth;
+      quoteText.classList.add("flash");
+    } else {
+      // Dynamic short quote when manually scrubbing
+      let dynQuote = "中坚梯队：冲稳保均衡窗口";
+      if (p <= 0.75) dynQuote = "前 0.5%：华五航邮巅峰博弈";
+      else if (p <= 2.1) dynQuote = "前 1.5%：两电一邮黄金带";
+      else if (p <= 4.6) dynQuote = "前 3.5%：强211与硬核双非交锋";
+      else dynQuote = "前 6.5%：通信特色校保底捡漏";
+      if (quoteText.textContent !== dynQuote) quoteText.textContent = dynQuote;
+    }
+
+    // Re-render right-hand cards only when matched set or stop changes (prevents jitter)
+    const key = [
+      buckets.reach.map(x => x.name).join(","),
+      buckets.match.map(x => x.name).join(","),
+      buckets.safety.map(x => x.name).join(",")
+    ].join("|");
+
+    if (forceCards || key !== lastPortfolioKey) {
+      lastPortfolioKey = key;
+      renderBucket(reachList, buckets.reach.slice(0, 3), "当前位次暂无推荐冲刺校");
+      renderBucket(matchList, buckets.match.slice(0, 3), "当前位次暂无核心稳妥校");
+      renderBucket(safetyList, buckets.safety.slice(0, 3), "当前位次可向下拓宽保底池");
+
+      const allHit = [...buckets.reach, ...buckets.match, ...buckets.safety];
+      portfolioCount.textContent = `命中 ${allHit.length} 所代表院校`;
+      statCoverage.textContent = `${allHit.length} 校`;
+      const avgBy = allHit.length ? (allHit.reduce((a, b) => a + b.baoyan, 0) / allHit.length).toFixed(1) : "0.0";
+      statBaoyan.textContent = `${avgBy}%`;
+      const riskCnt = allHit.filter(x => x.warn).length;
+      statRisk.textContent = riskCnt ? `${riskCnt} 校波动` : "全线稳健";
+      statRisk.style.color = riskCnt ? "#f39a7d" : "#4ee0b0";
+    }
+  }
+
+  function renderBucket(container, items, emptyMsg) {
+    if (!items.length) {
+      container.innerHTML = `<div class="empty-slot">${emptyMsg}</div>`;
+      return;
+    }
+    container.innerHTML = items.map((s, i) => `
+      <div class="school-card" style="animation-delay:${i * 45}ms">
+        <div class="card-left">
+          <div class="card-title-row">
+            <span class="card-name">${s.name}</span>
+            <span class="mini-badge ${tierClass(s.tier)}">${s.tier}</span>
+            <span class="grade-pill">${s.grade}</span>
+          </div>
+          <div class="card-meta">
+            <span>${s.city} · 保研 ${s.baoyan}%</span>
+            <span class="card-risk ${s.warn ? 'warn' : ''}">${s.warn ? '⚠ 大小年波动大' : s.risk.split(' · ')[0]}</span>
+          </div>
+        </div>
+        <div class="card-right">
+          <span class="prob-val">${s.prob}%</span>
+          <span class="prob-lbl">预估录取</span>
+        </div>
+      </div>
+    `).join("");
+  }
+
+  // ==================== 7. 120 BPM AUTO-DEMO & CONTROLS ====================
+  const bpmDot = document.getElementById("bpmDot");
+  const bpmText = document.getElementById("bpmText");
+  const bpmBars = Array.from(document.querySelectorAll("#bpmBars .bpm-bar"));
+  const playBtn = document.getElementById("playBtn");
+  const stopPills = Array.from(document.querySelectorAll(".stop-pill"));
+
+  let isPlaying = true;
+  let stopIdx = 1; // Start at Top 1.5%
+  let beatCount = 0; // 0..7 per stop (8 beats = 4s at 120 BPM)
+  let animFrameId = null;
+  let beatTimer = null;
+
+  function highlightStopPill(idx) {
+    stopPills.forEach((btn, i) => btn.classList.toggle("active", i === idx));
+  }
+
+  function glideToStop(idx, durationMs = 720) {
+    stopIdx = idx;
+    highlightStopPill(idx);
+    const target = STOPS[idx];
+    const startP = currentP;
+    const startLog = Math.log10(startP);
+    const endLog = Math.log10(target.p);
+    const t0 = performance.now();
+
+    if (animFrameId) cancelAnimationFrame(animFrameId);
+    function step(now) {
+      const raw = Math.min(1, (now - t0) / durationMs);
+      // Cubic ease-out
+      const ease = 1 - Math.pow(1 - raw, 3);
+      const curLog = startLog + (endLog - startLog) * ease;
+      const pVal = Math.pow(10, curLog);
+      rankSlider.value = pToSlider(pVal);
+      if (raw < 1) {
+        renderAt(pVal, false, null);
+        animFrameId = requestAnimationFrame(step);
+      } else {
+        renderAt(target.p, true, target.quote);
+      }
+    }
+    animFrameId = requestAnimationFrame(step);
+  }
+
+  function onBeat() {
+    beatCount = (beatCount + 1) % 8;
+    // Visual beat pulse
+    bpmDot.classList.add("pulse");
+    setTimeout(() => bpmDot.classList.remove("pulse"), 130);
+    bpmText.textContent = `120 BPM · BEAT ${beatCount + 1}/8`;
+    bpmBars.forEach((bar, i) => bar.classList.toggle("active", i === (beatCount % 4)));
+
+    if (beatCount === 0) {
+      const nextIdx = (stopIdx + 1) % STOPS.length;
+      glideToStop(nextIdx, 760);
+    }
+  }
+
+  function startDemo() {
+    if (beatTimer) clearInterval(beatTimer);
+    isPlaying = true;
+    playBtn.textContent = "⏸ 暂停节拍 (Space)";
+    playBtn.classList.remove("paused");
+    beatTimer = setInterval(onBeat, 500); // 120 BPM = 500ms/beat
+  }
+
+  function pauseDemo() {
+    if (beatTimer) clearInterval(beatTimer);
+    beatTimer = null;
+    isPlaying = false;
+    playBtn.textContent = "▶ 继续节拍 (Space)";
+    playBtn.classList.add("paused");
+  }
+
+  playBtn.addEventListener("click", () => {
+    if (isPlaying) pauseDemo();
+    else startDemo();
+  });
+
+  rankSlider.addEventListener("input", () => {
+    if (isPlaying) pauseDemo();
+    if (animFrameId) cancelAnimationFrame(animFrameId);
+    const pVal = sliderToP(Number(rankSlider.value));
+    stopPills.forEach(b => b.classList.remove("active"));
+    renderAt(pVal, false, null);
+  });
+
+  stopPills.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.dataset.idx);
+      beatCount = 1;
+      glideToStop(idx, 520);
+    });
+  });
+
+  window.addEventListener("keydown", (e) => {
+    if (e.code === "Space") {
+      e.preventDefault();
+      if (isPlaying) pauseDemo();
+      else startDemo();
+    } else if (e.code === "ArrowRight") {
+      beatCount = 1;
+      glideToStop((stopIdx + 1) % STOPS.length, 460);
+    } else if (e.code === "ArrowLeft") {
+      beatCount = 1;
+      glideToStop((stopIdx - 1 + STOPS.length) % STOPS.length, 460);
+    }
+  });
+
+  // ==================== 8. RESPONSIVE 1920x1080 SCALING ====================
+  const stage = document.getElementById("stage");
+  function fitStage() {
+    const scale = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    stage.style.transform = `scale(${scale})`;
+  }
+  window.addEventListener("resize", fitStage);
+  fitStage();
+
+  // ==================== 9. INIT (Supports ?stop=1&static=1 for clean capture) ====================
+  const params = new URLSearchParams(window.location.search);
+  const initStop = params.has("stop") ? Math.max(0, Math.min(STOPS.length - 1, Number(params.get("stop")))) : 1;
+  const isStatic = params.get("static") === "1";
+
+  stopIdx = initStop;
+  highlightStopPill(initStop);
+  rankSlider.value = pToSlider(STOPS[initStop].p);
+  renderAt(STOPS[initStop].p, true, STOPS[initStop].quote);
+
+  if (!isStatic) {
+    startDemo();
+  } else {
+    pauseDemo();
+    bpmBars[0].classList.add("active");
+    bpmText.textContent = "120 BPM · STOP ②/4";
+  }
+})();
+</script>
+</body>
+</html>

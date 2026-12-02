@@ -9,13 +9,13 @@
       "MIT 麻省理工学院 (美)",
       "Brown 布朗大学 (美)",
       "Peking University 北京大学 (中)",
+      "EPFL 洛桑联邦理工 (瑞士)",
       "Purdue 普渡大学 (美)",
       "Imperial 帝国理工学院 (英)",
-      "Tsinghua 清华大学 (中)",
-      "Georgia Tech 佐治亚理工学院 (美)"
+      "Tsinghua 清华大学 (中)"
     ],
     "industry_giants": [
-      "Moscow Probability School 莫斯科概率与控制学派 (俄)",
+      "Moscow School 莫斯科概率学派 (俄)",
       "SFI 圣塔菲复杂系统研究所 (美)",
       "Bell Labs 贝尔实验室信息与运筹组 (美)",
       "RAND 兰德公司 (美)",
@@ -85,7 +85,7 @@
     "narrative_plus": "如果纯数学构筑了理性的公理殿堂，应用数学便是将抽象方程转化为工程力量的精密桥梁。从线性规划、最优控制与卡尔曼滤波，到混沌理论、快速傅里叶变换与复杂网络，它为航空导航、金融风控、芯片仿真与全球供应链调度提供了最底层的数学引擎。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 2016–2025 · applied-math (elite-journals-top10%, n=3188)；专题检索 numerical analysis / stochastic optimization / complex systems，可识别署名 414/750 篇；基础样本权重 50%",
+      "method": "OpenAlex 2016–2025 · applied-math (elite-journals-top10%, n=3188)；专题检索 numerical analysis / stochastic optimization / complex systems，可识别署名 416/747 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -104,14 +104,14 @@
       "全球超大规模云与智算巨头"
     ],
     "science_hubs": [
-      "UC Berkeley 加州大学伯克利分校 (美)",
+      "Tsinghua 清华大学 (中)",
+      "Melbourne 墨尔本大学 (澳)",
       "UESTC 电子科技大学 (中)",
-      "MIT 麻省理工学院 (美)",
-      "BUPT 北京邮电大学 (中)",
-      "Georgia Tech 佐治亚理工学院 (美)",
-      "Stanford 斯坦福大学 (美)",
+      "HUST 华中科技大学 (中)",
       "Xidian University 西安电子科技大学 (中)",
-      "HUST 华中科技大学 (中)"
+      "NJUPT 南京邮电大学 (中)",
+      "NTU 南洋理工大学 (新)",
+      "BUPT 北京邮电大学 (中)"
     ],
     "industry_giants": [
       "Amazon AWS 亚马逊云 (美)",
@@ -184,7 +184,7 @@
     "narrative_plus": "将分布于全球的千万台服务器抽象为按需取用的弹性“数字电网”，云计算彻底改写了人类获取算力与存储的经济模式。从虚拟化、容器编排 Kubernetes 到全液冷万卡 AI 智算中心，超大规模数据中心已成为人工智能时代最核心的新型基础设施。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · cloud-computing (V5-T2(GlobalTop1%+>50), n=7577)；专题检索 cloud computing / data center，可识别署名 202/499 篇；基础样本权重 50%",
+      "method": "OpenAlex 1995-2015 领域题名基线（n=2894，作者机构分组）；实际主题式 \"cloud computing\" OR \"grid computing\" OR \"data center\" OR \"data centre\"；专题检索 cloud computing / data center，可识别署名 201/499 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -203,14 +203,14 @@
       "射频前端与相控阵雷达巨头"
     ],
     "science_hubs": [
-      "Tsinghua 清华大学 (中)",
-      "Stanford 斯坦福大学 (美)",
-      "BIT 北京理工大学 (中)",
-      "NJUST 南京理工大学 (中)",
-      "MIT 麻省理工学院 (美)",
-      "UCLA 加州大学洛杉矶 (美)",
       "Xidian University 西安电子科技大学 (中)",
-      "Zhejiang University 浙江大学 (中)"
+      "NUDT 国防科技大学 (中)",
+      "NJUST 南京理工大学 (中)",
+      "BIT 北京理工大学 (中)",
+      "UESTC 电子科技大学 (中)",
+      "Waterloo 滑铁卢大学 (加)",
+      "NUAA 南京航空航天大学 (中)",
+      "HIT 哈尔滨工业大学 (中)"
     ],
     "industry_giants": [
       "RTX 雷神 (美)",
@@ -283,7 +283,7 @@
     "narrative_plus": "驾驭从兆赫到太赫兹的电磁频谱，射频微波与雷达工程赋予人类穿透云雾、黑夜与万里空间的“千里眼”。从氮化镓功放、FBAR 滤波器到全数字有源相控阵 AESA 与 4D 成像毫米波雷达，它既是空天探测与国防预警的神经核心，也是无线通信与自动驾驶不可或缺的射频底座。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · rf-radar (V5-T2(GlobalTop1%+>80), n=33818)；专题检索 radio frequency circuits / radar signal processing，可识别署名 87/136 篇；基础样本权重 50%",
+      "method": "OpenAlex 1980-2015 领域题名基线（n=636，作者机构分组）；实际主题式 \"radar signal processing\" OR \"phased array radar\" OR \"microwave circuit\" OR \"radio frequency circuit\" OR \"synthetic aperture radar\"；专题检索 radio frequency circuits / radar signal processing，可识别署名 87/133 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -302,13 +302,13 @@
       "全球矿业巨头与智能矿机"
     ],
     "science_hubs": [
-      "CUP Beijing 中国石油大学 (北京) (中)",
       "CSU 中南大学 (中)",
       "CUMT 中国矿业大学 (中)",
-      "Mines 科罗拉多矿业学院 (美)",
-      "RIPED 中石油勘探开发研究院 (中)",
+      "HZDR 德累斯顿－罗森多夫亥姆霍兹中心 (德)",
       "McGill 麦吉尔大学 (加)",
-      "RWTH 亚琛工业大学 (德)",
+      "Northeastern University 东北大学 (中)",
+      "CUG Beijing 中国地质大学 (北京) (中)",
+      "Jilin University 吉林大学 (中)",
       "KUST 昆明理工大学 (中)"
     ],
     "industry_giants": [
@@ -382,7 +382,7 @@
     "narrative_plus": "现代工业大厦的每一吨铜、铁、锂、镍与煤炭，都源自深入地壳的现代采矿与选矿工程。从 400 吨级无人驾驶矿卡、深井高温支护、盐湖直接提锂到 AI 隐伏找矿与 5G 无人井工开采，矿业工程正以极致自动化与绿色闭环技术保障全球能源转型与制造命脉。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · mining-geo (V5-T2(GlobalTop1%+>50), n=304)；专题检索 mining engineering / mineral processing，可识别署名 138/297 篇；基础样本权重 50%",
+      "method": "按本领域专题样本计分；专题检索 mining engineering / mineral processing / froth flotation / ore processing / rock mass mining / mineral exploration，可识别署名 464/888 篇；基础样本权重 0%",
       "ranks": [
         1,
         2,
@@ -481,7 +481,7 @@
     "narrative_plus": "将星载原子钟与全谱段光学/雷达载荷送入轨道，卫星导航与空间遥感为人类构建了厘米级精度的全球时空基准。从 GPS、北斗三号、伽利略四大星座的协同授时，到每日覆盖地球的高分遥感与干涉合成孔径雷达，空天信息正深刻赋能交通导航、灾害预警与数字地球。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · gnss-remote-sensing (V5-T2(GlobalTop1%+>50), n=8249)；专题检索 satellite navigation / satellite remote sensing，可识别署名 305/495 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · gnss-remote-sensing (V5-T2(GlobalTop1%+>50), n=8249)；专题检索 satellite navigation / satellite remote sensing，可识别署名 302/490 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -502,12 +502,12 @@
     "science_hubs": [
       "CUP Beijing 中国石油大学 (北京) (中)",
       "CUP East China 中国石油大学 (华东) (中)",
-      "UT Austin 德州大学奥斯汀 (美)",
       "SWPU 西南石油大学 (中)",
-      "University of Calgary 卡尔加里大学 (加)",
+      "UT Austin 德州大学奥斯汀 (美)",
       "CUG 中国地质大学 (中)",
-      "Texas A&M 德州农工大学 (美)",
-      "NTNU 挪威科技大学 (挪)"
+      "CUG Beijing 中国地质大学 (北京) (中)",
+      "Yangtze 长江大学 (中)",
+      "RIPED 中石油勘探开发研究院 (中)"
     ],
     "industry_giants": [
       "Saudi Aramco 沙特阿美 (沙)",
@@ -580,7 +580,7 @@
     "narrative_plus": "尽管新能源浪潮奔涌，油气仍是当今世界体量最庞大的能源与化工基座。从三维地震透视、3000 米级超深水钻井、水平井多段压裂引爆的页岩革命，到大型 LNG 液化与万米超深井工程，现代油气勘探开发代表了人类挑战地下高温高压与深海风浪的极限工程力。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 2016–2025 · oil-gas (elite-journals-top10%, n=2446)；专题检索 petroleum engineering / offshore drilling，可识别署名 73/151 篇；基础样本权重 50%",
+      "method": "OpenAlex 2016–2025 · oil-gas (elite-journals-top10%, n=2446)；专题检索 petroleum engineering / offshore drilling / reservoir engineering / petroleum reservoir / offshore oil / drilling fluid，可识别署名 408/752 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -605,8 +605,8 @@
       "HIT 哈尔滨工业大学 (中)",
       "NWPU 西北工业大学 (中)",
       "NIMS 日本物质材料研究机构 (日)",
-      "MPI-SusMat 马普可持续材料所 (德)",
-      "AIST 日本产业技术综合研究所 (日)"
+      "AIST 日本产业技术综合研究所 (日)",
+      "CSU 中南大学 (中)"
     ],
     "industry_giants": [
       "Corning 康宁 (美)",
@@ -679,7 +679,7 @@
     "narrative_plus": "与金属、高分子并列材料学三大支柱，先进陶瓷与特种玻璃凭借超高耐温、极限绝缘、超低热膨胀与光学通透，牢牢卡住高端工业的咽喉。从 EUV 光刻超低膨胀镜坯、航发 CMC 叶片、MLCC 陶瓷电容到 AI 芯片玻璃基板与全固态电池电解质，无机非金属材料决定着前沿装备的极限性能。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 2016–2025 · ceramics-glass (elite-journals-top10%, n=5785)；专题检索 advanced ceramics / specialty glass / glass ceramics / silicon nitride ceramics，可识别署名 166/303 篇；基础样本权重 50%",
+      "method": "OpenAlex 2016–2025 · ceramics-glass (elite-journals-top10%, n=5785)；专题检索 advanced ceramics / specialty glass / glass ceramics / silicon nitride ceramics，可识别署名 158/293 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -778,7 +778,7 @@
     "narrative_plus": "将混沌莫测的大气环流、海洋热量输运与辐射平衡转化为可计算的流体力学方程，大气与气候科学赋予人类推演行星未来的科学望远镜。从 ENIAC 首次数值预报、基林曲线监测到卫星资料同化与 AI 气象大模型，极端灾害预警与百年气候归因正迈向公里级精细尺度。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · climate-meteorology (T1(Elite+Top10%+>50), n=3781)；专题检索 climate change / weather forecasting，可识别署名 268/498 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · climate-meteorology (T1(Elite+Top10%+>50), n=3781)；专题检索 climate change / weather forecasting，可识别署名 267/494 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -798,13 +798,13 @@
     ],
     "science_hubs": [
       "Caltech 加州理工学院 (美)",
-      "USGS 美国地质调查局 (美)",
       "Stanford 斯坦福大学 (美)",
       "UTokyo 东京大学 (日)",
       "INGV 意大利国家地球物理与火山学研究所 (意)",
-      "SIO 斯克里普斯海洋所 (美)",
       "UCSD 加州大学圣迭戈 (美)",
-      "Australian National University 澳大利亚国立大学 (澳)"
+      "Australian National University 澳大利亚国立大学 (澳)",
+      "ETH 苏黎世联邦理工 (瑞士)",
+      "Carnegie Science 卡内基科学研究所 (美)"
     ],
     "industry_giants": [
       "USGS 美国地质调查局 (美)",
@@ -877,7 +877,7 @@
     "narrative_plus": "脚下厚达六千余公里的固体地球，隐藏着板块漂移、火山喷发、地震孕育与矿产成因的深层密码。从海底扩张与板块构造大统一，到科拉万米超深钻、地球深部地震层析成像、InSAR 毫米形变监测与秒级地震预警网，现代地质与地震学正不断照亮地球内部的未知深渊。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · geology-seismology (T1(Elite+Top10%+>50), n=4797)；专题检索 seismology / earth interior，可识别署名 156/216 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · geology-seismology (T1(Elite+Top10%+>50), n=4797)；专题检索 seismology / earth interior，可识别署名 155/215 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -901,14 +901,14 @@
       "Utrecht University 乌得勒支大学 (荷)",
       "UW 华盛顿大学 (美)",
       "ETH 苏黎世联邦理工 (瑞士)",
-      "BAS 英国南极调查局 (英)",
       "Hunan University 湖南大学 (中)",
-      "CU Boulder 科罗拉多大学博尔德 (美)"
+      "CU Boulder 科罗拉多大学博尔德 (美)",
+      "HIT 哈尔滨工业大学 (中)"
     ],
     "industry_giants": [
       "BAS 英国南极调查局 (英)",
       "NSF USAP 美国国家科学基金会南极计划 (美)",
-      "Rosatom Icebreakers 俄罗斯核动力破冰船队 (苏/俄)",
+      "Rosatom 俄核动力破冰船队 (苏/俄)",
       "Xuelong 2 中国雪龙2号极地科考船 (中)",
       "Deltares 荷兰水文水利研究院 (荷)",
       "IDE 以色列海水淡化 (以)",
@@ -976,7 +976,7 @@
     "narrative_plus": "南北极冰盖封存着地球百万年气候演化的“时间胶囊”，也是撬动全球海平面与大洋环流的敏感开关；而跨流域调水、反渗透海水淡化与流域数字孪生，则是人类应对水资源时空失衡的工程防线。极地冰冻圈观测与现代水文水利工程，共同守护着蓝色星球最脆弱的淡水与气候命脉。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · polar-science (T1(Elite+Top10%+>50), n=889) + water-resources (V5-T2(GlobalTop1%+>50), n=9044)；各主题按最高机构计数归一化后等权平均；专题检索 polar science / water resources，可识别署名 113/288 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · polar-science (T1(Elite+Top10%+>50), n=889) + water-resources (V5-T2(GlobalTop1%+>50), n=9044)；各主题按最高机构计数归一化后等权平均；专题检索 polar science / water resources，可识别署名 111/285 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -995,14 +995,14 @@
       "全球种业与农业生物巨头"
     ],
     "science_hubs": [
-      "CAU 中国农业大学 (中)",
       "Wageningen 瓦赫宁根大学 (荷)",
-      "CSIRO 澳大利亚联邦科工组织 (澳)",
       "CAAS 中国农业科学院 (中)",
-      "UBA 布宜诺斯艾利斯大学 (阿)",
       "SLU 瑞典农业科学大学 (瑞典)",
       "UWA 西澳大学 (澳)",
-      "University of Guelph 圭尔夫大学 (加)"
+      "University of Guelph 圭尔夫大学 (加)",
+      "Iowa State University 爱荷华州立大学 (美)",
+      "Cornell 康奈尔大学 (美)",
+      "Florida 佛罗里达大学 (美)"
     ],
     "industry_giants": [
       "Syngenta 先正达 (中/瑞士)",
@@ -1075,7 +1075,7 @@
     "narrative_plus": "在有限耕地与气候波动间稳定养活八十亿人口，是现代作物育种最沉静而宏大的史诗。从博洛格半矮秆小麦“绿色革命”、袁隆平杂交水稻，到全基因组选择、快速育种与 CRISPR 精准基因编辑，人类四次抬升作物光合转化与单产极限，正以智能设计育种锻造新一代抗旱耐盐碱良种。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · crop-science (T1(Elite+Top10%+>50), n=891)；专题检索 plant breeding / crop science，可识别署名 118/286 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · crop-science (T1(Elite+Top10%+>50), n=891)；专题检索 plant breeding / crop science，可识别署名 115/281 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1096,12 +1096,12 @@
     "science_hubs": [
       "Wageningen 瓦赫宁根大学 (荷)",
       "Florida 佛罗里达大学 (美)",
-      "SCAU 华南农业大学 (中)",
       "Purdue 普渡大学 (美)",
-      "Sydney 悉尼大学 (澳)",
-      "CAU 中国农业大学 (中)",
       "University of Bonn 波恩大学 (德)",
-      "University of Guelph 圭尔夫大学 (加)"
+      "CAU 中国农业大学 (中)",
+      "University of Guelph 圭尔夫大学 (加)",
+      "PoliTO 都灵理工大学 (意)",
+      "CNR 意大利国家研究委员会 (意)"
     ],
     "industry_giants": [
       "John Deere 约翰迪尔 (美)",
@@ -1174,7 +1174,7 @@
     "narrative_plus": "当厘米级卫星导航、机器视觉、精准滴灌与无人驾驶重型农机开进万顷良田，农业正从“看天吃饭”蜕变为高度数字化的精密流程工业。从荷兰高产玻璃温室、以色列滴灌，到北美无人驾驶拖拉机与覆盖全球的植保无人机集群，精准农业以更少水肥农药产出更高效率的粮食供给。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · precision-agri (T1(Elite+Top10%+>50), n=112)；专题检索 precision agriculture / agricultural robotics，可识别署名 114/281 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · precision-agri (T1(Elite+Top10%+>50), n=112)；专题检索 precision agriculture / agricultural robotics，可识别署名 112/279 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1197,8 +1197,8 @@
       "USDA-ARS 美国农业研究局 (美)",
       "Wageningen 瓦赫宁根大学 (荷)",
       "Stirling 斯特灵大学 (英)",
-      "OUC 中国海洋大学 (中)",
       "Cornell 康奈尔大学 (美)",
+      "OUC 中国海洋大学 (中)",
       "CAU 中国农业大学 (中)",
       "Texas A&M 德州农工大学 (美)"
     ],
@@ -1273,7 +1273,7 @@
     "narrative_plus": "现代畜牧与水产养殖为人类提供了最核心的优质动物蛋白来源。从动物冷冻精液与全基因组育种、克隆与抗病基因编辑，到机器人挤奶牧场、AI 智慧猪舍，以及挪威与中国领衔的深远海智能网箱与十万吨级养殖工船，动物科学与养殖工程正迈向高福利、低排放与海洋牧场新纪元。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · livestock-animal (V5-T2(GlobalTop1%+>50), n=10493) + aquaculture (T1(Elite+Top10%+>50), n=3273)；各主题按最高机构计数归一化后等权平均；专题检索 animal breeding / aquaculture，可识别署名 161/340 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · livestock-animal (V5-T2(GlobalTop1%+>50), n=10493) + aquaculture (T1(Elite+Top10%+>50), n=3273)；各主题按最高机构计数归一化后等权平均；专题检索 animal breeding / aquaculture，可识别署名 160/338 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1293,13 +1293,13 @@
     ],
     "science_hubs": [
       "Jiangnan University 江南大学 (中)",
-      "Jiangsu University 江苏大学 (中)",
-      "CAAS 中国农业科学院 (中)",
       "CAU 中国农业大学 (中)",
+      "CAAS 中国农业科学院 (中)",
+      "Jiangsu University 江苏大学 (中)",
       "UMass Amherst 马萨诸塞大学阿默斯特 (美)",
       "SCUT 华南理工大学 (中)",
       "BTBU 北京工商大学 (中)",
-      "NAU 南京农业大学 (中)"
+      "NEAU 东北农业大学 (中)"
     ],
     "industry_giants": [
       "Nestlé 雀巢 (瑞士)",
@@ -1372,7 +1372,7 @@
     "narrative_plus": "从田间牧场到餐桌的“最后一公里”，由食品工程、微生物发酵与冷链保鲜科技牢牢托底。从无菌灌装、HACCP 食安体系、工业酶制剂与非热杀菌，到精密发酵乳蛋白、二氧化碳人工合成淀粉与细胞培养肉，食品科学正打破传统农业边界，探索面向百亿人口的未来食物工厂。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · food-science (T1(Elite+Top10%+>50), n=4898)；专题检索 food engineering / food biotechnology，可识别署名 89/204 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · food-science (T1(Elite+Top10%+>50), n=4898)；专题检索 food engineering / food biotechnology / food processing / food preservation / food fermentation / food drying，可识别署名 484/1032 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,

@@ -1,0 +1,188 @@
+{
+  "source_committees": "https://github.com/unitedstates/congress-legislators/blob/main/committee-membership-current.yaml",
+  "source_leadership": "https://www.house.gov/leadership",
+  "a_class": {
+    "HSAP": "House Appropriations",
+    "HSWM": "House Ways and Means",
+    "HSRU": "House Rules",
+    "HSIF": "House Energy and Commerce",
+    "SSAP": "Senate Appropriations",
+    "SSFI": "Senate Finance",
+    "SSRA": "Senate Rules and Administration"
+  },
+  "caucuses": [
+    {
+      "caucus_id": "cbc",
+      "congress": 119,
+      "gavel_people": 1,
+      "roster_matched": 60,
+      "holders": [
+        {
+          "bioguide": "J000294",
+          "name": "Hakeem S. Jeffries",
+          "seats": [
+            "House Democratic Leader"
+          ]
+        }
+      ],
+      "note": "只有第 119 届名册，所以只对上现任委员会快照，不回推第 114–118 届。"
+    },
+    {
+      "caucus_id": "ndc",
+      "congress": 119,
+      "gavel_people": 1,
+      "roster_matched": 114,
+      "holders": [
+        {
+          "bioguide": "A000371",
+          "name": "Pete Aguilar",
+          "seats": [
+            "House Democratic Caucus Chair"
+          ]
+        }
+      ],
+      "note": "只有第 119 届名册，所以只对上现任委员会快照，不回推第 114–118 届。"
+    },
+    {
+      "caucus_id": "psc",
+      "congress": 119,
+      "gavel_people": 0,
+      "roster_matched": 43,
+      "holders": [],
+      "note": "只有第 119 届名册，所以只对上现任委员会快照，不回推第 114–118 届。"
+    },
+    {
+      "caucus_id": "equality",
+      "congress": 119,
+      "gavel_people": 4,
+      "roster_matched": 188,
+      "holders": [
+        {
+          "bioguide": "M000312",
+          "name": "James P. McGovern",
+          "seats": [
+            "House Rules: Ranking Member"
+          ]
+        },
+        {
+          "bioguide": "A000371",
+          "name": "Pete Aguilar",
+          "seats": [
+            "House Democratic Caucus Chair"
+          ]
+        },
+        {
+          "bioguide": "D000216",
+          "name": "Rosa L. DeLauro",
+          "seats": [
+            "House Appropriations: Ranking Member"
+          ]
+        },
+        {
+          "bioguide": "P000034",
+          "name": "Frank Pallone, Jr.",
+          "seats": [
+            "House Energy and Commerce: Ranking Member"
+          ]
+        }
+      ],
+      "note": "只有第 119 届名册，所以只对上现任委员会快照，不回推第 114–118 届。"
+    },
+    {
+      "caucus_id": "labor",
+      "congress": 119,
+      "gavel_people": 2,
+      "roster_matched": 124,
+      "holders": [
+        {
+          "bioguide": "D000216",
+          "name": "Rosa L. DeLauro",
+          "seats": [
+            "House Appropriations: Ranking Member"
+          ]
+        },
+        {
+          "bioguide": "M000312",
+          "name": "James P. McGovern",
+          "seats": [
+            "House Rules: Ranking Member"
+          ]
+        }
+      ],
+      "note": "只有第 119 届名册，所以只对上现任委员会快照，不回推第 114–118 届。"
+    },
+    {
+      "caucus_id": "rsc",
+      "congress": 119,
+      "gavel_people": 8,
+      "roster_matched": 173,
+      "holders": [
+        {
+          "bioguide": "C001053",
+          "name": "Tom Cole",
+          "seats": [
+            "House Appropriations: Chair"
+          ]
+        },
+        {
+          "bioguide": "E000294",
+          "name": "Tom Emmer",
+          "seats": [
+            "House Majority Whip"
+          ]
+        },
+        {
+          "bioguide": "F000450",
+          "name": "Virginia Foxx",
+          "seats": [
+            "House Rules: Chair"
+          ]
+        },
+        {
+          "bioguide": "G000558",
+          "name": "Brett Guthrie",
+          "seats": [
+            "House Energy and Commerce: Chair"
+          ]
+        },
+        {
+          "bioguide": "J000299",
+          "name": "Mike Johnson",
+          "seats": [
+            "Speaker"
+          ]
+        },
+        {
+          "bioguide": "M001136",
+          "name": "Lisa C. McClain",
+          "seats": [
+            "House Republican Conference Chair"
+          ]
+        },
+        {
+          "bioguide": "S001176",
+          "name": "Steve Scalise",
+          "seats": [
+            "House Majority Leader"
+          ]
+        },
+        {
+          "bioguide": "S001195",
+          "name": "Jason Smith",
+          "seats": [
+            "House Ways and Means: Chair"
+          ]
+        }
+      ],
+      "note": "只有第 119 届名册，所以只对上现任委员会快照，不回推第 114–118 届。"
+    },
+    {
+      "caucus_id": "hfc",
+      "congress": 119,
+      "gavel_people": 0,
+      "roster_matched": 34,
+      "holders": [],
+      "note": "只有第 119 届名册，所以只对上现任委员会快照，不回推第 114–118 届。"
+    }
+  ]
+}

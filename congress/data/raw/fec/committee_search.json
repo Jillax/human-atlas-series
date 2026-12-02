@@ -1,0 +1,499 @@
+[
+  {
+    "query": "house freedom fund",
+    "results": [
+      {
+        "committee_id": "C00587097",
+        "name": "HOUSE FREEDOM ACTION FUND",
+        "designation": "U",
+        "committee_type": "O",
+        "cycles": [
+          2016,
+          2018
+        ]
+      }
+    ]
+  },
+  {
+    "query": "house freedom action",
+    "results": [
+      {
+        "committee_id": "C00662221",
+        "name": "HOUSE FREEDOM ACTION",
+        "designation": "U",
+        "committee_type": "O",
+        "cycles": [
+          2018,
+          2020,
+          2022,
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00587097",
+        "name": "HOUSE FREEDOM ACTION FUND",
+        "designation": "U",
+        "committee_type": "O",
+        "cycles": [
+          2016,
+          2018
+        ]
+      }
+    ]
+  },
+  {
+    "query": "freedom caucus fund",
+    "results": [
+      {
+        "committee_id": "C00552851",
+        "name": "FREEDOM CAUCUS FUND",
+        "designation": "U",
+        "committee_type": "V",
+        "cycles": [
+          2002,
+          2014,
+          2016,
+          2018,
+          2020,
+          2022,
+          2024,
+          2026
+        ]
+      }
+    ]
+  },
+  {
+    "query": "congressional black caucus pac",
+    "results": [
+      {
+        "committee_id": "C00147512",
+        "name": "CONGRESSIONAL BLACK CAUCUS PAC",
+        "designation": "U",
+        "committee_type": "Q",
+        "cycles": [
+          1982,
+          1984,
+          1986,
+          1988,
+          1990,
+          1992,
+          1994,
+          1996,
+          1998,
+          2000,
+          2002,
+          2004,
+          2006,
+          2008,
+          2010,
+          2012,
+          2014,
+          2016,
+          2018,
+          2020,
+          2022,
+          2024,
+          2026
+        ]
+      }
+    ]
+  },
+  {
+    "query": "new democrat coalition",
+    "results": [
+      {
+        "committee_id": "C00409730",
+        "name": "NEW DEMOCRAT COALITION ACTION FUND",
+        "designation": "U",
+        "committee_type": "Q",
+        "cycles": [
+          2006,
+          2008,
+          2010,
+          2012,
+          2014,
+          2016,
+          2018,
+          2020,
+          2022,
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00707125",
+        "name": "NEW DEMOCRAT COALITION MAJORITY FUND",
+        "designation": "J",
+        "committee_type": "N",
+        "cycles": [
+          2020
+        ]
+      },
+      {
+        "committee_id": "C00234880",
+        "name": "NY STATE NEW DEMOCRATIC COALITION",
+        "designation": "U",
+        "committee_type": "U",
+        "cycles": [
+          1988
+        ]
+      },
+      {
+        "committee_id": "C00192385",
+        "name": "NEW DEMOCRATIC COALITION-5TH DISTRICT",
+        "designation": "U",
+        "committee_type": "N",
+        "cycles": [
+          1984
+        ]
+      },
+      {
+        "committee_id": "C00136705",
+        "name": "NEW DEMOCRATIC COALITION OF THE FIFTH DISTRICT OF BALTIMORE CITY",
+        "designation": "U",
+        "committee_type": "X",
+        "cycles": [
+          1980,
+          1982
+        ]
+      },
+      {
+        "committee_id": "C00213579",
+        "name": "NEW YORK COALITION OF CENTER DEMOCRATS",
+        "designation": "U",
+        "committee_type": "N",
+        "cycles": [
+          1988,
+          1990,
+          1992
+        ]
+      },
+      {
+        "committee_id": "C00312496",
+        "name": "NEW DEMOCRATIC COALITION",
+        "designation": "U",
+        "committee_type": "N",
+        "cycles": [
+          1996,
+          1998
+        ]
+      }
+    ]
+  },
+  {
+    "query": "equality pac",
+    "results": [
+      {
+        "committee_id": "C00550970",
+        "name": "EQUALITY PAC",
+        "designation": "U",
+        "committee_type": "W",
+        "cycles": [
+          2014,
+          2016,
+          2018,
+          2020,
+          2022,
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00508440",
+        "name": "HUMAN RIGHTS CAMPAIGN EQUALITY VOTES PAC",
+        "designation": "U",
+        "committee_type": "O",
+        "cycles": [
+          2012,
+          2014,
+          2016,
+          2018,
+          2020,
+          2022,
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00785899",
+        "name": "EQUALITY PROJECT PAC",
+        "designation": "U",
+        "committee_type": "W",
+        "cycles": [
+          2022,
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00489112",
+        "name": "JUSTICE EQUALITY FREEDOM FOREVER PAC",
+        "designation": "D",
+        "committee_type": "Q",
+        "cycles": [
+          2010,
+          2012,
+          2014,
+          2016,
+          2018,
+          2020,
+          2022,
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00576975",
+        "name": "LATINO LEADERS FOR EQUALITY, GROWTH, OPPORTUNITY, PROGRESSIVE ACTION & CHANGE (LLEGO-PAC)",
+        "designation": "D",
+        "committee_type": "Q",
+        "cycles": [
+          2016,
+          2018,
+          2020,
+          2022,
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00545202",
+        "name": "THE CENTER FOR FREETHOUGHT EQUALITY PAC",
+        "designation": "U",
+        "committee_type": "Q",
+        "cycles": [
+          2014,
+          2016,
+          2018,
+          2020,
+          2022,
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00788380",
+        "name": "ALLIANCE FOR CHANGE AND EQUALITY PAC",
+        "designation": "U",
+        "committee_type": "N",
+        "cycles": [
+          2022,
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00493635",
+        "name": "EQUALITY CALIFORNIA FEDERAL PAC",
+        "designation": "U",
+        "committee_type": "Q",
+        "cycles": [
+          2012,
+          2014,
+          2016,
+          2018,
+          2020,
+          2022,
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00575845",
+        "name": "FREETHOUGHT EQUALITY SUPER PAC",
+        "designation": "U",
+        "committee_type": "O",
+        "cycles": [
+          2016,
+          2018,
+          2020,
+          2022
+        ]
+      },
+      {
+        "committee_id": "C00870212",
+        "name": "DELAWARE EQUALITY PROJECT PAC",
+        "designation": "U",
+        "committee_type": "W",
+        "cycles": [
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00828327",
+        "name": "GEORGIA EQUALITY PROJECT PAC",
+        "designation": "U",
+        "committee_type": "N",
+        "cycles": [
+          2022
+        ]
+      },
+      {
+        "committee_id": "C00889071",
+        "name": "PUERTO RICO EQUALITY PAC",
+        "designation": "B",
+        "committee_type": "N",
+        "cycles": [
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00830786",
+        "name": "EQUALITY CONGRESS PROJECT PAC",
+        "designation": "J",
+        "committee_type": "N",
+        "cycles": [
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00611566",
+        "name": "SAN DIEGO ASIAN AMERICANS FOR EQUALITY FOUNDATION PAC",
+        "designation": "U",
+        "committee_type": "N",
+        "cycles": [
+          2016,
+          2018,
+          2020
+        ]
+      },
+      {
+        "committee_id": "C00363184",
+        "name": "EQUALITY FLORIDA ACTION NETWORK INC PAC",
+        "designation": "U",
+        "committee_type": "N",
+        "cycles": [
+          2000,
+          2002
+        ]
+      },
+      {
+        "committee_id": "C00632604",
+        "name": "VOTERS FOR EQUALITY SUPER PAC",
+        "designation": "U",
+        "committee_type": "O",
+        "cycles": [
+          2018,
+          2020
+        ]
+      },
+      {
+        "committee_id": "C00691659",
+        "name": "PROGRESSIVES FOR EQUALITY TRUTH AND ETHICS PAC",
+        "designation": "U",
+        "committee_type": "N",
+        "cycles": [
+          2018,
+          2020
+        ]
+      },
+      {
+        "committee_id": "C00846246",
+        "name": "WOMEN FOR EQUALITY PAC (WEPAC)",
+        "designation": "U",
+        "committee_type": "Q",
+        "cycles": [
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00867465",
+        "name": "TRANSGENDER EQUALITY PAC",
+        "designation": "U",
+        "committee_type": "Q",
+        "cycles": [
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00938241",
+        "name": "UNITED FOR NATIONAL INTEGRITY EQUALITY & DEMOCRACY ACTION COMMITTEE (UNITED PAC)",
+        "designation": "U",
+        "committee_type": "O",
+        "cycles": [
+          2026
+        ]
+      }
+    ]
+  },
+  {
+    "query": "problem solvers",
+    "results": [
+      {
+        "committee_id": "C00563601",
+        "name": "SUPPORTING HOUSE PROBLEM SOLVERS - SHP PAC",
+        "designation": "U",
+        "committee_type": "Q",
+        "cycles": [
+          2014,
+          2016,
+          2018,
+          2020,
+          2022,
+          2024,
+          2026
+        ]
+      },
+      {
+        "committee_id": "C00567933",
+        "name": "KANSANS SUPPORT PROBLEM SOLVERS PAC (KSPS-PAC)",
+        "designation": "U",
+        "committee_type": "O",
+        "cycles": [
+          2014,
+          2016
+        ]
+      },
+      {
+        "committee_id": "C00719609",
+        "name": "PROBLEM SOLVERS HEROES",
+        "designation": "J",
+        "committee_type": "N",
+        "cycles": [
+          2020
+        ]
+      },
+      {
+        "committee_id": "C00722579",
+        "name": "PROBLEM SOLVERS PATRIOTS",
+        "designation": "J",
+        "committee_type": "N",
+        "cycles": [
+          2020
+        ]
+      },
+      {
+        "committee_id": "C00751644",
+        "name": "REPUBLICAN SENATE PROBLEM SOLVERS FUND",
+        "designation": "J",
+        "committee_type": "N",
+        "cycles": [
+          2020
+        ]
+      },
+      {
+        "committee_id": "C00761643",
+        "name": "NEXT GENERATION PROBLEM SOLVERS PAC",
+        "designation": "J",
+        "committee_type": "N",
+        "cycles": [
+          2020
+        ]
+      }
+    ]
+  },
+  {
+    "query": "republican study committee",
+    "results": []
+  },
+  {
+    "query": "labor caucus",
+    "results": []
+  }
+]

@@ -3,12 +3,12 @@
     "science_hubs": [
       "Southampton 南安普顿大学 (英)",
       "SJTU 上海交通大学 (中)",
-      "UCSB 加州大学圣塔芭芭拉 (美)",
-      "Ghent University 根特大学 (比)",
       "Zhejiang University 浙江大学 (中)",
-      "UniTrento 特伦托大学 (意)",
+      "Ghent University 根特大学 (比)",
+      "UCSB 加州大学圣塔芭芭拉 (美)",
       "AIST 日本产业技术综合研究所 (日)",
-      "NYCU 阳明交通大学 (中国台湾)"
+      "中国台湾 · NYCU 阳明交通大学",
+      "NTU 南洋理工大学 (新)"
     ],
     "industry_giants": [
       "NVIDIA Mellanox 迈络思 (美/以)",
@@ -85,7 +85,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "本领域 Crossref 标题专题样本；专题检索 silicon photonics / optical interconnect，可识别署名 209/286 篇；基础样本权重 0%",
+      "method": "按本领域专题样本计分；专题检索 silicon photonics / optical interconnect，可识别署名 200/278 篇；基础样本权重 0%",
       "ranks": [
         1,
         2,
@@ -100,14 +100,14 @@
   },
   "electronic-materials": {
     "science_hubs": [
-      "Fudan 复旦大学 (中)",
-      "Tsinghua 清华大学 (中)",
-      "SDU 山东大学 (中)",
-      "BIT 北京理工大学 (中)",
-      "Peking University 北京大学 (中)",
-      "Nanjing University 南京大学 (中)",
-      "XJTU 西安交通大学 (中)",
-      "NWPU 西北工业大学 (中)"
+      "Tohoku University 东北大学 (日)",
+      "DUT 大连理工大学 (中)",
+      "SNU 首尔国立大学 (韩)",
+      "KU Leuven 鲁汶大学 (比)",
+      "Université Grenoble Alpes 格勒诺布尔阿尔卑斯大学 (法)",
+      "Zhejiang University 浙江大学 (中)",
+      "UvA 阿姆斯特丹大学 (荷)",
+      "Peking University 北京大学 (中)"
     ],
     "industry_giants": [
       "Shin-Etsu 信越化学 (日)",
@@ -184,7 +184,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 2016–2025 · electronic-materials (top1%, n=4130)；专题检索 photoresist / semiconductor materials，可识别署名 304/497 篇；基础样本权重 50%",
+      "method": "按本领域专题样本计分；专题检索 photoresist / semiconductor materials，可识别署名 298/489 篇；基础样本权重 0%",
       "ranks": [
         1,
         2,
@@ -199,14 +199,14 @@
   },
   "robotics": {
     "science_hubs": [
-      "TUM 慕尼黑工业大学 (德)",
       "CMU 卡内基梅隆大学 (美)",
-      "Penn 宾夕法尼亚大学 (美)",
-      "Zhejiang University 浙江大学 (中)",
       "Tsinghua 清华大学 (中)",
       "UC Berkeley 加州大学伯克利分校 (美)",
       "HUST 华中科技大学 (中)",
-      "MIT 麻省理工学院 (美)"
+      "Georgia Tech 佐治亚理工学院 (美)",
+      "SJTU 上海交通大学 (中)",
+      "HIT 哈尔滨工业大学 (中)",
+      "Beihang 北京航空航天大学 (中)"
     ],
     "industry_giants": [
       "FANUC 发那科 (日)",
@@ -282,7 +282,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "CSRankings 2016–2026 缓存，按作者折算篇数之和；会议类别 icra, iros, rss；专题检索 industrial robots / embodied intelligence，可识别署名 183/323 篇；基础样本权重 50%",
+      "method": "CSRankings 2016–2026 缓存，按作者折算篇数之和；会议类别 icra, iros, rss；专题检索 industrial robots / embodied intelligence，可识别署名 183/322 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -300,8 +300,8 @@
       "Jilin University 吉林大学 (中)",
       "HIT 哈尔滨工业大学 (中)",
       "Tianjin University 天津大学 (中)",
-      "PolyU 香港理工大学 (中)",
       "CQU 重庆大学 (中)",
+      "PolyU 香港理工大学 (中)",
       "NWPU 西北工业大学 (中)",
       "Kyoto University 京都大学 (日)",
       "GDUT 广东工业大学 (中)"
@@ -380,7 +380,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "本领域 Crossref 标题专题样本；专题检索 machine tool / precision machining，可识别署名 225/419 篇；基础样本权重 0%",
+      "method": "按本领域专题样本计分；专题检索 machine tool / precision machining，可识别署名 221/414 篇；基础样本权重 0%",
       "ranks": [
         1,
         2,
@@ -395,14 +395,14 @@
   },
   "industrial-automation": {
     "science_hubs": [
+      "Cardiff 卡迪夫大学 (英)",
+      "HIT 哈尔滨工业大学 (中)",
+      "SJTU 上海交通大学 (中)",
       "SEU 东南大学 (中)",
-      "KSU 沙特国王大学 (沙)",
-      "SCUT 华南理工大学 (中)",
-      "University College Dublin 都柏林大学 (爱)",
-      "UVigo 维戈大学 (西)",
-      "IT 葡萄牙电信研究所 (葡)",
-      "KIT 卡尔斯鲁厄理工 (德)",
-      "USTB 北京科技大学 (中)"
+      "Zhejiang University 浙江大学 (中)",
+      "Northeastern University 东北大学 (中)",
+      "SUTD 新加坡科技设计大学 (新)",
+      "KSU 沙特国王大学 (沙)"
     ],
     "industry_giants": [
       "Siemens 西门子 (德)",
@@ -479,7 +479,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "本领域 Crossref 标题专题样本；专题检索 industrial automation / industrial process control，可识别署名 104/270 篇；基础样本权重 0%",
+      "method": "按本领域专题样本计分；专题检索 industrial automation / industrial process control / manufacturing automation / industrial control systems / programmable logic controller / industrial cyber physical systems，可识别署名 356/733 篇；基础样本权重 0%",
       "ranks": [
         1,
         2,
@@ -577,7 +577,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · additive-mfg (T1(Elite+Top10%+>50), n=1129)；专题检索 additive manufacturing / 3D printing，可识别署名 272/497 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · additive-mfg (T1(Elite+Top10%+>50), n=1129)；专题检索 additive manufacturing / 3D printing，可识别署名 271/495 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -676,7 +676,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "两本 ASME 专刊 1986–2025 高被引样本，各刊与三个时段等权，合作机构分摊；0889-504X 1986–2004: 288/500；0889-504X 2005–2015: 351/500；0889-504X 2016–2025: 376/500；0742-4795 1986–2004: 63/152；0742-4795 2005–2015: 77/132；0742-4795 2016–2025: 94/135；专题检索 gas turbine / aero engine，可识别署名 251/493 篇；基础样本权重 50%",
+      "method": "两本 ASME 专刊 1986–2025 高被引样本，各刊与三个时段等权，合作机构分摊；0889-504X 1986–2004: 299/500；0889-504X 2005–2015: 354/500；0889-504X 2016–2025: 376/500；0742-4795 1986–2004: 64/152；0742-4795 2005–2015: 77/132；0742-4795 2016–2025: 90/135；专题检索 gas turbine / aero engine，可识别署名 254/493 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -832,7 +832,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · mechanical-thermal (T1(Elite+Top10%+>50), n=3898)；专题检索 thermal engineering / mechanical engineering，可识别署名 279/496 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · mechanical-thermal (T1(Elite+Top10%+>50), n=3898)；专题检索 thermal engineering / mechanical engineering，可识别署名 271/485 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -847,14 +847,14 @@
   },
   "civil-megastructures": {
     "science_hubs": [
-      "Empa 瑞士联邦材料实验室 (瑞士)",
       "EPFL 洛桑联邦理工 (瑞士)",
       "Tsinghua 清华大学 (中)",
       "Jilin University 吉林大学 (中)",
       "ETH 苏黎世联邦理工 (瑞士)",
-      "NTNU 挪威科技大学 (挪)",
-      "TU Delft 代尔夫特理工大学 (荷)",
-      "Purdue 普渡大学 (美)"
+      "PolyU 香港理工大学 (中)",
+      "Ghent University 根特大学 (比)",
+      "SCUT 华南理工大学 (中)",
+      "USTC 中国科学技术大学 (中)"
     ],
     "industry_giants": [
       "CSCEC 中国建筑 (中)",
@@ -930,10 +930,10 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · civil-megastructures (T1(Elite+Top10%+>50), n=3706)；专题检索 structural engineering / bridge engineering，可识别署名 216/362 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · civil-megastructures (T1(Elite+Top10%+>50), n=3706)；专题检索 structural engineering / bridge engineering，可识别署名 211/356 篇；基础样本权重 50%",
       "ranks": [
         1,
-        1,
+        2,
         3,
         4,
         5,
@@ -951,8 +951,8 @@
       "BIT 北京理工大学 (中)",
       "Caltech 加州理工学院 (美)",
       "NUDT 国防科技大学 (中)",
-      "Tsinghua 清华大学 (中)",
-      "MIT 麻省理工学院 (美)"
+      "NUAA 南京航空航天大学 (中)",
+      "Michigan 密歇根大学 (美)"
     ],
     "industry_giants": [
       "SpaceX 太空探索 (美)",
@@ -1086,7 +1086,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · spaceflight (T2(GlobalTop1%+>50), n=489)；专题检索 launch vehicle / satellite constellation，可识别署名 249/400 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · spaceflight (T2(GlobalTop1%+>50), n=489)；专题检索 launch vehicle / satellite constellation，可识别署名 248/398 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1191,7 +1191,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · aeronautics (T1(Elite+Top10%+>50), n=1846)；专题检索 aircraft design / aircraft aerodynamics，可识别署名 160/291 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · aeronautics (T1(Elite+Top10%+>50), n=1846)；专题检索 aircraft design / aircraft aerodynamics，可识别署名 159/290 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1207,13 +1207,13 @@
   "drones-low-altitude": {
     "science_hubs": [
       "Georgia Tech 佐治亚理工学院 (美)",
-      "TUM 慕尼黑工业大学 (德)",
       "NUAA 南京航空航天大学 (中)",
-      "Northwestern 西北大学 (美)",
       "Beihang 北京航空航天大学 (中)",
       "NASA Ames 艾姆斯研究中心 (美)",
+      "MIT 麻省理工学院 (美)",
       "Tongji 同济大学 (中)",
-      "Iowa State University 爱荷华州立大学 (美)"
+      "Iowa State University 爱荷华州立大学 (美)",
+      "Cranfield University 克兰菲尔德大学 (英)"
     ],
     "industry_giants": [
       "DJI 大疆创新 (中)",
@@ -1290,7 +1290,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "本领域 Crossref 标题专题样本；专题检索 unmanned aerial vehicle / urban air mobility，可识别署名 239/469 篇；基础样本权重 0%",
+      "method": "按本领域专题样本计分；专题检索 unmanned aerial vehicle / urban air mobility，可识别署名 236/465 篇；基础样本权重 0%",
       "ranks": [
         1,
         2,
@@ -1307,12 +1307,12 @@
     "science_hubs": [
       "Tsinghua 清华大学 (中)",
       "Tongji 同济大学 (中)",
-      "Waterloo 滑铁卢大学 (加)",
       "UCSD 加州大学圣迭戈 (美)",
       "Michigan 密歇根大学 (美)",
       "BIT 北京理工大学 (中)",
-      "TUM 慕尼黑工业大学 (德)",
-      "Chalmers 查尔姆斯理工大学 (瑞典)"
+      "Waterloo 滑铁卢大学 (加)",
+      "Chalmers 查尔姆斯理工大学 (瑞典)",
+      "TUM 慕尼黑工业大学 (德)"
     ],
     "industry_giants": [
       "BYD 比亚迪 (中)",
@@ -1388,7 +1388,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · ev-autonomous (T1(Elite+Top10%+>50), n=386)；专题检索 electric vehicles / autonomous driving，可识别署名 243/496 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · ev-autonomous (T1(Elite+Top10%+>50), n=386)；专题检索 electric vehicles / autonomous driving，可识别署名 240/493 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1408,8 +1408,8 @@
       "CSU 中南大学 (中)",
       "CARS 中国铁道科学研究院 (中)",
       "Southampton 南安普顿大学 (英)",
-      "Zhejiang University 浙江大学 (中)",
       "CQU 重庆大学 (中)",
+      "Zhejiang University 浙江大学 (中)",
       "University of Birmingham 伯明翰大学 (英)"
     ],
     "industry_giants": [
@@ -1487,7 +1487,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "本领域 Crossref 标题专题样本；专题检索 high speed rail / high speed train，可识别署名 353/460 篇；基础样本权重 0%",
+      "method": "按本领域专题样本计分；专题检索 high speed rail / high speed train，可识别署名 349/455 篇；基础样本权重 0%",
       "ranks": [
         1,
         2,
@@ -1506,10 +1506,10 @@
       "DUT 大连理工大学 (中)",
       "SJTU 上海交通大学 (中)",
       "NTNU 挪威科技大学 (挪)",
+      "WUT 武汉理工大学 (中)",
+      "DMU 大连海事大学 (中)",
       "HEU 哈尔滨工程大学 (中)",
-      "OUC 中国海洋大学 (中)",
-      "Tianjin University 天津大学 (中)",
-      "Técnico 里斯本高等技术学院 (葡)"
+      "SMU 上海海事大学 (中)"
     ],
     "industry_giants": [
       "CSSC 中国船舶集团 (中)",
@@ -1586,7 +1586,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 2016–2025 · shipbuilding-marine (top1%, n=669)；专题检索 naval architecture / ship hydrodynamics / ship resistance / offshore structures，可识别署名 210/356 篇；基础样本权重 50%",
+      "method": "OpenAlex 2016–2025 · shipbuilding-marine (top1%, n=669)；专题检索 naval architecture / ship hydrodynamics / ship resistance / offshore structures / ship design / marine hydrodynamics / ship structural design / ship propulsion，可识别署名 427/740 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1603,12 +1603,12 @@
     "science_hubs": [
       "WHOI 伍兹霍尔海洋所 (美)",
       "UW 华盛顿大学 (美)",
-      "SIO 斯克里普斯海洋所 (美)",
       "MIT 麻省理工学院 (美)",
       "UCSD 加州大学圣迭戈 (美)",
       "Columbia 哥伦比亚大学 (美)",
       "Oregon State 俄勒冈州立大学 (美)",
-      "University of Miami 迈阿密大学 (美)"
+      "University of Miami 迈阿密大学 (美)",
+      "UH Mānoa 夏威夷大学马诺阿 (美)"
     ],
     "industry_giants": [
       "Fendouzhe 奋斗者号全海深载人潜水器 (中)",
@@ -1684,7 +1684,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · oceanography (T1(Elite+Top10%+>50), n=2700)；专题检索 deep sea exploration / ocean circulation，可识别署名 221/270 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · oceanography (T1(Elite+Top10%+>50), n=2700)；专题检索 deep sea exploration / ocean circulation，可识别署名 214/262 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1782,7 +1782,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · batteries (T1(Elite+Top10%+>50), n=2947)；专题检索 lithium ion batteries / electrochemical energy storage，可识别署名 308/400 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · batteries (T1(Elite+Top10%+>50), n=2947)；专题检索 lithium ion batteries / electrochemical energy storage，可识别署名 303/393 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1798,12 +1798,12 @@
   "solar-pv": {
     "science_hubs": [
       "EPFL 洛桑联邦理工 (瑞士)",
-      "NTU Taiwan 台湾大学 (中)",
+      "中国台湾 · NTU Taiwan 台湾大学",
       "BNLMS 北京分子科学国家研究中心 (中)",
-      "CAS ICCAS 中科院化学研究所 (中)",
       "Korea University 高丽大学 (韩)",
-      "OUC 中国海洋大学 (中)",
       "NWPU 西北工业大学 (中)",
+      "OUC 中国海洋大学 (中)",
+      "CAS IOP 中科院物理研究所 (中)",
       "KTH 瑞典皇家理工 (瑞典)"
     ],
     "industry_giants": [
@@ -1880,7 +1880,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · solar-pv (T1(Elite+Top10%+>50), n=383)；专题检索 photovoltaic cells / solar power，可识别署名 258/497 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · solar-pv (T1(Elite+Top10%+>50), n=383)；专题检索 photovoltaic cells / solar power，可识别署名 249/487 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1978,7 +1978,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · wind-hydro (T3(GlobalTop10%+>30), n=1538)；专题检索 wind turbines / hydropower，可识别署名 245/499 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · wind-hydro (T3(GlobalTop10%+>30), n=1538)；专题检索 wind turbines / hydropower，可识别署名 243/494 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -2077,7 +2077,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 2016–2025 · uhv-smart-grid (top1%, n=2845)；专题检索 ultra high voltage transmission / smart grid，可识别署名 135/281 篇；基础样本权重 50%",
+      "method": "OpenAlex 2016–2025 · uhv-smart-grid (top1%, n=2845)；专题检索 ultra high voltage transmission / smart grid，可识别署名 134/278 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,

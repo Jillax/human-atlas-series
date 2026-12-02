@@ -26,12 +26,17 @@ python -m http.server 8765 --bind 127.0.0.1 --directory Tech/web
 
 **修改领域数据**　当前领域目录是 `scripts/fields_catalog_v5.py`，合成入口仍叫 `scripts/build_v4_data.py`。它会写回页面数据、地图脚本和方法说明。调整排名前可查阅[数据方法](DATA_METHODOLOGY_60.md)和[机构排名方法](INSTITUTION_METHODOLOGY_72.md)。
 
-**更新右下角榜单**　从工作区根目录依次运行以下命令。第一步读取已保存的 OpenAlex、CSRankings 和 Crossref 专题样本，重算各领域的机构得分、并列名次、权重敏感性与审计表，第二步把结果写入网页。专题词在 `scripts/crossref_field_queries.json`；新检索项由 `scripts/fetch_institution_samples.py` 抓取。该脚本会按请求参数识别并更新改过的检索项。右栏案例在四份 v4/v5 enrich 文件中维护。
+**更新右下角高校榜**　72 个领域的上屏版共 576 席，采用 OpenAlex 2021–2025 年三套文献检索。方法、逐页结果和逐席论文见[高校定榜](output/frontier_ranking_72/高校定榜_方法与结果.md)。旧片所用的榜单及原始统计口径保存在[旧榜说明](INSTITUTION_METHODOLOGY_72.md)中。右栏企业与项目的简注和实绩仍在四份 enrich 文件和 `scripts/industry_role_notes.json` 中维护。
 
 ```powershell
-python Tech/scripts/apply_quant_institutions.py
-python Tech/scripts/build_v4_data.py
+python Tech/scripts/rank_frontier_release.py
+python Tech/scripts/frontier_release_data.py
+python Tech/scripts/verify_rankings.py
+python Tech/scripts/report_frontier_release.py
+python Tech/scripts/preview_frontier_release.py
 ```
+
+重算使用 `output/frontier_ranking_72` 的逐篇固定快照及两套机构分组存档。各页记录五年发文量下限、去重署名、达门槛候选数和名次敏感性。编排渲染只需已存的 `scripts/cache_rankings/frontier_top8_all72.json`，合成入口和页面数据补丁均读取这份定榜文件。
 
 **重新压制**　安装 Python、Playwright 及 Chromium，并确保 FFmpeg 和 ffprobe 可用。下面的命令使用现有节拍表，重新生成逐页视频，把整片写到工作目录。节拍表中的 `master_audio` 是本机绝对路径，迁移项目后需更新。
 

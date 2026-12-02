@@ -1,9 +1,10 @@
-# 《人类现代人文社科实力图谱 (1950–2026)》项目构思与架构蓝图（v2.0 · 13 族 96 领域标准版）
+# 《人类现代人文社科实力图谱 (1950–2026)》项目构思与架构蓝图（V2.0 收敛版 · 8 大文明板块 × 60 关键领域）
 
-> **定位**：第一部《人类现代科技史实力图谱 (1950–2026)》的**姊妹篇**。  
+> **定位**：第一部《人类现代科技史实力图谱 (1950–2026)》的**姊妹篇**（与网站版本 `full_60_v2_data.json` 完全对齐）。  
 > **时间跨度**：1950–2026（战后当代思想史、现代学科建制与全球学术格局）  
-> **分类依据**：参照 **OECD《科学与技术领域分类标准（FOS）》**、**中国国家标准《学科分类与代码（GB/T 13745）》** 与 **QS / OpenAlex 学科体系**，构建 **2 大部类 × 13 个标准一级学科 × 37 个内部子群 × 96 个核心领域**。  
-> **量化范式**：V2.0 双轨复合量化模型（**Track A 全球高被引学术研究 OpenAlex 1950–2025 + 苏联历史校准** × **Track B QS 2025 学科建制 + 国际最高荣誉/官方指标 + 典范实体**），按学科属性分 `empirical (60/40)`、`balanced (50/50)`、`canon (35/65)` 三类权重。
+> **现行架构（网站 & 成片主线）**：**8 大文明板块 × 60 关键领域**（64 页全景结构：片头总览 + 60 领域 + 全领域总表 + 综合实力总榜 Top 20 + 片尾说明），由 96 领域多源底座经 `catalog_60_v2.py` + `build_60_v2_data.py` 无损聚合而成。  
+> **分类依据**：参照 **OECD《科学与技术领域分类标准（FOS）》**、**中国国家标准《学科分类与代码（GB/T 13745）》** 与 **QS / OpenAlex 学科体系**，底层保留 13 族 × 96 领域（`full_96_data.json`）作为底层统计归并来源。  
+> **量化范式**：V2.0 双轨复合量化模型（**Track A 全球高被引学术研究 OpenAlex 1950–2025（被引≥15高门槛）+ 苏联历史校准** × **Track B QS 2025 学科建制 + 国际最高荣誉/官方指标 + 典范实体**），按学科属性分 `empirical (60/40)`、`balanced (50/50)`、`canon (35/65)` 三类权重。
 
 ---
 
@@ -11,27 +12,24 @@
 
 ```text
 d:\03_工作项目\做视频\humanities\
-├── DESIGN.md                           # 本架构蓝图（13 族 96 领域标准版）
-├── DATA_COLLECTION_SPEC_96.md          # 96 领域增量数据抓取与构建任务书
+├── DESIGN.md                           # 本架构蓝图（已与网站 V2.0 收敛版 60 领域对齐）
+├── DATA_COLLECTION_SPEC_96.md          # 96 领域底层数据抓取与归并说明
 ├── CHANGELOG.md                        # 版本迭代记录
 ├── web/                                # 1920×1080 博物馆特展级大屏渲染引擎
-│   ├── index.html / app.js / styles.css
+│   ├── index.html / legacy_96.html / app.js / styles.css
 │   ├── vendor/                         # 合规国界底图 world-cn-standard.json + d3.v7.min.js
 │   ├── data/
-│   │   ├── cache_60/                   # 既有 60 领域 OpenAlex 缓存（100% 无损复用）
-│   │   ├── cache_96_new/               # 新增 36 领域 OpenAlex 缓存
+│   │   ├── full_60_v2_data.json        # 网站与成片主数据集（8 大板块 × 60 关键领域）
+│   │   ├── photo_credits.json          # 60/60 Wikimedia Commons 配图署名与许可清单
+│   │   ├── cache_96_new/               # 底层 OpenAlex 缓存
 │   │   ├── cache_soviet_96.json        # 苏联人文社科历史校准（1950–1991）
-│   │   └── full_96_data.json           # 96 领域双轨量化主数据集
-│   └── assets/                         # 公有领域名画、历史档案摄影、建筑地标与国旗 SVG
+│   │   └── full_96_data.json           # 96 领域底层聚合源数据
+│   └── assets/                         # 60/60 公有领域名画、历史档案摄影、建筑地标与国旗 SVG
 ├── scripts/                            # 数据构建、抓取、配图与压制流水线
-│   ├── catalog_96.py                   # 2 部类 × 13 族 × 37 子群 × 96 领域单一真相源
-│   ├── catalog_60.py                   # v1 历史目录（保留作兼容与对比基准）
-│   ├── discover_openalex_topics.py     # OpenAlex 主题发现
-│   ├── fetch_openalex_60.py            # OpenAlex 分国别高被引抓取
-│   ├── qs_subject_rankings_2025.py     # QS 2025 学科 Top 30 席位加权
-│   ├── canon_prizes_2026.py            # 国际最高荣誉、官方指标与典范实体合成
-│   ├── build_humanities_data.py        # 合成全量 JSON + 校验
-│   ├── enrich_01_20.json / 21_40 / 41_60 / 61_96.json
+│   ├── catalog_60_v2.py                # 8 大文明板块 × 60 关键领域单一真相源
+│   ├── build_60_v2_data.py             # 合成 full_60_v2_data.json + 同步 iso_map.js
+│   ├── catalog_96.py                   # 底层 96 领域映射源
+│   ├── render_video.py                 # 64 页 1080p CRF-14 成片渲染脚本
 │   └── fetch_humanities_photos.py      # Wikimedia Commons 配图拉取
 ├── bgm/                                # 爵士/新古典器乐配乐母带
 ├── output/                             # 预览图、音频节拍表、渲染缓存与成片

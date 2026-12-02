@@ -1,0 +1,1453 @@
+{
+  "version": "3.1",
+  "slug": "digital-humanities",
+  "profile": "empirical",
+  "topic_ids": [
+    "T10102",
+    "T13166",
+    "T12377"
+  ],
+  "window": "1950-2025",
+  "total_all_works": 612181,
+  "articles_total": 51996,
+  "articles_groups": [
+    {
+      "cc": "US",
+      "count": 13358
+    },
+    {
+      "cc": "GB",
+      "count": 5422
+    },
+    {
+      "cc": "CN",
+      "count": 5009
+    },
+    {
+      "cc": "ES",
+      "count": 2863
+    },
+    {
+      "cc": "DE",
+      "count": 2652
+    },
+    {
+      "cc": "CA",
+      "count": 2517
+    },
+    {
+      "cc": "AU",
+      "count": 2123
+    },
+    {
+      "cc": "NL",
+      "count": 2009
+    },
+    {
+      "cc": "IT",
+      "count": 1614
+    },
+    {
+      "cc": "IN",
+      "count": 1585
+    },
+    {
+      "cc": "BR",
+      "count": 1523
+    },
+    {
+      "cc": "FR",
+      "count": 1396
+    },
+    {
+      "cc": "BE",
+      "count": 1009
+    },
+    {
+      "cc": "SE",
+      "count": 864
+    },
+    {
+      "cc": "KR",
+      "count": 796
+    },
+    {
+      "cc": "TW",
+      "count": 751
+    },
+    {
+      "cc": "CH",
+      "count": 743
+    },
+    {
+      "cc": "TR",
+      "count": 698
+    },
+    {
+      "cc": "ZA",
+      "count": 668
+    },
+    {
+      "cc": "FI",
+      "count": 635
+    },
+    {
+      "cc": "DK",
+      "count": 623
+    },
+    {
+      "cc": "MY",
+      "count": 590
+    },
+    {
+      "cc": "JP",
+      "count": 566
+    },
+    {
+      "cc": "AT",
+      "count": 538
+    },
+    {
+      "cc": "HK",
+      "count": 536
+    },
+    {
+      "cc": "IR",
+      "count": 529
+    },
+    {
+      "cc": "HU",
+      "count": 465
+    },
+    {
+      "cc": "PL",
+      "count": 463
+    },
+    {
+      "cc": "NO",
+      "count": 449
+    },
+    {
+      "cc": "PT",
+      "count": 441
+    },
+    {
+      "cc": "PK",
+      "count": 427
+    },
+    {
+      "cc": "SA",
+      "count": 390
+    },
+    {
+      "cc": "MX",
+      "count": 367
+    },
+    {
+      "cc": "GR",
+      "count": 362
+    },
+    {
+      "cc": "IE",
+      "count": 345
+    },
+    {
+      "cc": "IL",
+      "count": 340
+    },
+    {
+      "cc": "RU",
+      "count": 319
+    },
+    {
+      "cc": "CL",
+      "count": 306
+    },
+    {
+      "cc": "NZ",
+      "count": 302
+    },
+    {
+      "cc": "ID",
+      "count": 291
+    },
+    {
+      "cc": "SG",
+      "count": 278
+    },
+    {
+      "cc": "CO",
+      "count": 270
+    },
+    {
+      "cc": "NG",
+      "count": 232
+    },
+    {
+      "cc": "SI",
+      "count": 190
+    },
+    {
+      "cc": "RO",
+      "count": 186
+    },
+    {
+      "cc": "CZ",
+      "count": 183
+    },
+    {
+      "cc": "AE",
+      "count": 177
+    },
+    {
+      "cc": "HR",
+      "count": 157
+    },
+    {
+      "cc": "AR",
+      "count": 156
+    },
+    {
+      "cc": "PE",
+      "count": 147
+    },
+    {
+      "cc": "TH",
+      "count": 137
+    },
+    {
+      "cc": "PS",
+      "count": 126
+    },
+    {
+      "cc": "VN",
+      "count": 122
+    },
+    {
+      "cc": "EG",
+      "count": 106
+    },
+    {
+      "cc": "BD",
+      "count": 101
+    },
+    {
+      "cc": "EC",
+      "count": 96
+    },
+    {
+      "cc": "PH",
+      "count": 91
+    },
+    {
+      "cc": "GH",
+      "count": 88
+    },
+    {
+      "cc": "JO",
+      "count": 84
+    },
+    {
+      "cc": "RS",
+      "count": 79
+    },
+    {
+      "cc": "LB",
+      "count": 78
+    },
+    {
+      "cc": "UA",
+      "count": 77
+    },
+    {
+      "cc": "CU",
+      "count": 76
+    },
+    {
+      "cc": "KE",
+      "count": 70
+    },
+    {
+      "cc": "KZ",
+      "count": 67
+    },
+    {
+      "cc": "LU",
+      "count": 66
+    },
+    {
+      "cc": "QA",
+      "count": 60
+    },
+    {
+      "cc": "KW",
+      "count": 58
+    },
+    {
+      "cc": "CY",
+      "count": 56
+    },
+    {
+      "cc": "BG",
+      "count": 55
+    },
+    {
+      "cc": "EE",
+      "count": 54
+    },
+    {
+      "cc": "MO",
+      "count": 52
+    },
+    {
+      "cc": "LT",
+      "count": 50
+    },
+    {
+      "cc": "MA",
+      "count": 49
+    },
+    {
+      "cc": "TZ",
+      "count": 44
+    },
+    {
+      "cc": "TN",
+      "count": 43
+    },
+    {
+      "cc": "OM",
+      "count": 42
+    },
+    {
+      "cc": "VE",
+      "count": 35
+    },
+    {
+      "cc": "SK",
+      "count": 32
+    },
+    {
+      "cc": "BW",
+      "count": 31
+    },
+    {
+      "cc": "IS",
+      "count": 28
+    },
+    {
+      "cc": "UG",
+      "count": 28
+    },
+    {
+      "cc": "BA",
+      "count": 25
+    },
+    {
+      "cc": "CM",
+      "count": 25
+    },
+    {
+      "cc": "CR",
+      "count": 25
+    },
+    {
+      "cc": "ET",
+      "count": 25
+    },
+    {
+      "cc": "LV",
+      "count": 25
+    },
+    {
+      "cc": "SD",
+      "count": 25
+    },
+    {
+      "cc": "BH",
+      "count": 21
+    },
+    {
+      "cc": "IQ",
+      "count": 21
+    },
+    {
+      "cc": "MW",
+      "count": 19
+    },
+    {
+      "cc": "LK",
+      "count": 17
+    },
+    {
+      "cc": "YE",
+      "count": 17
+    },
+    {
+      "cc": "AZ",
+      "count": 16
+    },
+    {
+      "cc": "NA",
+      "count": 16
+    },
+    {
+      "cc": "UY",
+      "count": 16
+    },
+    {
+      "cc": "AM",
+      "count": 15
+    },
+    {
+      "cc": "MK",
+      "count": 15
+    },
+    {
+      "cc": "UZ",
+      "count": 14
+    },
+    {
+      "cc": "BN",
+      "count": 12
+    }
+  ],
+  "books_total": 12104,
+  "books_groups": [
+    {
+      "cc": "US",
+      "count": 767
+    },
+    {
+      "cc": "DE",
+      "count": 550
+    },
+    {
+      "cc": "GB",
+      "count": 512
+    },
+    {
+      "cc": "FR",
+      "count": 495
+    },
+    {
+      "cc": "IT",
+      "count": 195
+    },
+    {
+      "cc": "NL",
+      "count": 190
+    },
+    {
+      "cc": "CA",
+      "count": 161
+    },
+    {
+      "cc": "ES",
+      "count": 146
+    },
+    {
+      "cc": "BR",
+      "count": 132
+    },
+    {
+      "cc": "IN",
+      "count": 128
+    },
+    {
+      "cc": "DK",
+      "count": 127
+    },
+    {
+      "cc": "AU",
+      "count": 125
+    },
+    {
+      "cc": "CH",
+      "count": 107
+    },
+    {
+      "cc": "SE",
+      "count": 93
+    },
+    {
+      "cc": "AT",
+      "count": 71
+    },
+    {
+      "cc": "TR",
+      "count": 70
+    },
+    {
+      "cc": "CN",
+      "count": 69
+    },
+    {
+      "cc": "BE",
+      "count": 68
+    },
+    {
+      "cc": "FI",
+      "count": 68
+    },
+    {
+      "cc": "PT",
+      "count": 57
+    },
+    {
+      "cc": "ZA",
+      "count": 52
+    },
+    {
+      "cc": "RU",
+      "count": 49
+    },
+    {
+      "cc": "IE",
+      "count": 48
+    },
+    {
+      "cc": "PL",
+      "count": 47
+    },
+    {
+      "cc": "NO",
+      "count": 46
+    },
+    {
+      "cc": "MY",
+      "count": 41
+    },
+    {
+      "cc": "JP",
+      "count": 37
+    },
+    {
+      "cc": "GR",
+      "count": 31
+    },
+    {
+      "cc": "LU",
+      "count": 27
+    },
+    {
+      "cc": "HU",
+      "count": 26
+    },
+    {
+      "cc": "NG",
+      "count": 24
+    },
+    {
+      "cc": "CZ",
+      "count": 23
+    },
+    {
+      "cc": "IL",
+      "count": 20
+    },
+    {
+      "cc": "SI",
+      "count": 20
+    },
+    {
+      "cc": "KR",
+      "count": 19
+    },
+    {
+      "cc": "MX",
+      "count": 19
+    },
+    {
+      "cc": "HK",
+      "count": 18
+    },
+    {
+      "cc": "UA",
+      "count": 18
+    },
+    {
+      "cc": "SA",
+      "count": 17
+    },
+    {
+      "cc": "CO",
+      "count": 16
+    },
+    {
+      "cc": "ID",
+      "count": 16
+    },
+    {
+      "cc": "RO",
+      "count": 16
+    },
+    {
+      "cc": "AE",
+      "count": 15
+    },
+    {
+      "cc": "TW",
+      "count": 15
+    },
+    {
+      "cc": "IR",
+      "count": 13
+    },
+    {
+      "cc": "CY",
+      "count": 12
+    },
+    {
+      "cc": "JO",
+      "count": 12
+    },
+    {
+      "cc": "NZ",
+      "count": 12
+    },
+    {
+      "cc": "AR",
+      "count": 11
+    },
+    {
+      "cc": "HR",
+      "count": 11
+    },
+    {
+      "cc": "RS",
+      "count": 11
+    },
+    {
+      "cc": "BA",
+      "count": 10
+    },
+    {
+      "cc": "VN",
+      "count": 9
+    },
+    {
+      "cc": "CL",
+      "count": 8
+    },
+    {
+      "cc": "EC",
+      "count": 8
+    },
+    {
+      "cc": "LT",
+      "count": 8
+    },
+    {
+      "cc": "PK",
+      "count": 8
+    },
+    {
+      "cc": "QA",
+      "count": 8
+    },
+    {
+      "cc": "KE",
+      "count": 7
+    },
+    {
+      "cc": "MA",
+      "count": 7
+    },
+    {
+      "cc": "BG",
+      "count": 6
+    },
+    {
+      "cc": "BW",
+      "count": 6
+    },
+    {
+      "cc": "LB",
+      "count": 6
+    },
+    {
+      "cc": "SG",
+      "count": 6
+    },
+    {
+      "cc": "BH",
+      "count": 5
+    },
+    {
+      "cc": "IS",
+      "count": 5
+    },
+    {
+      "cc": "LV",
+      "count": 5
+    },
+    {
+      "cc": "TH",
+      "count": 5
+    },
+    {
+      "cc": "CU",
+      "count": 4
+    },
+    {
+      "cc": "GH",
+      "count": 4
+    },
+    {
+      "cc": "MT",
+      "count": 4
+    },
+    {
+      "cc": "OM",
+      "count": 4
+    },
+    {
+      "cc": "PE",
+      "count": 4
+    },
+    {
+      "cc": "ZW",
+      "count": 4
+    },
+    {
+      "cc": "BD",
+      "count": 3
+    },
+    {
+      "cc": "EE",
+      "count": 3
+    },
+    {
+      "cc": "EG",
+      "count": 3
+    },
+    {
+      "cc": "MO",
+      "count": 3
+    },
+    {
+      "cc": "PH",
+      "count": 3
+    },
+    {
+      "cc": "RE",
+      "count": 3
+    },
+    {
+      "cc": "KW",
+      "count": 2
+    },
+    {
+      "cc": "LK",
+      "count": 2
+    },
+    {
+      "cc": "NA",
+      "count": 2
+    },
+    {
+      "cc": "SK",
+      "count": 2
+    },
+    {
+      "cc": "TN",
+      "count": 2
+    },
+    {
+      "cc": "UG",
+      "count": 2
+    },
+    {
+      "cc": "VA",
+      "count": 2
+    },
+    {
+      "cc": "AL",
+      "count": 1
+    },
+    {
+      "cc": "AM",
+      "count": 1
+    },
+    {
+      "cc": "BN",
+      "count": 1
+    },
+    {
+      "cc": "CD",
+      "count": 1
+    },
+    {
+      "cc": "DZ",
+      "count": 1
+    },
+    {
+      "cc": "ET",
+      "count": 1
+    },
+    {
+      "cc": "FJ",
+      "count": 1
+    },
+    {
+      "cc": "IQ",
+      "count": 1
+    },
+    {
+      "cc": "KZ",
+      "count": 1
+    },
+    {
+      "cc": "MK",
+      "count": 1
+    },
+    {
+      "cc": "ML",
+      "count": 1
+    },
+    {
+      "cc": "MZ",
+      "count": 1
+    },
+    {
+      "cc": "PG",
+      "count": 1
+    }
+  ],
+  "non_en_total": 2265,
+  "non_en_groups": [
+    {
+      "cc": "BR",
+      "count": 568
+    },
+    {
+      "cc": "ES",
+      "count": 516
+    },
+    {
+      "cc": "FR",
+      "count": 171
+    },
+    {
+      "cc": "DE",
+      "count": 118
+    },
+    {
+      "cc": "MX",
+      "count": 92
+    },
+    {
+      "cc": "CO",
+      "count": 61
+    },
+    {
+      "cc": "US",
+      "count": 52
+    },
+    {
+      "cc": "CL",
+      "count": 44
+    },
+    {
+      "cc": "CA",
+      "count": 41
+    },
+    {
+      "cc": "GB",
+      "count": 33
+    },
+    {
+      "cc": "PE",
+      "count": 30
+    },
+    {
+      "cc": "TR",
+      "count": 30
+    },
+    {
+      "cc": "AR",
+      "count": 29
+    },
+    {
+      "cc": "CU",
+      "count": 26
+    },
+    {
+      "cc": "PT",
+      "count": 23
+    },
+    {
+      "cc": "IT",
+      "count": 22
+    },
+    {
+      "cc": "CH",
+      "count": 19
+    },
+    {
+      "cc": "NL",
+      "count": 17
+    },
+    {
+      "cc": "BE",
+      "count": 14
+    },
+    {
+      "cc": "EC",
+      "count": 13
+    },
+    {
+      "cc": "PL",
+      "count": 11
+    },
+    {
+      "cc": "KR",
+      "count": 8
+    },
+    {
+      "cc": "AT",
+      "count": 7
+    },
+    {
+      "cc": "CN",
+      "count": 6
+    },
+    {
+      "cc": "RU",
+      "count": 6
+    },
+    {
+      "cc": "IN",
+      "count": 5
+    },
+    {
+      "cc": "VE",
+      "count": 5
+    },
+    {
+      "cc": "IR",
+      "count": 4
+    },
+    {
+      "cc": "SE",
+      "count": 4
+    },
+    {
+      "cc": "DK",
+      "count": 3
+    },
+    {
+      "cc": "FI",
+      "count": 3
+    },
+    {
+      "cc": "HR",
+      "count": 3
+    },
+    {
+      "cc": "HU",
+      "count": 3
+    },
+    {
+      "cc": "NO",
+      "count": 3
+    },
+    {
+      "cc": "AU",
+      "count": 2
+    },
+    {
+      "cc": "CR",
+      "count": 2
+    },
+    {
+      "cc": "GR",
+      "count": 2
+    },
+    {
+      "cc": "HN",
+      "count": 2
+    },
+    {
+      "cc": "JP",
+      "count": 2
+    },
+    {
+      "cc": "SI",
+      "count": 2
+    },
+    {
+      "cc": "UY",
+      "count": 2
+    },
+    {
+      "cc": "AO",
+      "count": 1
+    },
+    {
+      "cc": "CM",
+      "count": 1
+    },
+    {
+      "cc": "CY",
+      "count": 1
+    },
+    {
+      "cc": "ID",
+      "count": 1
+    },
+    {
+      "cc": "LU",
+      "count": 1
+    },
+    {
+      "cc": "LV",
+      "count": 1
+    },
+    {
+      "cc": "MK",
+      "count": 1
+    },
+    {
+      "cc": "MQ",
+      "count": 1
+    },
+    {
+      "cc": "OM",
+      "count": 1
+    },
+    {
+      "cc": "PH",
+      "count": 1
+    },
+    {
+      "cc": "RE",
+      "count": 1
+    },
+    {
+      "cc": "RO",
+      "count": 1
+    },
+    {
+      "cc": "RS",
+      "count": 1
+    },
+    {
+      "cc": "SA",
+      "count": 1
+    },
+    {
+      "cc": "XK",
+      "count": 1
+    },
+    {
+      "cc": "ZA",
+      "count": 1
+    }
+  ],
+  "top1pct_total": 9107,
+  "top1pct_groups": [
+    {
+      "cc": "US",
+      "count": 2752
+    },
+    {
+      "cc": "GB",
+      "count": 1343
+    },
+    {
+      "cc": "CN",
+      "count": 694
+    },
+    {
+      "cc": "DE",
+      "count": 617
+    },
+    {
+      "cc": "NL",
+      "count": 609
+    },
+    {
+      "cc": "CA",
+      "count": 552
+    },
+    {
+      "cc": "ES",
+      "count": 521
+    },
+    {
+      "cc": "AU",
+      "count": 414
+    },
+    {
+      "cc": "IT",
+      "count": 388
+    },
+    {
+      "cc": "FR",
+      "count": 299
+    },
+    {
+      "cc": "BE",
+      "count": 232
+    },
+    {
+      "cc": "FI",
+      "count": 216
+    },
+    {
+      "cc": "CH",
+      "count": 210
+    },
+    {
+      "cc": "SE",
+      "count": 198
+    },
+    {
+      "cc": "IN",
+      "count": 181
+    },
+    {
+      "cc": "DK",
+      "count": 163
+    },
+    {
+      "cc": "BR",
+      "count": 150
+    },
+    {
+      "cc": "AT",
+      "count": 141
+    },
+    {
+      "cc": "MY",
+      "count": 131
+    },
+    {
+      "cc": "NO",
+      "count": 126
+    },
+    {
+      "cc": "HU",
+      "count": 120
+    },
+    {
+      "cc": "ZA",
+      "count": 116
+    },
+    {
+      "cc": "TW",
+      "count": 101
+    },
+    {
+      "cc": "JP",
+      "count": 94
+    },
+    {
+      "cc": "KR",
+      "count": 91
+    },
+    {
+      "cc": "HK",
+      "count": 88
+    },
+    {
+      "cc": "PL",
+      "count": 86
+    },
+    {
+      "cc": "GR",
+      "count": 83
+    },
+    {
+      "cc": "TR",
+      "count": 83
+    },
+    {
+      "cc": "PT",
+      "count": 77
+    },
+    {
+      "cc": "IL",
+      "count": 74
+    },
+    {
+      "cc": "IE",
+      "count": 72
+    },
+    {
+      "cc": "IR",
+      "count": 68
+    },
+    {
+      "cc": "SA",
+      "count": 65
+    },
+    {
+      "cc": "CL",
+      "count": 64
+    },
+    {
+      "cc": "NZ",
+      "count": 59
+    },
+    {
+      "cc": "RU",
+      "count": 55
+    },
+    {
+      "cc": "MX",
+      "count": 51
+    },
+    {
+      "cc": "SG",
+      "count": 49
+    },
+    {
+      "cc": "PK",
+      "count": 48
+    },
+    {
+      "cc": "ID",
+      "count": 47
+    },
+    {
+      "cc": "SI",
+      "count": 43
+    },
+    {
+      "cc": "AE",
+      "count": 41
+    },
+    {
+      "cc": "CO",
+      "count": 34
+    },
+    {
+      "cc": "PS",
+      "count": 34
+    },
+    {
+      "cc": "CZ",
+      "count": 33
+    },
+    {
+      "cc": "HR",
+      "count": 32
+    },
+    {
+      "cc": "RO",
+      "count": 32
+    },
+    {
+      "cc": "AR",
+      "count": 31
+    },
+    {
+      "cc": "NG",
+      "count": 27
+    },
+    {
+      "cc": "EG",
+      "count": 25
+    },
+    {
+      "cc": "TH",
+      "count": 23
+    },
+    {
+      "cc": "VN",
+      "count": 23
+    },
+    {
+      "cc": "LU",
+      "count": 21
+    },
+    {
+      "cc": "JO",
+      "count": 20
+    },
+    {
+      "cc": "BG",
+      "count": 19
+    },
+    {
+      "cc": "LB",
+      "count": 17
+    },
+    {
+      "cc": "EC",
+      "count": 16
+    },
+    {
+      "cc": "KW",
+      "count": 16
+    },
+    {
+      "cc": "PE",
+      "count": 14
+    },
+    {
+      "cc": "PH",
+      "count": 14
+    },
+    {
+      "cc": "UA",
+      "count": 14
+    },
+    {
+      "cc": "GH",
+      "count": 13
+    },
+    {
+      "cc": "LT",
+      "count": 13
+    },
+    {
+      "cc": "QA",
+      "count": 13
+    },
+    {
+      "cc": "KE",
+      "count": 12
+    },
+    {
+      "cc": "RS",
+      "count": 12
+    },
+    {
+      "cc": "CY",
+      "count": 11
+    },
+    {
+      "cc": "EE",
+      "count": 11
+    },
+    {
+      "cc": "KZ",
+      "count": 10
+    },
+    {
+      "cc": "ET",
+      "count": 9
+    },
+    {
+      "cc": "MO",
+      "count": 9
+    },
+    {
+      "cc": "TN",
+      "count": 9
+    },
+    {
+      "cc": "BD",
+      "count": 8
+    },
+    {
+      "cc": "IS",
+      "count": 7
+    },
+    {
+      "cc": "LV",
+      "count": 7
+    },
+    {
+      "cc": "MA",
+      "count": 7
+    },
+    {
+      "cc": "SK",
+      "count": 7
+    },
+    {
+      "cc": "VE",
+      "count": 7
+    },
+    {
+      "cc": "BH",
+      "count": 6
+    },
+    {
+      "cc": "CU",
+      "count": 6
+    },
+    {
+      "cc": "OM",
+      "count": 6
+    },
+    {
+      "cc": "LK",
+      "count": 5
+    },
+    {
+      "cc": "AM",
+      "count": 4
+    },
+    {
+      "cc": "BA",
+      "count": 4
+    },
+    {
+      "cc": "IQ",
+      "count": 4
+    },
+    {
+      "cc": "TZ",
+      "count": 4
+    },
+    {
+      "cc": "AZ",
+      "count": 3
+    },
+    {
+      "cc": "BO",
+      "count": 3
+    },
+    {
+      "cc": "BW",
+      "count": 3
+    },
+    {
+      "cc": "DZ",
+      "count": 3
+    },
+    {
+      "cc": "KG",
+      "count": 3
+    },
+    {
+      "cc": "MT",
+      "count": 3
+    },
+    {
+      "cc": "MU",
+      "count": 3
+    },
+    {
+      "cc": "PR",
+      "count": 3
+    },
+    {
+      "cc": "RW",
+      "count": 3
+    },
+    {
+      "cc": "SD",
+      "count": 3
+    },
+    {
+      "cc": "CR",
+      "count": 2
+    },
+    {
+      "cc": "FJ",
+      "count": 2
+    },
+    {
+      "cc": "LY",
+      "count": 2
+    }
+  ],
+  "non_en_is_core": true
+}

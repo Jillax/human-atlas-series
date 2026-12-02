@@ -72,7 +72,11 @@
   ],
   "photolithography": [
     "extreme ultraviolet lithography",
-    "semiconductor manufacturing equipment"
+    "semiconductor manufacturing equipment",
+    "EUV lithography",
+    "optical lithography",
+    "semiconductor lithography",
+    "photoresist lithography"
   ],
   "packaging-power-semi": [
     "advanced packaging",
@@ -110,7 +114,11 @@
   ],
   "industrial-automation": [
     "industrial automation",
-    "industrial process control"
+    "industrial process control",
+    "manufacturing automation",
+    "industrial control systems",
+    "programmable logic controller",
+    "industrial cyber physical systems"
   ],
   "additive-mfg": [
     "additive manufacturing",
@@ -130,7 +138,11 @@
   ],
   "mining-geo": [
     "mining engineering",
-    "mineral processing"
+    "mineral processing",
+    "froth flotation",
+    "ore processing",
+    "rock mass mining",
+    "mineral exploration"
   ],
   "spaceflight": [
     "launch vehicle",
@@ -160,7 +172,11 @@
     "naval architecture",
     "ship hydrodynamics",
     "ship resistance",
-    "offshore structures"
+    "offshore structures",
+    "ship design",
+    "marine hydrodynamics",
+    "ship structural design",
+    "ship propulsion"
   ],
   "oceanography": [
     "deep sea exploration",
@@ -168,7 +184,11 @@
   ],
   "oil-gas": [
     "petroleum engineering",
-    "offshore drilling"
+    "offshore drilling",
+    "reservoir engineering",
+    "petroleum reservoir",
+    "offshore oil",
+    "drilling fluid"
   ],
   "batteries": [
     "lithium ion batteries",
@@ -209,7 +229,11 @@
   ],
   "polymers": [
     "polymer science",
-    "engineering thermoplastics"
+    "engineering thermoplastics",
+    "polymer composites",
+    "polymer processing",
+    "polymer blends",
+    "thermoplastic composites"
   ],
   "metallurgy": [
     "physical metallurgy",
@@ -228,7 +252,11 @@
   ],
   "rare-earths": [
     "rare earth separation",
-    "rare earth metallurgy"
+    "rare earth metallurgy",
+    "rare earth extraction",
+    "rare earth recovery",
+    "rare earth processing",
+    "rare earth flotation"
   ],
   "chem-engineering": [
     "chemical engineering",
@@ -296,6 +324,10 @@
   ],
   "food-science": [
     "food engineering",
-    "food biotechnology"
+    "food biotechnology",
+    "food processing",
+    "food preservation",
+    "food fermentation",
+    "food drying"
   ]
 }

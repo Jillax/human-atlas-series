@@ -1,0 +1,50 @@
+{
+  "nuclear-fusion": {
+    "name": "可控核聚变",
+    "paradigm": "A",
+    "topics": [
+      "T10592"
+    ],
+    "query": "\"tokamak\" OR \"stellarator\" OR \"inertial confinement fusion\" OR \"magnetic confinement fusion\"",
+    "venues": {
+      "S133992056": "Nuclear Fusion",
+      "S66354037": "Physics of Plasmas",
+      "S24807848": "Physical Review Letters"
+    },
+    "work_types": [
+      "article"
+    ]
+  },
+  "aero-engines": {
+    "name": "航空发动机与燃气轮机",
+    "paradigm": "C",
+    "topics": [
+      "T10944"
+    ],
+    "query": "\"gas turbine\" OR \"aero engine\" OR \"turbofan\" OR \"turbojet\"",
+    "venues": {
+      "S4210171160": "Journal of Turbomachinery",
+      "S4210208105": "Journal of Engineering for Gas Turbines and Power",
+      "S4210169805": "Proceedings of the IMechE Part G: Journal of Aerospace Engineering"
+    },
+    "work_types": [
+      "article"
+    ]
+  },
+  "high-speed-rail": {
+    "name": "高速铁路与轨道交通",
+    "paradigm": "C",
+    "topics": [
+      "T10842"
+    ],
+    "query": "\"high-speed railway\" OR \"high-speed rail\" OR \"high-speed train\"",
+    "venues": {
+      "S59320183": "Vehicle System Dynamics",
+      "S2898188555": "Journal of Rail Transport Planning & Management",
+      "S2738126797": "Transport Problems"
+    },
+    "work_types": [
+      "article"
+    ]
+  }
+}

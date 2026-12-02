@@ -1,0 +1,1816 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>原型 B · 院校梯度海拔灯牌阵 | 全国高校实力图鉴 · 计算机科学与技术</title>
+  <style>
+    :root {
+      --bg-outer: #060708;
+      --bg-stage: #0d0f10;
+      --panel: #13171b;
+      --panel-2: #171c22;
+      --border: rgba(255, 255, 255, 0.085);
+      --border-strong: rgba(255, 255, 255, 0.17);
+      --text: #f3f6fa;
+      --text-dim: #9aa6b5;
+      --text-muted: #667280;
+
+      /* Core Palette */
+      --gold: #f0b94b;
+      --gold-soft: rgba(240, 185, 75, 0.14);
+      --gold-glow: rgba(240, 185, 75, 0.42);
+
+      /* Institution Tiers */
+      --c985: #f0b94b;
+      --c985-bg: rgba(240, 185, 75, 0.13);
+      --c211: #4ee0b0;
+      --c211-bg: rgba(78, 224, 176, 0.12);
+      --cNon: #ff8c42;
+      --cNon-bg: rgba(255, 140, 66, 0.13);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: var(--bg-outer);
+      color: var(--text);
+      font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      user-select: none;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Viewport auto-scaler for strict 1920x1080 stage */
+    #viewport {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(1200px 700px at 50% 45%, rgba(240, 185, 75, 0.05), transparent 70%),
+        var(--bg-outer);
+    }
+
+    #stage {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      flex-shrink: 0;
+      background:
+        radial-gradient(900px 460px at 14% 0%, rgba(240, 185, 75, 0.085), transparent 62%),
+        radial-gradient(760px 460px at 88% 100%, rgba(78, 224, 176, 0.06), transparent 65%),
+        linear-gradient(180deg, #0e1114 0%, #0b0d0f 100%);
+      overflow: hidden;
+      transform-origin: center center;
+      box-shadow: 0 28px 90px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.06);
+      display: grid;
+      grid-template-rows: 86px 916px 78px;
+    }
+
+    /* Subtle museum engineering grid */
+    #stage::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ================= TOP HUD ================= */
+    .hud-top {
+      position: relative;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 32px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(20, 24, 29, 0.86) 0%, rgba(13, 15, 16, 0.72) 100%);
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .series-badge {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 54px;
+      height: 54px;
+      border: 1px solid rgba(240, 185, 75, 0.48);
+      background: linear-gradient(135deg, rgba(240, 185, 75, 0.16), rgba(240, 185, 75, 0.03));
+      border-radius: 8px;
+      color: var(--gold);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .series-badge .tag-top {
+      font-size: 11px;
+      line-height: 1;
+      opacity: 0.85;
+    }
+
+    .series-badge .tag-num {
+      font-size: 20px;
+      line-height: 1.15;
+    }
+
+    .title-block h1 {
+      font-size: 27px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .title-block h1 .accent-dot {
+      color: var(--gold);
+      font-weight: 400;
+    }
+
+    .title-block h1 .major-pill {
+      font-size: 16px;
+      font-weight: 600;
+      color: #0d0f10;
+      background: var(--gold);
+      padding: 3px 12px;
+      border-radius: 4px;
+      letter-spacing: 0.04em;
+    }
+
+    .title-sub {
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--text-dim);
+      letter-spacing: 0.02em;
+    }
+
+    .hud-controls {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    /* 120 BPM Beat Visualizer */
+    .bpm-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+    }
+
+    .bpm-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 8px var(--gold);
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+
+    .bpm-dot.pulse {
+      transform: scale(1.65);
+      box-shadow: 0 0 18px var(--gold), 0 0 32px rgba(240, 185, 75, 0.6);
+    }
+
+    .bpm-bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 3px;
+      height: 18px;
+    }
+
+    .bpm-bars span {
+      width: 3px;
+      border-radius: 2px;
+      background: rgba(240, 185, 75, 0.35);
+      transition: height 0.12s ease, background 0.12s ease;
+    }
+
+    .bpm-bars span.on {
+      background: var(--gold);
+    }
+
+    .bpm-label {
+      font-size: 12px;
+      color: var(--text-dim);
+      letter-spacing: 0.05em;
+    }
+
+    .bpm-label strong {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .ctrl-btn {
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 6px;
+      border: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .ctrl-btn:hover {
+      background: rgba(240, 185, 75, 0.14);
+      border-color: rgba(240, 185, 75, 0.55);
+      color: var(--gold);
+    }
+
+    .ctrl-btn.active {
+      background: rgba(240, 185, 75, 0.2);
+      border-color: var(--gold);
+      color: var(--gold);
+      box-shadow: 0 0 14px rgba(240, 185, 75, 0.18);
+    }
+
+    .kbd {
+      font-size: 11px;
+      padding: 1px 5px;
+      border-radius: 3px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: var(--text-dim);
+      background: rgba(0, 0, 0, 0.35);
+    }
+
+    /* ================= MAIN WORKSPACE ================= */
+    .main-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 116px 1338px 366px;
+      gap: 18px;
+      padding: 16px 32px 14px;
+      height: 916px;
+    }
+
+    /* Left Log-Rank Altitude Ruler */
+    .ruler-panel {
+      position: relative;
+      background: rgba(19, 23, 27, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 8px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .ruler-title {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      text-align: center;
+      line-height: 1.35;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .ruler-svg-wrap {
+      position: relative;
+      width: 100%;
+      flex: 1;
+    }
+
+    #ruler-svg {
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    /* Center 4-Tier Plaque Wall */
+    .wall-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      height: 100%;
+    }
+
+    .tier-band {
+      position: relative;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 11px 14px 12px;
+      border-radius: 10px;
+      background: linear-gradient(90deg, rgba(22, 27, 33, 0.92) 0%, rgba(16, 20, 24, 0.86) 100%);
+      border: 1px solid var(--border);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .tier-band::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      bottom: 10px;
+      width: 3px;
+      border-radius: 0 3px 3px 0;
+      background: var(--tier-accent, var(--gold));
+      opacity: 0.45;
+      transition: opacity 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .tier-band.tier-active {
+      border-color: rgba(240, 185, 75, 0.48);
+      background: linear-gradient(90deg, rgba(31, 29, 23, 0.94) 0%, rgba(18, 22, 26, 0.92) 100%);
+      box-shadow: inset 0 0 24px rgba(240, 185, 75, 0.06), 0 0 20px rgba(240, 185, 75, 0.08);
+    }
+
+    .tier-band.tier-active::before {
+      opacity: 1;
+      box-shadow: 0 0 12px var(--tier-accent, var(--gold));
+    }
+
+    .tier-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      padding-left: 6px;
+    }
+
+    .tier-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .tier-code {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 2px 8px;
+      border-radius: 4px;
+      color: #0d0f10;
+      background: var(--tier-accent, var(--gold));
+    }
+
+    .tier-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: 0.03em;
+    }
+
+    .tier-desc {
+      font-size: 12px;
+      color: var(--text-dim);
+      padding-left: 8px;
+      border-left: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .tier-range {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--tier-accent, var(--gold));
+      letter-spacing: 0.03em;
+      background: rgba(0, 0, 0, 0.34);
+      padding: 3px 10px;
+      border-radius: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    /* 6-Column Plaque Grid */
+    .plaque-row {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 10px;
+      flex: 1;
+    }
+
+    .plaque {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 10px 11px 9px 13px;
+      border-radius: 7px;
+      background: linear-gradient(180deg, #181d23 0%, #12161b 100%);
+      border: 1px solid rgba(255, 255, 255, 0.085);
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.22s ease,
+                  box-shadow 0.22s ease,
+                  opacity 0.25s ease;
+    }
+
+    /* Left institution-type color bar */
+    .plaque::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: var(--inst-color);
+    }
+
+    .plaque[data-type="985"] { --inst-color: var(--c985); --inst-bg: var(--c985-bg); }
+    .plaque[data-type="211"] { --inst-color: var(--c211); --inst-bg: var(--c211-bg); }
+    .plaque[data-type="双非"] { --inst-color: var(--cNon); --inst-bg: var(--cNon-bg); }
+
+    .plaque.dimmed {
+      opacity: 0.42;
+      filter: saturate(0.65);
+    }
+
+    .plaque.tier-lit {
+      border-color: rgba(255, 255, 255, 0.2);
+      background: linear-gradient(180deg, #1d232b 0%, #14191f 100%);
+    }
+
+    .plaque:hover,
+    .plaque.spotlight {
+      opacity: 1 !important;
+      filter: none !important;
+      transform: translateY(-2px) scale(1.02);
+      border-color: var(--gold);
+      background: linear-gradient(180deg, #242118 0%, #17181c 100%);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(240, 185, 75, 0.55), 0 0 22px rgba(240, 185, 75, 0.24);
+      z-index: 4;
+    }
+
+    .plaque.value-highlight {
+      opacity: 1 !important;
+      filter: none !important;
+      border-color: rgba(240, 185, 75, 0.72);
+      box-shadow: 0 0 16px rgba(240, 185, 75, 0.22);
+    }
+
+    .plaque.city-highlight {
+      opacity: 1 !important;
+      border-color: #4ee0b0;
+      box-shadow: 0 0 16px rgba(78, 224, 176, 0.3);
+    }
+
+    .plaque-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .school-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.22;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .grade-badge {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1;
+      padding: 3px 6px;
+      border-radius: 4px;
+      letter-spacing: 0.02em;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .grade-badge.g-aplus {
+      background: rgba(240, 185, 75, 0.22);
+      color: #ffd166;
+      border-color: rgba(240, 185, 75, 0.65);
+    }
+
+    .grade-badge.g-a {
+      background: rgba(240, 185, 75, 0.13);
+      color: #f0b94b;
+      border-color: rgba(240, 185, 75, 0.38);
+    }
+
+    .grade-badge.g-aminus {
+      background: rgba(78, 224, 176, 0.14);
+      color: #4ee0b0;
+      border-color: rgba(78, 224, 176, 0.42);
+    }
+
+    .grade-badge.g-bplus {
+      background: rgba(255, 140, 66, 0.16);
+      color: #ffa263;
+      border-color: rgba(255, 140, 66, 0.45);
+    }
+
+    .plaque-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 4px;
+      font-size: 11px;
+      color: var(--text-dim);
+    }
+
+    .inst-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--inst-color);
+      background: var(--inst-bg);
+      padding: 1px 6px;
+      border-radius: 3px;
+    }
+
+    .star-tag {
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 700;
+      margin-left: 3px;
+    }
+
+    /* Postgraduate bar */
+    .baoyan-wrap {
+      margin-top: 7px;
+    }
+
+    .baoyan-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.5px;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+
+    .baoyan-row span:last-child {
+      color: var(--text-dim);
+      font-weight: 600;
+    }
+
+    .baoyan-track {
+      width: 100%;
+      height: 4px;
+      border-radius: 2px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+
+    .baoyan-fill {
+      height: 100%;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--inst-color), rgba(255, 255, 255, 0.85));
+    }
+
+    .plaque-bottom {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-top: 7px;
+      padding-top: 6px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .rank-val {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: 0.01em;
+    }
+
+    .rank-val small {
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-right: 2px;
+    }
+
+    .city-tag {
+      font-size: 11px;
+      color: var(--text-dim);
+    }
+
+    /* ================= RIGHT SPOTLIGHT PANEL ================= */
+    .spotlight-panel {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: linear-gradient(180deg, #161b21 0%, #101418 100%);
+      border: 1px solid rgba(240, 185, 75, 0.28);
+      border-radius: 10px;
+      padding: 18px 20px;
+      box-shadow: inset 0 1px 0 rgba(240, 185, 75, 0.2), 0 12px 32px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+
+    .spotlight-panel::after {
+      content: "";
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 220px;
+      height: 220px;
+      background: radial-gradient(circle, rgba(240, 185, 75, 0.14), transparent 70%);
+      pointer-events: none;
+    }
+
+    .sp-eyebrow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sp-mode-chip {
+      font-size: 10.5px;
+      padding: 2px 8px;
+      border-radius: 10px;
+      background: rgba(240, 185, 75, 0.16);
+      border: 1px solid rgba(240, 185, 75, 0.42);
+      color: var(--gold);
+    }
+
+    .sp-headline {
+      margin-top: 14px;
+    }
+
+    .sp-callout {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      color: #0d0f10;
+      background: linear-gradient(90deg, #f0b94b, #ffd57a);
+      padding: 4px 11px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      letter-spacing: 0.03em;
+    }
+
+    .sp-school-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .sp-name {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+    }
+
+    .sp-grade-lg {
+      width: 56px;
+      height: 56px;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: rgba(240, 185, 75, 0.16);
+      border: 1.5px solid var(--gold);
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .sp-grade-lg .g-main {
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .sp-grade-lg .g-sub {
+      font-size: 9.5px;
+      opacity: 0.85;
+      margin-top: 2px;
+    }
+
+    .sp-subtags {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: var(--text-dim);
+    }
+
+    /* 2x2 KPI grid */
+    .sp-kpis {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .kpi-card {
+      padding: 11px 12px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .kpi-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .kpi-val {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.1;
+    }
+
+    .kpi-val.gold { color: var(--gold); }
+    .kpi-val.teal { color: var(--c211); }
+
+    .kpi-note {
+      font-size: 10.5px;
+      color: var(--text-dim);
+      margin-top: 3px;
+    }
+
+    /* Value Index / Radar Bars */
+    .sp-section {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .sp-sec-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-dim);
+      letter-spacing: 0.06em;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .metric-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .m-row {
+      display: grid;
+      grid-template-columns: 68px 1fr 38px;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    .m-row .m-lbl { color: var(--text-dim); }
+    .m-row .m-num { text-align: right; font-weight: 700; color: var(--text); }
+
+    .m-track {
+      height: 7px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.07);
+      overflow: hidden;
+    }
+
+    .m-fill {
+      height: 100%;
+      border-radius: 4px;
+      transition: width 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Industry Backing Box */
+    .industry-box {
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, rgba(240, 185, 75, 0.09), rgba(78, 224, 176, 0.05));
+      border: 1px solid rgba(240, 185, 75, 0.24);
+    }
+
+    .ind-tag {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .ind-sub {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--text-dim);
+      line-height: 1.5;
+    }
+
+    /* Showcase Queue Strip at bottom of spotlight */
+    .sp-queue {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .queue-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .queue-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .q-pill {
+      font-size: 11.5px;
+      padding: 3px 9px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text-dim);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .q-pill:hover,
+    .q-pill.active {
+      background: rgba(240, 185, 75, 0.18);
+      border-color: var(--gold);
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* ================= BOTTOM FOOTER ================= */
+    .hud-bottom {
+      position: relative;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 0 32px;
+      border-top: 1px solid var(--border);
+      background: rgba(12, 14, 17, 0.92);
+    }
+
+    .city-strip-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .city-strip-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      white-space: nowrap;
+      letter-spacing: 0.05em;
+    }
+
+    .city-bar-container {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .city-stacked-bar {
+      display: flex;
+      height: 8px;
+      border-radius: 4px;
+      overflow: hidden;
+      gap: 2px;
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .city-seg {
+      height: 100%;
+      cursor: pointer;
+      transition: opacity 0.18s ease, filter 0.18s ease;
+    }
+
+    .city-seg:hover {
+      filter: brightness(1.3);
+    }
+
+    .city-pills {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: nowrap;
+      overflow: hidden;
+    }
+
+    .city-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      color: var(--text-dim);
+      cursor: pointer;
+      padding: 2px 7px;
+      border-radius: 4px;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+
+    .city-pill:hover,
+    .city-pill.active {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .city-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 2px;
+    }
+
+    .legend-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-shrink: 0;
+      font-size: 12px;
+      color: var(--text-dim);
+    }
+
+    .leg-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .leg-swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+    }
+
+    .leg-note {
+      font-size: 11px;
+      color: var(--text-muted);
+      padding-left: 12px;
+      border-left: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div id="viewport">
+    <div id="stage">
+      <!-- TOP HUD -->
+      <header class="hud-top">
+        <div class="brand-group">
+          <div class="series-badge">
+            <span class="tag-top">原型</span>
+            <span class="tag-num">B</span>
+          </div>
+          <div class="title-block">
+            <h1>
+              <span>全国高校实力图鉴</span>
+              <span class="accent-dot">·</span>
+              <span class="major-pill">计算机科学与技术</span>
+            </h1>
+            <div class="title-sub">
+              24 所标杆院校海拔分层灯牌阵 · 对数位次标尺 (Top 0.05%–10%) × 学科评估 × 保研率 × 产业背书
+            </div>
+          </div>
+        </div>
+
+        <div class="hud-controls">
+          <div class="bpm-box">
+            <div class="bpm-dot" id="bpm-dot"></div>
+            <div class="bpm-bars" id="bpm-bars">
+              <span style="height:6px"></span>
+              <span style="height:12px"></span>
+              <span style="height:16px"></span>
+              <span style="height:10px"></span>
+            </div>
+            <div class="bpm-label tabular"><strong>120</strong> BPM · <span id="phase-text">梯队巡礼</span></div>
+          </div>
+
+          <button class="ctrl-btn active" id="btn-mode-tier" title="按海拔梯队逐层点亮">按梯队</button>
+          <button class="ctrl-btn" id="btn-mode-value" title="高亮跨级越阶性价比标杆校">★ 按性价比</button>
+          <button class="ctrl-btn" id="btn-play" title="暂停或继续节拍演示">
+            <span id="play-icon">❚❚</span>
+            <span id="play-text">暂停</span>
+            <span class="kbd">Space</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- MAIN 3-COLUMN STAGE -->
+      <main class="main-grid">
+        <!-- LEFT: LOG-RANK ALTITUDE RULER -->
+        <aside class="ruler-panel">
+          <div class="ruler-title">对数位次<br />海拔标尺</div>
+          <div class="ruler-svg-wrap">
+            <svg id="ruler-svg" viewBox="0 0 98 830" preserveAspectRatio="none"></svg>
+          </div>
+        </aside>
+
+        <!-- CENTER: 4-TIER PLAQUE WALL -->
+        <section class="wall-panel" id="wall-panel"></section>
+
+        <!-- RIGHT: DYNAMIC SPOTLIGHT INSPECTOR -->
+        <aside class="spotlight-panel" id="spotlight-panel"></aside>
+      </main>
+
+      <!-- BOTTOM FOOTER: CITY HIGHLAND STRIP + LEGEND -->
+      <footer class="hud-bottom">
+        <div class="city-strip-wrap">
+          <div class="city-strip-title">全国学科高地城市分布</div>
+          <div class="city-bar-container">
+            <div class="city-stacked-bar" id="city-stacked-bar"></div>
+            <div class="city-pills" id="city-pills"></div>
+          </div>
+        </div>
+
+        <div class="legend-group">
+          <span class="leg-item"><i class="leg-swatch" style="background:var(--c985)"></i>985 暖金</span>
+          <span class="leg-item"><i class="leg-swatch" style="background:var(--c211)"></i>211 青瓷</span>
+          <span class="leg-item"><i class="leg-swatch" style="background:var(--cNon)"></i>行业双非 琥珀</span>
+          <span class="leg-item"><span style="color:var(--gold);font-weight:700">★</span> 越阶性价比标杆</span>
+          <span class="leg-note">口径：第四轮评估 + 标杆省近3年等位百分位参考</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // ==================== 1. DATASET (24 REPRESENTATIVE UNIVERSITIES) ====================
+    const TIERS = [
+      {
+        id: "T0",
+        name: "巅峰殿堂",
+        desc: "全球顶尖科研与图灵/超算策源地",
+        range: "Top 0.05% – 0.40%",
+        accent: "#f0b94b",
+        logRange: [0.05, 0.40]
+      },
+      {
+        id: "T1",
+        name: "顶流矩阵",
+        desc: "国防七子 + 两电一邮核心大厂主力",
+        range: "Top 0.45% – 1.50%",
+        accent: "#e2c06b",
+        logRange: [0.45, 1.50]
+      },
+      {
+        id: "T2",
+        name: "中坚强校",
+        desc: "高性价比 985 与一线/科创强 211",
+        range: "Top 1.60% – 3.60%",
+        accent: "#4ee0b0",
+        logRange: [1.60, 3.60]
+      },
+      {
+        id: "T3",
+        name: "硬核双非 · 越阶捡漏",
+        desc: "IT界四电两邮与湾区产教融合黑马",
+        range: "Top 3.80% – 9.80%",
+        accent: "#ff8c42",
+        logRange: [3.80, 9.80]
+      }
+    ];
+
+    const SCHOOLS = [
+      // T0 (6)
+      {
+        id: "tsinghua", tier: "T0", name: "清华大学", type: "985", grade: "A+", baoyan: 55, rankPct: 0.05,
+        city: "北京", industry: "AI大模型策源地 · 姚班/智班",
+        note: "国内计算机绝对塔尖，顶会论文与独角兽创始人密度断层第一。",
+        callout: "中国计算机学术绝对塔尖", valueStar: false, scores: { acad: 100, employ: 99, value: 78 }
+      },
+      {
+        id: "pku", tier: "T0", name: "北京大学", type: "985", grade: "A+", baoyan: 52, rankPct: 0.06,
+        city: "北京", industry: "基础算法与系统顶级殿堂",
+        note: "图灵班与前沿计算中心强力加持，出国深造与量化/AI 顶流出口。",
+        callout: "基础理论与前沿计算双峰", valueStar: false, scores: { acad: 99, employ: 98, value: 79 }
+      },
+      {
+        id: "zju", tier: "T0", name: "浙江大学", type: "985", grade: "A+", baoyan: 38, rankPct: 0.14,
+        city: "杭州", industry: "杭州数字经济与大模型引擎",
+        note: "阿里/深度求索/宇树等杭州科创生态核心母校，产学研转化极强。",
+        callout: "长三角数字科创头号引擎", valueStar: false, scores: { acad: 98, employ: 97, value: 84 }
+      },
+      {
+        id: "sjtu", tier: "T0", name: "上海交通大学", type: "985", grade: "A", baoyan: 48, rankPct: 0.18,
+        city: "上海", industry: "ACM世界冠军 · 量化/大厂核心",
+        note: "沪上工科王牌，ACM班与电院规模优势叠加国际金融/科技中心区位。",
+        callout: "上海国际科创中心工科旗舰", valueStar: false, scores: { acad: 95, employ: 98, value: 83 }
+      },
+      {
+        id: "nudt", tier: "T0", name: "国防科技大学", type: "985", grade: "A+", baoyan: 45, rankPct: 0.28,
+        city: "长沙", industry: "天河超算 · 军工信息化尖兵",
+        note: "全国仅有的 4 所计算机 A+ 之一，无军籍地方生位次显著低于清北浙。",
+        callout: "前 0.3% 拿下四大 A+ 之一", valueStar: true, scores: { acad: 98, employ: 93, value: 94 }
+      },
+      {
+        id: "nju", tier: "T0", name: "南京大学", type: "985", grade: "A", baoyan: 42, rankPct: 0.36,
+        city: "南京", industry: "机器学习与软件理论重镇",
+        note: "LAMDA 实验室享誉全球，人工智能与基础软件学术底蕴深厚。",
+        callout: "AI 机器学习理论学术重镇", valueStar: false, scores: { acad: 95, employ: 94, value: 86 }
+      },
+
+      // T1 (6)
+      {
+        id: "buaa", tier: "T1", name: "北京航空航天大学", type: "985", grade: "A", baoyan: 39, rankPct: 0.52,
+        city: "北京", industry: "空天计算与工业软件核心",
+        note: "国防七子领军，软件工程 A+ 与计算机 A 双轮驱动，首都大厂实习无缝衔接。",
+        callout: "国防七子领军 · 首都硬核工科", valueStar: false, scores: { acad: 93, employ: 95, value: 88 }
+      },
+      {
+        id: "hit", tier: "T1", name: "哈尔滨工业大学", type: "985", grade: "A", baoyan: 36, rankPct: 0.68,
+        city: "哈尔滨", industry: "航天控制/网安顶流 · 深圳校区强",
+        note: "老牌计算机强校，本部性价比高，深圳校区深度绑定湾区科技大厂。",
+        callout: "C9 工科硬实力 · 本部性价比凸显", valueStar: false, scores: { acad: 93, employ: 93, value: 90 }
+      },
+      {
+        id: "hust", tier: "T1", name: "华中科技大学", type: "985", grade: "A", baoyan: 34, rankPct: 0.82,
+        city: "武汉", industry: "华为天才少年摇篮 · 存储/光电强",
+        note: "光谷核心高校，系统结构与信息存储全国领先，大厂校招体量名列前茅。",
+        callout: "华为核心生源池 · 工科强校", valueStar: false, scores: { acad: 92, employ: 94, value: 91 }
+      },
+      {
+        id: "uestc", tier: "T1", name: "电子科技大学", type: "985", grade: "A", baoyan: 28, rankPct: 0.95,
+        city: "成都", industry: "成电芯片/通信/华为校招主力",
+        note: "电子信息全产业链 985，A 类学科扎实，进入华为/腾讯/字节比例极高。",
+        callout: "电子信息 985 旗帜 · 前 1% 优选", valueStar: false, scores: { acad: 92, employ: 95, value: 92 }
+      },
+      {
+        id: "bupt", tier: "T1", name: "北京邮电大学", type: "211", grade: "A", baoyan: 26, rankPct: 1.18,
+        city: "北京", industry: "通信互联网黄埔 · 字节/腾讯高密度",
+        note: "以 211 身份硬刚众多 985 拿到计算机 A 级，北京核心区位+顶级互联网校友网。",
+        callout: "211 位次拿下 A 类 · 互联网黄埔", valueStar: true, scores: { acad: 91, employ: 97, value: 96 }
+      },
+      {
+        id: "xidian", tier: "T1", name: "西安电子科技大学", type: "211", grade: "A-", baoyan: 24, rankPct: 1.42,
+        city: "西安", industry: "两电一邮核心 · 芯片/网安硬核",
+        note: "电子科学与技术 A+ 加持，集成电路、网络安全与嵌入式在华为/中兴口碑极硬。",
+        callout: "前 1.5% 越阶标杆 · 芯片网安铁军", valueStar: true, scores: { acad: 89, employ: 93, value: 95 }
+      },
+
+      // T2 (6)
+      {
+        id: "jlu", tier: "T2", name: "吉林大学", type: "985", grade: "A-", baoyan: 22, rankPct: 1.85,
+        city: "长春", industry: "老牌 985 超值 A- · 汽车软件/AI",
+        note: "东北区位带来显著分数折价，前 2% 左右即可手握 985 学历 + A- 学科。",
+        callout: "区位折价红利 · 985+A- 超值捡漏", valueStar: true, scores: { acad: 88, employ: 87, value: 95 }
+      },
+      {
+        id: "neu", tier: "T2", name: "东北大学", type: "985", grade: "A-", baoyan: 21, rankPct: 2.05,
+        city: "沈阳", industry: "工业互联网与东软产教融合",
+        note: "中国第一台模拟电子计算机诞生地，控制+计算机双强，985 中段极高性价比。",
+        callout: "前 2% 黄金 985 · 工业软件底蕴", valueStar: true, scores: { acad: 87, employ: 88, value: 94 }
+      },
+      {
+        id: "bjtu", tier: "T2", name: "北京交通大学", type: "211", grade: "A-", baoyan: 23, rankPct: 2.15,
+        city: "北京", industry: "首都区位 · 轨交AI与大厂实习便利",
+        note: "毗邻中关村与西二旗，A- 学科与高保研率兼得，简历过筛与实习机会充沛。",
+        callout: "中关村门户 · A- 学科高保研", valueStar: false, scores: { acad: 86, employ: 90, value: 90 }
+      },
+      {
+        id: "nuaa", tier: "T2", name: "南京航空航天大学", type: "211", grade: "B+", baoyan: 22, rankPct: 2.35,
+        city: "南京", industry: "国防七子 · 无人机与嵌入式强校",
+        note: "国防军工院所与南京软件谷双重出口，军工+民企就业面极稳。",
+        callout: "国防七子 211 · 军工民企双出口", valueStar: false, scores: { acad: 83, employ: 89, value: 88 }
+      },
+      {
+        id: "hfut", tier: "T2", name: "合肥工业大学", type: "211", grade: "B+", baoyan: 18, rankPct: 2.95,
+        city: "合肥", industry: "合肥科创之城 · 新能源/芯片红利",
+        note: "深度受益合肥战新产业爆发（科大讯飞、长鑫存储、新能源汽车软件）。",
+        callout: "踩中合肥科创风口 · 工科 211", valueStar: false, scores: { acad: 81, employ: 86, value: 89 }
+      },
+      {
+        id: "suda", tier: "T2", name: "苏州大学", type: "211", grade: "B", baoyan: 16, rankPct: 3.40,
+        city: "苏州", industry: "长三角工业园区 · 外企/软件高地",
+        note: "苏州工业园区产业密集，城市宜居度与长三角本地就业认可度突出。",
+        callout: "长三角强区位 211 · 园区产业直连", valueStar: false, scores: { acad: 77, employ: 85, value: 84 }
+      },
+
+      // T3 (6)
+      {
+        id: "hdu", tier: "T3", name: "杭州电子科技大学", type: "双非", grade: "B+", baoyan: 8, rankPct: 4.10,
+        city: "杭州", industry: "IT界小清华 · 阿里/海康/网易主力",
+        note: "计算机 B+ 实力压过半数 211，杭州互联网生态近水楼台，双非就业天花板之一。",
+        callout: "双非位次拿下 B+ · 杭州大厂直通", valueStar: true, scores: { acad: 82, employ: 92, value: 98 }
+      },
+      {
+        id: "szu", tier: "T3", name: "深圳大学", type: "双非", grade: "B", baoyan: 9, rankPct: 4.30,
+        city: "深圳", industry: "腾讯基因 · 湾区顶级实习与校招",
+        note: "背靠粤海街道与南山科技园，大三即可进腾讯/大疆/华为实习，实战竞争力拉满。",
+        callout: "粤海街道腹地 · 湾区实战黑马", valueStar: true, scores: { acad: 78, employ: 91, value: 94 }
+      },
+      {
+        id: "njupt", tier: "T3", name: "南京邮电大学", type: "双非", grade: "B+", baoyan: 10, rankPct: 4.65,
+        city: "南京", industry: "双一流建设 · 华为/中兴通信铁军",
+        note: "拥有国家双一流学科加持，信息通信与软件类在华东地区企业认可度极高。",
+        callout: "双一流身份 + B+ 学科 · 华东通信强校", valueStar: true, scores: { acad: 81, employ: 89, value: 96 }
+      },
+      {
+        id: "cqupt", tier: "T3", name: "重庆邮电大学", type: "双非", grade: "B+", baoyan: 7, rankPct: 5.80,
+        city: "重庆", industry: "西南IT黄埔 · 运营商与大厂高录用",
+        note: "前 6% 位次即可触达计算机 B+ 与信息通信 B+，中西部高性价比 IT 标杆。",
+        callout: "前 6% 拿下 B+ · 西南 IT 捡漏王", valueStar: true, scores: { acad: 81, employ: 87, value: 97 }
+      },
+      {
+        id: "zjut", tier: "T3", name: "浙江工业大学", type: "双非", grade: "B", baoyan: 7, rankPct: 6.40,
+        city: "杭州", industry: "浙江双非排头兵 · 长三角制造数字化",
+        note: "省属重点强校，杭州本土与长三角政企/软件研发岗稳定吸纳。",
+        callout: "浙江双非旗舰 · 稳健就业底盘", valueStar: false, scores: { acad: 76, employ: 83, value: 88 }
+      },
+      {
+        id: "guet", tier: "T3", name: "桂林电子科技大学", type: "双非", grade: "B-", baoyan: 4, rankPct: 9.20,
+        city: "桂林", industry: "四所电子科大之一 · 珠三角硬件/嵌入式",
+        note: "前 9% 左右即可进入电子信息行业特色校，毕业生大量流向深圳/东莞硬件大厂。",
+        callout: "前 10% 守门神 · 珠三角硬件摇篮", valueStar: true, scores: { acad: 73, employ: 82, value: 95 }
+      }
+    ];
+
+    const CITY_COLORS = {
+      "北京": "#f0b94b",
+      "杭州": "#4ee0b0",
+      "南京": "#5b9cf6",
+      "上海": "#a67ce0",
+      "武汉": "#ff8c42",
+      "成都": "#f483ad",
+      "西安": "#45d0e6",
+      "深圳": "#76cc5c",
+      "其他节点": "#667280"
+    };
+
+    const SHOWCASE_STARS = ["bupt", "xidian", "jlu", "hdu", "cqupt", "guet"];
+
+    // ==================== 2. STAGE AUTO-SCALE ====================
+    function fitStage() {
+      const stage = document.getElementById("stage");
+      const scale = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+      stage.style.transform = `scale(${scale})`;
+    }
+    window.addEventListener("resize", fitStage);
+    fitStage();
+
+    // ==================== 3. RENDER LEFT LOG-RANK RULER ====================
+    const RULER_TICKS = [0.05, 0.1, 0.2, 0.5, 1.0, 2.0, 5.0, 10.0];
+    const LOG_MIN = Math.log10(0.045);
+    const LOG_MAX = Math.log10(11.0);
+
+    function pctToY(pct) {
+      const clamped = Math.max(0.045, Math.min(11.0, pct));
+      const ratio = (Math.log10(clamped) - LOG_MIN) / (LOG_MAX - LOG_MIN);
+      return 24 + ratio * 782;
+    }
+
+    function renderRuler() {
+      const svg = document.getElementById("ruler-svg");
+      let html = `
+        <defs>
+          <linearGradient id="altGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#f0b94b" />
+            <stop offset="42%" stop-color="#e2c06b" />
+            <stop offset="72%" stop-color="#4ee0b0" />
+            <stop offset="100%" stop-color="#ff8c42" />
+          </linearGradient>
+          <filter id="glowGold" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="3.5" result="blur" />
+            <feMerge>
+              <feMergeNode in="blur" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
+        </defs>
+        <!-- Main Spine -->
+        <rect x="74" y="20" width="5" height="790" rx="2.5" fill="url(#altGrad)" opacity="0.32" />
+      `;
+
+      // Tier bracket spans
+      TIERS.forEach((t) => {
+        const y1 = pctToY(t.logRange[0]);
+        const y2 = pctToY(t.logRange[1]);
+        html += `
+          <rect x="74" y="${y1}" width="5" height="${Math.max(8, y2 - y1)}" rx="2"
+                fill="${t.accent}" opacity="0.88" />
+        `;
+      });
+
+      // Ticks & Labels
+      RULER_TICKS.forEach((tk) => {
+        const y = pctToY(tk);
+        const label = tk < 1 ? `${tk}%` : `${tk.toFixed(0)}%`;
+        html += `
+          <line x1="60" y1="${y}" x2="86" y2="${y}" stroke="rgba(255,255,255,0.28)" stroke-width="1" />
+          <text x="54" y="${y + 4}" text-anchor="end" fill="#9aa6b5" font-size="11.5" font-weight="600"
+                style="font-variant-numeric:tabular-nums">Top ${label}</text>
+        `;
+      });
+
+      // School dots along the spine
+      SCHOOLS.forEach((s) => {
+        const y = pctToY(s.rankPct);
+        const col = s.type === "985" ? "#f0b94b" : s.type === "211" ? "#4ee0b0" : "#ff8c42";
+        html += `<circle id="dot-${s.id}" cx="76.5" cy="${y}" r="3" fill="${col}" opacity="0.72" />`;
+      });
+
+      // Animated Cursor
+      html += `
+        <g id="ruler-cursor" transform="translate(0, ${pctToY(1.18)})" style="transition: transform 0.36s cubic-bezier(0.22,1,0.36,1)">
+          <line x1="6" y1="0" x2="94" y2="0" stroke="#f0b94b" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.85" />
+          <polygon points="88,0 97,-5 97,5" fill="#f0b94b" filter="url(#glowGold)" />
+          <circle cx="76.5" cy="0" r="6" fill="#0d0f10" stroke="#f0b94b" stroke-width="2.2" filter="url(#glowGold)" />
+        </g>
+      `;
+
+      svg.innerHTML = html;
+    }
+
+    // ==================== 4. RENDER 4-TIER PLAQUE WALL ====================
+    function gradeClass(g) {
+      if (g === "A+") return "g-aplus";
+      if (g === "A") return "g-a";
+      if (g === "A-") return "g-aminus";
+      return "g-bplus";
+    }
+
+    function renderWall() {
+      const wall = document.getElementById("wall-panel");
+      wall.innerHTML = TIERS.map((tier) => {
+        const list = SCHOOLS.filter((s) => s.tier === tier.id);
+        return `
+          <div class="tier-band" id="tier-${tier.id}" style="--tier-accent:${tier.accent}">
+            <div class="tier-header">
+              <div class="tier-left">
+                <span class="tier-code">${tier.id}</span>
+                <span class="tier-name">${tier.name}</span>
+                <span class="tier-desc">${tier.desc}</span>
+              </div>
+              <div class="tier-range tabular">${tier.range}</div>
+            </div>
+            <div class="plaque-row">
+              ${list.map((s) => `
+                <article class="plaque" id="card-${s.id}" data-id="${s.id}" data-tier="${s.tier}"
+                         data-type="${s.type}" data-city="${s.city}" data-star="${s.valueStar}">
+                  <div>
+                    <div class="plaque-top">
+                      <div class="school-name">${s.name}</div>
+                      <span class="grade-badge ${gradeClass(s.grade)}">${s.grade}</span>
+                    </div>
+                    <div class="plaque-meta">
+                      <span>
+                        <span class="inst-pill">${s.type}</span>
+                        ${s.valueStar ? `<span class="star-tag" title="越阶性价比标杆">★</span>` : ""}
+                      </span>
+                      <span class="city-tag">${s.city}</span>
+                    </div>
+                  </div>
+                  <div class="baoyan-wrap">
+                    <div class="baoyan-row tabular">
+                      <span>保研率</span>
+                      <span>${s.baoyan}%</span>
+                    </div>
+                    <div class="baoyan-track">
+                      <div class="baoyan-fill" style="width:${Math.min(100, (s.baoyan / 58) * 100)}%"></div>
+                    </div>
+                    <div class="plaque-bottom tabular">
+                      <span class="rank-val"><small>Top</small>${s.rankPct < 1 ? s.rankPct.toFixed(2) : s.rankPct.toFixed(2)}%</span>
+                      <span class="city-tag" style="color:${s.valueStar ? "#f0b94b" : "#667280"}">${s.valueStar ? "越阶标杆" : s.tier}</span>
+                    </div>
+                  </div>
+                </article>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      // Attach hover & click interactions
+      document.querySelectorAll(".plaque").forEach((el) => {
+        el.addEventListener("mouseenter", () => {
+          state.hoveredId = el.dataset.id;
+          renderSpotlight(getSchool(el.dataset.id), "手动检视");
+          moveRulerTo(getSchool(el.dataset.id).rankPct);
+        });
+        el.addEventListener("mouseleave", () => {
+          state.hoveredId = null;
+          syncVisualState();
+        });
+        el.addEventListener("click", () => {
+          state.pinnedId = el.dataset.id;
+          renderSpotlight(getSchool(el.dataset.id), "已锁定");
+          moveRulerTo(getSchool(el.dataset.id).rankPct);
+        });
+      });
+    }
+
+    // ==================== 5. RENDER SPOTLIGHT PANEL ====================
+    function getSchool(id) {
+      return SCHOOLS.find((s) => s.id === id) || SCHOOLS[0];
+    }
+
+    function estScoreFromPct(pct) {
+      // Rough indicative mapping for 750-scale benchmark province (purely illustrative reference)
+      const map = [
+        [0.05, 695], [0.15, 682], [0.35, 668], [0.8, 654],
+        [1.4, 642], [2.2, 628], [3.5, 614], [5.0, 598], [7.0, 582], [10.0, 565]
+      ];
+      for (let i = 0; i < map.length - 1; i++) {
+        const [p1, s1] = map[i];
+        const [p2, s2] = map[i + 1];
+        if (pct <= p2) {
+          const t = Math.max(0, (pct - p1) / (p2 - p1));
+          return Math.round(s1 + t * (s2 - s1));
+        }
+      }
+      return 565;
+    }
+
+    function renderSpotlight(s, modeLabel = "强拍聚焦") {
+      const panel = document.getElementById("spotlight-panel");
+      const instColor = s.type === "985" ? "var(--c985)" : s.type === "211" ? "var(--c211)" : "var(--cNon)";
+      const estScore = estScoreFromPct(s.rankPct);
+
+      panel.innerHTML = `
+        <div>
+          <div class="sp-eyebrow">
+            <span>${s.valueStar ? "★ 跨级越阶性价比标杆" : "标杆院校档案"}</span>
+            <span class="sp-mode-chip">${modeLabel}</span>
+          </div>
+
+          <div class="sp-headline">
+            <div class="sp-callout">${s.callout}</div>
+            <div class="sp-school-row">
+              <div class="sp-name">${s.name}</div>
+              <div class="sp-grade-lg">
+                <span class="g-main">${s.grade}</span>
+                <span class="g-sub">学科评估</span>
+              </div>
+            </div>
+            <div class="sp-subtags">
+              <span class="inst-pill" style="color:${instColor};background:rgba(255,255,255,0.08);font-size:12px;padding:2px 8px">${s.type}</span>
+              <span>海拔梯队 <strong style="color:var(--text)">${s.tier}</strong></span>
+              <span>·</span>
+              <span>城市 <strong style="color:var(--text)">${s.city}</strong></span>
+            </div>
+          </div>
+
+          <div class="sp-kpis tabular">
+            <div class="kpi-card">
+              <div class="kpi-label">参考全省位次百分位</div>
+              <div class="kpi-val gold">Top ${s.rankPct.toFixed(2)}%</div>
+              <div class="kpi-note">等位分参考 ≈ ${estScore} 分</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">本科保研率</div>
+              <div class="kpi-val teal">${s.baoyan}%</div>
+              <div class="kpi-note">${s.baoyan >= 35 ? "顶尖深造梯队" : s.baoyan >= 20 ? "强校保研优势" : "偏重直接就业/考研"}</div>
+            </div>
+          </div>
+
+          <div class="sp-section">
+            <div class="sp-sec-title">
+              <span>三维实力评估</span>
+              <span class="tabular" style="color:var(--gold)">综合性价比 ${s.scores.value}</span>
+            </div>
+            <div class="metric-bars tabular">
+              <div class="m-row">
+                <span class="m-lbl">学科硬实力</span>
+                <div class="m-track"><div class="m-fill" style="width:${s.scores.acad}%;background:#f0b94b"></div></div>
+                <span class="m-num">${s.scores.acad}</span>
+              </div>
+              <div class="m-row">
+                <span class="m-lbl">大厂就业力</span>
+                <div class="m-track"><div class="m-fill" style="width:${s.scores.employ}%;background:#4ee0b0"></div></div>
+                <span class="m-num">${s.scores.employ}</span>
+              </div>
+              <div class="m-row">
+                <span class="m-lbl">越阶性价比</span>
+                <div class="m-track"><div class="m-fill" style="width:${s.scores.value}%;background:#ff8c42"></div></div>
+                <span class="m-num">${s.scores.value}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="sp-section">
+            <div class="sp-sec-title"><span>核心产业与校招背书</span></div>
+            <div class="industry-box">
+              <div class="ind-tag">${s.industry}</div>
+              <div class="ind-sub">${s.note}</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sp-queue">
+          <div class="queue-label">
+            <span>★ 越阶性价比标杆速切</span>
+            <span class="tabular">6 所重点校</span>
+          </div>
+          <div class="queue-pills">
+            ${SHOWCASE_STARS.map((sid) => {
+              const sc = getSchool(sid);
+              const short = sc.name.replace("大学", "").replace("电子科技", "电科").replace("哈尔滨工业", "哈工大");
+              return `<span class="q-pill ${sid === s.id ? "active" : ""}" data-qid="${sid}">${short}</span>`;
+            }).join("")}
+          </div>
+        </div>
+      `;
+
+      panel.querySelectorAll(".q-pill").forEach((pill) => {
+        pill.addEventListener("click", () => {
+          const target = getSchool(pill.dataset.qid);
+          state.activeStarId = target.id;
+          state.mode = "value";
+          updateModeButtons();
+          syncVisualState();
+        });
+      });
+    }
+
+    function moveRulerTo(pct) {
+      const cursor = document.getElementById("ruler-cursor");
+      if (cursor) {
+        cursor.setAttribute("transform", `translate(0, ${pctToY(pct)})`);
+      }
+    }
+
+    // ==================== 6. RENDER BOTTOM CITY HIGHLAND BAR ====================
+    function renderCityStrip() {
+      const counts = {};
+      SCHOOLS.forEach((s) => {
+        const key = CITY_COLORS[s.city] ? s.city : "其他节点";
+        counts[key] = (counts[key] || 0) + 1;
+      });
+      const entries = Object.entries(counts).sort((a, b) => {
+        if (a[0] === "其他节点") return 1;
+        if (b[0] === "其他节点") return -1;
+        return b[1] - a[1];
+      });
+
+      const bar = document.getElementById("city-stacked-bar");
+      const pills = document.getElementById("city-pills");
+
+      bar.innerHTML = entries.map(([city, cnt]) => `
+        <div class="city-seg" data-city="${city}"
+             style="width:${(cnt / SCHOOLS.length) * 100}%;background:${CITY_COLORS[city]}"
+             title="${city}：${cnt} 所标杆校"></div>
+      `).join("");
+
+      pills.innerHTML = entries.map(([city, cnt]) => `
+        <span class="city-pill tabular" data-city="${city}">
+          <i class="city-dot" style="background:${CITY_COLORS[city]}"></i>
+          <span>${city}</span>
+          <strong style="color:var(--text)">${cnt}</strong>
+        </span>
+      `).join("");
+
+      const bindCity = (el) => {
+        el.addEventListener("mouseenter", () => {
+          state.hoveredCity = el.dataset.city;
+          syncVisualState();
+        });
+        el.addEventListener("mouseleave", () => {
+          state.hoveredCity = null;
+          syncVisualState();
+        });
+      };
+
+      bar.querySelectorAll(".city-seg").forEach(bindCity);
+      pills.querySelectorAll(".city-pill").forEach(bindCity);
+    }
+
+    // ==================== 7. 120 BPM BEAT ENGINE & VISUAL SYNC ====================
+    const state = {
+      playing: true,
+      mode: "tier", // "tier" | "value"
+      beat: 0,
+      activeTierIdx: 0,
+      activeStarId: "hdu",
+      hoveredId: null,
+      pinnedId: null,
+      hoveredCity: null
+    };
+
+    // Total 32-beat cycle @ 120 BPM (500ms per beat = 16s full showcase loop):
+    // Beats 0..15:  Cascade T0 -> T1 -> T2 -> T3 (4 beats per tier)
+    // Beats 16..31: Strong-beat Value-Star spotlight (4 beats per star: bupt, xidian, hdu, cqupt)
+    const LOOP_STARS = ["bupt", "xidian", "hdu", "cqupt"];
+
+    function updateModeButtons() {
+      document.getElementById("btn-mode-tier").classList.toggle("active", state.mode === "tier");
+      document.getElementById("btn-mode-value").classList.toggle("active", state.mode === "value");
+    }
+
+    function syncVisualState() {
+      const tierBands = document.querySelectorAll(".tier-band");
+      const plaques = document.querySelectorAll(".plaque");
+      const phaseText = document.getElementById("phase-text");
+
+      // Clear previous states
+      tierBands.forEach((b) => b.classList.remove("tier-active"));
+      plaques.forEach((p) => p.classList.remove("dimmed", "tier-lit", "spotlight", "value-highlight", "city-highlight"));
+
+      // City hover filter takes top visual priority
+      if (state.hoveredCity) {
+        plaques.forEach((p) => {
+          const c = CITY_COLORS[p.dataset.city] ? p.dataset.city : "其他节点";
+          if (c === state.hoveredCity) {
+            p.classList.add("city-highlight");
+          } else {
+            p.classList.add("dimmed");
+          }
+        });
+        return;
+      }
+
+      if (state.mode === "value") {
+        phaseText.textContent = "越阶性价比聚焦";
+        const focusSchool = getSchool(state.activeStarId);
+        plaques.forEach((p) => {
+          if (p.dataset.id === focusSchool.id) {
+            p.classList.add("spotlight");
+          } else if (p.dataset.star === "true") {
+            p.classList.add("value-highlight");
+          } else {
+            p.classList.add("dimmed");
+          }
+        });
+        if (!state.hoveredId) {
+          renderSpotlight(focusSchool, "越阶性价比");
+          moveRulerTo(focusSchool.rankPct);
+        }
+        return;
+      }
+
+      // Default "tier" auto-choreography mode
+      const inStarPhase = state.beat >= 16;
+      if (!inStarPhase) {
+        const tIdx = Math.floor(state.beat / 4); // 0..3
+        const tierObj = TIERS[tIdx];
+        phaseText.textContent = `海拔巡礼 · ${tierObj.id} ${tierObj.name}`;
+
+        const bandEl = document.getElementById(`tier-${tierObj.id}`);
+        if (bandEl) bandEl.classList.add("tier-active");
+
+        const tierSchools = SCHOOLS.filter((s) => s.tier === tierObj.id);
+        const focusInTier = tierSchools.find((s) => s.valueStar) || tierSchools[0];
+
+        plaques.forEach((p) => {
+          const pTierIdx = TIERS.findIndex((t) => t.id === p.dataset.tier);
+          if (pTierIdx === tIdx) {
+            p.classList.add("tier-lit");
+            if (p.dataset.id === focusInTier.id) p.classList.add("spotlight");
+          } else if (pTierIdx > tIdx) {
+            p.classList.add("dimmed");
+          }
+        });
+
+        if (!state.hoveredId) {
+          renderSpotlight(focusInTier, `${tierObj.id} 梯队聚焦`);
+          moveRulerTo(focusInTier.rankPct);
+        }
+      } else {
+        const starIdx = Math.floor((state.beat - 16) / 4) % LOOP_STARS.length;
+        const focusSchool = getSchool(LOOP_STARS[starIdx]);
+        state.activeStarId = focusSchool.id;
+        phaseText.textContent = `强拍越阶 · ${focusSchool.name}`;
+
+        const bandEl = document.getElementById(`tier-${focusSchool.tier}`);
+        if (bandEl) bandEl.classList.add("tier-active");
+
+        plaques.forEach((p) => {
+          if (p.dataset.id === focusSchool.id) {
+            p.classList.add("spotlight");
+          } else if (p.dataset.star === "true") {
+            p.classList.add("value-highlight");
+          } else {
+            p.classList.add("dimmed");
+          }
+        });
+
+        if (!state.hoveredId) {
+          renderSpotlight(focusSchool, "强拍越阶标杆");
+          moveRulerTo(focusSchool.rankPct);
+        }
+      }
+    }
+
+    function pulseMetronome(beatNum) {
+      const dot = document.getElementById("bpm-dot");
+      const bars = document.querySelectorAll("#bpm-bars span");
+      const isDownbeat = beatNum % 4 === 0;
+      dot.classList.add("pulse");
+      setTimeout(() => dot.classList.remove("pulse"), 140);
+
+      bars.forEach((bar, i) => {
+        const h = isDownbeat ? [18, 14, 17, 12][i] : [7, 13, 10, 15][(i + beatNum) % 4];
+        bar.style.height = `${h}px`;
+        bar.classList.toggle("on", i === beatNum % 4 || isDownbeat);
+      });
+    }
+
+    let beatTimer = null;
+    function startClock() {
+      if (beatTimer) clearInterval(beatTimer);
+      beatTimer = setInterval(() => {
+        if (!state.playing) return;
+        state.beat = (state.beat + 1) % 32;
+        if (state.mode === "value" && state.beat % 4 === 0) {
+          const nextIdx = (SHOWCASE_STARS.indexOf(state.activeStarId) + 1) % SHOWCASE_STARS.length;
+          state.activeStarId = SHOWCASE_STARS[nextIdx];
+        }
+        pulseMetronome(state.beat);
+        syncVisualState();
+      }, 500); // 120 BPM
+    }
+
+    function togglePlay() {
+      state.playing = !state.playing;
+      document.getElementById("play-icon").textContent = state.playing ? "❚❚" : "▶";
+      document.getElementById("play-text").textContent = state.playing ? "暂停" : "播放";
+    }
+
+    // Wire buttons & Space key
+    document.getElementById("btn-play").addEventListener("click", togglePlay);
+    document.getElementById("btn-mode-tier").addEventListener("click", () => {
+      state.mode = "tier";
+      state.beat = 0;
+      updateModeButtons();
+      syncVisualState();
+    });
+    document.getElementById("btn-mode-value").addEventListener("click", () => {
+      state.mode = "value";
+      updateModeButtons();
+      syncVisualState();
+    });
+    window.addEventListener("keydown", (e) => {
+      if (e.code === "Space") {
+        e.preventDefault();
+        togglePlay();
+      }
+    });
+
+    // ==================== 8. INIT ====================
+    renderRuler();
+    renderWall();
+    renderCityStrip();
+
+    // Support ?capture=1 for deterministic peak-frame screenshot (Strong-beat Value-Star spotlight on 杭电)
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("capture") === "1") {
+      state.playing = false;
+      state.beat = 24; // Strong-beat spotlight on 杭州电子科技大学 with all value-stars glowing
+      pulseMetronome(24);
+      syncVisualState();
+    } else {
+      state.beat = 16; // Start on strong-beat showcase so first impression is immediately rich, then loops through T0-T3
+      pulseMetronome(16);
+      syncVisualState();
+      startClock();
+    }
+  </script>
+</body>
+</html>

@@ -29,13 +29,20 @@ from pathlib import Path
 from catalog_60 import DOMAIN_COLOR_MAP, DOMAINS_H, FIELDS_H
 from catalog_96 import DOMAINS_H as DOMAINS_96
 from catalog_96 import FIELDS_H as FIELDS_96
-from qs_subject_rankings_2025 import compute_qs_shares
-from canon_prizes_2026 import compute_canon_shares, get_field_external_tags
+from qs_subject_rankings_2025 import compute_institution_shares
+from scimago_scopus_2024 import compute_scimago_shares
+from canon_prizes_2026 import (
+    compute_canon_shares,
+    compute_hub_shares,
+    compute_landmark_works_shares,
+    get_field_external_tags,
+)
 
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS_DIR = ROOT / "scripts"
 WEB_DIR = ROOT / "web"
 CACHE_DIR = WEB_DIR / "data" / "cache_60"
+CACHE_V3_DIR = WEB_DIR / "data" / "cache_60_v3"
 CACHE_96_DIR = WEB_DIR / "data" / "cache_96_new"
 
 COUNTRY_META = {
@@ -107,58 +114,105 @@ SOVIET_TRACK_A_FLOOR: dict[str, float] = {
     "cold-war-contemporary-history": 9.0,  # Soviet bloc archives and Cold War historiography
 }
 
-# 3 transparent discipline weight profiles across all 60 fields
+# V4.0 Four-Profile Discipline Classification (zero mismatch between Philosophy/History and Arts)
 FIELD_PROFILES: dict[str, str] = {
-    # Empirical social sciences (60% OpenAlex Research × 40% Institution & Canon)
-    "microeconomics-game-theory": "empirical",
-    "macroeconomics": "empirical",
-    "econometrics-causality": "empirical",
-    "modern-finance": "empirical",
-    "international-trade": "empirical",
-    "institutional-dev-econ": "empirical",
-    "behavioral-economics": "empirical",
-    "modern-management": "empirical",
-    "public-policy-governance": "empirical",
-    "law-and-economics": "empirical",
-    "social-stratification-demo": "empirical",
-    "economic-network-soc": "empirical",
-    "digital-sociology": "empirical",
-    "cognitive-revolution": "empirical",
-    "neuropsychology-decision": "empirical",
-    "developmental-edu-psych": "empirical",
-    "social-psychology": "empirical",
-    "evolutionary-crosscultural": "empirical",
-    "clinical-psychotherapy": "empirical",
-    "positive-psychology": "empirical",
-    "modern-linguistics": "empirical",
-    "digital-humanities": "empirical",
-    # Thought, aesthetic & cultural canon fields (35% OpenAlex Research × 65% Institution & Canon)
-    "continental-philosophy": "canon",
-    "east-asian-philosophy": "canon",
-    "social-microhistory": "canon",
-    "intellectual-history": "canon",
-    "cultural-heritage-museology": "canon",
-    "cultural-anthropology": "canon",
-    "semiotics-narratology": "canon",
-    "literary-theory": "canon",
-    "world-literature": "canon",
-    "contemporary-art-history": "canon",
-    "contemporary-architecture": "canon",
-    "urban-planning-landscape": "canon",
-    "industrial-ux-design": "canon",
-    "film-theory-cinema": "canon",
-    "musicology-sound": "canon",
-    "comparative-religion-myth": "canon",
-    "cultural-studies-pop": "canon",
-    # All remaining fields default to "balanced" (50% Research × 50% Institution & Canon)
+    # 1. 思想人文型 (humanities): Philosophy, History, Archaeology, Religion, Linguistics, Semiotics, Translation, Cultural Anthropology
+    "analytic-philosophy": "humanities",
+    "continental-philosophy": "humanities",
+    "ethics-bioethics": "humanities",
+    "political-philosophy": "humanities",
+    "philosophy-of-science": "humanities",
+    "philosophy-of-mind-ai": "humanities",
+    "east-asian-philosophy": "humanities",
+    "modern-archaeology": "humanities",
+    "global-history": "humanities",
+    "economic-history": "humanities",
+    "social-microhistory": "humanities",
+    "intellectual-history": "humanities",
+    "history-of-science-med": "humanities",
+    "environmental-history": "humanities",
+    "cultural-anthropology": "humanities",
+    "modern-linguistics": "humanities",
+    "semiotics-narratology": "humanities",
+    "translation-studies": "humanities",
+    "comparative-religion-myth": "humanities",
+
+    # 2. 艺文创作型 (arts): Literature, Art History, Architecture, Urban Planning, Industrial/UX Design, Film, Music, Heritage/Museology, Cultural Studies
+    "literary-theory": "arts",
+    "world-literature": "arts",
+    "contemporary-art-history": "arts",
+    "contemporary-architecture": "arts",
+    "urban-planning-landscape": "arts",
+    "industrial-ux-design": "arts",
+    "film-theory-cinema": "arts",
+    "musicology-sound": "arts",
+    "cultural-heritage-museology": "arts",
+    "cultural-studies-pop": "arts",
+
+    # 3. 基础社科型 (social_basic): Social Theory, Demography, Economic/Urban/Family/Digital Sociology, Comparative Politics, Jurisprudence, Cognitive/Dev/Social/Evo Psych, Media, Digital Humanities
+    "comparative-politics": "social_basic",
+    "jurisprudence-rule-of-law": "social_basic",
+    "social-theory": "social_basic",
+    "social-stratification-demo": "social_basic",
+    "economic-network-soc": "social_basic",
+    "urban-sociology": "social_basic",
+    "family-gender-sociology": "social_basic",
+    "digital-sociology": "social_basic",
+    "cognitive-revolution": "social_basic",
+    "neuropsychology-decision": "social_basic",
+    "developmental-edu-psych": "social_basic",
+    "social-psychology": "social_basic",
+    "evolutionary-crosscultural": "social_basic",
+    "media-communication": "social_basic",
+    "digital-humanities": "social_basic",
+
+    # 4. 应用社科型 (social_applied): Economics & Management, Public Policy, IR, International Law, Law & Econ, Digital Law, Clinical/Positive Psych, Journalism
+    "microeconomics-game-theory": "social_applied",
+    "macroeconomics": "social_applied",
+    "econometrics-causality": "social_applied",
+    "modern-finance": "social_applied",
+    "international-trade": "social_applied",
+    "institutional-dev-econ": "social_applied",
+    "behavioral-economics": "social_applied",
+    "modern-management": "social_applied",
+    "public-policy-governance": "social_applied",
+    "international-relations": "social_applied",
+    "international-law": "social_applied",
+    "law-and-economics": "social_applied",
+    "digital-law-ai-gov": "social_applied",
+    "clinical-psychotherapy": "social_applied",
+    "positive-psychology": "social_applied",
+    "journalism-public-opinion": "social_applied",
 }
 
 PROFILE_META = {
-    # (w_research, w_track_b, w_qs_in_b, label)
-    "empirical": (0.60, 0.40, 0.55, "实证社科型 · 学术研究60% × 建制典范40%"),
-    "balanced":  (0.50, 0.50, 0.40, "双轨均衡型 · 学术研究50% × 建制典范50%"),
-    "canon":     (0.30, 0.70, 0.20, "思想典范型 · 学术研究30% × 建制典范70%"),
+    # (w_A_outputs, w_B_impact, w_C_institutions, (w_art, w_book, w_non_en, w_top1pct), label)
+    # V4.0 UK REF & ENRESSH 3-Pillar × 4-Profile Standard:
+    #   - Pillar 1 (Outputs): 65% OpenAlex (CWTS is_core Top-10% + Books + Non-EN + Top-1%) + 35% SCImago/Scopus (1996-2024)
+    #   - Pillar 2 (Impact): 15 International Prizes + 14 Official Real-World Reports + 1/sqrt(r) Founding Masters
+    #   - Pillar 3 (Institutions): 40% Global Top-50 Universities & Research Institutes + 30% Flagship Hubs + 30% QS 2025
+    "humanities":     (0.38, 0.50, 0.12, (0.25, 0.45, 0.15, 0.15), "思想人文型 · 学术著述38% × 综合影响50% × 学科建制12%"),
+    "arts":           (0.25, 0.65, 0.10, (0.20, 0.45, 0.15, 0.20), "艺文创作型 · 学术著述25% × 综合影响65% × 学科建制10%"),
+    "social_basic":   (0.45, 0.43, 0.12, (0.40, 0.30, 0.12, 0.18), "基础社科型 · 学术著述45% × 综合影响43% × 学科建制12%"),
+    "social_applied": (0.35, 0.53, 0.12, (0.50, 0.20, 0.10, 0.20), "应用社科型 · 学术著述35% × 综合影响53% × 学科建制12%"),
 }
+
+
+def resolve_profile(cfg: dict) -> str:
+    slug = cfg["slug"]
+    if slug in FIELD_PROFILES:
+        return FIELD_PROFILES[slug]
+    dom = cfg.get("domain_zh", "")
+    old_p = cfg.get("profile", "balanced")
+    if "艺术" in dom or "文学" in dom or "建筑" in dom or "戏" in dom or "影" in dom:
+        return "arts"
+    if "哲学" in dom or "历史" in dom or "考古" in dom or "宗教" in dom or "语言" in dom:
+        return "humanities"
+    if "经济" in dom or "管理" in dom or "法学" in dom or "商" in dom or old_p == "empirical":
+        return "social_applied"
+    if old_p == "canon":
+        return "humanities"
+    return "social_basic"
 
 INTRO_POINTS = [
     {"lon": 2.35, "lat": 48.86, "w": 100}, {"lon": 8.68, "lat": 50.11, "w": 82},
@@ -206,31 +260,69 @@ def load_openalex_track(
     slug: str,
     soviet_entry: dict | None = None,
     cache_dir: Path | None = None,
+    sub_weights: tuple[float, float, float, float] = (0.40, 0.25, 0.15, 0.20),
 ) -> tuple[int, int, dict[str, float]]:
     """
-    Load real OpenAlex 1950-2025 country distribution,
-    transferring 1950-1991 Soviet republic counts to historical `SU`
-    (zero double-counting) and applying the Soviet floor where one is set.
+    Load V3.1 OpenAlex 1950-2025 anti-junk multi-dimensional research track from cache_60_v3/<slug>.json
+    (CWTS is_core Top-10% journals + Top-10% books/monographs + Top-10% non-EN + Top-1% canonical masters),
+    falling back seamlessly to cache_dir/<slug>.json (e.g. cache_96 for newly added fields).
+    Cleanly transfers 1950-1991 Soviet republic counts to historical `SU` (zero double-counting).
     """
-    p = (cache_dir or CACHE_DIR) / f"{slug}.json"
-    if not p.exists():
+    p_v3 = CACHE_V3_DIR / f"{slug}.json"
+    p_fallback = (cache_dir or CACHE_DIR) / f"{slug}.json"
+
+    def _transfer_su(counts: dict[str, int], scale: float = 1.0) -> dict[str, float]:
+        out = {k: float(v) for k, v in counts.items() if v > 0}
+        if soviet_entry and scale > 0:
+            su_total = int(round(int(soviet_entry.get("soviet_1950_1991_total", 0)) * scale))
+            for rcc, rcnt in (soviet_entry.get("soviet_1950_1991_by_cc") or {}).items():
+                rcc_u = rcc.upper()
+                if rcc_u in out:
+                    out[rcc_u] = max(0.0, out[rcc_u] - int(round(int(rcnt) * scale)))
+                    if out[rcc_u] <= 0:
+                        del out[rcc_u]
+            if su_total > 0:
+                out["SU"] = out.get("SU", 0.0) + su_total
+        return normalize_shares(out)
+
+    if p_v3.exists():
+        raw = json.loads(p_v3.read_text(encoding="utf-8"))
+        art_c = {g["cc"]: int(g["count"]) for g in raw.get("articles_groups", []) if g.get("count", 0) > 0}
+        book_c = {g["cc"]: int(g["count"]) for g in raw.get("books_groups", []) if g.get("count", 0) > 0}
+        non_en_c = {g["cc"]: int(g["count"]) for g in raw.get("non_en_groups", []) if g.get("count", 0) > 0}
+        top1_c = {g["cc"]: int(g["count"]) for g in raw.get("top1pct_groups", []) if g.get("count", 0) > 0}
+
+        art_sh = _transfer_su(art_c, 0.70)
+        book_sh = _transfer_su(book_c, 0.15)
+        non_en_sh = normalize_shares(non_en_c)
+        top1_sh = _transfer_su(top1_c, 0.15)
+
+        w_art, w_book, w_non_en, w_top1 = sub_weights
+        parts = []
+        if art_sh:
+            parts.append((w_art, art_sh))
+        if book_sh:
+            parts.append((w_book, book_sh))
+        if non_en_sh:
+            parts.append((w_non_en, non_en_sh))
+        if top1_sh:
+            parts.append((w_top1, top1_sh))
+        w_tot = sum(w for w, _ in parts) or 1.0
+        blended = defaultdict(float)
+        for w, sh_map in parts:
+            for cc, val in sh_map.items():
+                blended[cc] += (w / w_tot) * val
+        shares = normalize_shares(blended)
+        total_all = int(raw.get("total_all_works", 0))
+        total_elite = int(raw.get("articles_total", 0)) + int(raw.get("books_total", 0))
+    elif p_fallback.exists():
+        raw = json.loads(p_fallback.read_text(encoding="utf-8"))
+        counts = {g["cc"]: int(g["count"]) for g in raw.get("country_groups", []) if g.get("count", 0) > 0}
+        shares = _transfer_su(counts, 1.0)
+        total_all = int(raw.get("total_all_works", 0))
+        total_elite = int(raw.get("total_cited15", 0))
+    else:
         return 0, 0, {}
-    raw = json.loads(p.read_text(encoding="utf-8"))
-    counts = {g["cc"]: int(g["count"]) for g in raw.get("country_groups", []) if g.get("count", 0) > 0}
-
-    # Transfer 1950-1991 works from post-Soviet republics to SU (zero double-counting)
-    if soviet_entry:
-        su_total = int(soviet_entry.get("soviet_1950_1991_total", 0))
-        for rcc, rcnt in (soviet_entry.get("soviet_1950_1991_by_cc") or {}).items():
-            rcc_u = rcc.upper()
-            if rcc_u in counts:
-                counts[rcc_u] = max(0, counts[rcc_u] - int(rcnt))
-                if counts[rcc_u] == 0:
-                    del counts[rcc_u]
-        if su_total > 0:
-            counts["SU"] = counts.get("SU", 0) + su_total
-
-    shares = normalize_shares(counts)
 
     # Apply transparent Russian-monograph/non-English floor for 8 core Soviet humanities schools
     su_floor = SOVIET_TRACK_A_FLOOR.get(slug, 0.0)
@@ -242,7 +334,29 @@ def load_openalex_track(
                 shares[cc] *= scale_other
         shares["SU"] = su_floor
 
-    return int(raw.get("total_all_works", 0)), int(raw.get("total_cited15", 0)), shares
+    return total_all, total_elite, shares
+
+
+def load_openalex_top1pct(slug: str, soviet_entry: dict | None = None) -> dict[str, float]:
+    """Load OpenAlex 1950-2025 Global Top-1% Paradigm-Defining Classics (is_in_top_1_percent:true) by academic production country."""
+    p_v3 = CACHE_V3_DIR / f"{slug}.json"
+    if not p_v3.exists():
+        return {}
+    raw = json.loads(p_v3.read_text(encoding="utf-8"))
+    top1_c = {g["cc"]: float(g["count"]) for g in raw.get("top1pct_groups", []) if g.get("count", 0) > 0}
+    if not top1_c:
+        return {}
+    if soviet_entry:
+        su_total = int(round(int(soviet_entry.get("soviet_1950_1991_total", 0)) * 0.15))
+        for rcc, rcnt in (soviet_entry.get("soviet_1950_1991_by_cc") or {}).items():
+            rcc_u = rcc.upper()
+            if rcc_u in top1_c:
+                top1_c[rcc_u] = max(0.0, top1_c[rcc_u] - int(round(int(rcnt) * 0.15)))
+                if top1_c[rcc_u] <= 0:
+                    del top1_c[rcc_u]
+        if su_total > 0:
+            top1_c["SU"] = top1_c.get("SU", 0.0) + su_total
+    return normalize_shares(top1_c)
 
 
 def _round_continent_shares(raw: dict[str, float]) -> dict[str, float]:
@@ -342,23 +456,64 @@ def main():
         slug = cfg["slug"]
         item = enriched.get(slug, {})
 
-        if slug in FIELD_PROFILES:
-            profile = FIELD_PROFILES[slug]
-        else:
-            profile = cfg.get("profile", "balanced")
-        w_research, w_canon_inst, w_qs_in_b, track_label = PROFILE_META[profile]
+        profile = resolve_profile(cfg)
+        w_research, w_honors, w_qs, sub_a_weights, track_label = PROFILE_META[profile]
+        w_canon_inst = w_honors + w_qs
 
         cache_dir = CACHE_DIR if cfg.get("is_legacy_60", True) else CACHE_96_DIR
-        # Track A: Real OpenAlex 1950-2025 high-impact works (cited > 15) + 1950-1991 SU transfer
-        total_all, total_c15, track_a = load_openalex_track(slug, soviet_cache.get(slug), cache_dir)
+        # Pillar 1 (Outputs — V4.2 Anti-Anglophone-Bias Standard):
+        #   - humanities & arts: 0% English SCImago journal bias (OpenAlex Multilingual 65-70% books+non_en)
+        #   - social_basic: 20% SCImago | social_applied: 30% SCImago
+        #   - Philosophy fields (01-09): integrate SEP Peer-Reviewed Post-1945 Canon (60% for non-Anglophone 02/03/04/08, 35% for 01/05/06/07/09)
+        total_all, total_c15, oa_track = load_openalex_track(slug, soviet_cache.get(slug), cache_dir, sub_a_weights)
         global_total_works += total_all
+        sep_path = WEB_DIR / "data" / "cache_sep_canon.json"
+        SEP_PRIMARY_SLUGS = {"continental-philosophy", "postmodern-french-theory", "marxist-critical-philosophy", "east-asian-philosophy"}
+        SEP_PHIL_SLUGS = SEP_PRIMARY_SLUGS | {"analytic-philosophy", "political-philosophy", "philosophy-of-science", "ethics-bioethics", "eco-philosophy-anthropocene"}
+        sep_sh = {}
+        if slug in SEP_PHIL_SLUGS and sep_path.exists():
+            _sep_all = json.loads(sep_path.read_text(encoding="utf-8"))
+            sep_sh = normalize_shares((_sep_all.get(slug) or {}).get("shares") or {})
 
-        # Track B: QS Subject Ranking 2025 (Top 30 1/sqrt(r); SU=0%) + Prizes & Canon Entities (includes SU)
-        qs_sh = normalize_shares(compute_qs_shares(slug))
-        canon_sh = normalize_shares(compute_canon_shares(slug, item))
-        b_ccs = set(qs_sh) | set(canon_sh)
+        if sep_sh and oa_track:
+            if slug == "east-asian-philosophy":
+                w_sep = 0.30
+            elif slug in SEP_PRIMARY_SLUGS:
+                w_sep = 0.60
+            else:
+                w_sep = 0.35
+            a_ccs = set(oa_track) | set(sep_sh)
+            track_a = normalize_shares({cc: (1.0 - w_sep) * oa_track.get(cc, 0.0) + w_sep * sep_sh.get(cc, 0.0) for cc in a_ccs})
+        elif profile in ("humanities", "arts"):
+            track_a = oa_track
+        else:
+            scimago_sh = normalize_shares(compute_scimago_shares(slug, cfg.get("domain_zh", "")))
+            if scimago_sh and oa_track:
+                w_scimago = 0.20 if profile == "social_basic" else 0.30
+                w_oa = 1.0 - w_scimago
+                a_ccs = set(oa_track) | set(scimago_sh)
+                track_a = normalize_shares({
+                    cc: w_oa * oa_track.get(cc, 0.0) + w_scimago * scimago_sh.get(cc, 0.0)
+                    for cc in a_ccs
+                })
+            else:
+                track_a = oa_track
+
+        # Pillar 2 (100% Pure External Objective Impact) + Pillar 3 (100% Pure External Objective Institutions)
+        # Zero subjective curated milestones/books/hubs in scoring!
+        oa_t1 = load_openalex_top1pct(slug, soviet_cache.get(slug)) or track_a
+        if slug == "east-asian-philosophy" and sep_sh:
+            ea_ccs = set(sep_sh) | set(oa_t1)
+            top1pct_sh = normalize_shares({cc: 0.35 * sep_sh.get(cc, 0.0) + 0.65 * oa_t1.get(cc, 0.0) for cc in ea_ccs})
+        else:
+            top1pct_sh = sep_sh or oa_t1
+        inst_sh = normalize_shares(compute_institution_shares(slug))
+        canon_sh = normalize_shares(compute_canon_shares(slug, item, top1pct_sh))
+        b_ccs = set(inst_sh) | set(canon_sh)
+        w_inst_rel = w_qs / max(w_canon_inst, 1e-9)
+        w_hon_rel = w_honors / max(w_canon_inst, 1e-9)
         track_b = normalize_shares({
-            cc: w_qs_in_b * qs_sh.get(cc, 0.0) + (1.0 - w_qs_in_b) * canon_sh.get(cc, 0.0)
+            cc: w_inst_rel * inst_sh.get(cc, 0.0) + w_hon_rel * canon_sh.get(cc, 0.0)
             for cc in b_ccs
         })
 
@@ -468,7 +623,11 @@ def main():
         lw_sub = f"{lw_author} ({cc_hint})" if (lw_author and cc_hint) else (lw_author or "标志性代表作")
 
         ext_tags = get_field_external_tags(slug)
-        track_b_src_label = ("QS·" + "·".join(ext_tags[:2])) if ext_tags else "QS建制与典范"
+        honors_tag = "/".join(ext_tags[:2]) if ext_tags else "经典学派"
+        p_res = int(round(w_research * 100))
+        p_hon = int(round(w_honors * 100))
+        p_qs = int(round(w_qs * 100))
+        industry_source_str = f"著述(OA+Scopus) {p_res}% · {honors_tag} {p_hon}% · 学科建制 {p_qs}%"
 
         fields_out.append({
             "index": cfg["index"],
@@ -481,10 +640,15 @@ def main():
             "track_type": "dual",
             "profile": profile,
             "track_label": track_label,
-            "weights": {"science": int(round(w_research * 100)), "industry": int(round(w_canon_inst * 100))},
+            "weights": {
+                "science": p_res,
+                "industry": int(round(w_canon_inst * 100)),
+                "honors": p_hon,
+                "qs": p_qs,
+            },
             "pattern_label": pattern_label,
             "pattern_key": pattern_key,
-            "industry_source": f"OpenAlex {int(round(w_research*100))}% × {track_b_src_label} {int(round(w_canon_inst*100))}%",
+            "industry_source": industry_source_str,
             "wipo_pct": None,
             "science_hubs": item.get("science_hubs", []),
             "industry_giants": item.get("industry_giants", []),

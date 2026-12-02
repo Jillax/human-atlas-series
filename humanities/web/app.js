@@ -10,7 +10,8 @@
 
   const params = new URLSearchParams(window.location.search);
   const isExport = params.get("export") === "1";
-  const slideDurSec = parseFloat(params.get("dur") || "15") || 15;
+  const explicitDur = params.get("dur") ? parseFloat(params.get("dur")) : null;
+  const slideDurSec = explicitDur || 25;
   const animScale = parseFloat(params.get("animscale") || "1") || 1;
   stage.style.setProperty("--anim-scale", String(animScale));
   if (isExport) hud.classList.add("hidden");
@@ -43,8 +44,8 @@
   fitStage();
 
   async function loadDataset() {
-    const r = await fetch("./data/full_96_data.json", { cache: "no-store" });
-    if (!r.ok) throw new Error("full_96_data.json missing");
+    const r = await fetch("./data/full_72_data.json", { cache: "no-store" });
+    if (!r.ok) throw new Error("full_72_data.json missing");
     return await r.json();
   }
 
@@ -74,7 +75,8 @@
       label: `${f.index} · ${f.name_zh}${f.is_gold ? " ★" : ""}`,
     })),
     { type: "summary", label: `${String(data.fields.length + 1).padStart(2, "0")} · 全领域总表 (${data.fields.length})` },
-    { type: "outro", label: `${String(data.fields.length + 2).padStart(2, "0")} · 片尾说明` },
+    { type: "ranking", label: `${String(data.fields.length + 2).padStart(2, "0")} · 综合实力总榜 (Top 20)` },
+    { type: "outro", label: `${String(data.fields.length + 3).padStart(2, "0")} · 片尾说明` },
   ];
 
   // Populate dropdown selector once
@@ -164,8 +166,8 @@
     return `<img class="${cls}" src="./assets/flags/${up.toLowerCase()}.svg" alt="" onerror="this.style.display='none'" />`;
   }
 
-  // Strictly monotonic perceptual luminance ramp (dark slate-tint -> rich mid -> vivid bright highlight)
-  // Guarantees higher count ALWAYS looks strictly brighter & more vivid than lower count.
+  // Museum Archival Dark luminance ramp (warm dark mineral tint -> velvet mid -> luminous jewel highlight)
+  // Capped saturation prevents neon-sticker look while preserving strictly monotonic perceptual brightness.
   function makeAccentRamp(accentHex, steps) {
     const base = d3.hsl(accentHex);
     const arr = [];
@@ -173,36 +175,36 @@
       const t = steps === 1 ? 1 : i / (steps - 1);
       const c = d3.hsl(
         base.h,
-        Math.min(0.95, 0.28 + 0.62 * Math.pow(t, 0.75)),
-        0.16 + 0.56 * Math.pow(t, 0.92)
+        Math.min(0.74, 0.24 + 0.48 * Math.pow(t, 0.78)),
+        0.18 + 0.49 * Math.pow(t, 0.92)
       );
       arr.push(c.formatHex());
     }
     return arr;
   }
 
-  // Continuous strictly-monotonic fill for each country on the map (prevents within-bin flatness)
+  // Continuous strictly-monotonic velvet-editorial fill for each country on warm obsidian map
   function countryMapColor(accentHex, val, maxVal) {
-    if (!val || val <= 0 || !maxVal) return "#1b1f24";
+    if (!val || val <= 0 || !maxVal) return "#23201D";
     const ratio = Math.min(1, val / maxVal);
-    const t = Math.pow(ratio, 0.52);
+    const t = Math.pow(ratio, 0.54);
     const base = d3.hsl(accentHex);
     return d3
       .hsl(
         base.h,
-        Math.min(0.95, 0.28 + 0.64 * Math.pow(t, 0.75)),
-        0.16 + 0.56 * t
+        Math.min(0.76, 0.24 + 0.50 * Math.pow(t, 0.78)),
+        0.18 + 0.49 * t
       )
       .formatHex();
   }
 
-  // Distinct editorial national-signature colors for Donut wedges (paired with intact 4:3 SVG flags in legend)
+  // Refined museum-editorial national-signature jewel colors for Donut wedges & Ranking bars
   const COUNTRY_COLORS = {
-    US: "#4A90E2", CN: "#E05252", GB: "#7C6CE6", DE: "#E6A832", JP: "#F06595",
-    FR: "#38BDF8", CA: "#F472B6", IT: "#34D399", AU: "#FBBF24", KR: "#60A5FA",
-    NL: "#FB923C", CH: "#EF4444", SE: "#FACC15", FI: "#93C5FD", IN: "#F59E0B",
-    BR: "#22C55E", ES: "#F97316", RU: "#818CF8", SU: "#A81C1C", IL: "#38BDF8", SG: "#F43F5E",
-    NO: "#6366F1", DK: "#FB7185", AT: "#FDA4AF", BE: "#EAB308", NZ: "#2DD4BF",
+    US: "#528DD4", CN: "#D65A54", GB: "#8576D9", DE: "#D9A343", JP: "#DE6E95",
+    FR: "#49AEE0", CA: "#E078A9", IT: "#47B892", AU: "#E5B44D", KR: "#689CE6",
+    NL: "#E08B52", CH: "#D95757", SE: "#DFBE4A", FI: "#8AB6E8", IN: "#DF9638",
+    BR: "#4AB872", ES: "#E07A42", RU: "#868CE3", SU: "#A32A2A", IL: "#49AEE0", SG: "#DE5672",
+    NO: "#6F78DC", DK: "#E3768A", AT: "#E89CA8", BE: "#D9B03C", NZ: "#47BFB4",
   };
 
   function binIndex(val, bins) {
@@ -217,13 +219,13 @@
     return `
       <div class="footer-bar">
         <span>${leftText}</span>
-        <span>《人类现代人文社科实力图谱 (1950–2026)》 · 全球学术研究(OpenAlex) × 学科建制与思想典范(QS 2025 + 国际大奖) 双轨量化评估</span>
+        <span>《人类现代人文社科实力图谱 (1950–2026)》</span>
       </div>`;
   }
 
   // ==================== RENDER INTRO ====================
   function renderIntro() {
-    stage.style.setProperty("--accent", "#f0b94b");
+    stage.style.setProperty("--accent", "#E5B85C");
     stage.innerHTML = `
       <div class="intro-screen">
         <div class="intro-map-wrap" id="intro-map"></div>
@@ -232,12 +234,12 @@
           <div class="gold-rule"></div>
           <div class="intro-funnel tabular">
             横跨 <strong>${data.meta.window}</strong> 现代人文社科文明史，覆盖 <strong>${domainCount} 族 × ${data.fields.length} 个领域</strong>。<br/>
-            融合 <strong>OpenAlex 全球高被引学术研究</strong> 与 <strong>QS 顶尖学科建制 × 国际最高奖项与思想典范</strong>，<br/>
-            以「学术研究 × 建制典范」多源复合量化指数还原真实的多元人文社科世界。
+            参照 <strong>英国 REF 卓越研究框架与欧洲 ENRESSH 评估三支柱</strong>，融合 <strong>学术著述</strong>、<strong>综合影响</strong> 与 <strong>学科建制</strong>，<br/>
+            以多源复合量化指数还原真实的多元人文社科世界。
           </div>
         </div>
         <div class="intro-callout">
-          <b>多源量化口径：</b>① <b>全球学术研究轨</b>采集 OpenAlex 1950–2025 高被引论文与专著（被引 &gt;15）真实国别分布；② <b>学科建制与典范轨</b>合成 QS 2025 全球学科排名 Top 30 席位衰减权重（45%）与诺奖/普利兹克/三大电影节/霍尔堡奖及战后思想史典范实体计数（55%）。<br/>
+          <b>100% 客观外部数据 · 统一学术生产国口径：</b>① <b>学术著述（Outputs）</b>采用 <b>OpenAlex × SCImago(Scopus) 双库交叉</b>（CWTS 核心源前 10%、顶级专著、非英语核心及全球前 1% 经典）；② <b>综合影响（Impact）</b>完全由 20+ 项国际最高奖项、14 项官方年报（UNESCO/WIPO/UNCTAD/Art Basel/WTO/GFCI/Thinkers50/IFPI/ICJ/ICC/RePEc/UTD）与 OpenAlex 全球前 1% 传世经典驱动；③ <b>学科建制（Environment）</b>综合全球 Top 50 大学与独立研究院所（60%）与 QS 2025（40%）。页面里程碑、重镇与名作仅作史料展示，不参与主观算分。<br/>
           <b>底图星图：</b>全球最具影响力的核心人文社科学术重镇与思想城市坐标。
         </div>
         ${footerHTML("底图投影：Natural Earth · 姊妹篇：人类现代人文社科实力图谱 (1950–2026)")}
@@ -254,9 +256,9 @@
 
     const defs = svg.append("defs");
     const glow = defs.append("radialGradient").attr("id", "inst-glow");
-    glow.append("stop").attr("offset", "0%").attr("stop-color", "#ffd26a").attr("stop-opacity", 0.95);
-    glow.append("stop").attr("offset", "35%").attr("stop-color", "#f0a830").attr("stop-opacity", 0.45);
-    glow.append("stop").attr("offset", "100%").attr("stop-color", "#f0a830").attr("stop-opacity", 0);
+    glow.append("stop").attr("offset", "0%").attr("stop-color", "#f7d58b").attr("stop-opacity", 0.92);
+    glow.append("stop").attr("offset", "38%").attr("stop-color", "#e0a943").attr("stop-opacity", 0.42);
+    glow.append("stop").attr("offset", "100%").attr("stop-color", "#e0a943").attr("stop-opacity", 0);
 
     const projection = d3.geoNaturalEarth1().fitExtent(
       [
@@ -273,8 +275,8 @@
       .data(worldFeatures)
       .join("path")
       .attr("d", path)
-      .attr("fill", "#171a1e")
-      .attr("stroke", "#272c33")
+      .attr("fill", "#1c1a17")
+      .attr("stroke", "#2e2a25")
       .attr("stroke-width", 0.7);
 
     if (nineDashFeatures.length) {
@@ -284,8 +286,8 @@
         .data(nineDashFeatures)
         .join("path")
         .attr("d", path)
-        .attr("fill", "#475569")
-        .attr("stroke", "#64748b")
+        .attr("fill", "#6e665c")
+        .attr("stroke", "#82786c")
         .attr("stroke-width", 0.9);
     }
 
@@ -311,7 +313,7 @@
       .attr("cx", (d) => (projection([d.lon, d.lat]) || [-999])[0])
       .attr("cy", (d) => (projection([d.lon, d.lat]) || [0, -999])[1])
       .attr("r", (d) => Math.max(1.2, rScale(d.w) * 0.13))
-      .attr("fill", "#fff3cc")
+      .attr("fill", "#fff2d1")
       .attr("fill-opacity", 0.9);
   }
 
@@ -345,15 +347,14 @@
     const dualContrastHTML = `
         <div class="dual-track-box">
           <div class="patent-top-row">
-            <span class="patent-title">双轨量化对照 · 学术研究 (OpenAlex) vs 建制典范 (QS × 国际大奖)</span>
-            <span class="patent-meta tabular">${f.industry_source || "研究 50% × 建制典范 50%"}</span>
+            <span class="patent-title">学术著述 × 综合影响</span>
           </div>
           <div class="dual-track-row">
-            <span class="dt-label">学术研究 Top 3</span>
+            <span class="dt-label">学术著述 Top 3</span>
             <div class="dt-items tabular">${sciTop3HTML}</div>
           </div>
           <div class="dual-track-row">
-            <span class="dt-label ind">建制典范 Top 3</span>
+            <span class="dt-label ind">综合影响 Top 3</span>
             <div class="dt-items tabular">${indTop3HTML}</div>
           </div>
         </div>`;
@@ -375,10 +376,19 @@
         </div>`;
     };
 
-    const sciHubsList = (f.science_hubs || []).slice(0, 8);
-    const giantsList = (f.industry_giants || []).slice(0, 8);
+    const sciHubsList = (f.science_hubs || []).slice(0, 10);
+    const giantsList = (f.industry_giants || []).slice(0, 10);
     const sciHubsHTML = sciHubsList.map(renderBeaconItem).join("");
     const giantsHTML = giantsList.map(renderBeaconItem).join("");
+
+    const tlLabel = f.track_label || "";
+    const milestonesHeading = tlLabel.includes("艺文创作型")
+      ? "现代艺文编年 · 经典与浪潮演进"
+      : tlLabel.includes("思想人文型")
+      ? "现代人文编年 · 思想与典范演进"
+      : tlLabel.includes("应用社科型")
+      ? "现代社科编年 · 理论与实践演进"
+      : "现代社科编年 · 理论与方法演进";
 
     const leftHeading =
       (f.beacon_titles && f.beacon_titles[0]) || "核心学派与学术重镇";
@@ -448,9 +458,9 @@
               <div class="kpi-sub kpi-sub-flag">${flagImg(f.kpis.top_country_cc, true)}${f.kpis.top_country_zh}</div>
             </div>
             <div class="kpi-block">
-              <div class="kpi-label">75年文献底盘</div>
+              <div class="kpi-label">高被引文献底盘</div>
               <div class="kpi-value" id="kpi-total">0<span class="kpi-unit">篇</span></div>
-              <div class="kpi-sub">OpenAlex 学术论文与专著</div>
+              <div class="kpi-sub">OpenAlex CWTS核心源 Top 10%/1%</div>
             </div>
             <div class="kpi-block">
               <div class="kpi-label">${kpi3Label}</div>
@@ -470,7 +480,7 @@
             <div class="plate-frame anim-photo-frame">
               ${
                 f.photo && f.photo.file
-                  ? `<img class="plate-photo" src="${f.photo.file}" alt="${f.name_zh}" />`
+                  ? `<img class="plate-photo" src="${f.photo.file}?v=20261202h" alt="${f.name_zh}" />`
                   : `${window.renderFieldIllustration(f.image_motif, f.accent)}<div class="plate-caption">${f.image_caption}</div>`
               }
             </div>
@@ -478,7 +488,7 @@
             <div class="bio-section">
               <p class="narrative-text anim-narrative">${f.narrative}</p>
               <div class="milestones-box anim-milestones-box tabular">
-                <div class="milestones-title">现代人文社科史关键坐标 · 思想与制度演进</div>
+                <div class="milestones-title">${milestonesHeading}</div>
                 ${(f.milestones || [])
                   .map(
                     (m, idx) => `
@@ -496,7 +506,7 @@
             <div class="map-panel anim-map-panel">
               <div class="choropleth-wrap" id="field-map"></div>
               ${continentOverlayHTML}
-              <div class="map-meta-bar">
+              <div class="map-meta-bar anim-map-meta">
                 <div class="map-formula-note">
                   <span class="formula-pill">${f.track_label}</span>
                   ${f.has_soviet_in_top5 ? '<span class="map-hist-note">地图仅绘现存国界 · 苏联(50–91)计入环状图</span>' : ""}
@@ -521,7 +531,7 @@
             <div class="bottom-split">
               <div class="pie-section anim-pie-section">
                 <div class="section-heading">
-                  <span>双轨综合实力构成</span>
+                  <span>综合实力构成</span>
                   <span class="sub-note">Top 5 + 其他</span>
                 </div>
                 <div class="pie-body">
@@ -531,8 +541,6 @@
               </div>
 
               <div class="right-bottom-stack">
-                <div class="anim-patent">${dualContrastHTML}</div>
-
                 <div class="beacons-grid anim-hubs">
                   <div class="beacon-col">
                     <div class="beacon-heading">
@@ -556,14 +564,14 @@
 
         ${footerHTML(
           f.photo
-            ? `摄影：${f.photo.artist} (${f.photo.license}, Wikimedia Commons) · ${f.track_label}`
-            : `${f.track_label}`
+            ? `摄影：${f.photo.artist} (${f.photo.license}, Wikimedia Commons)`
+            : ""
         )}
       </div>`;
 
     // Trigger smooth KPI number roll-up
     animateCounter(document.getElementById("kpi-topshare"), f.kpis.top_country_share, true, '<span class="kpi-unit">%</span>', 850);
-    animateCounter(document.getElementById("kpi-total"), f.kpis.total_works, false, '<span class="kpi-unit">篇</span>', 900);
+    animateCounter(document.getElementById("kpi-total"), f.kpis.cited15_works || f.kpis.total_works, false, '<span class="kpi-unit">篇</span>', 900);
     if (realityKpi) {
       animateCounter(
         document.getElementById("kpi-third"),
@@ -583,7 +591,7 @@
     // Dominant Choropleth World Map with subtle graticule & Act-2 tiered wave illumination
     const mapBox = document.getElementById("field-map");
     const mw = 1346;
-    const mh = 614;
+    const mh = 640;
     const svgMap = d3
       .select(mapBox)
       .append("svg")
@@ -607,7 +615,7 @@
       .datum(d3.geoGraticule10())
       .attr("d", path)
       .attr("fill", "none")
-      .attr("stroke", "rgba(255, 255, 255, 0.036)")
+      .attr("stroke", "rgba(246, 240, 228, 0.04)")
       .attr("stroke-width", 0.6);
 
     const maxCountryVal = Math.max(1, ...Object.values(f.countries || {}));
@@ -619,8 +627,8 @@
       .data(worldFeatures)
       .join("path")
       .attr("d", path)
-      .attr("fill", "#1a1e24")
-      .attr("stroke", "#0c0e11")
+      .attr("fill", "#23201D")
+      .attr("stroke", "#11100E")
       .attr("stroke-width", 0.7)
       .transition()
       .delay((d) => {
@@ -641,7 +649,7 @@
       .attr("stroke", (d) => {
         const numId = String(d.id).padStart(3, "0");
         const cc = window.ISO_NUM_TO_ALPHA2[numId];
-        return cc && cc === top1CountryCc ? "rgba(255, 255, 255, 0.45)" : "#0c0e11";
+        return cc && cc === top1CountryCc ? "rgba(246, 242, 234, 0.48)" : "#11100E";
       })
       .attr("stroke-width", (d) => {
         const numId = String(d.id).padStart(3, "0");
@@ -656,13 +664,13 @@
         .data(nineDashFeatures)
         .join("path")
         .attr("d", path)
-        .attr("fill", "rgba(203, 213, 225, 0.75)")
-        .attr("stroke", "rgba(203, 213, 225, 0.75)")
+        .attr("fill", "rgba(216, 208, 195, 0.72)")
+        .attr("stroke", "rgba(216, 208, 195, 0.72)")
         .attr("stroke-width", 1.1);
     }
 
     // Donut Chart with Centered Top-1 Circular Flag Badge + Act-4 Clockwise Arc Sweep
-    const fallbackPalette = ["#58B9F0", "#E05252", "#6CE0A6", "#F0B94B", "#A67CE0"];
+    const fallbackPalette = ["#528DD4", "#D65A54", "#45B69C", "#E5B85C", "#A784D6"];
     const pieData = [
       ...f.top5.map((x, idx) => ({
         cc: x.cc,
@@ -677,7 +685,7 @@
         cc: null,
         name: "其他国家/地区",
         share: f.others.share,
-        color: "#262b33",
+        color: "#2b2723",
         muted: true,
       });
     }
@@ -782,14 +790,14 @@
           .attr("cy", flagCy)
           .attr("r", flagR)
           .attr("fill", "none")
-          .attr("stroke", "rgba(255,255,255,0.35)")
+          .attr("stroke", "rgba(246, 242, 234, 0.35)")
           .attr("stroke-width", 1.2);
 
         centerG
           .append("text")
           .attr("y", 15)
           .attr("text-anchor", "middle")
-          .attr("fill", "#ffffff")
+          .attr("fill", "#F6F2EA")
           .attr("font-size", "15px")
           .attr("font-weight", "700")
           .style("font-variant-numeric", "tabular-nums")
@@ -799,7 +807,7 @@
           .append("text")
           .attr("y", 28)
           .attr("text-anchor", "middle")
-          .attr("fill", "#9aa3b0")
+          .attr("fill", "#9C9488")
           .attr("font-size", "10.5px")
           .attr("font-weight", "500")
           .text(`Top 1 · ${top1.name}`);
@@ -809,7 +817,7 @@
           centerG.append("text")
             .attr("y", -14)
             .attr("text-anchor", "middle")
-            .attr("fill", "#fff")
+            .attr("fill", "#F6F2EA")
             .attr("font-size", "13px")
             .attr("font-weight", "700")
             .text(mark);
@@ -818,7 +826,7 @@
           .append("text")
           .attr("y", 4)
           .attr("text-anchor", "middle")
-          .attr("fill", "#ffffff")
+          .attr("fill", "#F6F2EA")
           .attr("font-size", "16.5px")
           .attr("font-weight", "700")
           .style("font-variant-numeric", "tabular-nums")
@@ -828,7 +836,7 @@
           .append("text")
           .attr("y", 20)
           .attr("text-anchor", "middle")
-          .attr("fill", "#8b949e")
+          .attr("fill", "#9C9488")
           .attr("font-size", "11px")
           .attr("font-weight", "500")
           .text(`Top 1 · ${top1.name}`);
@@ -879,15 +887,15 @@
   }
 
   function renderSummary() {
-    stage.style.setProperty("--accent", "#f0b94b");
+    stage.style.setProperty("--accent", "#E5B85C");
 
     const patternColors = {
-      "us-lead": "#4A90E2",
-      "cn-lead": "#E05252",
-      "us-cn": "#F0B94B",
-      "east-asia": "#F06595",
-      "multipolar": "#6CE0A6",
-      "beacon": "#A67CE0",
+      "us-lead": "#6495DB",
+      "cn-lead": "#D65A54",
+      "us-cn": "#E5B85C",
+      "east-asia": "#D96B7E",
+      "multipolar": "#45B69C",
+      "beacon": "#A784D6",
     };
 
     const top1Class = (cc) => {
@@ -942,7 +950,7 @@
           <div>
             <div class="summary-title">人类现代人文社科史 · ${total} 领域全景总表</div>
             <div class="summary-rule"></div>
-            <div class="summary-sub">${domainCount} 族 × ${total} 领域 · 1950–2026 全球学术研究(OpenAlex) × 学科建制与思想典范(QS + 国际大奖)</div>
+            <div class="summary-sub">${domainCount} 族 × ${total} 领域 · 1950–2026 参照英国 REF &amp; 欧洲 ENRESSH 三支柱：学术著述 × 综合影响 × 学科建制</div>
           </div>
           <div class="summary-leaders-bar anim-patent tabular">
             <span style="color:var(--text-muted);font-size:13px;">双轨 Top 1 分布：</span>
@@ -979,7 +987,7 @@
             .join("")}
         </div>
 
-        ${footerHTML("《人类现代人文社科实力图谱 (1950–2026)》 · OpenAlex 全球研究 × QS 2025 学科建制与国际典范")}
+        ${footerHTML("《人类现代人文社科实力图谱 (1950–2026)》 · REF &amp; ENRESSH 三支柱：学术著述 × 综合影响 × 学科建制(≤12%)")}
       </div>`;
 
     // Roll up Top-1 country leader counts
@@ -989,9 +997,94 @@
     });
   }
 
+  // ==================== RENDER COUNTRY SCORE RANKING (TOP 20) ====================
+  function renderRanking() {
+    stage.style.setProperty("--accent", "#E5B85C");
+    const rows = ((data.meta && data.meta.country_ranking) || []).slice(0, 20);
+    const maxScore = rows.length ? Math.max(1, rows[0].score) : 1;
+    const leftRows = rows.slice(0, 10);
+    const rightRows = rows.slice(10, 20);
+
+    const barColorFor = (r) => {
+      if (r.rank === 1) return "#6495DB";
+      if (r.rank === 2) return "#E5B85C";
+      if (r.rank === 3) return "#D65A54";
+      if (r.rank === 4) return "#4FB8C6";
+      return COUNTRY_COLORS[r.cc] || "#8B847A";
+    };
+
+    const renderRow = (r, idx) => {
+      const pctW = Math.max(3.5, (r.score / maxScore) * 100);
+      const tierCls = r.rank <= 4 ? ` rank-tier-${r.rank}` : "";
+      const delay = ((0.12 + idx * 0.038) * animScale).toFixed(2);
+      const bColor = barColorFor(r);
+      const top1Badge = r.top1_count > 0 ? `<span class="rk-crown">★${r.top1_count}</span>` : "";
+      return `
+        <div class="rank-row anim-matrix-cell${tierCls}" style="animation-delay:${delay}s">
+          <div class="rank-bar-bg" style="width:${pctW.toFixed(1)}%"></div>
+          <span class="rk-pos tabular">${r.rank}</span>
+          <span class="rk-country">${flagImg(r.cc)}<span class="rk-cname">${r.name_zh}</span>${top1Badge}</span>
+          <div class="rk-bar-track">
+            <div class="rk-bar-fill" style="width:${pctW.toFixed(1)}%;background:linear-gradient(90deg, ${bColor}cc, ${bColor});box-shadow:0 0 12px ${bColor}66;"></div>
+          </div>
+          <span class="rk-score tabular" id="rk-sc-${r.rank}">0.0<span class="rk-unit">分</span></span>
+          <span class="rk-share tabular">${r.avg_share.toFixed(1)}%</span>
+        </div>`;
+    };
+
+    const colHeader = `
+      <div class="rank-col-head">
+        <span>名次</span>
+        <span>国家 / 地区</span>
+        <span>相对实力长条</span>
+        <span class="rk-right">综合总分</span>
+        <span class="rk-right">均占比</span>
+      </div>`;
+
+    const nFields = data.fields.length;
+    const totalPool = (nFields * 100).toLocaleString("en-US");
+    stage.innerHTML = `
+      <div class="ranking-screen">
+        <div class="ranking-header anim-header">
+          <div>
+            <div class="ranking-title">人文社科综合实力总榜 · ${nFields} 领域积分排名</div>
+            <div class="summary-rule"></div>
+            <div class="ranking-sub">${nFields} 个核心领域等权累计折算（每领域 1% = 1 分，全球总分池 ${totalPool} 分）· 前 20 名 · 中国含港澳</div>
+          </div>
+          <div class="ranking-rule-box tabular">
+            <div class="rr-label">计分规则 · SCORING</div>
+            <div class="rr-val">1.00% = <strong>1.0 分</strong> · ${nFields} 领域满分 <strong>${totalPool} 分</strong></div>
+          </div>
+        </div>
+
+        <div class="ranking-cols">
+          <div class="rank-col">
+            ${colHeader}
+            <div class="rank-list">${leftRows.map((r, i) => renderRow(r, i)).join("")}</div>
+          </div>
+          <div class="rank-col">
+            ${colHeader}
+            <div class="rank-list">${rightRows.map((r, i) => renderRow(r, i + 4)).join("")}</div>
+          </div>
+        </div>
+
+        ${footerHTML("计分说明：单页占比直接折算为该领域得分（如某页占 50.0% 即计 50.0 分），72 领域累加排序 · 中国含港澳")}
+      </div>`;
+
+    rows.forEach((r, idx) => {
+      const el = document.getElementById(`rk-sc-${r.rank}`);
+      const delayMs = (160 + (idx % 10) * 38) * animScale;
+      setTimeout(() => {
+        if (el && el.isConnected) {
+          animateCounter(el, r.score, true, '<span class="rk-unit">分</span>', 650, 1);
+        }
+      }, delayMs);
+    });
+  }
+
   // ==================== RENDER OUTRO CREDITS & NOTES ====================
   function renderOutro() {
-    stage.style.setProperty("--accent", "#f0b94b");
+    stage.style.setProperty("--accent", "#E5B85C");
     stage.innerHTML = `
       <div class="outro-screen">
         <div class="outro-header anim-header">
@@ -1003,12 +1096,12 @@
 
         <div class="outro-cards">
           <div class="outro-card anim-milestone" style="animation-delay:${(0.12 * animScale).toFixed(2)}s">
-            <div class="outro-card-tag">01 · 多源复合量化模型</div>
-            <div class="outro-card-title">全球学术研究 × 学科建制与思想典范</div>
+            <div class="outro-card-tag">01 · REF × ENRESSH 三支柱量化模型</div>
+            <div class="outro-card-title">学术著述 × 综合影响 × 学科建制</div>
             <ul class="outro-list">
-              <li><b>学术研究轨（OpenAlex 1950–2025）</b>：为 ${data.fields.length} 个领域绑定主题，统计高被引论文与专著的作者机构国别。本地刊自引偏高的领域提高到被引 &gt;50。</li>
-              <li><b>建制典范轨（QS 2025 × 国际大奖与典范库）</b>：45% 取自 QS 2025 世界大学学科排名 Top 30 逆平方根衰减席位，55% 取自诺贝尔经济/文学奖、普利兹克奖、三大电影节、霍尔堡/伯格鲁恩/Skytte 奖及战后思想史实体计数。</li>
-              <li><b>三档学科权重</b>：实证社科型（60/40）、双轨均衡型（50/50）、思想与审美典范型（30/70），所有份额均由真实数据精确计算至 0.1%。</li>
+              <li><b>学术著述（Outputs · 双库交叉 · 学术生产国口径）</b>：65% 取自 OpenAlex（CWTS 核心源前 10%、学术专著、非英语核心、全球前 1% 经典），35% 取自 SCImago/Scopus 1996–2024，严格按作者所属机构（学术生产国）统计。</li>
+              <li><b>综合影响（Impact · 100% 外部客观指标）</b>：汇集 20+ 项国际最高奖项、14 项官方年报（UNESCO/WIPO/UNCTAD/Art Basel/WTO/GFCI/Thinkers50/IFPI/RePEc/UTD/ICJ/ICC）与 OpenAlex 全球前 1% 传世经典；页面里程碑/名作仅作展示，0% 主观算分。</li>
+              <li><b>学科建制（Environment · 60% 机构实测 + 40% QS）</b>：综合全球 Top 50 大学与独立研究院所（含 CNRS/马普所/社科院）与 QS 2025 逐校原表；分<b>思想人文型</b>（38/50/12）、<b>艺文创作型</b>（25/65/10）、<b>基础社科型</b>（45/43/12）、<b>应用社科型</b>（35/53/12）四档。</li>
             </ul>
           </div>
 
@@ -1028,7 +1121,7 @@
             <ul class="outro-list">
               <li><b>学科史料与参考</b>：诺贝尔经济学/文学奖、普利兹克建筑奖、国际社会学/哲学/史学学会公开名录与权威学科史综述。</li>
               <li><b>实拍影像许可</b>：领域封面实拍图采用 Wikimedia Commons 开放许可（CC BY / CC BY-SA / Public Domain），并保留原作者署名。</li>
-              <li><b>分类</b>：参照 OECD FOS 与国标 GB/T 13745，涵盖上篇人文与艺术 36 领域、下篇社会科学 60 领域。</li>
+              <li><b>分类</b>：8 大文明板块 × 9 项 = ${data.fields.length} 个关键领域，涵盖哲学思想、历史考古、经济政法、社会心理与艺术媒介全谱系。</li>
             </ul>
           </div>
         </div>
@@ -1043,30 +1136,56 @@
   }
 
   // ==================== NAVIGATION & HUD ====================
+  let isPlaying = false;
+
+  function getSlideDurationSec(s) {
+    if (explicitDur && explicitDur > 0) return explicitDur;
+    if (s.type === "intro") return 7;
+    if (s.type === "outro") return 16;
+    return 25;
+  }
+
+  function scheduleNextSlide() {
+    if (playTimer) {
+      clearTimeout(playTimer);
+      playTimer = null;
+    }
+    if (!isPlaying) return;
+    const durSec = getSlideDurationSec(slides[current]);
+    btnPlay.textContent = `⏸ 暂停 (${durSec}s)`;
+    playTimer = setTimeout(() => goTo(current + 1), durSec * 1000);
+  }
+
   function goTo(idx) {
     current = (idx + slides.length) % slides.length;
     const s = slides[current];
+    stage.style.setProperty("--slide-dur", `${getSlideDurationSec(s)}s`);
     if (s.type === "intro") renderIntro();
     else if (s.type === "field") renderField(s.field);
     else if (s.type === "summary") renderSummary();
+    else if (s.type === "ranking") renderRanking();
     else renderOutro();
     slideSelect.value = String(current);
     slideCounter.textContent = `${current + 1} / ${slides.length}`;
+    if (isPlaying) scheduleNextSlide();
   }
 
   btnPrev.addEventListener("click", () => goTo(current - 1));
   btnNext.addEventListener("click", () => goTo(current + 1));
   btnHide.addEventListener("click", () => hud.classList.toggle("hidden"));
   btnPlay.addEventListener("click", () => {
-    if (playTimer) {
-      clearInterval(playTimer);
-      playTimer = null;
+    if (isPlaying) {
+      isPlaying = false;
+      if (playTimer) {
+        clearTimeout(playTimer);
+        playTimer = null;
+      }
       btnPlay.textContent = "▶ 自动播放";
       btnPlay.classList.remove("active");
     } else {
-      btnPlay.textContent = "⏸ 暂停 (15s)";
+      isPlaying = true;
       btnPlay.classList.add("active");
-      playTimer = setInterval(() => goTo(current + 1), 15000);
+      scheduleNextSlide();
     }
   });
 

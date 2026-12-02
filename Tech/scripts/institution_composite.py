@@ -87,6 +87,13 @@ def title_matches(title, query, slug):
     return True
 
 
+def is_rare_earth_processing(title):
+    words = set(normalize(title).split())
+    processes = {"extraction", "separation", "leaching", "flotation", "recovery", "recycling",
+                 "metallurgy", "hydrometallurgy", "processing", "beneficiation"}
+    return "rare" in words and bool({"earth","earths"} & words) and bool(processes & words)
+
+
 def publication_sample(slug, match):
     docs = {}
     for i, query in enumerate(QUERIES[slug]):

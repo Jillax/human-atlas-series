@@ -1,0 +1,54 @@
+{
+  "search_id": "search_7a74314ef4a6211adf7b45b7acd93533",
+  "session_id": "session_7a74314ef4a6211adf7b45b7acd93533",
+  "status": "ok",
+  "results": [
+    {
+      "url": "https://www.nature.com/articles/s41562-026-02464-x",
+      "title": "Government policy documents across 185 countries largely cite Global North sources | Nature Human Behaviour",
+      "publish_date": "2026-05-07",
+      "excerpts": [
+        "Evidence is widely acknowledged as essential for crafting effective public policies. Despite its critical role, we know surprisingly little about the specific sources that inform decisions around the world. This paper explores the sources of evidence in the policymaking arena by analysing evidence cited in over 1.2 million policy documents from 185 countries. Our analyses capture references to 3.5 million scholarly works and 740,000 policy sources, including contributions from government agencies, academic researchers, international organizations and think tanks. We map global patterns in citation practices, highlighting regional and policy domain variation, focusing on the documented, accessible and digitally visible evidence available to policymakers. Our findings reveal a pronounced concentration of attention: the vast majority of foreign evidence cited\u2014both academic and policy\u2014is produced in the Global North, even in documents authored by governments in the Global South. These patterns persist across policy areas, though with notable variation in the types of source commonly used. Overall, the findings reveal a highly concentrated evidence landscape, where a small number of countries disproportionately serve as global reference points, underscoring persistent asymmetries in visibility, access and influence within the international policy knowledge ecosystem.\nThis is a preview of subscription content, access via your institution\n\n...\n\nAdditional access options:\n\n* Log in\n* Learn about institutional subscriptions\n* Read our FAQs\n* Contact customer support\nFig. 1: Study data collection and structure.\nFig. 2: Composition of policy and scholarly source references by policy documents across UN regional groups.\nFig. 3: Overview of the distribution of reference metrics of government documents and academic works across countries.\nFig. 4: Overview of the distribution of references across policy domains.\n\n...\n\nAdditional information\n\nPublisher\u2019s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.\n\nSupplementary information\n\nSupplementary Information (download PDF )\n\nSupplementary Appendices A\u2013C, Figs. 1\u20138 and Tables 1\u20139.\n\nReporting Summary (download PDF )\n\nPeer Review File (download PDF )\n\nRights and permissions\n\nSpringer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.\nReprints and permissions"
+      ]
+    },
+    {
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41562-026-02464-x/MediaObjects/41562_2026_2464_MOESM1_ESM.pdf",
+      "title": "Government policy documents across 185 countries largely cite Global North sources",
+      "publish_date": "2026-04-30",
+      "excerpts": [
+        "Prominent Global North think tanks are also present, including 4 to the Brookings Institution. By contrast, only one ref- erence each is made to the EU, the UK, and Australia, while domestic Indonesian policy sources are absent.\nOur final example is the Ugandan Ministry of Health\u2019s 2019 Human Development Report .\nUganda is an important Global South country with pressing development challenges and a young, rapidly growing population. The document contains 218 policy citations, of which the majority reference international organizations and Global North policy actors.\n\n...\n\nThe above examples illustrate in concrete terms how highly policy-citing Global South documents often employ predominantly IGO and foreign (government) sources, thereby grounding the aggregate pattern we observe.\n6\nA.3 Government-to-government reference reach\nTable 2: H-index and Country-centered H-index of government policy documents by country.\nCountry H-i CH-i # Refs Country H-i CH-i # Refs Country H-i CH-i # Refs Country H-i CH-i # Refs\nUSA 44 19 10553 Rwanda 3 2 15 Trinidad and Tobago 2 1 17 Kosovo 1 1 10\nUK 32 15 10508 Singapore 3 2 182 Turkey 2 1 29 Lebanon 1 1 3\nGermany 12 5 986 South Africa 3 2 47 Uganda 2 1 20 Lesotho 1 1 1\nAustralia 11 6 1056 Afghanistan 2 2 12 United Arab Emirates 2 2 3 Mali 1 1 3\nCanada 11 7 1596 Bahamas 2 1 15 Albania 1 1 1 Marshall Islands 1 1 2\n\n...\n\nPortugal 4 3 81 Papua New Guinea 2 2 18 Ethiopia 1 1 3 Vanuatu 1 1 4\nBulgaria 3 1 8 Romania 2 1 13 Fiji 1 1 6 Venezuela 1 1 2\nHungary 3 2 10 Senegal 2 2 10 Georgia 1 1 8 Vietnam 1 1 2\nIndonesia 3 1 16 Serbia 2 2 8 Guinea 1 1 1 Zambia 1 1 5\nJamaica 3 2 33 Slovakia 2 1 22 Guyana 1 1 6\nLithuania 3 3 38 Slovenia 2 2 22 Honduras 1 1 1\nPakistan 3 2 18 South Korea 2 1 6 Iran 1 1 2\nPeru 3 3 74 Tanzania 2 2 57 Ivory Coast 1 1 6\nPhilippines 3 1 32 Thailand 2 1 19 Jordan 1 1 3\nPoland 3 2 16 Timor Leste 2 1 9 Kiribati 1 1 3\n7\nTable 3: Inverse document frequency weighted governent-to-government citations."
+      ]
+    },
+    {
+      "url": "https://www.overton.io/case-studies/using-overton-to-investigate-global-disparities-in-how-evidence-informs-policy",
+      "title": "Using Overton to investigate global disparities in how evidence informs policy | Overton",
+      "publish_date": null,
+      "excerpts": [
+        "Using the Overton API, they extracted more than 1.2 million government policy documents and their citation data from 185 countries, covering the years 2000\u20132024.\nThis gave them approximately:\n* 2.8 million references to 740,000 policy-based sources\n* 8.7 million references to 3.5 million scholarly works\nFrom there, they integrated this data into a relational database and enriched it with information from other sources. Scholarly citations were linked to OpenAlex using DOIs to obtain information such as author affiliations, disciplines and citation metrics, while additional data included UN regional classifications and World Bank indicators.\n\n...\n\nWhat did they find?\n\nThe research revealed significant disparities in whose knowledge is represented in government policymaking around the world.\nOne of the clearest differences was between the Global North and Global South*.\nGovernments in the Global North tended to rely heavily on evidence produced domestically. Governments in the Global South, meanwhile, were much more reliant on evidence originating in other countries.\nFor example, just 13.2% of policy references in documents from African countries were domestic, compared with 73% in Western European countries and 89% in the United States."
+      ]
+    },
+    {
+      "url": "https://www.hertie-school.org/en/news/detail/content/when-governments-cite-evidence-who-are-they-listening-to",
+      "title": "When governments cite evidence, who are they listening to?",
+      "publish_date": "2026-05-13",
+      "excerpts": [
+        "What Sebastian uncovered did not surprise him. \"Countries that have power in other dimensions also have power in knowledge. I am a Colombian scholar based in a European university, producing knowledge within European institutions. What's the supply side? How is knowledge created? It's not surprising we found this. And yet, somehow, it is,\" Sebastian says.\u00a0\nOther main findings include:\u00a0\n* The domestic-foreign divide: The US, UK and major EU nations cite their own researchers and policy institutions overwhelmingly. Countries in the Global South cite foreign sources far more often: Colombia cites US-based researchers, Thailand cites German government reports, India cites UK think tanks.\u00a0\n* The \"usual suspects\": When policy documents cite external sources, they cluster around the same places: the US, UK and EU. This reflects epistemic power \u2013\u202fthe ability to produce knowledge others find credible and accessible. And it is not just academic knowledge. The policy outputs of these countries \u2013\u202ftheir government reports, agency documents and policy analyses \u2013\u202falso travel the furthest and get cited most by governments around the world.\u00a0\n* The pattern holds across policy areas: Even when controlling for policy domain, the asymmetry persists. Whether analysing health policy or defence policy, citations flow overwhelmingly toward the Global North."
+      ]
+    },
+    {
+      "url": "https://seramirezruiz.github.io/papers/ramirez_ruiz_senninger_policy_docs_nhb.pdf",
+      "title": "Government policy documents across 185 countries largely cite Global North sources",
+      "publish_date": "2026-05-07",
+      "excerpts": [
+        "First, we observe stark geographical differences in the sourcing of expert infor-\nmation. Indexed documents from governments in the Global North primarily cite domestic\nsources, whereas those in the Global South more often draw on foreign knowledge. Sec-\nond, references to policy-based and academic research are heavily skewed toward work\nproduced in the U.S., U.K., Canada, and other high-income countries. Even when diverse\nscientific disciplines contribute to policy discourse, the institutional and geographic origins\nof that knowledge remain tightly concentrated."
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "name": "sku_search",
+      "count": 1
+    }
+  ],
+  "warnings": []
+}

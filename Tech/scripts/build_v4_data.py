@@ -14,6 +14,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from frontier_release_data import load_release, field_payload
 from fields_catalog_v5 import DOMAINS_V5 as DOMAINS_V4, FIELDS_V5 as FIELDS_V4, TRACK_WEIGHTS
 from fields_catalog_60 import FIELDS_60
 from fetch_all_60 import COUNTRY_META, WIPO_PCT_DATA, compute_dynamic_bins
@@ -150,6 +151,8 @@ def build():
     root = Path(__file__).resolve().parent.parent
     cache_dir = root / "web" / "data" / "cache_60"
 
+    industry_role_notes = json.loads((root / "scripts" / "industry_role_notes.json").read_text(encoding="utf-8"))
+
     # Load real OpenAlex 1950-1991 Soviet deduplication & Soviet flagship journals cache
     soviet_cache_path = root / "web" / "data" / "cache_soviet_60.json"
     soviet_cache = (
@@ -191,6 +194,7 @@ def build():
                 intro_points = d["intro_points"]
                 break
 
+    frontier_rankings = load_release(FIELDS_V4)
     fields_out = []
     domain_color_map = dict(DOMAINS_V4)
     top1_counter = Counter()
@@ -378,8 +382,15 @@ def build():
                 old_obj = old_by_slug.get(slug) or old_by_slug.get(cfg["cache_slugs"][0]) or {}
                 narrative = old_obj.get("narrative", "")
 
-        science_hubs_detail = v4_item.get("science_hubs", cfg["science_hubs"])
+        frontier_item = frontier_rankings.get(slug)
+        science_data = field_payload(frontier_item) if frontier_item else {
+            "science_hubs": v4_item.get("science_hubs", cfg["science_hubs"]),
+            "science_ranking": v4_item["science_ranking"],
+        }
         industry_giants_detail = v4_item.get("industry_giants") or cfg["industry_giants"]
+        field_roles = industry_role_notes.get(slug, {})
+        if field_roles.keys() - set(industry_giants_detail):
+            raise ValueError(f"{slug}: industry note references a missing entity")
         industry_facts = v4_item.get("industry_facts", {})
         if industry_facts.keys() - set(industry_giants_detail):
             raise ValueError(f"{slug}: industry fact references a missing entity")
@@ -411,10 +422,10 @@ def build():
             "pattern_key": pattern_key,
             "industry_source": cfg.get("industry_source", ""),
             "wipo_pct": wipo_obj,
-            "science_hubs": science_hubs_detail,
-            "science_ranking": v4_item["science_ranking"],
+            **science_data,
             "industry_giants": industry_giants_detail,
             "industry_facts": industry_facts,
+            "industry_roles": field_roles,
             "beacon_titles": beacon_titles,
             "milestones": milestones,
             "narrative": narrative,

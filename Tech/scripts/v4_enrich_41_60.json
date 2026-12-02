@@ -7,8 +7,8 @@
       "LANL 洛斯阿拉莫斯实验室 (美)",
       "Tsinghua 清华大学 (中)",
       "JAEA 日本原子能机构 (日)",
-      "CEA 法国原子能委员会 (法)",
-      "XJTU 西安交通大学 (中)"
+      "XJTU 西安交通大学 (中)",
+      "Politecnico di Milano 米兰理工大学 (意)"
     ],
     "industry_giants": [
       "Rosatom 俄罗斯国家原子能 (俄)",
@@ -84,7 +84,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · nuclear-fission (T2(GlobalTop1%+>50), n=676)；专题检索 nuclear reactor / small modular reactor，可识别署名 231/417 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · nuclear-fission (T2(GlobalTop1%+>50), n=676)；专题检索 nuclear reactor / small modular reactor，可识别署名 231/415 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -102,11 +102,11 @@
       "IPP 马普等离子体物理所 (德)",
       "LLNL 劳伦斯利弗莫尔实验室 (美)",
       "LANL 洛斯阿拉莫斯实验室 (美)",
-      "FZJ 于利希研究中心 (德)",
       "MIT 麻省理工学院 (美)",
-      "UKAEA 卡勒姆聚变中心 (英)",
       "ORNL 橡树岭国家实验室 (美)",
-      "Rochester 罗切斯特大学 (美)"
+      "Rochester 罗切斯特大学 (美)",
+      "Sandia 桑迪亚国家实验室 (美)",
+      "Imperial 帝国理工学院 (英)"
     ],
     "industry_giants": [
       "ITER 国际热核聚变实验堆 (欧/多国)",
@@ -182,7 +182,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · nuclear-fusion (T1(Elite+Top10%+>50), n=173)；专题检索 magnetic confinement fusion / inertial confinement fusion，可识别署名 214/260 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · nuclear-fusion (T1(Elite+Top10%+>50), n=173)；专题检索 magnetic confinement fusion / inertial confinement fusion，可识别署名 214/259 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -198,13 +198,13 @@
   "hydrogen": {
     "science_hubs": [
       "LBNL 劳伦斯伯克利实验室 (美)",
-      "University of Auckland 奥克兰大学 (新西)",
       "Penn State 宾夕法尼亚州立大学 (美)",
       "CAS DICP 中科院大连化物所 (中)",
       "Stanford 斯坦福大学 (美)",
       "University of Iceland 冰岛大学 (冰)",
       "Waterloo 滑铁卢大学 (加)",
-      "LANL 洛斯阿拉莫斯实验室 (美)"
+      "Tianjin University 天津大学 (中)",
+      "Tsinghua 清华大学 (中)"
     ],
     "industry_giants": [
       "Linde 林德 (德/美)",
@@ -281,7 +281,7 @@
     "narrative_plus": "在风光高比例并网的零碳时代，仅靠锂电难以独自撑起跨昼夜、跨季节的能源平衡。绿氢电解与氨醇合成打通钢铁航运脱碳通道，增强型地热（EGS）从地球深部汲取全天候稳定基荷，全钒液流、压缩空气与铁空气等长时储能则构筑电网“蓄水池”，三者共同补齐清洁能源体系的最后一块拼图。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · hydrogen (T1(Elite+Top10%+>50), n=1821) + geothermal (T1(Elite+Top10%+>50), n=105)；各主题按最高机构计数归一化后等权平均；专题检索 hydrogen energy / geothermal energy / long duration energy storage，可识别署名 267/508 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · hydrogen (T1(Elite+Top10%+>50), n=1821) + geothermal (T1(Elite+Top10%+>50), n=105)；各主题按最高机构计数归一化后等权平均；专题检索 hydrogen energy / geothermal energy / long duration energy storage，可识别署名 256/492 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -302,8 +302,8 @@
       "PNNL 太平洋西北国家实验室 (美)",
       "ASU 亚利桑那州立大学 (美)",
       "MIT 麻省理工学院 (美)",
-      "IEE 环境工程研究所 (瑞士)",
-      "CMU 卡内基梅隆大学 (美)"
+      "CMU 卡内基梅隆大学 (美)",
+      "Penn State 宾夕法尼亚州立大学 (美)"
     ],
     "industry_giants": [
       "Veolia 威立雅 (法)",
@@ -379,7 +379,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · env-carbon (T1(Elite+Top10%+>50), n=2026)；专题检索 carbon capture / environmental engineering，可识别署名 293/498 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · env-carbon (T1(Elite+Top10%+>50), n=2026)；专题检索 carbon capture / environmental engineering，可识别署名 286/494 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -397,8 +397,8 @@
       "UTokyo 东京大学 (日)",
       "MIT 麻省理工学院 (美)",
       "Kyoto University 京都大学 (日)",
-      "MPI-Kofo 马普煤炭研究所 (德)",
       "UC Berkeley 加州大学伯克利分校 (美)",
+      "MPI-Kofo 马普煤炭研究所 (德)",
       "CAS SIOC 中科院上海有机所 (中)",
       "Stanford 斯坦福大学 (美)",
       "Scripps Research 斯克里普斯研究所 (美)"
@@ -477,7 +477,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · organic-inorganic-chem (T1(Elite+Top10%+>50), n=46687)；专题检索 organic synthesis / inorganic chemistry，可识别署名 269/432 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · organic-inorganic-chem (T1(Elite+Top10%+>50), n=46687)；专题检索 organic synthesis / inorganic chemistry，可识别署名 262/422 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -492,14 +492,14 @@
   },
   "analytical-physical-chem": {
     "science_hubs": [
-      "Northwestern 西北大学 (美)",
       "Caltech 加州理工学院 (美)",
-      "CAS ICCAS 中科院化学研究所 (中)",
+      "Northwestern 西北大学 (美)",
       "UC Berkeley 加州大学伯克利分校 (美)",
       "UT Austin 德州大学奥斯汀 (美)",
-      "Minnesota 明尼苏达大学 (美)",
       "Notre Dame 圣母大学 (美)",
-      "UCSD 加州大学圣迭戈 (美)"
+      "UCSD 加州大学圣迭戈 (美)",
+      "Cambridge 剑桥大学 (英)",
+      "Minnesota 明尼苏达大学 (美)"
     ],
     "industry_giants": [
       "Thermo Fisher 赛默飞世尔 (美)",
@@ -575,7 +575,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · analytical-physical-chem (T1(Elite+Top10%+>50), n=5433)；专题检索 analytical chemistry / physical chemistry，可识别署名 287/496 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · analytical-physical-chem (T1(Elite+Top10%+>50), n=5433)；专题检索 analytical chemistry / physical chemistry，可识别署名 275/492 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -590,14 +590,14 @@
   },
   "polymers": {
     "science_hubs": [
+      "Sichuan University 四川大学 (中)",
       "TU/e 埃因霍温理工大学 (荷)",
+      "Linköping University 林雪平大学 (瑞典)",
+      "Georgia Tech 佐治亚理工学院 (美)",
       "Stanford 斯坦福大学 (美)",
       "MIT 麻省理工学院 (美)",
-      "Linköping University 林雪平大学 (瑞典)",
-      "Florida 佛罗里达大学 (美)",
-      "UIUC 伊利诺伊大学厄巴纳－香槟分校 (美)",
-      "Georgia Tech 佐治亚理工学院 (美)",
-      "CAS ICCAS 中科院化学研究所 (中)"
+      "Northwestern 西北大学 (美)",
+      "Cornell 康奈尔大学 (美)"
     ],
     "industry_giants": [
       "BASF 巴斯夫 (德)",
@@ -673,7 +673,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · polymers (T1(Elite+Top10%+>50), n=736)；专题检索 polymer science / engineering thermoplastics，可识别署名 106/157 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · polymers (T1(Elite+Top10%+>50), n=736)；专题检索 polymer science / engineering thermoplastics / polymer composites / polymer processing / polymer blends / thermoplastic composites，可识别署名 621/1083 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -690,12 +690,12 @@
     "science_hubs": [
       "CAS IMR 中科院金属研究所 (中)",
       "USTB 北京科技大学 (中)",
-      "LANL 洛斯阿拉莫斯实验室 (美)",
-      "MIT 麻省理工学院 (美)",
-      "Johns Hopkins 约翰斯·霍普金斯大学 (美)",
-      "Northwestern 西北大学 (美)",
       "Tohoku University 东北大学 (日)",
-      "MPI-SusMat 马普可持续材料所 (德)"
+      "NIMS 日本物质材料研究机构 (日)",
+      "Cambridge 剑桥大学 (英)",
+      "ORNL 橡树岭国家实验室 (美)",
+      "RWTH 亚琛工业大学 (德)",
+      "Oxford 牛津大学 (英)"
     ],
     "industry_giants": [
       "China Baowu 中国宝武 (中)",
@@ -771,7 +771,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · metallurgy (T1(Elite+Top10%+>50), n=2634)；专题检索 physical metallurgy / high strength steel / superalloys，可识别署名 263/500 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · metallurgy (T1(Elite+Top10%+>50), n=2634)；专题检索 physical metallurgy / high strength steel / superalloys，可识别署名 263/497 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -881,7 +881,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · nanotech (T1(Elite+Top10%+>50), n=2599)；专题检索 nanomaterials / metamaterials，可识别署名 362/500 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · nanotech (T1(Elite+Top10%+>50), n=2599)；专题检索 nanomaterials / metamaterials，可识别署名 357/497 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -896,14 +896,14 @@
   },
   "rare-earths": {
     "science_hubs": [
+      "CSU 中南大学 (中)",
+      "Northeastern University 东北大学 (中)",
       "ORNL 橡树岭国家实验室 (美)",
-      "LANL 洛斯阿拉莫斯实验室 (美)",
-      "Rice 莱斯大学 (美)",
-      "MPI-CPfS 马普固体化学物理所 (德)",
-      "Laval 拉瓦尔大学 (加)",
-      "LBNL 劳伦斯伯克利实验室 (美)",
-      "Iowa State University 爱荷华州立大学 (美)",
-      "MagLab 美国国家强磁场实验室 (美)"
+      "Kentucky 肯塔基大学 (美)",
+      "USTC 中国科学技术大学 (中)",
+      "INL 爱达荷国家实验室 (美)",
+      "Toronto 多伦多大学 (加)",
+      "RWTH 亚琛工业大学 (德)"
     ],
     "industry_giants": [
       "China Northern 北方稀土 (中)",
@@ -979,7 +979,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · rare-earths (T1(Elite+Top10%+>50), n=108)；专题检索 rare earth separation / rare earth metallurgy，可识别署名 83/128 篇；基础样本权重 50%",
+      "method": "OpenAlex 1995-2025 领域题名基线（n=4079，作者机构分组）；实际主题式 \"rare earth\" AND (extraction OR separation OR leaching OR flotation OR recovery OR recycling OR metallurgy OR hydrometallurgy)；专题检索 rare earth separation / rare earth metallurgy / rare earth extraction / rare earth recovery / rare earth processing / rare earth flotation，可识别署名 277/431 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -996,12 +996,12 @@
     "science_hubs": [
       "MIT 麻省理工学院 (美)",
       "UC Berkeley 加州大学伯克利分校 (美)",
-      "Wisconsin–Madison 威斯康星大学麦迪逊 (美)",
       "CAS DICP 中科院大连化物所 (中)",
-      "USTC 中国科学技术大学 (中)",
       "Polytechnique Montréal 蒙特利尔理工学院 (加)",
       "LBNL 劳伦斯伯克利实验室 (美)",
-      "Tianjin University 天津大学 (中)"
+      "Tianjin University 天津大学 (中)",
+      "Tsinghua 清华大学 (中)",
+      "University of Delaware 特拉华大学 (美)"
     ],
     "industry_giants": [
       "Sinopec 中国石化 (中)",
@@ -1078,7 +1078,7 @@
     "narrative_plus": "把原油、天然气与合成气转化为驱动现代工业的烯烃、芳烃、化肥与特种化学品，是传递现象、多相催化与百万吨级连续流程反应器的巅峰艺术。从流化床催化裂化、乙烯裂解与分子筛择形催化，到单原子催化、原油直接制化学品与电热裂解，石油化工与工业催化正牵引人类物质生产体系走向零碳重塑。",
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · chem-engineering (T1(Elite+Top10%+>50), n=3010)；专题检索 chemical engineering / industrial catalysis，可识别署名 182/274 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · chem-engineering (T1(Elite+Top10%+>50), n=3010)；专题检索 chemical engineering / industrial catalysis，可识别署名 172/266 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1093,14 +1093,14 @@
   },
   "gene-editing": {
     "science_hubs": [
-      "Harvard 哈佛大学 (美)",
-      "Stanford 斯坦福大学 (美)",
-      "Oxford 牛津大学 (英)",
-      "MIT 麻省理工学院 (美)",
       "University of Edinburgh 爱丁堡大学 (英)",
       "Imperial 帝国理工学院 (英)",
-      "NIH 美国国立卫生研究院 (美)",
-      "Cambridge 剑桥大学 (英)"
+      "Oxford 牛津大学 (英)",
+      "Stanford 斯坦福大学 (美)",
+      "UCL 伦敦大学学院 (英)",
+      "Penn 宾夕法尼亚大学 (美)",
+      "University of Bristol 布里斯托大学 (英)",
+      "University of Manchester 曼彻斯特大学 (英)"
     ],
     "industry_giants": [
       "Vertex 福泰制药 (美)",
@@ -1176,7 +1176,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · gene-editing (T1(Elite+Top10%+>50), n=66088)；使用 1312、1311 两个子学科及指定期刊，未限定基因编辑论文；专题检索 gene editing / synthetic biology，可识别署名 319/498 篇；基础样本权重 50%",
+      "method": "按本领域专题样本计分；专题检索 gene editing / synthetic biology，可识别署名 312/489 篇；基础样本权重 0%",
       "ranks": [
         1,
         2,
@@ -1191,14 +1191,14 @@
   },
   "biopharma-vaccines": {
     "science_hubs": [
+      "University of Copenhagen 哥本哈根大学 (丹)",
       "NIH 美国国立卫生研究院 (美)",
-      "Harvard 哈佛大学 (美)",
-      "UCSF 加州大学旧金山 (美)",
-      "MIT 麻省理工学院 (美)",
-      "KU Leuven 鲁汶大学 (比)",
-      "NCI 美国国家癌症研究所 (美)",
-      "Stanford 斯坦福大学 (美)",
-      "UW 华盛顿大学 (美)"
+      "Fudan 复旦大学 (中)",
+      "CDC 美国疾控中心 (美)",
+      "UQ 昆士兰大学 (澳)",
+      "UW 华盛顿大学 (美)",
+      "Penn 宾夕法尼亚大学 (美)",
+      "MIT 麻省理工学院 (美)"
     ],
     "industry_giants": [
       "Eli Lilly 礼来 (美)",
@@ -1274,7 +1274,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · biopharma-vaccines (T1(Elite+Top10%+>50), n=1132)；使用 OpenAlex field 30 及指定期刊，未单独限定疫苗；专题检索 biopharmaceuticals / vaccine development，可识别署名 221/451 篇；基础样本权重 50%",
+      "method": "按本领域专题样本计分；专题检索 biopharmaceuticals / vaccine development，可识别署名 219/449 篇；基础样本权重 0%",
       "ranks": [
         1,
         2,
@@ -1293,10 +1293,10 @@
       "Harvard 哈佛大学 (美)",
       "Dana-Farber 丹娜-法伯癌症研究所 (美)",
       "MSKCC 斯隆凯特琳癌症中心 (美)",
-      "NCI 美国国家癌症研究所 (美)",
       "NIH 美国国立卫生研究院 (美)",
       "Penn 宾夕法尼亚大学 (美)",
-      "UCSF 加州大学旧金山 (美)"
+      "UCSF 加州大学旧金山 (美)",
+      "Mayo 梅奥诊所 (美)"
     ],
     "industry_giants": [
       "Merck 默沙东 (美)",
@@ -1372,7 +1372,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · oncology (T1(Elite+Top10%+>50), n=6979)；专题检索 precision oncology / cancer therapy，可识别署名 308/499 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · oncology (T1(Elite+Top10%+>50), n=6979)；专题检索 precision oncology / cancer therapy，可识别署名 302/493 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1470,7 +1470,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · neuroscience (T1(Elite+Top10%+>50), n=20356)；专题检索 neuroscience / neural circuits，可识别署名 309/492 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · neuroscience (T1(Elite+Top10%+>50), n=20356)；专题检索 neuroscience / neural circuits，可识别署名 309/491 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1489,10 +1489,10 @@
       "Harvard 哈佛大学 (美)",
       "Stanford 斯坦福大学 (美)",
       "Oxford 牛津大学 (英)",
-      "NIAID 美国国家过敏与传染病所 (美)",
-      "NCI 美国国家癌症研究所 (美)",
       "UW 华盛顿大学 (美)",
-      "Yale 耶鲁大学 (美)"
+      "Yale 耶鲁大学 (美)",
+      "UCSF 加州大学旧金山 (美)",
+      "MGH 麻省总医院 (美)"
     ],
     "industry_giants": [
       "AbbVie 艾伯维 (美)",
@@ -1568,7 +1568,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · immunology-id (T1(Elite+Top10%+>50), n=18724)；专题检索 immunology / infectious disease，可识别署名 281/500 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · immunology-id (T1(Elite+Top10%+>50), n=18724)；专题检索 immunology / infectious disease，可识别署名 277/494 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1666,7 +1666,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · medtech-imaging (T1(Elite+Top10%+>50), n=947)；专题检索 medical imaging / medical devices，可识别署名 246/498 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · medtech-imaging (T1(Elite+Top10%+>50), n=947)；专题检索 medical imaging / medical devices，可识别署名 245/498 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,
@@ -1764,7 +1764,7 @@
     ],
     "science_ranking": {
       "hint": "按综合实力排序",
-      "method": "OpenAlex 1950–2024 · bioinformatics (T1(Elite+Top10%+>50), n=995)；专题检索 drug discovery machine learning / bioinformatics，可识别署名 218/368 篇；基础样本权重 50%",
+      "method": "OpenAlex 1950–2024 · bioinformatics (T1(Elite+Top10%+>50), n=995)；专题检索 drug discovery machine learning / bioinformatics，可识别署名 215/360 篇；基础样本权重 50%",
       "ranks": [
         1,
         2,

@@ -11,7 +11,7 @@ CACHE_60_DIR = ROOT / "web" / "data" / "cache_60"
 RANK_CACHE_DIR = SCRIPTS_DIR / "cache_rankings"
 
 from fields_catalog_v5 import FIELDS_V5
-from review_institution_evidence import review, dedicated_baseline, DEDICATED_BASELINES
+from review_institution_evidence import review, FOCUSED_BASELINES
 from institution_composite import QUERIES, institution_matcher, publication_sample, composite, turbine_baseline
 from refine_quant_institutions import (
     CC_ZH,
@@ -782,10 +782,23 @@ INST_ZH_MAP.update({
 })
 
 
+INST_ZH_MAP["Association of Super-Advanced Electronics"] = "ASET 超先进电子技术开发机构"
+
+
+INST_ZH_MAP.update({
+    "Cardiff University": "Cardiff 卡迪夫大学",
+    "Singapore University of Technology and Design": "SUTD 新加坡科技设计大学",
+    "Helmholtz-Zentrum Dresden-Rossendorf": "HZDR 德累斯顿－罗森多夫亥姆霍兹中心",
+    "Dalian Maritime University": "DMU 大连海事大学",
+    "Shanghai Maritime University": "SMU 上海海事大学",
+    "Yangtze University": "Yangtze 长江大学",
+    "University of Kentucky": "Kentucky 肯塔基大学",
+})
+
 def format_inst(name: str, cc: str) -> str:
     zh = INST_ZH_MAP.get(name, "")
-    if name == "Northeastern University" and cc == "US":
-        zh = "美国东北大学"
+    if name == "Northeastern University":
+        zh = "美国东北大学" if cc == "US" else "东北大学"
     match = re.search(r"[\u3400-\u9fff]", zh)
     if not match:
         raise ValueError(f"Missing Chinese label: {name} ({cc})")
@@ -881,8 +894,19 @@ def rank_field(field, recent, meta, csr, match, *, audit_tasks=None):
     if not base_weight:
         entries = {}
         method = "按本领域专题样本计分"
-    if slug in DEDICATED_BASELINES:
-        entries, method = dedicated_baseline(slug, meta, match, eligible)
+    focused_path = RANK_CACHE_DIR / "focused_baselines" / (slug + ".json")
+    if slug in FOCUSED_BASELINES:
+        focused = read_json(focused_path)
+        entries = {}
+        for group in focused["groups"]:
+            iid = group["key"].split("/")[-1]
+            if iid in meta and eligible(iid):
+                inst = meta[iid]
+                entries[iid] = (inst["display_name"], inst["country_code"], group["count"])
+        if not entries:
+            raise ValueError(f"{slug}: empty focused baseline")
+        method = (f"OpenAlex {focused['years']} 领域题名基线（n={focused['count']}，作者机构分组）；"
+                  f"实际主题式 {focused['query'].replace('|','/')}")
         base_weight = .5
     support, review_count, journal = review(slug, match)
     entries, evidence = composite(entries, sample, meta, eligible, base_weight)
@@ -893,7 +917,7 @@ def rank_field(field, recent, meta, csr, match, *, audit_tasks=None):
     names_to_ids = {(m["display_name"],m.get("country_code")):key for key,m in meta.items()}
     if audit_tasks is not None:
         ordered = sorted(entries, key=lambda k: (-entries[k][2], entries[k][0], k))
-        for key in ordered[:10]:
+        for key in ordered[:16]:
             name, cc, value = entries[key]
             iid = key if key in meta else names_to_ids.get((name,cc))
             if iid and len(support.get(iid, {})) < 2:
@@ -915,6 +939,8 @@ def rank_field(field, recent, meta, csr, match, *, audit_tasks=None):
         if (MERGE_ALIAS.get(entry[0]), entry[1]) not in present
         or MERGE_ALIAS.get(entry[0]) == entry[0]
     }
+    if len(entries) < 8:
+        raise ValueError(f"Insufficient ranked institutions: {slug} ({len(entries)}/8)")
     rows = []
     previous = None
     for position,(key,(name,cc,value)) in enumerate(sorted(entries.items(), key=lambda x: (-x[1][2], x[1][0], x[0]))[:8], 1):
@@ -926,8 +952,6 @@ def rank_field(field, recent, meta, csr, match, *, audit_tasks=None):
         score = round(float(value), 6) if not isinstance(value,int) else value
         rows.append(dict(label=format_inst(name, cc), raw_name=name, cc=cc, score=score, rank=rank, source_id=key, evidence=evidence[key],
                          verification_count=len(linked[key]), verification=list(linked[key].values())[:3]))
-    if len(rows) != 8:
-        raise ValueError(f"Insufficient ranked institutions: {slug}")
     alternate = sorted(entries, key=lambda key: (-evidence[key]["alternate"], entries[key][0], key))[:8]
     stable = len(set(alternate) & {r["source_id"] for r in rows})
     return dict(index=field["index"], name_zh=field["name_zh"], method=method, hint=hint,
@@ -1008,7 +1032,7 @@ def main():
         if overlap >= 6:
             lines.append(f"|{a['index']} {a['name_zh']}|{b['index']} {b['name_zh']}|{overlap}|{a['method']}|{b['method']}|")
     lines.extend(["", "## 全部 576 席的署名复核", "",
-                  "每页核对高引用专题检索、相关性检索第 251–500 条、定向机构署名检索和专业期刊样本；排除原专题检索返回的全部 DOI，航发页额外排除计分专刊的既有 DOI。每个入选机构至少须有两篇不同 DOI 的另取文献署名。OpenAlex 历史聚合未提供 DOI，无法排除它与复核样本的交集。期刊缺失署名、只覆盖一个子方向及机构英文名匹配会影响覆盖。证据证明具体研究活动，无法单独证明全世界的绝对名次。"])
+                  "每页核对高引用专题检索、相关性检索第 251–500 条、定向机构署名检索和专业期刊样本；排除原专题检索返回的全部 DOI，航发页额外排除计分专刊的既有 DOI。每个入选机构至少须有两篇不同 DOI 的另取文献署名，部分席位用 OpenAlex 作者机构标识交叉核对。OpenAlex 历史聚合未提供 DOI，无法排除它与复核样本的交集。期刊缺失署名、只覆盖一个子方向及机构英文名匹配会影响覆盖。证据证明具体研究活动，无法单独证明全世界的绝对名次。"])
     scope_notes = read_json(SCRIPTS_DIR / "institution_scope_review.json")
     for slug, obj in results.items():
         lines.extend(["", f"### {obj['index']} {obj['name_zh']}", "", scope_notes[slug], "", f"计分：{obj['method']}。复核专题或期刊文献共 {obj['review_count']} 篇；选刊 {obj['review_journal']}。", "",

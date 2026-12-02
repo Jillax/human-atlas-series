@@ -1,0 +1,108 @@
+[
+  {
+    "committee_id": "C00552851",
+    "name": "FREEDOM CAUCUS FUND",
+    "caucus_id": "hfc",
+    "role": "controlled",
+    "window": "2025-01-01 to 2026-10-14",
+    "receipts": 14549231.70,
+    "source_url": "https://www.fec.gov/data/committee/C00552851/",
+    "note": "Hybrid PAC. FEC registration date is 2013-12-05, before the caucus's public launch. Counted because the current legal name is the caucus name and the 2026 cycle is active."
+  },
+  {
+    "committee_id": "C00662221",
+    "name": "HOUSE FREEDOM ACTION",
+    "caucus_id": "hfc",
+    "role": "controlled",
+    "window": "2025-01-01 to 2026-10-14",
+    "receipts": 1504937.16,
+    "source_url": "https://www.fec.gov/data/committee/C00662221/",
+    "note": "Independent-expenditure-only committee. Affiliated transfers in this window are 0, so it is added to the hybrid PAC rather than treated as the same dollar."
+  },
+  {
+    "committee_id": "C00147512",
+    "name": "CONGRESSIONAL BLACK CAUCUS PAC",
+    "caucus_id": "cbc",
+    "role": "controlled",
+    "window": "2025-01-01 to 2026-10-14",
+    "receipts": 12445370.10,
+    "source_url": "https://www.fec.gov/data/committee/C00147512/"
+  },
+  {
+    "committee_id": "C00409730",
+    "name": "NEW DEMOCRAT COALITION ACTION FUND",
+    "caucus_id": "ndc",
+    "role": "controlled",
+    "window": "2025-01-01 to 2026-10-14",
+    "receipts": 4958563.90,
+    "source_url": "https://www.fec.gov/data/committee/C00409730/",
+    "note": "NEW DEMOCRAT COALITION MAJORITY FUND (C00707125) is not added, because the action fund already reports affiliated transfers."
+  },
+  {
+    "committee_id": "C00550970",
+    "name": "EQUALITY PAC",
+    "caucus_id": "equality",
+    "role": "controlled",
+    "window": "2025-01-01 to 2026-10-14",
+    "receipts": 13745254.74,
+    "source_url": "https://www.fec.gov/data/committee/C00550970/",
+    "note": "Matched by committee name and a 2013 registration. This is the caucus-branded hybrid PAC, not Human Rights Campaign Equality Votes."
+  },
+  {
+    "committee_id": "C00513176",
+    "name": "CONGRESSIONAL PROGRESSIVE CAUCUS PAC",
+    "caucus_id": "cpc",
+    "role": "controlled",
+    "window": "2025-01-01 to 2026-10-14",
+    "receipts": 6716968.38,
+    "source_url": "https://www.fec.gov/data/committee/C00513176/"
+  },
+  {
+    "committee_id": "C00365536",
+    "name": "CHC BOLD PAC",
+    "caucus_id": "chc",
+    "role": "controlled",
+    "window": "2025-01-01 to 2026-10-14",
+    "receipts": 12786104.47,
+    "source_url": "https://www.fec.gov/data/committee/C00365536/",
+    "note": "Campaign arm of the Congressional Hispanic Caucus. Affiliated transfers received in this window stay inside this total and are not added again from the affiliate."
+  },
+  {
+    "committee_id": "C00506907",
+    "name": "ASPIRE PAC",
+    "caucus_id": "capac",
+    "role": "controlled",
+    "window": "2025-01-01 to 2026-10-14",
+    "receipts": 1969504.67,
+    "source_url": "https://www.fec.gov/data/committee/C00506907/",
+    "note": "Formerly the Congressional Asian Pacific American Caucus Leadership PAC. Political arm of CAPAC."
+  },
+  {
+    "committee_id": "C00305318",
+    "name": "BLUE DOG POLITICAL ACTION COMMITTEE",
+    "caucus_id": "bluedog",
+    "role": "controlled",
+    "window": "2025-01-01 to 2026-10-14",
+    "receipts": 2196255.16,
+    "source_url": "https://www.fec.gov/data/committee/C00305318/"
+  },
+  {
+    "committee_id": "C00165159",
+    "name": "REPUBLICAN MAINSTREET PARTNERSHIP PAC",
+    "caucus_id": "mainstreet",
+    "role": "controlled",
+    "window": "2025-01-01 to 2026-10-14",
+    "receipts": 3788284.59,
+    "source_url": "https://www.fec.gov/data/committee/C00165159/",
+    "note": "The partnership is the organization behind the Republican Main Street Caucus."
+  },
+  {
+    "committee_id": "C00433060",
+    "name": "REPUBLICAN GOVERNANCE GROUP/TUESDAY GROUP PAC",
+    "caucus_id": "rgg",
+    "role": "controlled",
+    "window": "2025-01-01 to 2026-10-14",
+    "receipts": 1639228.00,
+    "source_url": "https://www.fec.gov/data/committee/C00433060/"
+  }
+]

@@ -1,0 +1,1994 @@
+{
+  "_meta": {
+    "batch": "5A",
+    "source": "SCImago Journal & Country Rank (Scopus)",
+    "retrieved": "2026-12-01",
+    "rule": "Raw official counts only (citable_docs, citations, h_index). Null if inaccessible.",
+    "window_note": "The live country-rank default on 2026-12-01 is the cumulative window 1996-2025. The page no longer offers a 1996-2024 cumulative cut; single years cannot be added up into that cut because citations and the H index are not annual sums. Footer on the retrieved pages: Metrics based on Scopus data as of March 2026. top15 follows the default table order, which is documents descending, not H index."
+  },
+  "philosophy": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=1211",
+    "scimago_code": 1211,
+    "scimago_label": "Philosophy",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 90120,
+        "citations": 1149598,
+        "h_index": 258
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 34959,
+        "citations": 490701,
+        "h_index": 183
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 18304,
+        "citations": 147640,
+        "h_index": 115
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 17242,
+        "citations": 74056,
+        "h_index": 84
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 14189,
+        "citations": 143231,
+        "h_index": 110
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 15211,
+        "citations": 54479,
+        "h_index": 76
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 15501,
+        "citations": 25424,
+        "h_index": 37
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 11238,
+        "citations": 74054,
+        "h_index": 96
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 10922,
+        "citations": 133385,
+        "h_index": 116
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 8062,
+        "citations": 120965,
+        "h_index": 120
+      },
+      {
+        "cc": "PL",
+        "citable_docs": 7915,
+        "citations": 20644,
+        "h_index": 41
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 7416,
+        "citations": 24645,
+        "h_index": 51
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 6681,
+        "citations": 15677,
+        "h_index": 41
+      },
+      {
+        "cc": "BE",
+        "citable_docs": 4817,
+        "citations": 39582,
+        "h_index": 67
+      },
+      {
+        "cc": "IN",
+        "citable_docs": 4900,
+        "citations": 17181,
+        "h_index": 42
+      }
+    ]
+  },
+  "history": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=1202",
+    "scimago_code": 1202,
+    "scimago_label": "History",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 115879,
+        "citations": 1345673,
+        "h_index": 275
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 68450,
+        "citations": 784766,
+        "h_index": 204
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 41846,
+        "citations": 74305,
+        "h_index": 58
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 34076,
+        "citations": 133539,
+        "h_index": 100
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 27687,
+        "citations": 148503,
+        "h_index": 121
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 26424,
+        "citations": 179534,
+        "h_index": 121
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 26053,
+        "citations": 131739,
+        "h_index": 104
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 18740,
+        "citations": 190285,
+        "h_index": 120
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 17579,
+        "citations": 186205,
+        "h_index": 129
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 11664,
+        "citations": 24391,
+        "h_index": 48
+      },
+      {
+        "cc": "PL",
+        "citable_docs": 11522,
+        "citations": 22189,
+        "h_index": 48
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 10624,
+        "citations": 116084,
+        "h_index": 119
+      },
+      {
+        "cc": "IL",
+        "citable_docs": 10540,
+        "citations": 82334,
+        "h_index": 93
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 10034,
+        "citations": 43449,
+        "h_index": 73
+      },
+      {
+        "cc": "TR",
+        "citable_docs": 8321,
+        "citations": 39786,
+        "h_index": 68
+      }
+    ]
+  },
+  "archeology": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=1204",
+    "scimago_code": 1204,
+    "scimago_label": "Archeology (arts and humanities)",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 25448,
+        "citations": 647689,
+        "h_index": 236
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 19174,
+        "citations": 533874,
+        "h_index": 222
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 12555,
+        "citations": 53815,
+        "h_index": 85
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 11903,
+        "citations": 133285,
+        "h_index": 119
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 11487,
+        "citations": 207515,
+        "h_index": 153
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 11138,
+        "citations": 238744,
+        "h_index": 166
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 10460,
+        "citations": 127503,
+        "h_index": 112
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 5684,
+        "citations": 116464,
+        "h_index": 123
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 5071,
+        "citations": 134238,
+        "h_index": 127
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 4906,
+        "citations": 127628,
+        "h_index": 133
+      },
+      {
+        "cc": "PL",
+        "citable_docs": 4659,
+        "citations": 30019,
+        "h_index": 67
+      },
+      {
+        "cc": "IL",
+        "citable_docs": 3177,
+        "citations": 51661,
+        "h_index": 95
+      },
+      {
+        "cc": "AR",
+        "citable_docs": 3116,
+        "citations": 26488,
+        "h_index": 58
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 2975,
+        "citations": 98593,
+        "h_index": 118
+      },
+      {
+        "cc": "RO",
+        "citable_docs": 3116,
+        "citations": 10086,
+        "h_index": 44
+      }
+    ],
+    "note": "SCImago label is Archeology (arts and humanities), category 1204. Social-science Archeology is a different category, 3302, and is not included."
+  },
+  "economics_econometrics": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=2002",
+    "scimago_code": 2002,
+    "scimago_label": "Economics and Econometrics",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 215936,
+        "citations": 10880516,
+        "h_index": 943
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 74540,
+        "citations": 3010771,
+        "h_index": 511
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 64859,
+        "citations": 1374849,
+        "h_index": 321
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 48699,
+        "citations": 1422418,
+        "h_index": 347
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 33087,
+        "citations": 903470,
+        "h_index": 315
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 32230,
+        "citations": 1006624,
+        "h_index": 318
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 31104,
+        "citations": 1159329,
+        "h_index": 371
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 29589,
+        "citations": 764980,
+        "h_index": 274
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 26070,
+        "citations": 675731,
+        "h_index": 268
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 21431,
+        "citations": 969883,
+        "h_index": 344
+      },
+      {
+        "cc": "IN",
+        "citable_docs": 21214,
+        "citations": 356693,
+        "h_index": 207
+      },
+      {
+        "cc": "JP",
+        "citable_docs": 15855,
+        "citations": 278750,
+        "h_index": 177
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 15615,
+        "citations": 104646,
+        "h_index": 105
+      },
+      {
+        "cc": "CH",
+        "citable_docs": 12630,
+        "citations": 466648,
+        "h_index": 263
+      },
+      {
+        "cc": "KR",
+        "citable_docs": 12534,
+        "citations": 277686,
+        "h_index": 196
+      }
+    ]
+  },
+  "finance": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=2003",
+    "scimago_code": 2003,
+    "scimago_label": "Finance",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 85296,
+        "citations": 3966339,
+        "h_index": 681
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 32761,
+        "citations": 536967,
+        "h_index": 221
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 29968,
+        "citations": 979597,
+        "h_index": 320
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 14528,
+        "citations": 375490,
+        "h_index": 208
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 13886,
+        "citations": 383081,
+        "h_index": 226
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 11324,
+        "citations": 373439,
+        "h_index": 238
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 10613,
+        "citations": 288895,
+        "h_index": 196
+      },
+      {
+        "cc": "IN",
+        "citable_docs": 9112,
+        "citations": 91868,
+        "h_index": 109
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 8802,
+        "citations": 219341,
+        "h_index": 181
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 8459,
+        "citations": 194889,
+        "h_index": 177
+      },
+      {
+        "cc": "KR",
+        "citable_docs": 6539,
+        "citations": 123633,
+        "h_index": 135
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 6014,
+        "citations": 247779,
+        "h_index": 205
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 6001,
+        "citations": 38180,
+        "h_index": 70
+      },
+      {
+        "cc": "JP",
+        "citable_docs": 5588,
+        "citations": 92624,
+        "h_index": 109
+      },
+      {
+        "cc": "TW",
+        "citable_docs": 5879,
+        "citations": 90603,
+        "h_index": 109
+      }
+    ]
+  },
+  "strategy_management": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=1408",
+    "scimago_code": 1408,
+    "scimago_label": "Strategy and Management",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 127792,
+        "citations": 6887070,
+        "h_index": 837
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 72365,
+        "citations": 1889576,
+        "h_index": 336
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 55128,
+        "citations": 2598816,
+        "h_index": 489
+      },
+      {
+        "cc": "IN",
+        "citable_docs": 31311,
+        "citations": 658087,
+        "h_index": 254
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 23593,
+        "citations": 786331,
+        "h_index": 314
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 22458,
+        "citations": 977293,
+        "h_index": 323
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 20761,
+        "citations": 975832,
+        "h_index": 370
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 18257,
+        "citations": 668917,
+        "h_index": 284
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 17725,
+        "citations": 642335,
+        "h_index": 300
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 17583,
+        "citations": 671496,
+        "h_index": 285
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 12840,
+        "citations": 751246,
+        "h_index": 324
+      },
+      {
+        "cc": "MY",
+        "citable_docs": 11963,
+        "citations": 297594,
+        "h_index": 203
+      },
+      {
+        "cc": "ID",
+        "citable_docs": 12094,
+        "citations": 89170,
+        "h_index": 88
+      },
+      {
+        "cc": "TW",
+        "citable_docs": 11099,
+        "citations": 343500,
+        "h_index": 220
+      },
+      {
+        "cc": "KR",
+        "citable_docs": 10829,
+        "citations": 354023,
+        "h_index": 235
+      }
+    ]
+  },
+  "political_science_ir": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=3320",
+    "scimago_code": 3320,
+    "scimago_label": "Political Science and International Relations",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 77955,
+        "citations": 1854175,
+        "h_index": 401
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 45441,
+        "citations": 895115,
+        "h_index": 242
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 16826,
+        "citations": 289089,
+        "h_index": 181
+      },
+      {
+        "cc": "IN",
+        "citable_docs": 14638,
+        "citations": 90652,
+        "h_index": 89
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 12901,
+        "citations": 200957,
+        "h_index": 137
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 14438,
+        "citations": 43893,
+        "h_index": 62
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 11976,
+        "citations": 207535,
+        "h_index": 150
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 11482,
+        "citations": 94323,
+        "h_index": 105
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 9127,
+        "citations": 118453,
+        "h_index": 117
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 9059,
+        "citations": 188315,
+        "h_index": 151
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 8775,
+        "citations": 77483,
+        "h_index": 90
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 8496,
+        "citations": 66630,
+        "h_index": 89
+      },
+      {
+        "cc": "CH",
+        "citable_docs": 5476,
+        "citations": 110574,
+        "h_index": 128
+      },
+      {
+        "cc": "BE",
+        "citable_docs": 5294,
+        "citations": 84234,
+        "h_index": 100
+      },
+      {
+        "cc": "ZA",
+        "citable_docs": 5248,
+        "citations": 50555,
+        "h_index": 75
+      }
+    ],
+    "note": "SCImago label is Political Science and International Relations, category 3320."
+  },
+  "law": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=3308",
+    "scimago_code": 3308,
+    "scimago_label": "Law",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 143022,
+        "citations": 2871860,
+        "h_index": 381
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 61340,
+        "citations": 1052097,
+        "h_index": 259
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 25570,
+        "citations": 490815,
+        "h_index": 211
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 22429,
+        "citations": 280921,
+        "h_index": 166
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 21984,
+        "citations": 184322,
+        "h_index": 148
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 20690,
+        "citations": 188549,
+        "h_index": 139
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 20167,
+        "citations": 427186,
+        "h_index": 212
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 18065,
+        "citations": 315783,
+        "h_index": 178
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 15510,
+        "citations": 284612,
+        "h_index": 171
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 11716,
+        "citations": 151795,
+        "h_index": 142
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 12488,
+        "citations": 56459,
+        "h_index": 76
+      },
+      {
+        "cc": "ID",
+        "citable_docs": 12827,
+        "citations": 52330,
+        "h_index": 57
+      },
+      {
+        "cc": "IN",
+        "citable_docs": 12343,
+        "citations": 97556,
+        "h_index": 113
+      },
+      {
+        "cc": "PL",
+        "citable_docs": 8294,
+        "citations": 38557,
+        "h_index": 76
+      },
+      {
+        "cc": "BE",
+        "citable_docs": 7620,
+        "citations": 103752,
+        "h_index": 111
+      }
+    ]
+  },
+  "public_administration": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=3321",
+    "scimago_code": 3321,
+    "scimago_label": "Public Administration",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 40243,
+        "citations": 981100,
+        "h_index": 309
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 15126,
+        "citations": 403222,
+        "h_index": 205
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 6384,
+        "citations": 129919,
+        "h_index": 126
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 6014,
+        "citations": 125510,
+        "h_index": 138
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 5814,
+        "citations": 61077,
+        "h_index": 87
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 4859,
+        "citations": 110492,
+        "h_index": 127
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 5185,
+        "citations": 58724,
+        "h_index": 85
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 4579,
+        "citations": 153361,
+        "h_index": 158
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 3881,
+        "citations": 66076,
+        "h_index": 100
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 4116,
+        "citations": 28262,
+        "h_index": 53
+      },
+      {
+        "cc": "ID",
+        "citable_docs": 3186,
+        "citations": 13121,
+        "h_index": 40
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 2625,
+        "citations": 12501,
+        "h_index": 39
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 2382,
+        "citations": 28704,
+        "h_index": 72
+      },
+      {
+        "cc": "ZA",
+        "citable_docs": 2347,
+        "citations": 22367,
+        "h_index": 64
+      },
+      {
+        "cc": "SE",
+        "citable_docs": 2283,
+        "citations": 54513,
+        "h_index": 100
+      }
+    ]
+  },
+  "sociology": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=3312",
+    "scimago_code": 3312,
+    "scimago_label": "Sociology and Political Science",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 270770,
+        "citations": 9515862,
+        "h_index": 787
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 105086,
+        "citations": 2907610,
+        "h_index": 430
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 41735,
+        "citations": 968514,
+        "h_index": 284
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 40927,
+        "citations": 1110538,
+        "h_index": 327
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 39861,
+        "citations": 902588,
+        "h_index": 298
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 28701,
+        "citations": 318591,
+        "h_index": 189
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 27559,
+        "citations": 322981,
+        "h_index": 183
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 23433,
+        "citations": 366063,
+        "h_index": 202
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 23507,
+        "citations": 837226,
+        "h_index": 312
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 23702,
+        "citations": 97403,
+        "h_index": 93
+      },
+      {
+        "cc": "IN",
+        "citable_docs": 21226,
+        "citations": 181895,
+        "h_index": 132
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 22222,
+        "citations": 432303,
+        "h_index": 206
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 16762,
+        "citations": 114633,
+        "h_index": 112
+      },
+      {
+        "cc": "SE",
+        "citable_docs": 14412,
+        "citations": 368048,
+        "h_index": 200
+      },
+      {
+        "cc": "ZA",
+        "citable_docs": 13659,
+        "citations": 166029,
+        "h_index": 130
+      }
+    ],
+    "note": "SCImago label is Sociology and Political Science, category 3312. There is no separate Sociology category."
+  },
+  "anthropology": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=3314",
+    "scimago_code": 3314,
+    "scimago_label": "Anthropology",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 69610,
+        "citations": 2125795,
+        "h_index": 415
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 21096,
+        "citations": 501917,
+        "h_index": 224
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 13185,
+        "citations": 29861,
+        "h_index": 54
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 10356,
+        "citations": 235950,
+        "h_index": 182
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 9512,
+        "citations": 118696,
+        "h_index": 130
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 9193,
+        "citations": 162294,
+        "h_index": 142
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 9034,
+        "citations": 168650,
+        "h_index": 139
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 8195,
+        "citations": 100760,
+        "h_index": 111
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 6529,
+        "citations": 97077,
+        "h_index": 110
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 6052,
+        "citations": 49358,
+        "h_index": 84
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 6257,
+        "citations": 55773,
+        "h_index": 91
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 4651,
+        "citations": 147160,
+        "h_index": 152
+      },
+      {
+        "cc": "JP",
+        "citable_docs": 4000,
+        "citations": 65106,
+        "h_index": 91
+      },
+      {
+        "cc": "ZA",
+        "citable_docs": 3943,
+        "citations": 70089,
+        "h_index": 103
+      },
+      {
+        "cc": "IN",
+        "citable_docs": 3939,
+        "citations": 33955,
+        "h_index": 71
+      }
+    ]
+  },
+  "urban_studies": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=3322",
+    "scimago_code": 3322,
+    "scimago_label": "Urban Studies",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 36271,
+        "citations": 1117160,
+        "h_index": 321
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 15360,
+        "citations": 518968,
+        "h_index": 254
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 15629,
+        "citations": 292762,
+        "h_index": 198
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 8251,
+        "citations": 103005,
+        "h_index": 125
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 7765,
+        "citations": 182266,
+        "h_index": 154
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 7639,
+        "citations": 91139,
+        "h_index": 131
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 6296,
+        "citations": 135332,
+        "h_index": 146
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 5743,
+        "citations": 169034,
+        "h_index": 160
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 5150,
+        "citations": 175439,
+        "h_index": 166
+      },
+      {
+        "cc": "IN",
+        "citable_docs": 3734,
+        "citations": 62420,
+        "h_index": 96
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 4318,
+        "citations": 77151,
+        "h_index": 119
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 4389,
+        "citations": 32764,
+        "h_index": 72
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 3262,
+        "citations": 13154,
+        "h_index": 36
+      },
+      {
+        "cc": "JP",
+        "citable_docs": 3057,
+        "citations": 53583,
+        "h_index": 97
+      },
+      {
+        "cc": "PL",
+        "citable_docs": 3086,
+        "citations": 24308,
+        "h_index": 58
+      }
+    ]
+  },
+  "psychology": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?area=3200",
+    "scimago_code": 3200,
+    "scimago_label": "Psychology",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 621842,
+        "citations": 28580534,
+        "h_index": 1196
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 166307,
+        "citations": 7031464,
+        "h_index": 665
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 99187,
+        "citations": 3327705,
+        "h_index": 493
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 96918,
+        "citations": 4107886,
+        "h_index": 561
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 90829,
+        "citations": 1279545,
+        "h_index": 275
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 78896,
+        "citations": 2938894,
+        "h_index": 447
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 59261,
+        "citations": 1142750,
+        "h_index": 313
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 59820,
+        "citations": 2990866,
+        "h_index": 514
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 53450,
+        "citations": 1404524,
+        "h_index": 323
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 54453,
+        "citations": 1245025,
+        "h_index": 311
+      },
+      {
+        "cc": "JP",
+        "citable_docs": 27914,
+        "citations": 538295,
+        "h_index": 225
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 27701,
+        "citations": 383179,
+        "h_index": 191
+      },
+      {
+        "cc": "CH",
+        "citable_docs": 25571,
+        "citations": 853065,
+        "h_index": 310
+      },
+      {
+        "cc": "IL",
+        "citable_docs": 25069,
+        "citations": 864924,
+        "h_index": 310
+      },
+      {
+        "cc": "BE",
+        "citable_docs": 23530,
+        "citations": 917560,
+        "h_index": 317
+      }
+    ],
+    "note": "Subject area 3200, not a single subject category. URL parameter is area=3200."
+  },
+  "linguistics_language": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=3310",
+    "scimago_code": 3310,
+    "scimago_label": "Linguistics and Language",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 136516,
+        "citations": 4003539,
+        "h_index": 534
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 49004,
+        "citations": 1282009,
+        "h_index": 333
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 36771,
+        "citations": 301671,
+        "h_index": 165
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 35910,
+        "citations": 538016,
+        "h_index": 224
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 33881,
+        "citations": 453045,
+        "h_index": 218
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 26780,
+        "citations": 48260,
+        "h_index": 55
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 22169,
+        "citations": 256481,
+        "h_index": 171
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 20384,
+        "citations": 204154,
+        "h_index": 156
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 19907,
+        "citations": 607272,
+        "h_index": 255
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 17723,
+        "citations": 370840,
+        "h_index": 183
+      },
+      {
+        "cc": "PL",
+        "citable_docs": 15130,
+        "citations": 51497,
+        "h_index": 73
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 14456,
+        "citations": 430698,
+        "h_index": 208
+      },
+      {
+        "cc": "JP",
+        "citable_docs": 14651,
+        "citations": 214422,
+        "h_index": 160
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 10673,
+        "citations": 45730,
+        "h_index": 67
+      },
+      {
+        "cc": "BE",
+        "citable_docs": 8816,
+        "citations": 138467,
+        "h_index": 132
+      }
+    ],
+    "note": "The requested cat=1203 URL returns a Country Rankings shell with no data table. The live SCImago menu names category 3310 'Linguistics and Language'. These rows are that table."
+  },
+  "literature_theory": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=1208",
+    "scimago_code": 1208,
+    "scimago_label": "Literature and Literary Theory",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 83882,
+        "citations": 366710,
+        "h_index": 138
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 30072,
+        "citations": 144542,
+        "h_index": 95
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 23112,
+        "citations": 39950,
+        "h_index": 48
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 15346,
+        "citations": 12700,
+        "h_index": 23
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 13778,
+        "citations": 31781,
+        "h_index": 54
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 13658,
+        "citations": 23359,
+        "h_index": 44
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 13008,
+        "citations": 16531,
+        "h_index": 34
+      },
+      {
+        "cc": "PL",
+        "citable_docs": 11656,
+        "citations": 8111,
+        "h_index": 25
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 10261,
+        "citations": 42221,
+        "h_index": 60
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 11441,
+        "citations": 16389,
+        "h_index": 34
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 7789,
+        "citations": 38621,
+        "h_index": 54
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 5284,
+        "citations": 5336,
+        "h_index": 26
+      },
+      {
+        "cc": "ZA",
+        "citable_docs": 4439,
+        "citations": 14880,
+        "h_index": 35
+      },
+      {
+        "cc": "BE",
+        "citable_docs": 4272,
+        "citations": 15265,
+        "h_index": 41
+      },
+      {
+        "cc": "CL",
+        "citable_docs": 4048,
+        "citations": 8044,
+        "h_index": 27
+      }
+    ]
+  },
+  "communication": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=3315",
+    "scimago_code": 3315,
+    "scimago_label": "Communication",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 83586,
+        "citations": 2221989,
+        "h_index": 431
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 22365,
+        "citations": 501213,
+        "h_index": 233
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 17444,
+        "citations": 136422,
+        "h_index": 123
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 16843,
+        "citations": 169667,
+        "h_index": 125
+      },
+      {
+        "cc": "IN",
+        "citable_docs": 13574,
+        "citations": 83978,
+        "h_index": 91
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 10886,
+        "citations": 206539,
+        "h_index": 156
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 10539,
+        "citations": 203826,
+        "h_index": 170
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 8314,
+        "citations": 164378,
+        "h_index": 155
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 6938,
+        "citations": 226386,
+        "h_index": 190
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 6714,
+        "citations": 32221,
+        "h_index": 60
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 5491,
+        "citations": 74552,
+        "h_index": 104
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 5850,
+        "citations": 63341,
+        "h_index": 99
+      },
+      {
+        "cc": "KR",
+        "citable_docs": 4845,
+        "citations": 89058,
+        "h_index": 122
+      },
+      {
+        "cc": "JP",
+        "citable_docs": 4133,
+        "citations": 48736,
+        "h_index": 85
+      },
+      {
+        "cc": "SE",
+        "citable_docs": 3678,
+        "citations": 84640,
+        "h_index": 118
+      }
+    ]
+  },
+  "visual_performing_arts": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=1213",
+    "scimago_code": 1213,
+    "scimago_label": "Visual Arts and Performing Arts",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 48175,
+        "citations": 336166,
+        "h_index": 166
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 23430,
+        "citations": 154517,
+        "h_index": 112
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 13737,
+        "citations": 23016,
+        "h_index": 46
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 8643,
+        "citations": 31071,
+        "h_index": 61
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 6858,
+        "citations": 40056,
+        "h_index": 64
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 6881,
+        "citations": 55036,
+        "h_index": 80
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 6333,
+        "citations": 17822,
+        "h_index": 43
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 6370,
+        "citations": 4910,
+        "h_index": 16
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 5600,
+        "citations": 17168,
+        "h_index": 49
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 5222,
+        "citations": 27158,
+        "h_index": 63
+      },
+      {
+        "cc": "PL",
+        "citable_docs": 3549,
+        "citations": 6086,
+        "h_index": 32
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 2761,
+        "citations": 26294,
+        "h_index": 66
+      },
+      {
+        "cc": "TR",
+        "citable_docs": 2660,
+        "citations": 8823,
+        "h_index": 33
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 2531,
+        "citations": 3879,
+        "h_index": 26
+      },
+      {
+        "cc": "KR",
+        "citable_docs": 2440,
+        "citations": 7688,
+        "h_index": 35
+      }
+    ]
+  },
+  "architecture": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=2216",
+    "scimago_code": 2216,
+    "scimago_label": "Architecture",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "CN",
+        "citable_docs": 48586,
+        "citations": 347770,
+        "h_index": 109
+      },
+      {
+        "cc": "US",
+        "citable_docs": 38926,
+        "citations": 293636,
+        "h_index": 152
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 14062,
+        "citations": 189193,
+        "h_index": 146
+      },
+      {
+        "cc": "JP",
+        "citable_docs": 13698,
+        "citations": 41953,
+        "h_index": 56
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 10464,
+        "citations": 78453,
+        "h_index": 84
+      },
+      {
+        "cc": "IN",
+        "citable_docs": 7893,
+        "citations": 83691,
+        "h_index": 93
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 7973,
+        "citations": 121188,
+        "h_index": 119
+      },
+      {
+        "cc": "TR",
+        "citable_docs": 7792,
+        "citations": 50401,
+        "h_index": 66
+      },
+      {
+        "cc": "KR",
+        "citable_docs": 7244,
+        "citations": 36062,
+        "h_index": 63
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 6893,
+        "citations": 33588,
+        "h_index": 58
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 5321,
+        "citations": 37098,
+        "h_index": 69
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 5199,
+        "citations": 54436,
+        "h_index": 81
+      },
+      {
+        "cc": "IR",
+        "citable_docs": 4698,
+        "citations": 69126,
+        "h_index": 82
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 3409,
+        "citations": 26813,
+        "h_index": 63
+      },
+      {
+        "cc": "MY",
+        "citable_docs": 3242,
+        "citations": 37973,
+        "h_index": 77
+      }
+    ]
+  },
+  "music": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=1210",
+    "scimago_code": 1210,
+    "scimago_label": "Music",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 19139,
+        "citations": 176586,
+        "h_index": 124
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 7570,
+        "citations": 79937,
+        "h_index": 93
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 3700,
+        "citations": 35684,
+        "h_index": 74
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 3027,
+        "citations": 16256,
+        "h_index": 49
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 2851,
+        "citations": 30775,
+        "h_index": 69
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 2917,
+        "citations": 28792,
+        "h_index": 65
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 2498,
+        "citations": 28200,
+        "h_index": 71
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 1910,
+        "citations": 1756,
+        "h_index": 16
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 1594,
+        "citations": 12273,
+        "h_index": 45
+      },
+      {
+        "cc": "BR",
+        "citable_docs": 1535,
+        "citations": 4272,
+        "h_index": 28
+      },
+      {
+        "cc": "CN",
+        "citable_docs": 1223,
+        "citations": 7534,
+        "h_index": 33
+      },
+      {
+        "cc": "FI",
+        "citable_docs": 1157,
+        "citations": 21492,
+        "h_index": 66
+      },
+      {
+        "cc": "AT",
+        "citable_docs": 1095,
+        "citations": 13497,
+        "h_index": 59
+      },
+      {
+        "cc": "JP",
+        "citable_docs": 1041,
+        "citations": 11499,
+        "h_index": 44
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 844,
+        "citations": 14354,
+        "h_index": 55
+      }
+    ]
+  },
+  "religious_studies": {
+    "source_url": "https://www.scimagojr.com/countryrank.php?category=1212",
+    "scimago_code": 1212,
+    "scimago_label": "Religious Studies",
+    "window": "1996-2025",
+    "ranked_by": "documents",
+    "top15": [
+      {
+        "cc": "US",
+        "citable_docs": 56885,
+        "citations": 359536,
+        "h_index": 130
+      },
+      {
+        "cc": "GB",
+        "citable_docs": 18912,
+        "citations": 103468,
+        "h_index": 72
+      },
+      {
+        "cc": "DE",
+        "citable_docs": 9859,
+        "citations": 30497,
+        "h_index": 47
+      },
+      {
+        "cc": "ZA",
+        "citable_docs": 8282,
+        "citations": 27040,
+        "h_index": 39
+      },
+      {
+        "cc": "ID",
+        "citable_docs": 8129,
+        "citations": 30780,
+        "h_index": 39
+      },
+      {
+        "cc": "CA",
+        "citable_docs": 7321,
+        "citations": 37532,
+        "h_index": 56
+      },
+      {
+        "cc": "FR",
+        "citable_docs": 6424,
+        "citations": 12998,
+        "h_index": 32
+      },
+      {
+        "cc": "IT",
+        "citable_docs": 6074,
+        "citations": 12325,
+        "h_index": 36
+      },
+      {
+        "cc": "IL",
+        "citable_docs": 5760,
+        "citations": 25746,
+        "h_index": 40
+      },
+      {
+        "cc": "ES",
+        "citable_docs": 5802,
+        "citations": 11800,
+        "h_index": 33
+      },
+      {
+        "cc": "AU",
+        "citable_docs": 5073,
+        "citations": 27927,
+        "h_index": 48
+      },
+      {
+        "cc": "PL",
+        "citable_docs": 5362,
+        "citations": 9428,
+        "h_index": 27
+      },
+      {
+        "cc": "NL",
+        "citable_docs": 4838,
+        "citations": 24984,
+        "h_index": 49
+      },
+      {
+        "cc": "RU",
+        "citable_docs": 4567,
+        "citations": 5739,
+        "h_index": 21
+      },
+      {
+        "cc": "BE",
+        "citable_docs": 3217,
+        "citations": 11421,
+        "h_index": 34
+      }
+    ]
+  }
+}

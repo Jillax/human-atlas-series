@@ -1,0 +1,18 @@
+[
+  {
+    "caucus_id": "labor",
+    "org": "AFL-CIO",
+    "kind": "union",
+    "since_year": 2025,
+    "source_url": "https://laborcaucus.house.gov/",
+    "note": "The caucus homepage describes co-chairs unveiling a pro-worker vision with AFL-CIO President Liz Shuler. No dollar amount is recorded here."
+  },
+  {
+    "caucus_id": "rsc",
+    "org": "Heritage Foundation",
+    "kind": "think_tank",
+    "since_year": 2025,
+    "source_url": "https://pfluger.house.gov/news/documentsingle.aspx?DocumentID=2217",
+    "note": "RSC chair-elect August Pfluger announced task-force chairs at a gavel ceremony hosted by Heritage Foundation president Kevin Roberts."
+  }
+]

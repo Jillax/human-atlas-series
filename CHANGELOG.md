@@ -8,9 +8,10 @@
 
 | 序号 | 视频项目 | 目录 | 当前版本 | 状态 | 最新日志 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **01** | **《人类现代科技史实力图谱 (1950–2026)》** | [Tech/](Tech/) | `v5.4.6` | ✅ 75 页成片与交互网页已交付 | [Tech/CHANGELOG.md](Tech/CHANGELOG.md) |
-| **02** | **《人类现代人文社科实力图谱 (1950–2026)》** | [humanities/](humanities/) | `v0.5.0-dev` | 🚧 96 领域数据已合成，成片未开始 | [humanities/CHANGELOG.md](humanities/CHANGELOG.md) |
-| **03** | **《中国各产业版图分布图谱》** | [全中国分布1/](全中国分布1/) | `v0.4.0-dev` | 🚧 60 页来源已齐，成片未开始 | [全中国分布1/CHANGELOG.md](全中国分布1/CHANGELOG.md) |
+| **01** | **《人类现代科技史实力图谱 (1950–2026)》** | [Tech/](Tech/) | `v5.4.6` | ✅ 75 页成片已交付；交互页高校榜已换 2021–2025 定榜，成片尚未重渲 | [Tech/CHANGELOG.md](Tech/CHANGELOG.md) |
+| **02** | **《人类现代人文社科实力图谱 (1950–2026)》** | [humanities/](humanities/) | `v0.7.0-dev` | 🚧 8 板块 × 72 领域已合成，成片未开始 | [humanities/CHANGELOG.md](humanities/CHANGELOG.md) |
+| **03** | **《中国各产业版图分布图谱》** | [china/](china/) | `v0.4.0-dev` | 🚧 60 页来源已齐，成片未开始 | [china/CHANGELOG.md](china/CHANGELOG.md) |
+| **04** | **《国会党团八维雷达》** | [congress/](congress/) | `v0.2.0-film` | 🚧 Top 30 本地成片已出，口径仍是公开名册 | [congress/README.md](congress/README.md) |
 
 ---
 

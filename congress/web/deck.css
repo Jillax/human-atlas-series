@@ -1,0 +1,319 @@
+:root {
+  --paper: #f3ecdf;
+  --paper-2: #e7ddcc;
+  --ink: #1c1712;
+  --muted: #6d6256;
+  --line: #d5c7b2;
+  --rule: #c4b39a;
+  --accent: #8d3228;
+  --accent-soft: rgba(141, 50, 40, 0.22);
+  --second: #1d4f86;
+  --second-soft: rgba(29, 79, 134, 0.18);
+  --mean: #8d8378;
+  --gap: #9a6b32;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(1200px 700px at 78% 42%, rgba(255, 252, 246, 0.9), transparent 70%),
+    linear-gradient(180deg, #f7f1e6 0%, var(--paper) 42%, #efe4d2 100%);
+}
+
+#stage {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  padding: 64px 72px 56px;
+}
+
+.kicker {
+  font-size: 22px;
+  letter-spacing: 0.22em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+h1, h2, .serif {
+  font-family: "Palatino Linotype", "Songti SC", "SimSun", serif;
+  font-weight: 500;
+}
+
+.scene { display: none; height: 100%; }
+.scene.active { display: block; height: 100%; }
+
+.topbar, .foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  color: var(--muted);
+  font-size: 20px;
+  letter-spacing: 0.04em;
+}
+
+.foot {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  bottom: 36px;
+}
+
+.progress {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 6px;
+  background: var(--accent);
+}
+
+/* Title */
+.title-scene {
+  display: grid;
+  grid-template-columns: 980px 1fr;
+  align-items: end;
+  height: 900px;
+  padding-bottom: 24px;
+}
+
+.title-radar { opacity: 0.72; }
+
+.title-scene h1 {
+  font-size: 132px;
+  line-height: 0.92;
+  margin: 28px 0 18px;
+  letter-spacing: -0.03em;
+}
+
+.title-scene .deck {
+  font-size: 36px;
+  margin: 0 0 48px;
+  max-width: 1100px;
+}
+
+.title-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+  font-size: 24px;
+  color: var(--muted);
+}
+
+/* Guide */
+.guide {
+  display: grid;
+  grid-template-columns: 760px 1fr;
+  gap: 24px;
+  height: 860px;
+  align-items: center;
+}
+
+.guide h2 {
+  font-size: 72px;
+  margin: 18px 0 28px;
+  line-height: 1;
+}
+
+.notes { margin: 0; padding: 0; list-style: none; }
+.notes li {
+  font-size: 28px;
+  line-height: 1.45;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+.notes li:last-child { border-bottom: 1px solid var(--line); }
+.notes strong { font-weight: 600; }
+
+/* Card */
+.card {
+  display: grid;
+  grid-template-columns: 760px 1fr;
+  height: 880px;
+  align-items: center;
+}
+
+.card h2 {
+  font-size: 60px;
+  line-height: 1.02;
+  margin: 8px 0 4px;
+}
+
+.en {
+  font-size: 22px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0 0 8px;
+}
+
+.pill {
+  display: inline-block;
+  border: 1.5px solid currentColor;
+  border-radius: 999px;
+  padding: 2px 12px 3px;
+  font-size: 18px;
+  letter-spacing: 0.16em;
+  font-style: normal;
+  line-height: 1.4;
+}
+
+.pill.d { color: var(--second); }
+.pill.r { color: var(--accent); }
+.pill.x { color: #2f6a45; }
+
+.mix {
+  font-size: 20px;
+  color: var(--muted);
+}
+
+.brief {
+  font-size: 24px;
+  line-height: 1.4;
+  max-width: 700px;
+  margin: 0 0 10px;
+}
+
+.composite {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  margin: 8px 0 18px;
+}
+
+.composite b {
+  font-family: "Palatino Linotype", "Songti SC", serif;
+  font-size: 72px;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 0.85;
+}
+
+.composite span { font-size: 22px; color: var(--muted); }
+
+.reading {
+  font-size: 24px;
+  line-height: 1.35;
+  max-width: 700px;
+  margin: 0 0 12px;
+}
+
+table {
+  width: 700px;
+  border-collapse: collapse;
+  font-size: 22px;
+}
+
+th, td {
+  text-align: left;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: 400;
+}
+
+th { color: var(--muted); font-size: 18px; letter-spacing: 0.12em; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+td.miss { color: var(--gap); }
+
+.tag {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 18px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+/* Compare */
+.compare h2 {
+  font-size: 64px;
+  margin: 10px 0 12px;
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 24px;
+  margin: 18px 0 8px;
+}
+
+.legend .pill {
+  margin-left: 10px;
+  font-size: 16px;
+  letter-spacing: 0.08em;
+}
+
+.swatch {
+  display: inline-block;
+  width: 28px;
+  height: 8px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+.swatch.a { background: var(--accent); }
+.swatch.b { background: var(--second); }
+.swatch.m { background: var(--mean); height: 0; border-top: 3px dashed var(--mean); }
+
+.compare-copy {
+  font-size: 30px;
+  line-height: 1.45;
+  max-width: 760px;
+}
+
+/* Outro */
+.outro h2 {
+  font-size: 68px;
+  margin: 16px 0 28px;
+}
+
+.outro ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-width: 1500px;
+}
+
+.outro li {
+  font-size: 32px;
+  line-height: 1.35;
+  padding: 16px 0 16px 64px;
+  border-top: 1px solid var(--line);
+  position: relative;
+}
+
+.outro li span {
+  position: absolute;
+  left: 0;
+  font-family: "Palatino Linotype", serif;
+  color: var(--accent);
+}
+
+svg.radar { width: 100%; height: 860px; overflow: visible; }
+
+.grid { fill: none; stroke: var(--rule); stroke-width: 1.2; }
+.grid.outer { stroke: #b7a78f; stroke-width: 1.6; }
+.spoke { stroke: #cabbab; stroke-width: 1.2; }
+.spoke.gap { stroke: var(--gap); stroke-dasharray: 5 7; }
+.quad { fill: none; stroke: #b7a48d; stroke-width: 1.4; }
+.quad-label { fill: #8a7968; font-size: 18px; letter-spacing: 0.14em; }
+.axis-label { fill: var(--ink); font-size: 26px; font-family: "Microsoft YaHei", sans-serif; }
+.miss-label { fill: var(--gap); font-size: 20px; }
+.area { stroke-width: 3.2; fill-opacity: 0.9; }
+.area.mean { fill: none; stroke: var(--mean); stroke-width: 2.4; stroke-dasharray: 7 8; }
+.area.a { fill: var(--accent-soft); stroke: var(--accent); }
+.area.b { fill: var(--second-soft); stroke: var(--second); }

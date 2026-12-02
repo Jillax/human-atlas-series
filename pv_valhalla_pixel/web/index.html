@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bloume — Sunrise in the City (VA-11 Hall-A Cyberpunk Pixel PV)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%; height: 100%;
+    background: #04030a; overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Consolas", monospace;
+  }
+  #crt-stage {
+    width: 1920px; height: 1080px;
+    max-width: 100vw; max-height: 100vh;
+    object-fit: contain; display: block;
+    image-rendering: pixelated;
+  }
+  body.render-mode #crt-stage { max-width: none; max-height: none; width: 1920px; height: 1080px; }
+  #pixel-src { display: none; }
+  #preview-ui {
+    position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+    display: flex; gap: 12px; align-items: center;
+    background: rgba(12, 8, 24, 0.88); border: 1px solid #28f0e8;
+    padding: 8px 18px; color: #fff; font-size: 13px; z-index: 20;
+  }
+  #preview-ui button {
+    background: #ff2a85; color: #fff; border: none; padding: 4px 14px; cursor: pointer; font-weight: 700;
+  }
+  #preview-ui input[type=range] { width: 340px; accent-color: #28f0e8; }
+  body.render-mode #preview-ui { display: none !important; }
+</style>
+</head>
+<body>
+<canvas id="crt-stage" width="1920" height="1080"></canvas>
+<canvas id="pixel-src" width="480" height="270"></canvas>
+
+<div id="preview-ui">
+  <button id="btnPlay">PLAY</button>
+  <input id="scrubber" type="range" min="0" max="6352" value="0" />
+  <span id="timeLabel">00:00.0 / 03:31.8</span>
+</div>
+
+<script src="./lib/three.min.js"></script>
+<script src="./engine/crt_post_gl.js"></script>
+<script src="./engine/pixel_engine.js"></script>
+<script>
+(function () {
+  const params = new URLSearchParams(window.location.search);
+  const isRenderMode = params.get("render") === "1";
+  if (isRenderMode) document.body.classList.add("render-mode");
+
+  const pixelCanvas = document.getElementById("pixel-src");
+  const crtCanvas = document.getElementById("crt-stage");
+
+  const pixelEngine = new window.PixelArtEngine(pixelCanvas);
+  const crtEngine = new window.CRTPostEngine(crtCanvas, pixelCanvas);
+  let audioData = null;
+
+  window.renderFrame = function (frameIdx) {
+    if (!audioData) return;
+    const idx = Math.max(0, Math.min(audioData.total_frames - 1, frameIdx | 0));
+    const postParams = pixelEngine.renderFrame(idx, audioData);
+    crtEngine.render(postParams);
+  };
+
+  async function init() {
+    const res = await fetch("../data/audio_features.json");
+    audioData = await res.json();
+    await pixelEngine.loadAssets();
+
+    window.__PV_READY__ = true;
+    const startFrame = parseInt(params.get("frame") || "0", 10);
+    window.renderFrame(startFrame);
+
+    if (!isRenderMode) {
+      const scrubber = document.getElementById("scrubber");
+      const timeLabel = document.getElementById("timeLabel");
+      const btnPlay = document.getElementById("btnPlay");
+      scrubber.max = audioData.total_frames - 1;
+      let playing = false, curFrame = startFrame, lastTs = 0;
+
+      const fmt = s => `${String(Math.floor(s / 60)).padStart(2, "0")}:${(s % 60).toFixed(1).padStart(4, "0")}`;
+      const updateUI = () => {
+        scrubber.value = curFrame;
+        timeLabel.textContent = `${fmt(curFrame / audioData.fps)} / ${fmt(audioData.duration)}`;
+      };
+      scrubber.addEventListener("input", () => { curFrame = parseInt(scrubber.value, 10); window.renderFrame(curFrame); updateUI(); });
+      btnPlay.addEventListener("click", () => {
+        playing = !playing; btnPlay.textContent = playing ? "PAUSE" : "PLAY";
+        if (playing) { lastTs = performance.now(); requestAnimationFrame(tick); }
+      });
+      function tick(ts) {
+        if (!playing) return;
+        const dt = (ts - lastTs) / 1000; lastTs = ts;
+        curFrame = (curFrame + Math.max(1, Math.round(dt * audioData.fps))) % audioData.total_frames;
+        window.renderFrame(curFrame); updateUI();
+        requestAnimationFrame(tick);
+      }
+      updateUI();
+    }
+  }
+
+  init().catch(err => { console.error(err); window.__PV_ERROR__ = String(err); });
+})();
+</script>
+</body>
+</html>

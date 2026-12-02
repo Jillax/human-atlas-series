@@ -1,0 +1,74 @@
+mathematics field:26
+particle-nuclear T10048 T10093 T11949
+condensed-matter subfield:3104
+astronomy subfield:3103
+quantum-tech T10682 T10020
+optics-photonics T11025 T11127 T10988 T14158
+metrology-horology T11583
+applied-math T10339 T11697 T11205
+ai-ml T10181 T10320
+cv-graphics T10481 T12549
+software-systems T10317 T10772
+cloud-computing T10101 T14067
+industrial-software T10363 T11522 T11032
+hpc T10054 T10715
+telecom-5g T10575 T12791
+cybersecurity T10400 T10237 T10951
+semiconductors T10323 T10558 T10363
+photolithography T11338
+packaging-power-semi T10460 T10361
+displays T10611 T10045
+sensors-mems T10369
+silicon-photonics T10299 T10767 T11429
+electronic-materials T10472 T11853 T11338
+rf-radar T10891 T10187 T10262
+robotics T13382 T10191 T10462
+cnc-machine-tools T11451 T10188
+industrial-automation T13344 T11741
+additive-mfg T10705 T10783
+aero-engines T10944
+mechanical-thermal T11945 T11382 T10850
+civil-megastructures T13031 T12487 T13852
+mining-geo T12282 T11401
+spaceflight T12449 T11701 T11082
+gnss-remote-sensing T10655 T11164 T10801
+aeronautics T11524 T10173 T11008
+drones-low-altitude T11133
+ev-autonomous T11099 T10768
+high-speed-rail T10842
+shipbuilding-marine T11604
+oceanography T10255 T11061
+oil-gas T13050 T10491
+batteries T10018
+solar-pv T10624 T10468 T12309
+wind-hydro T10680 T11250 T13132
+uhv-smart-grid T10603 T12451 T10917
+nuclear-fission T10597
+nuclear-fusion T10346 T10592
+hydrogen T10811 T11225 T10409
+organic-inorganic-chem T12228 T10353 T11825
+analytical-physical-chem T10908 T11472 T10180
+polymers T10810 T11664
+metallurgy T11126 T11201 T11143
+ceramics-glass T10132 T10544 T12155
+nanotech T10245 T10131
+rare-earths T10681
+chem-engineering T13180 T11825 T11351
+gene-editing T10878
+biopharma-vaccines T12576 T10873 T10580
+bioinformatics T10887 T12254
+oncology subfield:2730
+immunology-id T10031 T11112 T10296
+neuroscience field:28
+bci-hci T10429 T11601
+medtech-imaging T10522 T14510
+climate-meteorology T10466 T12615 T13530
+geology-seismology T13018 T11757 T10271
+polar-water T10644 T10969 T13375
+env-carbon T10967
+crop-science T11229
+precision-agri T10616 T10111
+livestock-aquaculture T12929 T10450 T10506
+food-science T13479 T10650
+
+

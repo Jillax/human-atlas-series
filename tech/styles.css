@@ -401,6 +401,10 @@ html, body {
   min-width: 0;
 }
 
+.beacon-col.giants .beacon-row {
+  gap: 5px;
+}
+
 .beacon-dot {
   width: 5px;
   height: 5px;
@@ -434,10 +438,16 @@ html, body {
   background: color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
+.beacon-role,
 .beacon-fact {
-  flex: 0 0 auto;
+  flex: 0 1 auto;
+  max-width: 45%;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
   font-size: 12px;
-  color: var(--text-muted);
+  color: #a6adb9;
+  font-weight: 400;
   text-decoration: none;
   white-space: nowrap;
 }

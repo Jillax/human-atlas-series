@@ -1,6 +1,0 @@
-annual pages 24 reported count 11562
-annual raw rows 11562 unique codes 11562
-profiles pages 17 reported count 8390
-profiles raw rows 8390 unique codes 8390
-Taiwan sii 200 449720
-Taiwan otc 200 391209

@@ -32,3 +32,16 @@ Thumbs.db
 
 # Session jars
 *.cookies
+
+# Other local projects stay on disk and are not part of this repository
+/.work/
+/humanities/
+/china/
+/congress/
+/gaokao_lab/
+/pv_sunrise_in_the_city/
+/pv_sunrise_v2/
+/pv_valhalla_pixel/
+/site/
+/CHANGELOG.md
+/PROJECT_RETROSPECTIVE.md

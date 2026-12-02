@@ -221,7 +221,7 @@
       <div class="intro-screen">
         <div class="intro-map-wrap" id="intro-map"></div>
         <div class="intro-header">
-          <div class="intro-title">人类现代科技史实力图谱</div>
+          <div class="intro-title">人类文明现代科技的全球版图</div>
           <div class="gold-rule"></div>
           <div class="intro-funnel tabular">
             横跨 <strong>${data.meta.window}</strong> 人类现代科技文明史，覆盖 <strong>${(data.meta.domains || []).length || 9} 大核心板块 × ${data.fields.length} 个硬核领域</strong>。<br/>
@@ -983,7 +983,7 @@
           <div class="outro-kicker">EPILOGUE · METHODOLOGY &amp; CREDITS</div>
           <div class="outro-title">制作说明与致谢</div>
           <div class="outro-rule"></div>
-          <div class="outro-sub">《人类现代科技史实力图谱 (1950–2026)》 · ${(data.meta.domains || []).length || 9} 大板块 × ${data.fields.length} 个硬核领域 · V5.4.3 全实算双轨模型</div>
+          <div class="outro-sub">《人类文明现代科技的全球版图 (1950–2026)》 · ${(data.meta.domains || []).length || 9} 大板块 × ${data.fields.length} 个硬核领域 · V5.4.3 全实算双轨模型</div>
         </div>
 
         <div class="outro-cards">
@@ -1029,7 +1029,7 @@
           <div class="outro-cta">感谢观看至最后 · 欢迎在评论区补充你心目中的硬核领域、标杆重镇或数据勘误</div>
         </div>
 
-        ${footerHTML("END OF ATLAS · 《人类现代科技史实力图谱 (1950–2026)》 · 1920×1080 Broadcast Master")}
+        ${footerHTML("END OF ATLAS · 《人类文明现代科技的全球版图 (1950–2026)》 · 1920×1080 Broadcast Master")}
       </div>`;
   }
 

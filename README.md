@@ -11,7 +11,7 @@
 - **已发布** · [B 站视频](https://www.bilibili.com/video/BV1LtyzzYEzX/) · [全球科技](https://jillax.github.io/human-atlas-series/tech/) · [国家和地区积分榜](https://jillax.github.io/human-atlas-series/tech/?slide=74)
 - **施工中** · [全球人文社科学术地图](https://jillax.github.io/human-atlas-series/humanities/) · [72 领域图谱](https://jillax.github.io/human-atlas-series/humanities/legacy_96.html)
 - **施工中** · [中国各产业版图分布图谱](https://jillax.github.io/human-atlas-series/china/)
-- **施工中** · [美国国会党团历史 Top 30](https://jillax.github.io/human-atlas-series/congress/top20/) · [第 119 届众议院八维雷达](https://jillax.github.io/human-atlas-series/congress/atlas/)
+- **已发布** · [美国国会党团历史 Top 30](https://jillax.github.io/human-atlas-series/congress/top20/) · [第 119 届众议院八维雷达](https://jillax.github.io/human-atlas-series/congress/atlas/)
 
 公开网页及各图谱的浏览资源见 [gh-pages 分支](https://github.com/Jillax/human-atlas-series/tree/gh-pages)。
 

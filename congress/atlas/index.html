@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#202237">
+  <title>第119届众议院 · 党团图谱</title>
+  <link rel="stylesheet" href="atlas.css">
+  <script defer src="data/atlas-data.js"></script>
+  <script defer src="atlas.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳至图谱</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#profile" aria-label="党团图谱首页"><span class="brand-icon" aria-hidden="true"></span>党团图谱</a>
+      <nav aria-label="图谱页面">
+        <a href="#profile" data-view="profile">党团画像</a>
+        <a href="#compare" data-view="compare">双团对照</a>
+        <a href="#ranks" data-view="ranks">分项榜</a>
+        <a href="#method" data-view="method">方法与来源</a>
+      </nav>
+      <button class="presentation-button" data-action="open-film"><span aria-hidden="true">▷</span> 放映</button>
+    </div>
+  </header>
+  <section class="hero" aria-labelledby="page-title">
+    <div class="hero-photo"></div>
+    <div class="wrap hero-content">
+      <div class="hero-text">
+        <p class="edition">第 119 届众议院</p>
+        <h1 id="page-title">国会党团图谱</h1>
+        <p>从成员构成、委员会席位和逐票记录，观察众议院党团的八个侧面。</p>
+      </div>
+      <div class="hero-caption">美国国会大厦西立面 <span>Architect of the Capitol</span></div>
+    </div>
+  </section>
+  <main id="main" class="wrap" tabindex="-1">
+    <div id="status" class="status-strip"></div>
+    <div id="workspace"></div>
+  </main>
+  <footer class="wrap page-footer">
+    <span>第 119 届众议院 · 公开名册样本</span>
+    <a href="#method">评分口径与资料来源 ↗</a>
+    <a href="../../#congress">项目展厅</a>
+  </footer>
+  <section class="film" id="film" aria-label="党团图谱放映" hidden>
+    <div class="film-view"><div id="film-frame" class="film-frame"></div></div>
+    <div class="film-controls">
+      <button data-action="close-film">退出放映</button>
+      <div class="film-pagination">
+        <button data-action="film-prev" aria-label="上一幕">‹</button>
+        <button data-action="film-play">播放</button>
+        <button data-action="film-next" aria-label="下一幕">›</button>
+        <span id="film-position"></span>
+      </div>
+      <button data-action="fullscreen">全屏</button>
+    </div>
+  </section>
+</body>
+</html>

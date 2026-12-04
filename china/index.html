@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>中国各产业版图分布图谱 · 8 大板块 × 60 门类全景</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="viewport">
+    <main id="stage" class="stage"></main>
+  </div>
+
+  <nav id="preview-hud" class="preview-hud" aria-label="Slide controls">
+    <button class="hud-btn" id="btn-prev" title="上一屏 (←)">← 上一屏</button>
+    <div class="hud-sep"></div>
+    <select id="slide-select" class="hud-select" aria-label="选择页面"></select>
+    <span id="slide-counter" class="hud-counter tabular">1 / 11</span>
+    <div class="hud-sep"></div>
+    <button class="hud-btn" id="btn-next" title="下一屏 (→)">下一屏 →</button>
+    <button class="hud-btn" id="btn-play" title="自动轮播 (Space)">▶ 自动播放</button>
+    <button class="hud-btn" id="btn-hide" title="隐藏控制栏 (H)">隐藏栏</button>
+    <a class="hud-btn hud-gallery" href="../#china">项目展厅</a>
+  </nav>
+
+  <script src="./vendor/d3.v7.min.js"></script>
+  <script src="./js/provinces_meta.js"></script>
+  <script src="./js/illustrations.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

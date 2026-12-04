@@ -1,0 +1,656 @@
+{
+  "analytic-philosophy": {
+    "file": "./assets/photos/analytic-philosophy.jpg",
+    "title": "The School of Athens Fresco by Raphael (Ank Kumar, Infosys Limited) 02.jpg",
+    "artist": "Ank Kumar",
+    "license": "CC BY-SA 4.0"
+  },
+  "continental-philosophy": {
+    "file": "./assets/photos/continental-philosophy.jpg",
+    "title": "Lone Figure in Fog (Existentialism & Phenomenology)",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "philosophy-of-science": {
+    "file": "./assets/photos/philosophy-of-science.jpg",
+    "title": "An Experiment on a Bird in the Air Pump.jpg",
+    "artist": "Joseph Wright of Derby",
+    "license": "Public domain"
+  },
+  "ethics-bioethics": {
+    "file": "./assets/photos/ethics-bioethics.jpg",
+    "title": "Trolley Problem.svg",
+    "artist": "Original: McGeddon Vector: Zapyon",
+    "license": "CC BY-SA 4.0"
+  },
+  "philosophy-of-mind-ai": {
+    "file": "./assets/photos/philosophy-of-mind-ai.jpg",
+    "title": "ICub - Festival Economia 2018 2.jpg",
+    "artist": "Niccolò Caranti",
+    "license": "CC BY-SA 4.0"
+  },
+  "east-asian-philosophy": {
+    "file": "./assets/photos/east-asian-philosophy.jpg",
+    "title": "Detail of Three Sages Tasting Vinegar - 16th Century - Tokyo National Museum - Tokyo - Japan (40932269883).jpg",
+    "artist": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0"
+  },
+  "global-history": {
+    "file": "./assets/photos/global-history.jpg",
+    "title": "Nova-totius-terrarum-orbis-geographica-ac-hydrographica-tabula.jpg",
+    "artist": "Guiljelmo Blaeuw (1606) and later editions",
+    "license": "Public domain"
+  },
+  "modern-archaeology": {
+    "file": "./assets/photos/modern-archaeology.jpg",
+    "title": "Xian guerreros terracota detalle.JPG",
+    "artist": "User:airunp",
+    "license": "Public domain"
+  },
+  "economic-history": {
+    "file": "./assets/photos/economic-history.jpg",
+    "title": "Watt Steam Engine (Industrial Revolution)",
+    "artist": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0"
+  },
+  "social-microhistory": {
+    "file": "./assets/photos/social-microhistory.jpg",
+    "title": "Jean-François Millet - The Gleaners (1857)",
+    "artist": "Jean-François Millet",
+    "license": "Public domain"
+  },
+  "intellectual-history": {
+    "file": "./assets/photos/intellectual-history.jpg",
+    "title": "Detail of Tree of Knowledge after Diderot & d'Alembert's Encyclopédie, by Chrétien Frédéric Guillaume Roth.jpg",
+    "artist": "Special Collections, Lehigh University Libraries; Chrétien Frédéric Guillaume Ro",
+    "license": "CC BY-SA 4.0"
+  },
+  "environmental-history": {
+    "file": "./assets/photos/environmental-history.jpg",
+    "title": "20181204 Warming stripes (global, WMO, 1850-2018) - Climate Lab Book (Ed Hawkins).svg",
+    "artist": "Ed Hawkins, climate scientist at University of Reading. CarlinMack created SVG v",
+    "license": "CC BY-SA 4.0"
+  },
+  "history-of-science-med": {
+    "file": "./assets/photos/history-of-science-med.jpg",
+    "title": "Rembrandt - The Anatomy Lesson of Dr Nicolaes Tulp.jpg",
+    "artist": "Rembrandt",
+    "license": "Public domain"
+  },
+  "cultural-heritage-museology": {
+    "file": "./assets/photos/cultural-heritage-museology.jpg",
+    "title": "Cour Napoléon at night - Louvre.jpg",
+    "artist": "Benh LIEU SONG",
+    "license": "CC BY 2.5"
+  },
+  "macroeconomics": {
+    "file": "./assets/photos/macroeconomics.jpg",
+    "title": "Global Currencies & Monetary Policy",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "microeconomics-game-theory": {
+    "file": "./assets/photos/microeconomics-game-theory.jpg",
+    "title": "Chess Strategy & Game Theory",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "institutional-dev-econ": {
+    "file": "./assets/photos/institutional-dev-econ.jpg",
+    "title": "Shanghai Pudong Economic Development Skyline",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "behavioral-economics": {
+    "file": "./assets/photos/behavioral-economics.jpg",
+    "title": "Risk, Probability & Decision Behavior",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "modern-finance": {
+    "file": "./assets/photos/modern-finance.jpg",
+    "title": "NY stock exchange traders floor LC-U9-10548-6.jpg",
+    "artist": "Thomas J. O'Halloran",
+    "license": "Public domain"
+  },
+  "international-trade": {
+    "file": "./assets/photos/international-trade.jpg",
+    "title": "Container ship The CSCL Indian Ocean in the Port of Felixstowe (43954818414).jpg",
+    "artist": "John Fielding from Norwich, UK",
+    "license": "CC BY 2.0"
+  },
+  "econometrics-causality": {
+    "file": "./assets/photos/econometrics-causality.jpg",
+    "title": "Mathematical & Econometric Equations Blackboard",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-NC 2.0"
+  },
+  "modern-management": {
+    "file": "./assets/photos/modern-management.jpg",
+    "title": "Modern Strategy & Innovation Team Meeting",
+    "artist": "StockSnap / Openverse",
+    "license": "CC0"
+  },
+  "social-theory": {
+    "file": "./assets/photos/social-theory.jpg",
+    "title": "Social Network Graph Visualization",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-SA 2.0"
+  },
+  "cultural-anthropology": {
+    "file": "./assets/photos/cultural-anthropology.jpg",
+    "title": "2015 Smithsonian folklife festival DC - Cusco Weavers - 09.jpg",
+    "artist": "Jarek Tuszyński",
+    "license": "CC BY 4.0"
+  },
+  "urban-sociology": {
+    "file": "./assets/photos/urban-sociology.jpg",
+    "title": "Shibuya Crossing, Aerial.jpg",
+    "artist": "David Kernan",
+    "license": "CC BY 4.0"
+  },
+  "social-stratification-demo": {
+    "file": "./assets/photos/social-stratification-demo.jpg",
+    "title": "Ilustraçao da foto de Tuca Vieira que Desigualdade social em sao paulo.jpg",
+    "artist": "Gemini",
+    "license": "Public domain"
+  },
+  "economic-network-soc": {
+    "file": "./assets/photos/economic-network-soc.jpg",
+    "title": "The Grand Bazaar, Istanbul (40225248805).jpg",
+    "artist": "Mike McBey",
+    "license": "CC BY 2.0"
+  },
+  "digital-sociology": {
+    "file": "./assets/photos/digital-sociology.jpg",
+    "title": "NYCS smartphones vc.jpg",
+    "artist": "Billie Grace Ward from New York, USA",
+    "license": "CC BY 2.0"
+  },
+  "international-relations": {
+    "file": "./assets/photos/international-relations.jpg",
+    "title": "United Nations General Assembly Hall (3).jpg",
+    "artist": "Basil D Soufi",
+    "license": "CC BY-SA 3.0"
+  },
+  "comparative-politics": {
+    "file": "./assets/photos/comparative-politics.jpg",
+    "title": "UK House of Commons Parliamentary Debate",
+    "artist": "UK Parliament / Wikimedia Commons",
+    "license": "CC BY 3.0"
+  },
+  "jurisprudence-rule-of-law": {
+    "file": "./assets/photos/jurisprudence-rule-of-law.jpg",
+    "title": "Lady Justice (Scales & Sword)",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-NC-SA 2.0"
+  },
+  "international-law": {
+    "file": "./assets/photos/international-law.jpg",
+    "title": "United Nations Security Council Chamber",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-NC-ND 2.0"
+  },
+  "law-and-economics": {
+    "file": "./assets/photos/law-and-economics.jpg",
+    "title": "Commercial Legal Contract & Signature",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "public-policy-governance": {
+    "file": "./assets/photos/public-policy-governance.jpg",
+    "title": "Public Policy Senate Committee Hearing",
+    "artist": "US Government / Wikimedia Commons",
+    "license": "Public domain"
+  },
+  "digital-law-ai-gov": {
+    "file": "./assets/photos/digital-law-ai-gov.jpg",
+    "title": "European Parliament Hemicycle - Brussels 2024.jpg",
+    "artist": "Profpcde",
+    "license": "CC0"
+  },
+  "cognitive-revolution": {
+    "file": "./assets/photos/cognitive-revolution.jpg",
+    "title": "Cognitive Neural Processing Visualization",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-NC-SA 2.0"
+  },
+  "social-psychology": {
+    "file": "./assets/photos/social-psychology.jpg",
+    "title": "Social Crowd & Pedestrian Behavior",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-NC-ND 2.0"
+  },
+  "developmental-edu-psych": {
+    "file": "./assets/photos/developmental-edu-psych.jpg",
+    "title": "In Zaporizhzhia, the President Visited an Underground School and Spoke with Children on December 12, 2024 - 15.jpg",
+    "artist": "President Of Ukraine",
+    "license": "CC0"
+  },
+  "clinical-psychotherapy": {
+    "file": "./assets/photos/clinical-psychotherapy.jpg",
+    "title": "University Counseling & Psychotherapy Room",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-NC-SA 2.0"
+  },
+  "positive-psychology": {
+    "file": "./assets/photos/positive-psychology.jpg",
+    "title": "Joyful Friends & Human Flourishing at Sunset",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "neuropsychology-decision": {
+    "file": "./assets/photos/neuropsychology-decision.jpg",
+    "title": "Brain PET Neuroimaging Scan",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-NC-ND 2.0"
+  },
+  "evolutionary-crosscultural": {
+    "file": "./assets/photos/evolutionary-crosscultural.jpg",
+    "title": "Hominid Evolutionary Skulls Comparison",
+    "artist": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0"
+  },
+  "modern-linguistics": {
+    "file": "./assets/photos/modern-linguistics.jpg",
+    "title": "Rosetta Stone - British Museum (2931856207).jpg",
+    "artist": "Cristian Bortes from Cluj-Napoca, Romania",
+    "license": "CC BY 2.0"
+  },
+  "literary-theory": {
+    "file": "./assets/photos/literary-theory.jpg",
+    "title": "20170420 Beinecke Rare Book Library Interior Yale University New Haven Connecticut.jpg",
+    "artist": "Michael Kastelic",
+    "license": "CC BY-SA 4.0"
+  },
+  "world-literature": {
+    "file": "./assets/photos/world-literature.jpg",
+    "title": "El Ateneo Grand Splendid, Buenos Aires (38984631534).jpg",
+    "artist": "Deensel",
+    "license": "CC BY 2.0"
+  },
+  "media-communication": {
+    "file": "./assets/photos/media-communication.jpg",
+    "title": "Broadcast Media Television Wall",
+    "artist": "Wikimedia Commons",
+    "license": "CC BY 2.0"
+  },
+  "semiotics-narratology": {
+    "file": "./assets/photos/semiotics-narratology.jpg",
+    "title": "Karnak temple wall hieroglyphic script.jpg",
+    "artist": "Mmelouk",
+    "license": "CC BY-SA 4.0"
+  },
+  "translation-studies": {
+    "file": "./assets/photos/translation-studies.jpg",
+    "title": "Hearing of Commissioner-designate Thierry Breton (49068586441).jpg",
+    "artist": "European Parliament from EU",
+    "license": "CC BY 2.0"
+  },
+  "journalism-public-opinion": {
+    "file": "./assets/photos/journalism-public-opinion.jpg",
+    "title": "Television News Interview & Camera Crew",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-NC-ND 2.0"
+  },
+  "digital-humanities": {
+    "file": "./assets/photos/digital-humanities.jpg",
+    "title": "Historical Archive Book Digitization Scanner",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-SA 2.0"
+  },
+  "contemporary-art-history": {
+    "file": "./assets/photos/contemporary-art-history.jpg",
+    "title": "Kandinsky - Composition 8, July 1923.jpg",
+    "artist": "Xyxyzyz",
+    "license": "CC0"
+  },
+  "contemporary-architecture": {
+    "file": "./assets/photos/contemporary-architecture.jpg",
+    "title": "Bauhaus-Dessau main building.jpg",
+    "artist": "Wikimedia Commons",
+    "license": "Public domain"
+  },
+  "film-theory-cinema": {
+    "file": "./assets/photos/film-theory-cinema.jpg",
+    "title": "Classic 16mm Cinema Film Projector",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-NC-SA 2.0"
+  },
+  "musicology-sound": {
+    "file": "./assets/photos/musicology-sound.jpg",
+    "title": "Symphony Orchestra Live Performance",
+    "artist": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0"
+  },
+  "industrial-ux-design": {
+    "file": "./assets/photos/industrial-ux-design.jpg",
+    "title": "Pantone Color Swatches & Visual Design",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "comparative-religion-myth": {
+    "file": "./assets/photos/comparative-religion-myth.jpg",
+    "title": "Central nave - Hagia Sophia (8291196158).jpg",
+    "artist": "Jorge Láscar from Australia",
+    "license": "CC BY 2.0"
+  },
+  "cultural-studies-pop": {
+    "file": "./assets/photos/cultural-studies-pop.jpg",
+    "title": "Akihabara Lights 2.jpg",
+    "artist": "Janek Mann from Edinburgh, UK",
+    "license": "CC BY 2.0"
+  },
+  "political-philosophy": {
+    "file": "./assets/photos/political-philosophy.jpg",
+    "title": "Ambrogio Lorenzetti - Allegory of Good Government - Google Art Project.jpg",
+    "artist": "Ambrogio Lorenzetti",
+    "license": "Public domain"
+  },
+  "family-gender-sociology": {
+    "file": "./assets/photos/family-gender-sociology.jpg",
+    "title": "Mother and Child (Family & Welfare Sociology)",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "urban-planning-landscape": {
+    "file": "./assets/photos/urban-planning-landscape.jpg",
+    "title": "Eixample aire.jpg",
+    "artist": "Alhzeiia",
+    "license": "CC BY-SA 2.0"
+  },
+  "formal-logic": {
+    "file": "./assets/photos/formal-logic.jpg",
+    "title": "Campus WU LC D1 TC DSC 1440w.jpg",
+    "artist": "P e z i",
+    "license": "CC BY-SA 3.0"
+  },
+  "classics-ancient-history": {
+    "file": "./assets/photos/classics-ancient-history.jpg",
+    "title": "Parthenon Front Facade, Acropolis of Athens",
+    "artist": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0"
+  },
+  "cold-war-contemporary-history": {
+    "file": "./assets/photos/cold-war-contemporary-history.jpg",
+    "title": "Yalta Conference (Churchill, Roosevelt, Stalin, 1945)",
+    "artist": "US Signal Corps / Wikimedia Commons",
+    "license": "Public domain"
+  },
+  "sociolinguistics-pragmatics": {
+    "file": "./assets/photos/sociolinguistics-pragmatics.jpg",
+    "title": "Harvard University (7180414738).jpg",
+    "artist": "InSapphoWeTrust from Los Angeles, California, USA",
+    "license": "CC BY-SA 2.0"
+  },
+  "applied-linguistics-sla": {
+    "file": "./assets/photos/applied-linguistics-sla.jpg",
+    "title": "PyCon Asia Pacific in a seminar room at Singapore Management University - 20100610-01.jpg",
+    "artist": "Malcolm Tredinnick",
+    "license": "CC BY 2.0"
+  },
+  "computational-corpus-linguistics": {
+    "file": "./assets/photos/computational-corpus-linguistics.jpg",
+    "title": "4 folios of the Yumbanlol (Yumpanlol) - 6th century Classical Meitei language copper manuscript text - in Meetei script - works on husband-wife relationship & instructions to run a household in Ancient Kangleipak civilisation state.jpg",
+    "artist": "Original author : unknown",
+    "license": "Public domain"
+  },
+  "aesthetics-art-theory": {
+    "file": "./assets/photos/aesthetics-art-theory.jpg",
+    "title": "Ceiling of the Salon Denon, Louvre 2011.jpg",
+    "artist": "Charles Louis Müller",
+    "license": "CC BY-SA 2.0"
+  },
+  "visual-design-photo-fashion": {
+    "file": "./assets/photos/visual-design-photo-fashion.jpg",
+    "title": "At Victoria and Albert Museum 2024 001.jpg",
+    "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+    "license": "CC BY-SA 4.0"
+  },
+  "theatre-dance-performing-arts": {
+    "file": "./assets/photos/theatre-dance-performing-arts.jpg",
+    "title": "Stage Dance & Theatre Performance",
+    "artist": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0"
+  },
+  "public-economics-taxation": {
+    "file": "./assets/photos/public-economics-taxation.jpg",
+    "title": "Us-treasury-building.jpg",
+    "artist": "MeanieHyaena",
+    "license": "CC BY 4.0"
+  },
+  "labor-economics-human-capital": {
+    "file": "./assets/photos/labor-economics-human-capital.jpg",
+    "title": "History and development of Artificial Stones.jpg",
+    "artist": "Fabio Pani",
+    "license": "CC BY 2.0"
+  },
+  "environmental-climate-economics": {
+    "file": "./assets/photos/environmental-climate-economics.jpg",
+    "title": "Coastal Virginia Offshore Wind 17.jpg",
+    "artist": "BOEM-OPA",
+    "license": "CC BY-SA 2.0"
+  },
+  "organizational-behavior-theory": {
+    "file": "./assets/photos/organizational-behavior-theory.jpg",
+    "title": "Harvard Business School - Baker Library (4719147430).jpg",
+    "artist": "Roger W from Sarasota, Florida, U.S.A.",
+    "license": "CC BY-SA 2.0"
+  },
+  "marketing-consumer-behavior": {
+    "file": "./assets/photos/marketing-consumer-behavior.jpg",
+    "title": "Times Square Ball from above.jpg",
+    "artist": "Anthony Quintano",
+    "license": "CC BY 2.0"
+  },
+  "accounting-corporate-governance": {
+    "file": "./assets/photos/accounting-corporate-governance.jpg",
+    "title": "Roy Thompson Hall on Night of Debate Between Party Leaders Prior to Election, Toronto, Ontario (21814253216).jpg",
+    "artist": "Ken Lund from Reno, Nevada, USA",
+    "license": "CC BY-SA 2.0"
+  },
+  "operations-supply-chain": {
+    "file": "./assets/photos/operations-supply-chain.jpg",
+    "title": "9-028 Rotterdam ECT.jpg",
+    "artist": "Wikimedia Commons",
+    "license": "CC BY 1.0"
+  },
+  "innovation-entrepreneurship": {
+    "file": "./assets/photos/innovation-entrepreneurship.jpg",
+    "title": "Yasha Levine on Pirate TV.jpg",
+    "artist": "Ed Mays",
+    "license": "CC BY 3.0"
+  },
+  "geopolitics-strategic-studies": {
+    "file": "./assets/photos/geopolitics-strategic-studies.jpg",
+    "title": "Shamika Sirimanne at Review of Maritime Transport 2024 - Press conference.jpg",
+    "artist": "UN Trade and Development (UNCTAD)",
+    "license": "CC BY-SA 2.0"
+  },
+  "global-governance-orgs": {
+    "file": "./assets/photos/global-governance-orgs.jpg",
+    "title": "Geneva Ministerial Conference 18-20 May 1998 (9305956531).jpg",
+    "artist": "World Trade Organization from Switzerland",
+    "license": "CC BY-SA 2.0"
+  },
+  "peace-conflict-studies": {
+    "file": "./assets/photos/peace-conflict-studies.jpg",
+    "title": "Oslo City Hall (Oslo rådhus) (29252545274).jpg",
+    "artist": "Jorge Láscar from Melbourne, Australia",
+    "license": "CC BY 2.0"
+  },
+  "constitutional-admin-law": {
+    "file": "./assets/photos/constitutional-admin-law.jpg",
+    "title": "Supreme Court Of The United States (193413861).jpeg",
+    "artist": "Jesse Collins",
+    "license": "CC BY 3.0"
+  },
+  "civil-commercial-corporate-law": {
+    "file": "./assets/photos/civil-commercial-corporate-law.jpg",
+    "title": "Law Courts during blue hour, Christchurch, New Zealand.jpg",
+    "artist": "Michal Klajban",
+    "license": "CC BY-SA 4.0"
+  },
+  "intellectual-property-law": {
+    "file": "./assets/photos/intellectual-property-law.jpg",
+    "title": "070 World Intellectual Property Organization WIPO in Geneva, Switzerland - HDR.jpg",
+    "artist": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "license": "CC BY 3.0"
+  },
+  "criminal-law-criminology": {
+    "file": "./assets/photos/criminal-law-criminology.jpg",
+    "title": "Police Crime Scene Tape",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "social-policy-welfare-work": {
+    "file": "./assets/photos/social-policy-welfare-work.jpg",
+    "title": "Stockholm August 2020 - Kastellet, Vasa Museum, and Nordic Museum.jpg",
+    "artist": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0"
+  },
+  "medical-sociology-health-humanities": {
+    "file": "./assets/photos/medical-sociology-health-humanities.jpg",
+    "title": "World Health Organisation headquarters, Geneva, north and west sides 2007.jpg",
+    "artist": "Yann Forget",
+    "license": "CC BY-SA 3.0"
+  },
+  "human-economic-geography": {
+    "file": "./assets/photos/human-economic-geography.jpg",
+    "title": "Europe & Mediterranean City Lights at Night (NASA ISS)",
+    "artist": "NASA / Openverse",
+    "license": "CC BY-NC 2.0"
+  },
+  "migration-mobility-geography": {
+    "file": "./assets/photos/migration-mobility-geography.jpg",
+    "title": "Fukuoka Airport International Terminal Departure Floor.jpg",
+    "artist": "Chihaya Sta",
+    "license": "CC BY-SA 4.0"
+  },
+  "area-studies-civilizations": {
+    "file": "./assets/photos/area-studies-civilizations.jpg",
+    "title": "Registan 01.jpg",
+    "artist": "Bernard Gagnon",
+    "license": "CC0"
+  },
+  "personality-psychometrics": {
+    "file": "./assets/photos/personality-psychometrics.jpg",
+    "title": "Northrop University of Minnesota view east.jpg",
+    "artist": "Runner1928",
+    "license": "CC BY-SA 3.0"
+  },
+  "education-philosophy-curriculum": {
+    "file": "./assets/photos/education-philosophy-curriculum.jpg",
+    "title": "Collegiate Gothic - New York, NY - Columbia University (Teachers College - Thompson Hall) (6).jpg",
+    "artist": "Bmzuckerman",
+    "license": "CC BY 4.0"
+  },
+  "higher-education-studies": {
+    "file": "./assets/photos/higher-education-studies.jpg",
+    "title": "Berlin, Mitte, Luisenstrasse, Campus Nord, Haus 6.jpg",
+    "artist": "Jörg Zägel",
+    "license": "CC BY-SA 3.0"
+  },
+  "comparative-education-policy": {
+    "file": "./assets/photos/comparative-education-policy.jpg",
+    "title": "University of Helsinki, Faculty of Behavioural Sciences.JPG",
+    "artist": "Óðinn",
+    "license": "CC BY-SA 2.5 ca"
+  },
+  "learning-sciences-edtech": {
+    "file": "./assets/photos/learning-sciences-edtech.jpg",
+    "title": "Education Lecture Hall, Arizona State University, Gammage Parkway, Tempe, AZ.jpg",
+    "artist": "w_lemay",
+    "license": "CC BY-SA 2.0"
+  },
+  "strategic-comm-advertising-pr": {
+    "file": "./assets/photos/strategic-comm-advertising-pr.jpg",
+    "title": "New York City (New York, USA), Empire State Building -- 2012 -- 6440.jpg",
+    "artist": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0"
+  },
+  "library-info-scientometrics": {
+    "file": "./assets/photos/library-info-scientometrics.jpg",
+    "title": "LOC Main Reading Room Highsmith.jpg",
+    "artist": "Carol M. Highsmith",
+    "license": "Public domain"
+  },
+  "education-university-system": {
+    "file": "./assets/photos/education-university-system.jpg",
+    "title": "University Tiered Lecture Hall",
+    "artist": "Wikimedia Commons",
+    "license": "CC0"
+  },
+  "postmodern-french-theory": {
+    "file": "./assets/photos/postmodern-french-theory.jpg",
+    "title": "Centre Pompidou Postmodern Architecture, Paris",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "marxist-critical-philosophy": {
+    "file": "./assets/photos/marxist-critical-philosophy.jpg",
+    "title": "Karl Marx & Friedrich Engels Monument, Berlin",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-SA 2.0"
+  },
+  "eco-philosophy-anthropocene": {
+    "file": "./assets/photos/eco-philosophy-anthropocene.jpg",
+    "title": "Mist falls into Kumealon Inlet.webp",
+    "artist": "Extemporalist",
+    "license": "CC0"
+  },
+  "political-economy-inequality": {
+    "file": "./assets/photos/political-economy-inequality.jpg",
+    "title": "Occupy Wall Street Inequality Protest (2011)",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "strategic-peace-studies": {
+    "file": "./assets/photos/strategic-peace-studies.jpg",
+    "title": "Non-Violence (The Knotted Gun) at United Nations HQ",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "feminism-gender-theory": {
+    "file": "./assets/photos/feminism-gender-theory.jpg",
+    "title": "Women's Rights March & Gender Equality Signs",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-SA 2.0"
+  },
+  "welfare-state-social-policy": {
+    "file": "./assets/photos/welfare-state-social-policy.jpg",
+    "title": "Elderly Care & Social Welfare Support",
+    "artist": "Openverse / Flickr",
+    "license": "Public Domain Mark"
+  },
+  "postcolonial-global-south": {
+    "file": "./assets/photos/postcolonial-global-south.jpg",
+    "title": "Bandung Conference & Global South Non-Aligned Exhibition",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY 2.0"
+  },
+  "psychoanalysis-depth-psych": {
+    "file": "./assets/photos/psychoanalysis-depth-psych.jpg",
+    "title": "Study with the couch, Freud Museum London, 18M0138.jpg",
+    "artist": "Freud Museum London / Wikimedia Commons",
+    "license": "CC BY-SA 4.0"
+  },
+  "mythology-folklore-oral": {
+    "file": "./assets/photos/mythology-folklore-oral.jpg",
+    "title": "Ancient Greece Marble Votive Relief (27880351013).jpg",
+    "artist": "Gary Todd from Xinzheng, China",
+    "license": "CC0"
+  },
+  "photography-documentary": {
+    "file": "./assets/photos/photography-documentary.jpg",
+    "title": "Leica M3 mg 3851.jpg",
+    "artist": "Rama",
+    "license": "CC BY-SA 2.0 fr"
+  },
+  "game-studies-interactive-art": {
+    "file": "./assets/photos/game-studies-interactive-art.jpg",
+    "title": "Neon Video Game Arcade Hall, Akihabara",
+    "artist": "Openverse / Flickr",
+    "license": "CC BY-NC-ND 2.0"
+  }
+}

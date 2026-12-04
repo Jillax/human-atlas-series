@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>全球人文社会科学地图</title></head>
+<body><a href="./academic-atlas.html">打开全球人文社会科学地图</a><script>
+const params = new URLSearchParams(location.search);
+const legacy = ["slide","export","part","legacy","dur","animscale"].some(key=>params.has(key));
+location.replace((legacy ? "./legacy_96.html" : "./academic-atlas.html") + location.search + location.hash);
+</script></body></html>

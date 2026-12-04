@@ -1,0 +1,4354 @@
+{
+  "congress": 119,
+  "snapshot": "2026-12-02",
+  "window": {
+    "allRolls": 687,
+    "contested": 489,
+    "close": 256,
+    "from": "2025-01-03",
+    "through": "2026-11-19"
+  },
+  "committeeTotal": 20,
+  "metrics": [
+    {
+      "id": "size",
+      "name": "成员规模",
+      "short": "规模",
+      "unit": "人",
+      "definition": "归档名册中能对上现任有正式表决权的众议员人数，以 Bioguide ID 去重。",
+      "sampleCount": 24,
+      "median": 50.0
+    },
+    {
+      "id": "states",
+      "name": "州域分布",
+      "short": "州域",
+      "unit": "有效州",
+      "definition": "用 1 ÷ Σ（各州成员占比²）计算有效州数。州数相同时，成员分布越均匀，有效州数越高。",
+      "sampleCount": 24,
+      "median": 50.0
+    },
+    {
+      "id": "balance",
+      "name": "两党均衡",
+      "short": "均衡",
+      "unit": "%",
+      "definition": "民主党、共和党中人数较少的一方占两党成员的比例 × 2，换算为百分数。其他党籍单列。",
+      "sampleCount": 24,
+      "median": 29.2
+    },
+    {
+      "id": "committees",
+      "name": "委员会领导席",
+      "short": "委员会",
+      "unit": "席",
+      "definition": "成员持有的众议院常设委员会主席与少数党首席席位数。同一成员持有不同席位时分别计数。",
+      "sampleCount": 24,
+      "median": 52.1
+    },
+    {
+      "id": "turnout",
+      "name": "争议表决参投率",
+      "short": "参投",
+      "unit": "%",
+      "definition": "争议表决中，成员投下明确赞成或反对票的次数 ÷ 其在任可投票次数。",
+      "sampleCount": 24,
+      "median": 50.0
+    },
+    {
+      "id": "agreement",
+      "name": "团内同向率",
+      "short": "同向",
+      "unit": "%",
+      "definition": "逐次统计本团任取两名实际投票成员投同一方向的比例，再对合格表决等权平均。",
+      "sampleCount": 24,
+      "median": 50.0
+    },
+    {
+      "id": "dissent",
+      "name": "偏离本党多数率",
+      "short": "异议",
+      "unit": "%",
+      "definition": "本团两党成员投出与本党其余投票者多数相反的票数 ÷ 可判定本党多数的投票次数。",
+      "sampleCount": 24,
+      "median": 50.0
+    },
+    {
+      "id": "margin",
+      "name": "临界净票覆盖率",
+      "short": "临界",
+      "unit": "%",
+      "definition": "一半门槛、票差 1–10 票的表决中，若扣除本团全部赞反票会令原票数多数消失，则计入覆盖。",
+      "sampleCount": 24,
+      "median": 37.5
+    }
+  ],
+  "caucuses": [
+    {
+      "id": "equality",
+      "name": "国会平等党团",
+      "english": "Congressional Equality Caucus",
+      "quality": "official",
+      "source": "https://equality.house.gov/cec-announces-membership-119",
+      "sourceCount": 191,
+      "matched": 188,
+      "voteLinked": 186,
+      "party": {
+        "D": 184,
+        "R": 2,
+        "I": 0
+      },
+      "bloc": "D",
+      "metrics": {
+        "size": {
+          "raw": 186.0,
+          "evidence": {},
+          "score": 97.9,
+          "rank": 1
+        },
+        "states": {
+          "raw": 14.06341463,
+          "evidence": {
+            "states": 37,
+            "top": [
+              [
+                "CA",
+                38
+              ],
+              [
+                "NY",
+                15
+              ],
+              [
+                "IL",
+                13
+              ],
+              [
+                "TX",
+                10
+              ],
+              [
+                "WA",
+                8
+              ],
+              [
+                "FL",
+                7
+              ]
+            ]
+          },
+          "score": 47.9,
+          "rank": 13
+        },
+        "balance": {
+          "raw": 2.15053763,
+          "evidence": {},
+          "score": 60.4,
+          "rank": 10
+        },
+        "committees": {
+          "raw": 19.0,
+          "evidence": {
+            "committees": 20,
+            "seats": [
+              {
+                "committee": "Agriculture",
+                "name": "Angie Craig",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Appropriations",
+                "name": "Rosa L. DeLauro",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Armed Services",
+                "name": "Adam Smith",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Financial Services",
+                "name": "Maxine Waters",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Budget",
+                "name": "Brendan F. Boyle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Education and Workforce",
+                "name": "Robert C. \"Bobby\" Scott",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Foreign Affairs",
+                "name": "Gregory W. Meeks",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Oversight and Government Reform",
+                "name": "Robert Garcia",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "House Administration",
+                "name": "Joseph D. Morelle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Homeland Security",
+                "name": "Bennie G. Thompson",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Frank Pallone, Jr.",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Natural Resources",
+                "name": "Jared Huffman",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Judiciary",
+                "name": "Jamie Raskin",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Transportation and Infrastructure",
+                "name": "Rick Larsen",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Rules",
+                "name": "James P. McGovern",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Small Business",
+                "name": "Nydia M. Velázquez",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Ethics",
+                "name": "Mark DeSaulnier",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Science, Space, and Technology",
+                "name": "Zoe Lofgren",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Veterans' Affairs",
+                "name": "Mark Takano",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 93.8,
+          "rank": 2
+        },
+        "turnout": {
+          "raw": 97.63780395,
+          "evidence": {
+            "num": 88619,
+            "den": 90763
+          },
+          "score": 68.8,
+          "rank": 8
+        },
+        "agreement": {
+          "raw": 92.589433,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 52.1,
+          "rank": 12
+        },
+        "dissent": {
+          "raw": 3.79150666,
+          "evidence": {
+            "num": 3357,
+            "den": 88540
+          },
+          "score": 52.1,
+          "rank": 12
+        },
+        "margin": {
+          "raw": 5.46875,
+          "evidence": {
+            "num": 14,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 182,
+                "loserVotes": 2,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 183,
+                "loserVotes": 2,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 183,
+                "loserVotes": 2,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 37.5,
+          "rank": 11
+        }
+      }
+    },
+    {
+      "id": "rsc",
+      "name": "共和党研究委员会",
+      "english": "Republican Study Committee",
+      "quality": "secondary",
+      "source": "https://congressionaldata.org/presenting-caucus-membership-as-data/",
+      "sourceCount": 176,
+      "matched": 173,
+      "voteLinked": 171,
+      "party": {
+        "D": 0,
+        "R": 170,
+        "I": 1
+      },
+      "bloc": "R",
+      "metrics": {
+        "size": {
+          "raw": 171.0,
+          "evidence": {},
+          "score": 93.8,
+          "rank": 2
+        },
+        "states": {
+          "raw": 20.29215822,
+          "evidence": {
+            "states": 39,
+            "top": [
+              [
+                "TX",
+                23
+              ],
+              [
+                "FL",
+                17
+              ],
+              [
+                "NC",
+                10
+              ],
+              [
+                "OH",
+                8
+              ],
+              [
+                "GA",
+                7
+              ],
+              [
+                "MI",
+                6
+              ]
+            ]
+          },
+          "score": 81.3,
+          "rank": 5
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 17.0,
+          "evidence": {
+            "committees": 20,
+            "seats": [
+              {
+                "committee": "Appropriations",
+                "name": "Tom Cole",
+                "title": "Chair"
+              },
+              {
+                "committee": "Armed Services",
+                "name": "Mike Rogers",
+                "title": "Chair"
+              },
+              {
+                "committee": "Financial Services",
+                "name": "J. French Hill",
+                "title": "Chair"
+              },
+              {
+                "committee": "the Budget",
+                "name": "Jodey C. Arrington",
+                "title": "Chair"
+              },
+              {
+                "committee": "Education and Workforce",
+                "name": "Tim Walberg",
+                "title": "Chair"
+              },
+              {
+                "committee": "Foreign Affairs",
+                "name": "Brian J. Mast",
+                "title": "Chair"
+              },
+              {
+                "committee": "Oversight and Government Reform",
+                "name": "James Comer",
+                "title": "Chair"
+              },
+              {
+                "committee": "House Administration",
+                "name": "Bryan Steil",
+                "title": "Chair"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Brett Guthrie",
+                "title": "Chair"
+              },
+              {
+                "committee": "Natural Resources",
+                "name": "Bruce Westerman",
+                "title": "Chair"
+              },
+              {
+                "committee": "the Judiciary",
+                "name": "Jim Jordan",
+                "title": "Chair"
+              },
+              {
+                "committee": "Rules",
+                "name": "Virginia Foxx",
+                "title": "Chair"
+              },
+              {
+                "committee": "Small Business",
+                "name": "Roger Williams",
+                "title": "Chair"
+              },
+              {
+                "committee": "Ethics",
+                "name": "Michael Guest",
+                "title": "Chair"
+              },
+              {
+                "committee": "Science, Space, and Technology",
+                "name": "Brian Babin",
+                "title": "Chair"
+              },
+              {
+                "committee": "Veterans' Affairs",
+                "name": "Mike Bost",
+                "title": "Chair"
+              },
+              {
+                "committee": "Ways and Means",
+                "name": "Jason Smith",
+                "title": "Chair"
+              }
+            ]
+          },
+          "score": 89.6,
+          "rank": 3
+        },
+        "turnout": {
+          "raw": 97.8308286,
+          "evidence": {
+            "num": 81632,
+            "den": 83442
+          },
+          "score": 77.1,
+          "rank": 6
+        },
+        "agreement": {
+          "raw": 96.42911712,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 85.4,
+          "rank": 4
+        },
+        "dissent": {
+          "raw": 2.40070696,
+          "evidence": {
+            "num": 1956,
+            "den": 81476
+          },
+          "score": 10.4,
+          "rank": 22
+        },
+        "margin": {
+          "raw": 94.53125,
+          "evidence": {
+            "num": 242,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 167,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026319"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 166,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026318"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1655",
+                "name": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors",
+                "gap": 7,
+                "winnerVotes": 165,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026317"
+              }
+            ]
+          },
+          "score": 89.6,
+          "rank": 1
+        }
+      }
+    },
+    {
+      "id": "taiwan",
+      "name": "国会台湾连线",
+      "english": "Congressional Taiwan Caucus",
+      "quality": "secondary",
+      "source": "https://fapa.org/119th-house-taiwan-caucus/",
+      "sourceCount": 131,
+      "matched": 126,
+      "voteLinked": 126,
+      "party": {
+        "D": 61,
+        "R": 65,
+        "I": 0
+      },
+      "bloc": "B",
+      "metrics": {
+        "size": {
+          "raw": 126.0,
+          "evidence": {},
+          "score": 89.6,
+          "rank": 3
+        },
+        "states": {
+          "raw": 15.00567108,
+          "evidence": {
+            "states": 34,
+            "top": [
+              [
+                "CA",
+                22
+              ],
+              [
+                "NY",
+                12
+              ],
+              [
+                "TX",
+                10
+              ],
+              [
+                "FL",
+                9
+              ],
+              [
+                "MA",
+                6
+              ],
+              [
+                "PA",
+                6
+              ]
+            ]
+          },
+          "score": 64.6,
+          "rank": 9
+        },
+        "balance": {
+          "raw": 96.82539683,
+          "evidence": {},
+          "score": 93.8,
+          "rank": 2
+        },
+        "committees": {
+          "raw": 21.0,
+          "evidence": {
+            "committees": 20,
+            "seats": [
+              {
+                "committee": "Agriculture",
+                "name": "Glenn Thompson",
+                "title": "Chair"
+              },
+              {
+                "committee": "Agriculture",
+                "name": "Angie Craig",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Appropriations",
+                "name": "Tom Cole",
+                "title": "Chair"
+              },
+              {
+                "committee": "Armed Services",
+                "name": "Mike Rogers",
+                "title": "Chair"
+              },
+              {
+                "committee": "Armed Services",
+                "name": "Adam Smith",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Budget",
+                "name": "Brendan F. Boyle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Education and Workforce",
+                "name": "Tim Walberg",
+                "title": "Chair"
+              },
+              {
+                "committee": "Foreign Affairs",
+                "name": "Brian J. Mast",
+                "title": "Chair"
+              },
+              {
+                "committee": "Foreign Affairs",
+                "name": "Gregory W. Meeks",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "House Administration",
+                "name": "Joseph D. Morelle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Homeland Security",
+                "name": "Andrew R. Garbarino",
+                "title": "Chair"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Frank Pallone, Jr.",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Natural Resources",
+                "name": "Bruce Westerman",
+                "title": "Chair"
+              },
+              {
+                "committee": "the Judiciary",
+                "name": "Jamie Raskin",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Transportation and Infrastructure",
+                "name": "Sam Graves",
+                "title": "Chair"
+              },
+              {
+                "committee": "Transportation and Infrastructure",
+                "name": "Rick Larsen",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Rules",
+                "name": "Virginia Foxx",
+                "title": "Chair"
+              },
+              {
+                "committee": "Rules",
+                "name": "James P. McGovern",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Ethics",
+                "name": "Michael Guest",
+                "title": "Chair"
+              },
+              {
+                "committee": "Science, Space, and Technology",
+                "name": "Zoe Lofgren",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Ways and Means",
+                "name": "Richard E. Neal",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 97.9,
+          "rank": 1
+        },
+        "turnout": {
+          "raw": 97.4684367,
+          "evidence": {
+            "num": 59985,
+            "den": 61543
+          },
+          "score": 52.1,
+          "rank": 12
+        },
+        "agreement": {
+          "raw": 50.84661246,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 10.4,
+          "rank": 22
+        },
+        "dissent": {
+          "raw": 3.45419975,
+          "evidence": {
+            "num": 2071,
+            "den": 59956
+          },
+          "score": 39.6,
+          "rank": 15
+        },
+        "margin": {
+          "raw": 38.671875,
+          "evidence": {
+            "num": 99,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-09-15",
+                "bill": "HRES1530",
+                "name": "Providing for consideration of the bills H.R. 9576 and H.R. 10326, providing for consideration of the joint resolutions H.J. Res. 210 and H.J. Res. 213, and providing for consideration of the Senate amendments to H.R. 5334",
+                "gap": 3,
+                "winnerVotes": 64,
+                "loserVotes": 60,
+                "url": "https://clerk.house.gov/Votes/2026300"
+              },
+              {
+                "date": "2026-09-01",
+                "bill": "HRES1499",
+                "name": "Providing for consideration of the bills (H.R. 1501, H.R. 9436, and H.R. 4795); providing for consideration of the resolution (H. Res. 1490); and relating to consideration of motions to suspend the rules",
+                "gap": 2,
+                "winnerVotes": 62,
+                "loserVotes": 57,
+                "url": "https://clerk.house.gov/Votes/2026288"
+              },
+              {
+                "date": "2026-09-01",
+                "bill": "HRES1499",
+                "name": "Providing for consideration of the bills (H.R. 1501, H.R. 9436, and H.R. 4795); providing for consideration of the resolution (H. Res. 1490); and relating to consideration of motions to suspend the rules",
+                "gap": 7,
+                "winnerVotes": 63,
+                "loserVotes": 56,
+                "url": "https://clerk.house.gov/Votes/2026287"
+              }
+            ]
+          },
+          "score": 64.6,
+          "rank": 9
+        }
+      }
+    },
+    {
+      "id": "labor",
+      "name": "国会劳工党团",
+      "english": "Congressional Labor Caucus",
+      "quality": "secondary",
+      "source": "https://en.wikipedia.org/wiki/Labor_Caucus_(United_States)",
+      "sourceCount": 126,
+      "matched": 124,
+      "voteLinked": 124,
+      "party": {
+        "D": 124,
+        "R": 0,
+        "I": 0
+      },
+      "bloc": "D",
+      "metrics": {
+        "size": {
+          "raw": 124.0,
+          "evidence": {},
+          "score": 85.4,
+          "rank": 4
+        },
+        "states": {
+          "raw": 14.92815534,
+          "evidence": {
+            "states": 32,
+            "top": [
+              [
+                "CA",
+                20
+              ],
+              [
+                "NY",
+                15
+              ],
+              [
+                "IL",
+                9
+              ],
+              [
+                "TX",
+                7
+              ],
+              [
+                "MD",
+                6
+              ],
+              [
+                "MI",
+                6
+              ]
+            ]
+          },
+          "score": 60.4,
+          "rank": 10
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 10.0,
+          "evidence": {
+            "committees": 20,
+            "seats": [
+              {
+                "committee": "Agriculture",
+                "name": "Angie Craig",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Appropriations",
+                "name": "Rosa L. DeLauro",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Budget",
+                "name": "Brendan F. Boyle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Education and Workforce",
+                "name": "Robert C. \"Bobby\" Scott",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "House Administration",
+                "name": "Joseph D. Morelle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Judiciary",
+                "name": "Jamie Raskin",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Rules",
+                "name": "James P. McGovern",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Small Business",
+                "name": "Nydia M. Velázquez",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Ethics",
+                "name": "Mark DeSaulnier",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Veterans' Affairs",
+                "name": "Mark Takano",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 60.4,
+          "rank": 10
+        },
+        "turnout": {
+          "raw": 97.7677095,
+          "evidence": {
+            "num": 59126,
+            "den": 60476
+          },
+          "score": 72.9,
+          "rank": 7
+        },
+        "agreement": {
+          "raw": 94.08017894,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 60.4,
+          "rank": 10
+        },
+        "dissent": {
+          "raw": 4.09500271,
+          "evidence": {
+            "num": 2419,
+            "den": 59072
+          },
+          "score": 64.6,
+          "rank": 9
+        },
+        "margin": {
+          "raw": 5.46875,
+          "evidence": {
+            "num": 14,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 123,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 124,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 124,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 37.5,
+          "rank": 11
+        }
+      }
+    },
+    {
+      "id": "baltic",
+      "name": "众议院波罗的海党团",
+      "english": "House Baltic Caucus",
+      "quality": "secondary",
+      "source": "https://en.wikipedia.org/wiki/House_Baltic_Caucus",
+      "sourceCount": 137,
+      "matched": 115,
+      "voteLinked": 114,
+      "party": {
+        "D": 59,
+        "R": 54,
+        "I": 1
+      },
+      "bloc": "B",
+      "metrics": {
+        "size": {
+          "raw": 114.0,
+          "evidence": {},
+          "score": 81.3,
+          "rank": 5
+        },
+        "states": {
+          "raw": 21.0974026,
+          "evidence": {
+            "states": 40,
+            "top": [
+              [
+                "CA",
+                14
+              ],
+              [
+                "TX",
+                9
+              ],
+              [
+                "MI",
+                8
+              ],
+              [
+                "NY",
+                8
+              ],
+              [
+                "FL",
+                5
+              ],
+              [
+                "NC",
+                5
+              ]
+            ]
+          },
+          "score": 89.6,
+          "rank": 3
+        },
+        "balance": {
+          "raw": 95.57522124,
+          "evidence": {},
+          "score": 89.6,
+          "rank": 3
+        },
+        "committees": {
+          "raw": 12.0,
+          "evidence": {
+            "committees": 20,
+            "seats": [
+              {
+                "committee": "Agriculture",
+                "name": "Glenn Thompson",
+                "title": "Chair"
+              },
+              {
+                "committee": "Appropriations",
+                "name": "Tom Cole",
+                "title": "Chair"
+              },
+              {
+                "committee": "the Budget",
+                "name": "Brendan F. Boyle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Education and Workforce",
+                "name": "Tim Walberg",
+                "title": "Chair"
+              },
+              {
+                "committee": "Foreign Affairs",
+                "name": "Brian J. Mast",
+                "title": "Chair"
+              },
+              {
+                "committee": "Foreign Affairs",
+                "name": "Gregory W. Meeks",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Frank Pallone, Jr.",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Judiciary",
+                "name": "Jamie Raskin",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Transportation and Infrastructure",
+                "name": "Rick Larsen",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Rules",
+                "name": "James P. McGovern",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Small Business",
+                "name": "Roger Williams",
+                "title": "Chair"
+              },
+              {
+                "committee": "Small Business",
+                "name": "Nydia M. Velázquez",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 79.2,
+          "rank": 4
+        },
+        "turnout": {
+          "raw": 97.38815341,
+          "evidence": {
+            "num": 54290,
+            "den": 55746
+          },
+          "score": 43.8,
+          "rank": 14
+        },
+        "agreement": {
+          "raw": 51.01207135,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 14.6,
+          "rank": 21
+        },
+        "dissent": {
+          "raw": 3.9499464,
+          "evidence": {
+            "num": 2137,
+            "den": 54102
+          },
+          "score": 60.4,
+          "rank": 10
+        },
+        "margin": {
+          "raw": 5.078125,
+          "evidence": {
+            "num": 13,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 61,
+                "loserVotes": 50,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 60,
+                "loserVotes": 53,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 61,
+                "loserVotes": 52,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 10.4,
+          "rank": 21
+        }
+      }
+    },
+    {
+      "id": "ndc",
+      "name": "新民主党联盟",
+      "english": "New Democrat Coalition",
+      "quality": "official",
+      "source": "https://newdemocratcoalition.house.gov/members",
+      "sourceCount": 114,
+      "matched": 114,
+      "voteLinked": 112,
+      "party": {
+        "D": 112,
+        "R": 0,
+        "I": 0
+      },
+      "bloc": "D",
+      "metrics": {
+        "size": {
+          "raw": 112.0,
+          "evidence": {},
+          "score": 77.1,
+          "rank": 6
+        },
+        "states": {
+          "raw": 14.68852459,
+          "evidence": {
+            "states": 31,
+            "top": [
+              [
+                "CA",
+                21
+              ],
+              [
+                "NY",
+                10
+              ],
+              [
+                "IL",
+                7
+              ],
+              [
+                "TX",
+                7
+              ],
+              [
+                "WA",
+                6
+              ],
+              [
+                "VA",
+                5
+              ]
+            ]
+          },
+          "score": 52.1,
+          "rank": 12
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 6.0,
+          "evidence": {
+            "committees": 20,
+            "seats": [
+              {
+                "committee": "Agriculture",
+                "name": "Angie Craig",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Armed Services",
+                "name": "Adam Smith",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Budget",
+                "name": "Brendan F. Boyle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Foreign Affairs",
+                "name": "Gregory W. Meeks",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "House Administration",
+                "name": "Joseph D. Morelle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Transportation and Infrastructure",
+                "name": "Rick Larsen",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 52.1,
+          "rank": 11
+        },
+        "turnout": {
+          "raw": 97.97648696,
+          "evidence": {
+            "num": 53503,
+            "den": 54608
+          },
+          "score": 93.8,
+          "rank": 2
+        },
+        "agreement": {
+          "raw": 92.19937758,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 47.9,
+          "rank": 13
+        },
+        "dissent": {
+          "raw": 5.80759873,
+          "evidence": {
+            "num": 3103,
+            "den": 53430
+          },
+          "score": 89.6,
+          "rank": 3
+        },
+        "margin": {
+          "raw": 5.46875,
+          "evidence": {
+            "num": 14,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 112,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 112,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 112,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 37.5,
+          "rank": 11
+        }
+      }
+    },
+    {
+      "id": "cpc",
+      "name": "国会进步党团",
+      "english": "Congressional Progressive Caucus",
+      "quality": "secondary",
+      "source": "https://congressionaldata.org/presenting-caucus-membership-as-data/",
+      "sourceCount": 95,
+      "matched": 94,
+      "voteLinked": 94,
+      "party": {
+        "D": 94,
+        "R": 0,
+        "I": 0
+      },
+      "bloc": "D",
+      "metrics": {
+        "size": {
+          "raw": 94.0,
+          "evidence": {},
+          "score": 72.9,
+          "rank": 7
+        },
+        "states": {
+          "raw": 11.10050251,
+          "evidence": {
+            "states": 30,
+            "top": [
+              [
+                "CA",
+                23
+              ],
+              [
+                "NY",
+                8
+              ],
+              [
+                "PA",
+                6
+              ],
+              [
+                "IL",
+                5
+              ],
+              [
+                "NJ",
+                5
+              ],
+              [
+                "TX",
+                5
+              ]
+            ]
+          },
+          "score": 35.4,
+          "rank": 16
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 12.0,
+          "evidence": {
+            "committees": 19,
+            "seats": [
+              {
+                "committee": "Appropriations",
+                "name": "Rosa L. DeLauro",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Armed Services",
+                "name": "Adam Smith",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Financial Services",
+                "name": "Maxine Waters",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Budget",
+                "name": "Brendan F. Boyle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Oversight and Government Reform",
+                "name": "Robert Garcia",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Frank Pallone, Jr.",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Natural Resources",
+                "name": "Jared Huffman",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Judiciary",
+                "name": "Jamie Raskin",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Rules",
+                "name": "James P. McGovern",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Small Business",
+                "name": "Nydia M. Velázquez",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Ethics",
+                "name": "Mark DeSaulnier",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Veterans' Affairs",
+                "name": "Mark Takano",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 79.2,
+          "rank": 4
+        },
+        "turnout": {
+          "raw": 97.4872732,
+          "evidence": {
+            "num": 44811,
+            "den": 45966
+          },
+          "score": 64.6,
+          "rank": 9
+        },
+        "agreement": {
+          "raw": 97.17083947,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 93.8,
+          "rank": 2
+        },
+        "dissent": {
+          "raw": 2.29956911,
+          "evidence": {
+            "num": 1030,
+            "den": 44791
+          },
+          "score": 6.3,
+          "rank": 23
+        },
+        "margin": {
+          "raw": 5.46875,
+          "evidence": {
+            "num": 14,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 92,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 93,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 93,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 37.5,
+          "rank": 11
+        }
+      }
+    },
+    {
+      "id": "steel",
+      "name": "国会钢铁党团",
+      "english": "Congressional Steel Caucus",
+      "quality": "secondary",
+      "source": "https://dc-insiders.com/congress/caucuses/congressional-steel-caucus",
+      "sourceCount": 91,
+      "matched": 91,
+      "voteLinked": 91,
+      "party": {
+        "D": 41,
+        "R": 50,
+        "I": 0
+      },
+      "bloc": "B",
+      "metrics": {
+        "size": {
+          "raw": 91.0,
+          "evidence": {},
+          "score": 68.8,
+          "rank": 8
+        },
+        "states": {
+          "raw": 22.20107239,
+          "evidence": {
+            "states": 34,
+            "top": [
+              [
+                "OH",
+                10
+              ],
+              [
+                "PA",
+                7
+              ],
+              [
+                "IL",
+                6
+              ],
+              [
+                "SC",
+                5
+              ],
+              [
+                "CA",
+                4
+              ],
+              [
+                "IN",
+                4
+              ]
+            ]
+          },
+          "score": 97.9,
+          "rank": 1
+        },
+        "balance": {
+          "raw": 90.10989011,
+          "evidence": {},
+          "score": 81.3,
+          "rank": 5
+        },
+        "committees": {
+          "raw": 12.0,
+          "evidence": {
+            "committees": 20,
+            "seats": [
+              {
+                "committee": "Agriculture",
+                "name": "Glenn Thompson",
+                "title": "Chair"
+              },
+              {
+                "committee": "Appropriations",
+                "name": "Rosa L. DeLauro",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Education and Workforce",
+                "name": "Tim Walberg",
+                "title": "Chair"
+              },
+              {
+                "committee": "Education and Workforce",
+                "name": "Robert C. \"Bobby\" Scott",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Oversight and Government Reform",
+                "name": "James Comer",
+                "title": "Chair"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Frank Pallone, Jr.",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Natural Resources",
+                "name": "Bruce Westerman",
+                "title": "Chair"
+              },
+              {
+                "committee": "the Judiciary",
+                "name": "Jim Jordan",
+                "title": "Chair"
+              },
+              {
+                "committee": "Transportation and Infrastructure",
+                "name": "Sam Graves",
+                "title": "Chair"
+              },
+              {
+                "committee": "Rules",
+                "name": "James P. McGovern",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Ethics",
+                "name": "Michael Guest",
+                "title": "Chair"
+              },
+              {
+                "committee": "Ways and Means",
+                "name": "Jason Smith",
+                "title": "Chair"
+              }
+            ]
+          },
+          "score": 79.2,
+          "rank": 4
+        },
+        "turnout": {
+          "raw": 97.35949122,
+          "evidence": {
+            "num": 43324,
+            "den": 44499
+          },
+          "score": 39.6,
+          "rank": 15
+        },
+        "agreement": {
+          "raw": 50.72510914,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 6.3,
+          "rank": 23
+        },
+        "dissent": {
+          "raw": 2.99944583,
+          "evidence": {
+            "num": 1299,
+            "den": 43308
+          },
+          "score": 18.8,
+          "rank": 20
+        },
+        "margin": {
+          "raw": 86.328125,
+          "evidence": {
+            "num": 221,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 49,
+                "loserVotes": 40,
+                "url": "https://clerk.house.gov/Votes/2026319"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 48,
+                "loserVotes": 40,
+                "url": "https://clerk.house.gov/Votes/2026318"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1655",
+                "name": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors",
+                "gap": 7,
+                "winnerVotes": 49,
+                "loserVotes": 40,
+                "url": "https://clerk.house.gov/Votes/2026317"
+              }
+            ]
+          },
+          "score": 68.8,
+          "rank": 8
+        }
+      }
+    },
+    {
+      "id": "mainstreet",
+      "name": "共和党主街党团",
+      "english": "Republican Main Street Caucus",
+      "quality": "secondary",
+      "source": "https://congressionaldata.org/presenting-caucus-membership-as-data/",
+      "sourceCount": 84,
+      "matched": 84,
+      "voteLinked": 84,
+      "party": {
+        "D": 0,
+        "R": 84,
+        "I": 0
+      },
+      "bloc": "R",
+      "metrics": {
+        "size": {
+          "raw": 84.0,
+          "evidence": {},
+          "score": 64.6,
+          "rank": 9
+        },
+        "states": {
+          "raw": 21.64417178,
+          "evidence": {
+            "states": 33,
+            "top": [
+              [
+                "TX",
+                7
+              ],
+              [
+                "CA",
+                6
+              ],
+              [
+                "FL",
+                6
+              ],
+              [
+                "NY",
+                6
+              ],
+              [
+                "MI",
+                5
+              ],
+              [
+                "PA",
+                5
+              ]
+            ]
+          },
+          "score": 93.8,
+          "rank": 2
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 6.0,
+          "evidence": {
+            "committees": 20,
+            "seats": [
+              {
+                "committee": "Financial Services",
+                "name": "J. French Hill",
+                "title": "Chair"
+              },
+              {
+                "committee": "House Administration",
+                "name": "Bryan Steil",
+                "title": "Chair"
+              },
+              {
+                "committee": "Homeland Security",
+                "name": "Andrew R. Garbarino",
+                "title": "Chair"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Brett Guthrie",
+                "title": "Chair"
+              },
+              {
+                "committee": "Ethics",
+                "name": "Michael Guest",
+                "title": "Chair"
+              },
+              {
+                "committee": "Veterans' Affairs",
+                "name": "Mike Bost",
+                "title": "Chair"
+              }
+            ]
+          },
+          "score": 52.1,
+          "rank": 11
+        },
+        "turnout": {
+          "raw": 97.44132827,
+          "evidence": {
+            "num": 40025,
+            "den": 41076
+          },
+          "score": 47.9,
+          "rank": 13
+        },
+        "agreement": {
+          "raw": 95.58418925,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 81.3,
+          "rank": 5
+        },
+        "dissent": {
+          "raw": 3.40537164,
+          "evidence": {
+            "num": 1363,
+            "den": 40025
+          },
+          "score": 31.3,
+          "rank": 17
+        },
+        "margin": {
+          "raw": 94.53125,
+          "evidence": {
+            "num": 242,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 82,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026319"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 80,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026318"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1655",
+                "name": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors",
+                "gap": 7,
+                "winnerVotes": 81,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026317"
+              }
+            ]
+          },
+          "score": 89.6,
+          "rank": 1
+        }
+      }
+    },
+    {
+      "id": "conservation",
+      "name": "国会国际保育党团",
+      "english": "International Conservation Caucus",
+      "quality": "secondary",
+      "source": "https://internationalconservation.org/publications/caucus-lists/us_icc_0125.pdf",
+      "sourceCount": 111,
+      "matched": 108,
+      "voteLinked": 80,
+      "party": {
+        "D": 28,
+        "R": 52,
+        "I": 0
+      },
+      "bloc": "B",
+      "metrics": {
+        "size": {
+          "raw": 80.0,
+          "evidence": {},
+          "score": 60.4,
+          "rank": 10
+        },
+        "states": {
+          "raw": 18.49710983,
+          "evidence": {
+            "states": 35,
+            "top": [
+              [
+                "CA",
+                12
+              ],
+              [
+                "FL",
+                6
+              ],
+              [
+                "TX",
+                6
+              ],
+              [
+                "NY",
+                4
+              ],
+              [
+                "PA",
+                4
+              ],
+              [
+                "SC",
+                4
+              ]
+            ]
+          },
+          "score": 77.1,
+          "rank": 6
+        },
+        "balance": {
+          "raw": 70.0,
+          "evidence": {},
+          "score": 68.8,
+          "rank": 8
+        },
+        "committees": {
+          "raw": 12.0,
+          "evidence": {
+            "committees": 20,
+            "seats": [
+              {
+                "committee": "Agriculture",
+                "name": "Glenn Thompson",
+                "title": "Chair"
+              },
+              {
+                "committee": "Armed Services",
+                "name": "Mike Rogers",
+                "title": "Chair"
+              },
+              {
+                "committee": "Armed Services",
+                "name": "Adam Smith",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Financial Services",
+                "name": "J. French Hill",
+                "title": "Chair"
+              },
+              {
+                "committee": "Foreign Affairs",
+                "name": "Gregory W. Meeks",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "House Administration",
+                "name": "Bryan Steil",
+                "title": "Chair"
+              },
+              {
+                "committee": "Homeland Security",
+                "name": "Andrew R. Garbarino",
+                "title": "Chair"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Frank Pallone, Jr.",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Natural Resources",
+                "name": "Bruce Westerman",
+                "title": "Chair"
+              },
+              {
+                "committee": "Natural Resources",
+                "name": "Jared Huffman",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Veterans' Affairs",
+                "name": "Mark Takano",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Ways and Means",
+                "name": "Jason Smith",
+                "title": "Chair"
+              }
+            ]
+          },
+          "score": 79.2,
+          "rank": 4
+        },
+        "turnout": {
+          "raw": 97.09867076,
+          "evidence": {
+            "num": 37985,
+            "den": 39120
+          },
+          "score": 22.9,
+          "rank": 19
+        },
+        "agreement": {
+          "raw": 55.66469145,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 31.3,
+          "rank": 17
+        },
+        "dissent": {
+          "raw": 3.86378003,
+          "evidence": {
+            "num": 1467,
+            "den": 37968
+          },
+          "score": 56.3,
+          "rank": 11
+        },
+        "margin": {
+          "raw": 94.53125,
+          "evidence": {
+            "num": 242,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 52,
+                "loserVotes": 28,
+                "url": "https://clerk.house.gov/Votes/2026319"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 51,
+                "loserVotes": 28,
+                "url": "https://clerk.house.gov/Votes/2026318"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1655",
+                "name": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors",
+                "gap": 7,
+                "winnerVotes": 51,
+                "loserVotes": 28,
+                "url": "https://clerk.house.gov/Votes/2026317"
+              }
+            ]
+          },
+          "score": 89.6,
+          "rank": 1
+        }
+      }
+    },
+    {
+      "id": "capac",
+      "name": "国会亚太裔党团",
+      "english": "Congressional Asian Pacific American Caucus",
+      "quality": "secondary",
+      "source": "https://en.wikipedia.org/wiki/Congressional_Asian_Pacific_American_Caucus",
+      "sourceCount": 111,
+      "matched": 89,
+      "voteLinked": 79,
+      "party": {
+        "D": 79,
+        "R": 0,
+        "I": 0
+      },
+      "bloc": "D",
+      "metrics": {
+        "size": {
+          "raw": 79.0,
+          "evidence": {},
+          "score": 56.3,
+          "rank": 11
+        },
+        "states": {
+          "raw": 5.37553833,
+          "evidence": {
+            "states": 20,
+            "top": [
+              [
+                "CA",
+                31
+              ],
+              [
+                "NY",
+                10
+              ],
+              [
+                "WA",
+                5
+              ],
+              [
+                "MA",
+                3
+              ],
+              [
+                "MI",
+                3
+              ],
+              [
+                "NJ",
+                3
+              ]
+            ]
+          },
+          "score": 18.8,
+          "rank": 20
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 11.0,
+          "evidence": {
+            "committees": 19,
+            "seats": [
+              {
+                "committee": "Armed Services",
+                "name": "Adam Smith",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Financial Services",
+                "name": "Maxine Waters",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Budget",
+                "name": "Brendan F. Boyle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Education and Workforce",
+                "name": "Robert C. \"Bobby\" Scott",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Foreign Affairs",
+                "name": "Gregory W. Meeks",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Oversight and Government Reform",
+                "name": "Robert Garcia",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Judiciary",
+                "name": "Jamie Raskin",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Small Business",
+                "name": "Nydia M. Velázquez",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Ethics",
+                "name": "Mark DeSaulnier",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Science, Space, and Technology",
+                "name": "Zoe Lofgren",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Veterans' Affairs",
+                "name": "Mark Takano",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 66.7,
+          "rank": 8
+        },
+        "turnout": {
+          "raw": 97.83733202,
+          "evidence": {
+            "num": 37639,
+            "den": 38471
+          },
+          "score": 81.3,
+          "rank": 5
+        },
+        "agreement": {
+          "raw": 95.11332869,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 72.9,
+          "rank": 7
+        },
+        "dissent": {
+          "raw": 3.42187126,
+          "evidence": {
+            "num": 1287,
+            "den": 37611
+          },
+          "score": 35.4,
+          "rank": 16
+        },
+        "margin": {
+          "raw": 5.46875,
+          "evidence": {
+            "num": 14,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 79,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 79,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 79,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 37.5,
+          "rank": 11
+        }
+      }
+    },
+    {
+      "id": "cbc",
+      "name": "国会非裔党团",
+      "english": "Congressional Black Caucus",
+      "quality": "official",
+      "source": "https://cbc.house.gov/membership/",
+      "sourceCount": 60,
+      "matched": 60,
+      "voteLinked": 54,
+      "party": {
+        "D": 54,
+        "R": 0,
+        "I": 0
+      },
+      "bloc": "D",
+      "metrics": {
+        "size": {
+          "raw": 54.0,
+          "evidence": {},
+          "score": 52.1,
+          "rank": 12
+        },
+        "states": {
+          "raw": 20.82857143,
+          "evidence": {
+            "states": 27,
+            "top": [
+              [
+                "GA",
+                4
+              ],
+              [
+                "IL",
+                4
+              ],
+              [
+                "NY",
+                4
+              ],
+              [
+                "TX",
+                4
+              ],
+              [
+                "CA",
+                3
+              ],
+              [
+                "NC",
+                3
+              ]
+            ]
+          },
+          "score": 85.4,
+          "rank": 4
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 4.0,
+          "evidence": {
+            "committees": 20,
+            "seats": [
+              {
+                "committee": "Financial Services",
+                "name": "Maxine Waters",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Education and Workforce",
+                "name": "Robert C. \"Bobby\" Scott",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Foreign Affairs",
+                "name": "Gregory W. Meeks",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Homeland Security",
+                "name": "Bennie G. Thompson",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 39.6,
+          "rank": 14
+        },
+        "turnout": {
+          "raw": 97.46849987,
+          "evidence": {
+            "num": 25450,
+            "den": 26111
+          },
+          "score": 56.3,
+          "rank": 11
+        },
+        "agreement": {
+          "raw": 95.51767582,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 77.1,
+          "rank": 6
+        },
+        "dissent": {
+          "raw": 3.03971687,
+          "evidence": {
+            "num": 773,
+            "den": 25430
+          },
+          "score": 22.9,
+          "rank": 19
+        },
+        "margin": {
+          "raw": 5.46875,
+          "evidence": {
+            "num": 14,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 52,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 53,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 53,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 37.5,
+          "rank": 11
+        }
+      }
+    },
+    {
+      "id": "climate",
+      "name": "气候解决方案党团",
+      "english": "Climate Solutions Caucus",
+      "quality": "secondary",
+      "source": "https://en.wikipedia.org/wiki/Climate_Solutions_Caucus",
+      "sourceCount": 64,
+      "matched": 52,
+      "voteLinked": 48,
+      "party": {
+        "D": 24,
+        "R": 23,
+        "I": 1
+      },
+      "bloc": "B",
+      "metrics": {
+        "size": {
+          "raw": 48.0,
+          "evidence": {},
+          "score": 47.9,
+          "rank": 13
+        },
+        "states": {
+          "raw": 9.14285714,
+          "evidence": {
+            "states": 20,
+            "top": [
+              [
+                "CA",
+                13
+              ],
+              [
+                "NY",
+                5
+              ],
+              [
+                "FL",
+                3
+              ],
+              [
+                "PA",
+                3
+              ],
+              [
+                "AZ",
+                2
+              ],
+              [
+                "CT",
+                2
+              ]
+            ]
+          },
+          "score": 27.1,
+          "rank": 18
+        },
+        "balance": {
+          "raw": 97.87234043,
+          "evidence": {},
+          "score": 97.9,
+          "rank": 1
+        },
+        "committees": {
+          "raw": 6.0,
+          "evidence": {
+            "committees": 18,
+            "seats": [
+              {
+                "committee": "the Budget",
+                "name": "Brendan F. Boyle",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Education and Workforce",
+                "name": "Robert C. \"Bobby\" Scott",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Foreign Affairs",
+                "name": "Brian J. Mast",
+                "title": "Chair"
+              },
+              {
+                "committee": "Homeland Security",
+                "name": "Andrew R. Garbarino",
+                "title": "Chair"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Brett Guthrie",
+                "title": "Chair"
+              },
+              {
+                "committee": "Small Business",
+                "name": "Nydia M. Velázquez",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 52.1,
+          "rank": 11
+        },
+        "turnout": {
+          "raw": 96.79420441,
+          "evidence": {
+            "num": 22313,
+            "den": 23052
+          },
+          "score": 14.6,
+          "rank": 21
+        },
+        "agreement": {
+          "raw": 51.35132544,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 18.8,
+          "rank": 20
+        },
+        "dissent": {
+          "raw": 4.79566494,
+          "evidence": {
+            "num": 1062,
+            "den": 22145
+          },
+          "score": 81.3,
+          "rank": 5
+        },
+        "margin": {
+          "raw": 3.125,
+          "evidence": {
+            "num": 8,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-09-01",
+                "bill": "HRES1499",
+                "name": "Providing for consideration of the bills (H.R. 1501, H.R. 9436, and H.R. 4795); providing for consideration of the resolution (H. Res. 1490); and relating to consideration of motions to suspend the rules",
+                "gap": 2,
+                "winnerVotes": 24,
+                "loserVotes": 20,
+                "url": "https://clerk.house.gov/Votes/2026288"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 26,
+                "loserVotes": 22,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-04-15",
+                "bill": "HRES965",
+                "name": "Providing for consideration of the bill (H.R. 1689) to require the Secretary of Homeland Security to designate Haiti for temporary protected status",
+                "gap": 10,
+                "winnerVotes": 31,
+                "loserVotes": 14,
+                "url": "https://clerk.house.gov/Votes/2026113"
+              }
+            ]
+          },
+          "score": 2.1,
+          "rank": 24
+        }
+      }
+    },
+    {
+      "id": "rgg",
+      "name": "共和党治理小组",
+      "english": "Republican Governance Group",
+      "quality": "secondary",
+      "source": "https://congressionaldata.org/presenting-caucus-membership-as-data/",
+      "sourceCount": 47,
+      "matched": 47,
+      "voteLinked": 46,
+      "party": {
+        "D": 0,
+        "R": 45,
+        "I": 1
+      },
+      "bloc": "R",
+      "metrics": {
+        "size": {
+          "raw": 46.0,
+          "evidence": {},
+          "score": 43.8,
+          "rank": 14
+        },
+        "states": {
+          "raw": 16.03030303,
+          "evidence": {
+            "states": 25,
+            "top": [
+              [
+                "CA",
+                5
+              ],
+              [
+                "FL",
+                5
+              ],
+              [
+                "NY",
+                5
+              ],
+              [
+                "OH",
+                4
+              ],
+              [
+                "PA",
+                3
+              ],
+              [
+                "CO",
+                2
+              ]
+            ]
+          },
+          "score": 68.8,
+          "rank": 8
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 4.0,
+          "evidence": {
+            "committees": 19,
+            "seats": [
+              {
+                "committee": "Agriculture",
+                "name": "Glenn Thompson",
+                "title": "Chair"
+              },
+              {
+                "committee": "House Administration",
+                "name": "Bryan Steil",
+                "title": "Chair"
+              },
+              {
+                "committee": "Homeland Security",
+                "name": "Andrew R. Garbarino",
+                "title": "Chair"
+              },
+              {
+                "committee": "Veterans' Affairs",
+                "name": "Mike Bost",
+                "title": "Chair"
+              }
+            ]
+          },
+          "score": 39.6,
+          "rank": 14
+        },
+        "turnout": {
+          "raw": 96.91917845,
+          "evidence": {
+            "num": 21801,
+            "den": 22494
+          },
+          "score": 18.8,
+          "rank": 20
+        },
+        "agreement": {
+          "raw": 94.65960487,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 64.6,
+          "rank": 9
+        },
+        "dissent": {
+          "raw": 4.46754447,
+          "evidence": {
+            "num": 967,
+            "den": 21645
+          },
+          "score": 72.9,
+          "rank": 7
+        },
+        "margin": {
+          "raw": 94.53125,
+          "evidence": {
+            "num": 242,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 45,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026319"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 46,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026318"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1655",
+                "name": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors",
+                "gap": 7,
+                "winnerVotes": 45,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026317"
+              }
+            ]
+          },
+          "score": 89.6,
+          "rank": 1
+        }
+      }
+    },
+    {
+      "id": "psc",
+      "name": "问题解决者党团",
+      "english": "Problem Solvers Caucus",
+      "quality": "official",
+      "source": "https://problemsolverscaucus.house.gov/about/caucus-members.htm",
+      "sourceCount": 43,
+      "matched": 43,
+      "voteLinked": 42,
+      "party": {
+        "D": 23,
+        "R": 19,
+        "I": 0
+      },
+      "bloc": "B",
+      "metrics": {
+        "size": {
+          "raw": 42.0,
+          "evidence": {},
+          "score": 39.6,
+          "rank": 15
+        },
+        "states": {
+          "raw": 13.36363636,
+          "evidence": {
+            "states": 21,
+            "top": [
+              [
+                "CA",
+                7
+              ],
+              [
+                "NY",
+                4
+              ],
+              [
+                "PA",
+                4
+              ],
+              [
+                "MI",
+                3
+              ],
+              [
+                "NJ",
+                3
+              ],
+              [
+                "OH",
+                3
+              ]
+            ]
+          },
+          "score": 43.8,
+          "rank": 14
+        },
+        "balance": {
+          "raw": 90.47619048,
+          "evidence": {},
+          "score": 85.4,
+          "rank": 4
+        },
+        "committees": {
+          "raw": 3.0,
+          "evidence": {
+            "committees": 17,
+            "seats": [
+              {
+                "committee": "Agriculture",
+                "name": "Angie Craig",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "House Administration",
+                "name": "Bryan Steil",
+                "title": "Chair"
+              },
+              {
+                "committee": "Homeland Security",
+                "name": "Andrew R. Garbarino",
+                "title": "Chair"
+              }
+            ]
+          },
+          "score": 31.3,
+          "rank": 17
+        },
+        "turnout": {
+          "raw": 97.47784594,
+          "evidence": {
+            "num": 20020,
+            "den": 20538
+          },
+          "score": 60.4,
+          "rank": 10
+        },
+        "agreement": {
+          "raw": 54.07475763,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 27.1,
+          "rank": 18
+        },
+        "dissent": {
+          "raw": 9.53,
+          "evidence": {
+            "num": 1906,
+            "den": 20000
+          },
+          "score": 93.8,
+          "rank": 2
+        },
+        "margin": {
+          "raw": 5.46875,
+          "evidence": {
+            "num": 14,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 24,
+                "loserVotes": 18,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-22",
+                "bill": "HR8800",
+                "name": "National Defense Authorization Act for Fiscal Year 2027",
+                "gap": 4,
+                "winnerVotes": 23,
+                "loserVotes": 19,
+                "url": "https://clerk.house.gov/Votes/2026278"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 25,
+                "loserVotes": 17,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              }
+            ]
+          },
+          "score": 37.5,
+          "rank": 11
+        }
+      }
+    },
+    {
+      "id": "chc",
+      "name": "国会西裔党团",
+      "english": "Congressional Hispanic Caucus",
+      "quality": "secondary",
+      "source": "https://en.wikipedia.org/wiki/Congressional_Hispanic_Caucus",
+      "sourceCount": 43,
+      "matched": 42,
+      "voteLinked": 38,
+      "party": {
+        "D": 38,
+        "R": 0,
+        "I": 0
+      },
+      "bloc": "D",
+      "metrics": {
+        "size": {
+          "raw": 38.0,
+          "evidence": {},
+          "score": 35.4,
+          "rank": 16
+        },
+        "states": {
+          "raw": 5.23188406,
+          "evidence": {
+            "states": 11,
+            "top": [
+              [
+                "CA",
+                14
+              ],
+              [
+                "TX",
+                6
+              ],
+              [
+                "NY",
+                4
+              ],
+              [
+                "NJ",
+                3
+              ],
+              [
+                "FL",
+                2
+              ],
+              [
+                "IL",
+                2
+              ]
+            ]
+          },
+          "score": 14.6,
+          "rank": 21
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 2.0,
+          "evidence": {
+            "committees": 20,
+            "seats": [
+              {
+                "committee": "Oversight and Government Reform",
+                "name": "Robert Garcia",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Small Business",
+                "name": "Nydia M. Velázquez",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 22.9,
+          "rank": 18
+        },
+        "turnout": {
+          "raw": 97.94277476,
+          "evidence": {
+            "num": 17663,
+            "den": 18034
+          },
+          "score": 89.6,
+          "rank": 3
+        },
+        "agreement": {
+          "raw": 91.45379483,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 43.8,
+          "rank": 14
+        },
+        "dissent": {
+          "raw": 5.55209337,
+          "evidence": {
+            "num": 980,
+            "den": 17651
+          },
+          "score": 85.4,
+          "rank": 4
+        },
+        "margin": {
+          "raw": 5.46875,
+          "evidence": {
+            "num": 14,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 38,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 38,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 38,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 37.5,
+          "rank": 11
+        }
+      }
+    },
+    {
+      "id": "freethought",
+      "name": "国会自由思想党团",
+      "english": "Congressional Freethought Caucus",
+      "quality": "secondary",
+      "source": "https://en.wikipedia.org/wiki/Congressional_Freethought_Caucus",
+      "sourceCount": 42,
+      "matched": 37,
+      "voteLinked": 36,
+      "party": {
+        "D": 36,
+        "R": 0,
+        "I": 0
+      },
+      "bloc": "D",
+      "metrics": {
+        "size": {
+          "raw": 36.0,
+          "evidence": {},
+          "score": 31.3,
+          "rank": 17
+        },
+        "states": {
+          "raw": 8.52631579,
+          "evidence": {
+            "states": 19,
+            "top": [
+              [
+                "CA",
+                10
+              ],
+              [
+                "OR",
+                4
+              ],
+              [
+                "IL",
+                3
+              ],
+              [
+                "TX",
+                3
+              ],
+              [
+                "WA",
+                2
+              ],
+              [
+                "AZ",
+                1
+              ]
+            ]
+          },
+          "score": 22.9,
+          "rank": 19
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 4.0,
+          "evidence": {
+            "committees": 17,
+            "seats": [
+              {
+                "committee": "Oversight and Government Reform",
+                "name": "Robert Garcia",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Natural Resources",
+                "name": "Jared Huffman",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Judiciary",
+                "name": "Jamie Raskin",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Science, Space, and Technology",
+                "name": "Zoe Lofgren",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 39.6,
+          "rank": 14
+        },
+        "turnout": {
+          "raw": 97.84708021,
+          "evidence": {
+            "num": 17225,
+            "den": 17604
+          },
+          "score": 85.4,
+          "rank": 4
+        },
+        "agreement": {
+          "raw": 97.32033692,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 97.9,
+          "rank": 1
+        },
+        "dissent": {
+          "raw": 2.17227159,
+          "evidence": {
+            "num": 374,
+            "den": 17217
+          },
+          "score": 2.1,
+          "rank": 24
+        },
+        "margin": {
+          "raw": 5.46875,
+          "evidence": {
+            "num": 14,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 36,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 36,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 36,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 37.5,
+          "rank": 11
+        }
+      }
+    },
+    {
+      "id": "hfc",
+      "name": "众议院自由党团",
+      "english": "House Freedom Caucus",
+      "quality": "secondary",
+      "source": "https://congressionaldata.org/presenting-caucus-membership-as-data/",
+      "sourceCount": 34,
+      "matched": 34,
+      "voteLinked": 34,
+      "party": {
+        "D": 0,
+        "R": 34,
+        "I": 0
+      },
+      "bloc": "R",
+      "metrics": {
+        "size": {
+          "raw": 34.0,
+          "evidence": {},
+          "score": 27.1,
+          "rank": 18
+        },
+        "states": {
+          "raw": 17.0,
+          "evidence": {
+            "states": 22,
+            "top": [
+              [
+                "TX",
+                4
+              ],
+              [
+                "AZ",
+                3
+              ],
+              [
+                "TN",
+                3
+              ],
+              [
+                "AL",
+                2
+              ],
+              [
+                "FL",
+                2
+              ],
+              [
+                "GA",
+                2
+              ]
+            ]
+          },
+          "score": 72.9,
+          "rank": 7
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 1.0,
+          "evidence": {
+            "committees": 18,
+            "seats": [
+              {
+                "committee": "the Judiciary",
+                "name": "Jim Jordan",
+                "title": "Chair"
+              }
+            ]
+          },
+          "score": 10.4,
+          "rank": 21
+        },
+        "turnout": {
+          "raw": 97.28136653,
+          "evidence": {
+            "num": 16174,
+            "den": 16626
+          },
+          "score": 35.4,
+          "rank": 16
+        },
+        "agreement": {
+          "raw": 97.02328687,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 89.6,
+          "rank": 3
+        },
+        "dissent": {
+          "raw": 2.93062941,
+          "evidence": {
+            "num": 474,
+            "den": 16174
+          },
+          "score": 14.6,
+          "rank": 21
+        },
+        "margin": {
+          "raw": 94.53125,
+          "evidence": {
+            "num": 242,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 34,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026319"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 34,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026318"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1655",
+                "name": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors",
+                "gap": 7,
+                "winnerVotes": 33,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026317"
+              }
+            ]
+          },
+          "score": 89.6,
+          "rank": 1
+        }
+      }
+    },
+    {
+      "id": "nextgen",
+      "name": "国会下一代急救党团",
+      "english": "Congressional NextGen 9-1-1 Caucus",
+      "quality": "secondary",
+      "source": "https://en.wikipedia.org/wiki/Congressional_NextGen_9-1-1_Caucus",
+      "sourceCount": 56,
+      "matched": 44,
+      "voteLinked": 33,
+      "party": {
+        "D": 21,
+        "R": 12,
+        "I": 0
+      },
+      "bloc": "B",
+      "metrics": {
+        "size": {
+          "raw": 33.0,
+          "evidence": {},
+          "score": 22.9,
+          "rank": 19
+        },
+        "states": {
+          "raw": 11.96703297,
+          "evidence": {
+            "states": 17,
+            "top": [
+              [
+                "CA",
+                5
+              ],
+              [
+                "CT",
+                4
+              ],
+              [
+                "FL",
+                4
+              ],
+              [
+                "MD",
+                3
+              ],
+              [
+                "AL",
+                2
+              ],
+              [
+                "KY",
+                2
+              ]
+            ]
+          },
+          "score": 39.6,
+          "rank": 15
+        },
+        "balance": {
+          "raw": 72.72727273,
+          "evidence": {},
+          "score": 72.9,
+          "rank": 7
+        },
+        "committees": {
+          "raw": 11.0,
+          "evidence": {
+            "committees": 17,
+            "seats": [
+              {
+                "committee": "Appropriations",
+                "name": "Rosa L. DeLauro",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Armed Services",
+                "name": "Mike Rogers",
+                "title": "Chair"
+              },
+              {
+                "committee": "Education and Workforce",
+                "name": "Tim Walberg",
+                "title": "Chair"
+              },
+              {
+                "committee": "Oversight and Government Reform",
+                "name": "James Comer",
+                "title": "Chair"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Brett Guthrie",
+                "title": "Chair"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Frank Pallone, Jr.",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Natural Resources",
+                "name": "Jared Huffman",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "the Judiciary",
+                "name": "Jamie Raskin",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Transportation and Infrastructure",
+                "name": "Rick Larsen",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Rules",
+                "name": "James P. McGovern",
+                "title": "Ranking Member"
+              },
+              {
+                "committee": "Science, Space, and Technology",
+                "name": "Zoe Lofgren",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 66.7,
+          "rank": 8
+        },
+        "turnout": {
+          "raw": 97.10272169,
+          "evidence": {
+            "num": 15484,
+            "den": 15946
+          },
+          "score": 27.1,
+          "rank": 18
+        },
+        "agreement": {
+          "raw": 53.21330548,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 22.9,
+          "rank": 19
+        },
+        "dissent": {
+          "raw": 3.32859359,
+          "evidence": {
+            "num": 515,
+            "den": 15472
+          },
+          "score": 27.1,
+          "rank": 18
+        },
+        "margin": {
+          "raw": 5.078125,
+          "evidence": {
+            "num": 13,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 21,
+                "loserVotes": 11,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 21,
+                "loserVotes": 11,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 21,
+                "loserVotes": 11,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 10.4,
+          "rank": 21
+        }
+      }
+    },
+    {
+      "id": "ohio",
+      "name": "俄亥俄河流域党团",
+      "english": "Ohio River Basin Congressional Caucus",
+      "quality": "secondary",
+      "source": "https://www.ohioriverbasinalliance.org/ohio-river-basin-caucus",
+      "sourceCount": 29,
+      "matched": 29,
+      "voteLinked": 29,
+      "party": {
+        "D": 9,
+        "R": 20,
+        "I": 0
+      },
+      "bloc": "B",
+      "metrics": {
+        "size": {
+          "raw": 29.0,
+          "evidence": {},
+          "score": 18.8,
+          "rank": 20
+        },
+        "states": {
+          "raw": 4.59562842,
+          "evidence": {
+            "states": 8,
+            "top": [
+              [
+                "OH",
+                10
+              ],
+              [
+                "IN",
+                6
+              ],
+              [
+                "KY",
+                6
+              ],
+              [
+                "PA",
+                2
+              ],
+              [
+                "TN",
+                2
+              ],
+              [
+                "IL",
+                1
+              ]
+            ]
+          },
+          "score": 10.4,
+          "rank": 22
+        },
+        "balance": {
+          "raw": 62.06896552,
+          "evidence": {},
+          "score": 64.6,
+          "rank": 9
+        },
+        "committees": {
+          "raw": 2.0,
+          "evidence": {
+            "committees": 17,
+            "seats": [
+              {
+                "committee": "Oversight and Government Reform",
+                "name": "James Comer",
+                "title": "Chair"
+              },
+              {
+                "committee": "Energy and Commerce",
+                "name": "Brett Guthrie",
+                "title": "Chair"
+              }
+            ]
+          },
+          "score": 22.9,
+          "rank": 18
+        },
+        "turnout": {
+          "raw": 98.18066427,
+          "evidence": {
+            "num": 13923,
+            "den": 14181
+          },
+          "score": 97.9,
+          "rank": 1
+        },
+        "agreement": {
+          "raw": 56.21874019,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 35.4,
+          "rank": 16
+        },
+        "dissent": {
+          "raw": 3.56347439,
+          "evidence": {
+            "num": 496,
+            "den": 13919
+          },
+          "score": 43.8,
+          "rank": 14
+        },
+        "margin": {
+          "raw": 94.140625,
+          "evidence": {
+            "num": 241,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 19,
+                "loserVotes": 9,
+                "url": "https://clerk.house.gov/Votes/2026319"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 19,
+                "loserVotes": 9,
+                "url": "https://clerk.house.gov/Votes/2026318"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1655",
+                "name": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors",
+                "gap": 7,
+                "winnerVotes": 18,
+                "loserVotes": 10,
+                "url": "https://clerk.house.gov/Votes/2026317"
+              }
+            ]
+          },
+          "score": 77.1,
+          "rank": 6
+        }
+      }
+    },
+    {
+      "id": "blockchain",
+      "name": "国会区块链党团",
+      "english": "Congressional Blockchain Caucus",
+      "quality": "secondary",
+      "source": "https://en.wikipedia.org/wiki/Congressional_Blockchain_Caucus",
+      "sourceCount": 31,
+      "matched": 29,
+      "voteLinked": 27,
+      "party": {
+        "D": 12,
+        "R": 15,
+        "I": 0
+      },
+      "bloc": "B",
+      "metrics": {
+        "size": {
+          "raw": 27.0,
+          "evidence": {},
+          "score": 14.6,
+          "rank": 21
+        },
+        "states": {
+          "raw": 14.87755102,
+          "evidence": {
+            "states": 19,
+            "top": [
+              [
+                "FL",
+                4
+              ],
+              [
+                "CA",
+                2
+              ],
+              [
+                "IL",
+                2
+              ],
+              [
+                "MA",
+                2
+              ],
+              [
+                "SC",
+                2
+              ],
+              [
+                "VA",
+                2
+              ]
+            ]
+          },
+          "score": 56.3,
+          "rank": 11
+        },
+        "balance": {
+          "raw": 88.88888889,
+          "evidence": {},
+          "score": 77.1,
+          "rank": 6
+        },
+        "committees": {
+          "raw": 2.0,
+          "evidence": {
+            "committees": 16,
+            "seats": [
+              {
+                "committee": "Agriculture",
+                "name": "Glenn Thompson",
+                "title": "Chair"
+              },
+              {
+                "committee": "House Administration",
+                "name": "Bryan Steil",
+                "title": "Chair"
+              }
+            ]
+          },
+          "score": 22.9,
+          "rank": 18
+        },
+        "turnout": {
+          "raw": 96.53109142,
+          "evidence": {
+            "num": 12745,
+            "den": 13203
+          },
+          "score": 6.3,
+          "rank": 23
+        },
+        "agreement": {
+          "raw": 49.92730714,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 2.1,
+          "rank": 24
+        },
+        "dissent": {
+          "raw": 3.65863233,
+          "evidence": {
+            "num": 466,
+            "den": 12737
+          },
+          "score": 47.9,
+          "rank": 13
+        },
+        "margin": {
+          "raw": 28.125,
+          "evidence": {
+            "num": 72,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-22",
+                "bill": "HR8800",
+                "name": "National Defense Authorization Act for Fiscal Year 2027",
+                "gap": 3,
+                "winnerVotes": 15,
+                "loserVotes": 12,
+                "url": "https://clerk.house.gov/Votes/2026277"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 1,
+                "winnerVotes": 15,
+                "loserVotes": 12,
+                "url": "https://clerk.house.gov/Votes/2026265"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 1,
+                "winnerVotes": 15,
+                "loserVotes": 12,
+                "url": "https://clerk.house.gov/Votes/2026260"
+              }
+            ]
+          },
+          "score": 60.4,
+          "rank": 10
+        }
+      }
+    },
+    {
+      "id": "jewish",
+      "name": "国会犹太裔党团",
+      "english": "Congressional Jewish Caucus",
+      "quality": "secondary",
+      "source": "https://en.wikipedia.org/wiki/Congressional_Jewish_Caucus",
+      "sourceCount": 21,
+      "matched": 21,
+      "voteLinked": 21,
+      "party": {
+        "D": 21,
+        "R": 0,
+        "I": 0
+      },
+      "bloc": "D",
+      "metrics": {
+        "size": {
+          "raw": 21.0,
+          "evidence": {},
+          "score": 10.4,
+          "rank": 22
+        },
+        "states": {
+          "raw": 10.25581395,
+          "evidence": {
+            "states": 14,
+            "top": [
+              [
+                "CA",
+                4
+              ],
+              [
+                "FL",
+                3
+              ],
+              [
+                "IL",
+                2
+              ],
+              [
+                "NY",
+                2
+              ],
+              [
+                "MA",
+                1
+              ],
+              [
+                "MD",
+                1
+              ]
+            ]
+          },
+          "score": 31.3,
+          "rank": 17
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 1.0,
+          "evidence": {
+            "committees": 14,
+            "seats": [
+              {
+                "committee": "the Judiciary",
+                "name": "Jamie Raskin",
+                "title": "Ranking Member"
+              }
+            ]
+          },
+          "score": 10.4,
+          "rank": 21
+        },
+        "turnout": {
+          "raw": 97.21491869,
+          "evidence": {
+            "num": 9983,
+            "den": 10269
+          },
+          "score": 31.3,
+          "rank": 17
+        },
+        "agreement": {
+          "raw": 93.37847456,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 56.3,
+          "rank": 11
+        },
+        "dissent": {
+          "raw": 4.75378598,
+          "evidence": {
+            "num": 474,
+            "den": 9971
+          },
+          "score": 77.1,
+          "rank": 6
+        },
+        "margin": {
+          "raw": 5.46875,
+          "evidence": {
+            "num": 14,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 21,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 21,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 21,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 37.5,
+          "rank": 11
+        }
+      }
+    },
+    {
+      "id": "bluedog",
+      "name": "蓝狗联盟",
+      "english": "Blue Dog Coalition",
+      "quality": "secondary",
+      "source": "https://congressionaldata.org/presenting-caucus-membership-as-data/",
+      "sourceCount": 10,
+      "matched": 10,
+      "voteLinked": 10,
+      "party": {
+        "D": 10,
+        "R": 0,
+        "I": 0
+      },
+      "bloc": "D",
+      "metrics": {
+        "size": {
+          "raw": 10.0,
+          "evidence": {},
+          "score": 4.2,
+          "rank": 23
+        },
+        "states": {
+          "raw": 4.16666667,
+          "evidence": {
+            "states": 6,
+            "top": [
+              [
+                "CA",
+                4
+              ],
+              [
+                "TX",
+                2
+              ],
+              [
+                "GA",
+                1
+              ],
+              [
+                "ME",
+                1
+              ],
+              [
+                "NJ",
+                1
+              ],
+              [
+                "WA",
+                1
+              ]
+            ]
+          },
+          "score": 6.3,
+          "rank": 23
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 0.0,
+          "evidence": {
+            "committees": 9,
+            "seats": []
+          },
+          "score": 2.1,
+          "rank": 24
+        },
+        "turnout": {
+          "raw": 96.62576687,
+          "evidence": {
+            "num": 4725,
+            "den": 4890
+          },
+          "score": 10.4,
+          "rank": 22
+        },
+        "agreement": {
+          "raw": 81.85396176,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 39.6,
+          "rank": 15
+        },
+        "dissent": {
+          "raw": 18.82951654,
+          "evidence": {
+            "num": 888,
+            "den": 4716
+          },
+          "score": 97.9,
+          "rank": 1
+        },
+        "margin": {
+          "raw": 5.078125,
+          "evidence": {
+            "num": 13,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-07-23",
+                "bill": "HCONRES89",
+                "name": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran",
+                "gap": 6,
+                "winnerVotes": 10,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026282"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 2,
+                "winnerVotes": 10,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026269"
+              },
+              {
+                "date": "2026-07-21",
+                "bill": "HR8800",
+                "name": "On Agreeing to the Amendment",
+                "gap": 5,
+                "winnerVotes": 10,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026266"
+              }
+            ]
+          },
+          "score": 10.4,
+          "rank": 21
+        }
+      }
+    },
+    {
+      "id": "hconf",
+      "name": "国会西裔共和党会议",
+      "english": "Congressional Hispanic Conference",
+      "quality": "secondary",
+      "source": "https://en.wikipedia.org/wiki/Congressional_Hispanic_Conference",
+      "sourceCount": 14,
+      "matched": 10,
+      "voteLinked": 10,
+      "party": {
+        "D": 0,
+        "R": 10,
+        "I": 0
+      },
+      "bloc": "R",
+      "metrics": {
+        "size": {
+          "raw": 10.0,
+          "evidence": {},
+          "score": 4.2,
+          "rank": 23
+        },
+        "states": {
+          "raw": 3.33333333,
+          "evidence": {
+            "states": 6,
+            "top": [
+              [
+                "FL",
+                5
+              ],
+              [
+                "AZ",
+                1
+              ],
+              [
+                "CA",
+                1
+              ],
+              [
+                "CO",
+                1
+              ],
+              [
+                "NY",
+                1
+              ],
+              [
+                "TX",
+                1
+              ]
+            ]
+          },
+          "score": 2.1,
+          "rank": 24
+        },
+        "balance": {
+          "raw": 0.0,
+          "evidence": {},
+          "score": 29.2,
+          "rank": 11
+        },
+        "committees": {
+          "raw": 1.0,
+          "evidence": {
+            "committees": 11,
+            "seats": [
+              {
+                "committee": "Foreign Affairs",
+                "name": "Brian J. Mast",
+                "title": "Chair"
+              }
+            ]
+          },
+          "score": 10.4,
+          "rank": 21
+        },
+        "turnout": {
+          "raw": 95.74642127,
+          "evidence": {
+            "num": 4682,
+            "den": 4890
+          },
+          "score": 2.1,
+          "rank": 24
+        },
+        "agreement": {
+          "raw": 94.7484338,
+          "evidence": {
+            "rolls": 489
+          },
+          "score": 68.8,
+          "rank": 8
+        },
+        "dissent": {
+          "raw": 4.33575395,
+          "evidence": {
+            "num": 203,
+            "den": 4682
+          },
+          "score": 68.8,
+          "rank": 8
+        },
+        "margin": {
+          "raw": 92.96875,
+          "evidence": {
+            "num": 238,
+            "den": 256,
+            "examples": [
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 9,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026319"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1650",
+                "name": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes",
+                "gap": 6,
+                "winnerVotes": 9,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026318"
+              },
+              {
+                "date": "2026-11-10",
+                "bill": "HRES1655",
+                "name": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors",
+                "gap": 7,
+                "winnerVotes": 9,
+                "loserVotes": 0,
+                "url": "https://clerk.house.gov/Votes/2026317"
+              }
+            ]
+          },
+          "score": 72.9,
+          "rank": 7
+        }
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "id": "dwc",
+      "name": "民主党女性党团",
+      "reason": "名册由身份或规则推定",
+      "source": "https://en.wikipedia.org/wiki/Democratic_Women%27s_Caucus"
+    },
+    {
+      "id": "ccwi",
+      "name": "国会女性议题党团",
+      "reason": "名册由身份或规则推定",
+      "source": "https://en.wikipedia.org/wiki/Congressional_Caucus_for_Women%27s_Issues"
+    },
+    {
+      "id": "liberty",
+      "name": "自由意志党团",
+      "reason": "可匹配姓名不足归档人数的 65%",
+      "source": "https://en.wikipedia.org/wiki/Liberty_Caucus"
+    },
+    {
+      "id": "arts",
+      "name": "国会艺术党团",
+      "reason": "可匹配姓名不足归档人数的 65%",
+      "source": "https://en.wikipedia.org/wiki/Congressional_Arts_Caucus"
+    },
+    {
+      "id": "gaming",
+      "name": "国会博彩党团",
+      "reason": "可匹配姓名不足归档人数的 65%",
+      "source": "https://en.wikipedia.org/wiki/Congressional_Gaming_Caucus"
+    },
+    {
+      "id": "constitution",
+      "name": "国会宪法党团",
+      "reason": "可匹配姓名不足归档人数的 65%",
+      "source": "https://en.wikipedia.org/wiki/Congressional_Constitution_Caucus"
+    },
+    {
+      "id": "japan",
+      "name": "美日议员连线",
+      "reason": "可匹配姓名不足归档人数的 65%",
+      "source": "https://en.wikipedia.org/wiki/U.S.%E2%80%93Japan_Caucus"
+    },
+    {
+      "id": "staiwan",
+      "name": "参议院台湾连线",
+      "reason": "归档可匹配的现任有表决权众议员不足 5 人",
+      "source": "https://en.wikipedia.org/wiki/Senate_Taiwan_Caucus"
+    }
+  ],
+  "sources": {
+    "votes": "https://voteview.com/articles/data_help_votes",
+    "rollcalls": "https://voteview.com/articles/data_help_rollcalls",
+    "clerk": "https://clerk.house.gov/Votes",
+    "committees": "https://clerk.house.gov/committees",
+    "assignments": "https://github.com/unitedstates/congress-legislators/blob/main/committee-membership-current.yaml",
+    "legislators": "https://github.com/unitedstates/congress-legislators",
+    "registry": "https://cha.house.gov/congressional-member-and-staff-organizations",
+    "photo": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg"
+  }
+}

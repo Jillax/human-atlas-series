@@ -45,5 +45,7 @@ Thumbs.db
 /site/*
 !/site/index.html
 !/site/methodology.html
+!/site/scoring-details.js
+!/site/build_scoring_details.py
 /CHANGELOG.md
 /PROJECT_RETROSPECTIVE.md

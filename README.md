@@ -17,6 +17,12 @@
 
 制作说明、数据方法和重渲命令见 [Tech/README.md](Tech/README.md)。
 
+## 计分记录
+
+[浏览逐项目计分明细](https://jillax.github.io/human-atlas-series/methodology.html) · [下载完整记录 JSON](https://jillax.github.io/human-atlas-series/scoring-details.json)
+
+在包含四个项目源数据的系列工作区内，可以运行 `python site/build_scoring_details.py --output site/scoring-details.json` 重新导出。发布时将 JSON 与方法页及展示脚本放在站点根目录。
+
 ## 本地预览
 
 ```powershell

@@ -59,6 +59,29 @@
     .formula { margin-top: 14px; padding: 12px; background: var(--bg); border-left: 3px solid var(--a); }
     details { margin-top: 15px; border-top: 1px solid var(--line); padding-top: 11px; }
     summary { cursor: pointer; color: #a7cbff; }
+    .method-notes, .score-panel { margin-top: 16px; }
+    .method-notes h4 { margin-top: 12px; }
+    .method-notes p { margin: 5px 0 12px; }
+    .score-panel { min-width: 0; }
+    .score-tools { display: flex; gap: 8px 20px; flex-wrap: wrap; align-items: end; margin: 10px 0 12px; }
+    .score-tools label { display: grid; min-width: min(100%, 260px); gap: 4px; font-size: .9rem; color: var(--muted); }
+    .score-tools input { min-width: 0; border: 1px solid var(--line); border-radius: 5px; padding: 6px 9px; font: inherit; background: var(--bg); color: var(--ink); }
+    .score-status { font-variant-numeric: tabular-nums; font-size: .88rem; color: var(--muted); }
+    .score-list { max-height: 36rem; overflow-y: auto; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); }
+    .score-detail { padding: 0; margin: 0; border-top: 1px solid var(--line); }
+    .score-detail:first-child { border-top: 0; }
+    .score-detail > summary { padding: 8px 12px; overflow-wrap: anywhere; }
+    .score-detail[open] > summary { color: var(--ink); font-weight: 650; background: var(--panel); }
+    .detail-body { padding: 12px; min-width: 0; }
+    .detail-body p { margin: 6px 0; color: var(--muted); overflow-wrap: anywhere; }
+    .score-block { margin: 14px 0; }
+    .score-block h5 { margin: 0; font-size: 1rem; }
+    .table-frame { overflow-x: auto; margin: 10px 0; }
+    .table-frame table { width: 100%; min-width: 420px; border-collapse: collapse; font-size: .88rem; text-align: left; font-variant-numeric: tabular-nums; }
+    .table-frame caption { text-align: left; font-weight: 650; color: var(--ink); padding: 4px 6px; }
+    .table-frame td, .table-frame th { border-bottom: 1px solid var(--line); padding: 4px 7px; vertical-align: top; overflow-wrap: anywhere; }
+    .table-frame th { color: var(--muted); }
+    .detail-body > .score-detail, .score-block > .score-detail { background: var(--panel); }
     footer { padding-bottom: 28px; color: var(--muted); }
     @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
   </style>
@@ -72,12 +95,13 @@
       </div>
       <div class="hero">
         <h1>加权设计</h1>
-        <p>从领域份额到综合排名，查看四个图谱项目采用的指标、比例及计分范围。</p>
+        <p>逐领域、逐专题和逐党团查阅计分项、权重、来源及分数。下方的列表可按名称或编号搜索。</p>
         <nav class="jump" aria-label="按项目浏览">
           <a href="#tech">全球科技</a>
           <a href="#humanities">人文社科</a>
           <a href="#china">中国产业</a>
           <a href="#congress">美国国会党团</a>
+          <a href="./scoring-details.json" download>下载计分记录 JSON</a>
         </nav>
       </div>
     </div>
@@ -135,6 +159,20 @@
         <a class="action" href="./tech/?slide=74">查看国家与地区积分榜</a>
         <a class="action" href="https://github.com/Jillax/human-atlas-series/blob/main/Tech/scripts/rank_university_history.py">高校榜计算脚本</a>
       </div>
+      <details class="card method-notes">
+        <summary>完整计分流程与边界</summary>
+        <h4>科研轨</h4>
+        <p>使用 OpenAlex 1950–2024 年学术样本。一个领域有多个样本时，先各自按国家分组计数归一，再按各样本论文量的平方根混合。1950–1991 年可识别的苏联论文从后继地区扣除后转入苏联，另补旗舰期刊。部分领域设苏联科研份额下限，实际份额低于下限时相应缩放其余份额。</p>
+        <h4>产业轨</h4>
+        <p>各指标先除以配置分母，没有单列分母时用该指标输入合计。带 WIPO PCT 分类的指标用存档专利表覆盖相应国家的输入值。将指标份额按本轨权重相加，低于 0.30 个百分点的初算项剔除；保留项之和超过 99.5% 时同比缩放。分配余量时，取至多 25 个尚未列入产业结果的现存国家或地区，按科研份额分配。</p>
+        <h4>领域份额、地图和总榜</h4>
+        <p>科研份额 × 科研权重 + 产业份额 × 产业权重。保留超过 0.005 个百分点的初算项后归一至 100%。地图仅用存续实体重新归一，较小份额可能低于绘图门槛。总榜每领域等权，1 个百分点记 1 分，72 个领域的名义总分池为 7200 分。</p>
+        <h4>高校样本、收缩和调权</h4>
+        <p>OpenAIRE 题名与引用样本以及 Crossref 专业刊样本按 DOI 或作品 ID 去重，再按识别到的机构数分摊。每校在同一指标内的分摊量乘以 n ÷ (n + 3)，n 为出现篇数；结果以本组最高值归一后取 0.65 次幂，再乘 100。每分题需至少 8 篇关联高校的论文，达到条件的分题期内等权。覆盖系数为各分题 min(n ÷ 50, 1) 的平均值，不足 8 篇的分题计 0。</p>
+        <p>2020–2025 年与 2026 年分别计算，再用 6∶1 的名义权重乘各自覆盖系数后合成。四大年代的名义权重也乘各自覆盖系数后重新归一。近五年综合分再按本领域最高值归一并取 0.65 次幂。分数并列依次看去重证据篇数和 ROR 标识。</p>
+        <p>三组敏感性试算依次采用年代 35/30/20/15 且历史占 95%，年代 20/20/30/30 且历史占 85%，以及基准年代权重且历史占 100%。</p>
+      </details>
+      <div class="score-panel" id="tech-detail" data-score-panel>正在加载逐领域计分记录…</div>
     </section>
     <section id="humanities">
       <h2>人类现代人文社科实力图谱</h2>
@@ -174,6 +212,19 @@
         <a class="action" href="./humanities/">打开 153 领域学术地图</a>
         <a class="action" href="./humanities/legacy_96.html">打开 72 领域图谱</a>
       </div>
+      <details class="card method-notes">
+        <summary>三个支柱、复合领域和学术地图的算法</summary>
+        <h4>学术著述</h4>
+        <p>OpenAlex 著述分可包含核心期刊、书籍与专著、非英语成果、全球前 1% 成果。四类模型各有一组子权重，未观测的子样本退出后重新归一。社科的 SCImago 分量在有两路有效样本时为 20% 或 30%。部分哲学领域以 SEP 经典文献配合 OpenAlex，逐领域列出实际采用的组合。部分领域含苏联历史归集校准。</p>
+        <h4>综合影响</h4>
+        <p>有对口奖项或官方指标的领域先按分池权重汇总外部来源。外部来源和经典样本均有值时，通常采用 80% 外部来源、20% 经典样本，指定哲学领域采用 50% / 50%。仅有其中一项时由该项承担全部影响分。</p>
+        <h4>学科建制</h4>
+        <p>有两路样本时，OpenAlex 全球 Top 50 高校与独立研究机构占 75%，QS 2025 学科 Top 30 占 25%。单路有值时按有效项重新归一，指定学科排除口径过宽的 QS 分类。机构按名次的平方根倒数计入对应国家或地区。</p>
+        <h4>归一、合并与另一套学术地图</h4>
+        <p>三个支柱计算后合成领域国家或地区份额，复合领域再把已有子领域份额按合并权重归一。列表的领域级配比来自主模型；各子领域的实际配置单独列出。153 领域学术地图按 1950-01-01 至 2026-11-29 的题名关键词命中记录做作者机构国家分组，直接展示计数。同一篇跨国合作论文可能进入多个国家分组。代表论文按引用量选出，属于示例。</p>
+      </details>
+      <div class="score-panel" id="humanities-detail" data-score-panel>正在加载逐领域计分记录…</div>
+      <div class="score-panel" id="academic-detail" data-score-panel>正在加载学术地图检索记录…</div>
     </section>
     <section id="china">
       <h2>中国各产业版图分布图谱</h2>
@@ -195,6 +246,12 @@
         </article>
       </div>
       <div class="links"><a class="action" href="./china/">打开产业图谱</a></div>
+      <details class="card method-notes">
+        <summary>分母、归集与缺测规则</summary>
+        <p>各专题使用指定全国总量、31 省区合计、实际列入记录的省区合计、核电机组样本合计或企业营收样本合计。非全国总量口径按已纳入值归一。全国分母口径保留未分配份额。份额存为 0.01 个百分点；原始数据未列出的省区标为「无列值」。</p>
+        <p>上市公司按可追溯的注册地、经营总部或主要经营地归集。非人民币营收按取样记录汇率换算。合并营收可能含异地与境外业务，以及上市母子公司的重复覆盖。专题条目展示已保存的样本明细和待复核标记。</p>
+      </details>
+      <div class="score-panel" id="china-detail" data-score-panel>正在加载逐专题统计记录…</div>
     </section>
     <section id="congress">
       <h2>美国国会党团图谱</h2>
@@ -234,8 +291,35 @@
         <a class="action" href="./congress/top20/">打开历史 Top 30</a>
         <a class="action" href="./congress/atlas/">打开第 119 届八维雷达</a>
       </div>
+      <div id="historical-rules" class="card method-notes">
+        <h3>历史综合榜 · 评分与等级</h3>
+        <p>程序制衡、立法效力、议程塑造、政策供给、权力嵌入和结盟能力按逐团证据对照制度锚点评分。席位规模和组织存续按以下规则分别计算。综合分按八轴加权后保留一位小数。并列依次比较程序制衡、立法效力、议程塑造，再按记录标识排序。</p>
+        <h4>席位规模</h4>
+        <p>存续党团的有效席位为峰值 × 70% + 最近届席位 × 30%。最近届席位记 0 时，采用峰值 × 85%。席位分 = 22 + 74 × (max(有效席位, 1) ÷ 218) ^ 0.65，截取至 25–98 后取整。</p>
+        <h4>组织存续</h4>
+        <p>年限分 = 26 + 16.5 × log₂(max(存续年数, 4) ÷ 2)，截取至 50–92。组织存续分 = 50% 换届承继与组织制度化分 + 50% 年限分，结果取整。</p>
+      </div>
+      <div class="score-panel" id="historical-detail" data-score-panel>正在加载历史榜逐轴分数…</div>
+      <div id="caucus-rules" class="card method-notes">
+        <h3>第 119 届 · 八项原值计算</h3>
+        <ol>
+          <li><strong>成员规模</strong>。用 Bioguide ID 去重，统计可匹配为在任且有正式表决权的众议员。</li>
+          <li><strong>州域分布</strong>。有效州数 = 1 ÷ Σ(各州成员数 ÷ 全团成员数)²。</li>
+          <li><strong>两党均衡</strong>。200 × 人数较少一党的成员数 ÷ 两党成员合计。其他党籍单列。</li>
+          <li><strong>委员会领导席</strong>。计入 20 个常设委员会的主席与少数党首席。兼任时按实际席位逐一计数。</li>
+          <li><strong>争议表决参投率</strong>。明确赞反票数 ÷ 在任且有 Voteview 记录的投票机会数。编码 0 和缺行退出分母；Present 等保留在分母中。</li>
+          <li><strong>团内同向率</strong>。场内同向率 = ［C(赞成, 2) + C(反对, 2)］÷ C(赞反合计, 2)。至少 5 名本团成员投出明确赞反票，合格场次等权平均，且至少有 20 场。</li>
+          <li><strong>偏离本党多数率</strong>。投票方向与本党其余正式议员多数相反的票数 ÷ 可判定本党多数的本团票数。排除本党其余票打平，要求至少 100 张合格票。</li>
+          <li><strong>临界净票覆盖率</strong>。本团投全场胜方票减去投另一方票为净胜票；净胜票达到全场票差时计为覆盖。覆盖场次 ÷ 全部临界场次。党团可重叠，覆盖描述的是逐票算术关系。</li>
+        </ol>
+        <p>687 场唱名表决覆盖 2025-01-03 至 2026-11-19。争议样本至少 300 张赞反票且较少一方占比至少 20%，共 489 场。临界样本至少 300 张赞反票、半数门槛且票差为 1–10，共 256 场。团体 Voteview 关联率低于 80% 时，四个表决轴留空。</p>
+        <p>轴分位 = 100 ×（严格低于该团的有效样本数 + 0.5 × 同值样本数）÷ 本轴有效样本数。并列按原值八位小数判断，分位取一位小数。各轴独立展示，雷达虚线为各轴中位分位。</p>
+        <a href="./congress/atlas/METHODOLOGY.md">完整样本与来源记录</a>
+      </div>
+      <div class="score-panel" id="caucus-detail" data-score-panel>正在加载第 119 届逐轴原值…</div>
     </section>
   </main>
   <footer class="wrap">数据可视化项目 · 计分方法</footer>
+  <script type="module" src="./scoring-details.js"></script>
 </body>
 </html>

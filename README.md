@@ -1,10 +1,17 @@
 # 人类图谱系列
 
-**[各项目加权设计](https://jillax.github.io/human-atlas-series/)** · **[科技图谱交互网页](https://jillax.github.io/human-atlas-series/tech/)** · **[科技图谱国家与地区积分榜](https://jillax.github.io/human-atlas-series/tech/?slide=74)**
+**[在线项目展厅](https://jillax.github.io/human-atlas-series/)** · **[加权设计](https://jillax.github.io/human-atlas-series/methodology.html)**
 
 《人类文明现代科技的全球版图》覆盖 1950–2026 年，共 76 页，其中 72 页为领域页。当前成片为 `v5.4.11`。国家与地区分领域采用 100/0、50/50、30/70 三种科研与产业权重，跨领域等权累计。高校榜采用 90% 跨年代科研证据与 10% OpenAlex 近五年综合指标。
 
-在线首页同时说明人文社科 72 领域的三维权重、中国产业专题的统计分母与油气等权指数，以及美国国会党团历史榜的八维权重。科技图谱交互页和源代码可在线访问。
+## 在线图谱
+
+- [全球科技](https://jillax.github.io/human-atlas-series/tech/) · [国家和地区积分榜](https://jillax.github.io/human-atlas-series/tech/?slide=74)
+- [全球人文社科学术地图](https://jillax.github.io/human-atlas-series/humanities/) · [72 领域图谱](https://jillax.github.io/human-atlas-series/humanities/legacy_96.html)
+- [中国各产业版图分布图谱](https://jillax.github.io/human-atlas-series/china/)
+- [美国国会党团历史 Top 30](https://jillax.github.io/human-atlas-series/congress/top20/) · [第 119 届众议院八维雷达](https://jillax.github.io/human-atlas-series/congress/atlas/)
+
+公开网页及各图谱的浏览资源见 [gh-pages 分支](https://github.com/Jillax/human-atlas-series/tree/gh-pages)。
 
 制作说明、数据方法和重渲命令见 [Tech/README.md](Tech/README.md)。
 

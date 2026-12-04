@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="人类图谱系列的交互展厅，收录全球科技、人文社科、中国产业和美国国会党团。">
+  <title>人类图谱系列 · 交互展厅</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #10141b;
+      --panel: #191f29;
+      --line: #343e4d;
+      --ink: #f1f3f6;
+      --muted: #bec8d6;
+      --link: #a7cbff;
+      font: 16px/1.7 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); }
+    a { color: var(--link); text-underline-offset: .21em; }
+    a:hover { color: #fff; }
+    :focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    .wrap { width: min(1140px, calc(100% - 36px)); margin-inline: auto; }
+    .masthead { border-bottom: 1px solid var(--line); }
+    .masthead .wrap { min-height: 58px; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 22px; padding-block: 12px; }
+    .masthead nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-left: auto; }
+    .masthead nav a, .actions a { text-decoration: none; }
+    .hero { padding-block: clamp(36px, 7vw, 90px) 38px; }
+    h1, h2, h3, p, figure { margin: 0; }
+    h1 { font-size: clamp(2.3rem, 7vw, 5.25rem); line-height: 1.14; letter-spacing: -.04em; }
+    h2 { font-size: clamp(1.35rem, 3.5vw, 2rem); line-height: 1.35; }
+    h3 { font-size: clamp(1.15rem, 2.8vw, 1.52rem); line-height: 1.4; }
+    .hero p { margin-top: 13px; color: var(--muted); max-width: 44rem; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 15px; }
+    .card { overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); scroll-margin-top: 16px; }
+    figure { position: relative; background-color: #212a37; }
+    figure img { width: 100%; height: clamp(135px, 16vw, 203px); object-fit: cover; display: block; }
+    figcaption { position: absolute; bottom: 0; right: 0; padding: 2px 9px; font-size: .69rem; background: #10141be8; }
+    .body { padding: clamp(16px, 3vw, 24px); flex: 1; display: flex; flex-direction: column; }
+    .body p { margin-top: 8px; color: var(--muted); }
+    .meta { font-size: .86rem; color: #e9bd81; margin-bottom: 6px; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 17px; margin-top: auto; }
+    .action { display: inline-block; border: 1px solid var(--line); border-radius: 7px; padding: 6px 11px; font-size: .93rem; }
+    .action.primary { background: #a7cbff; border-color: #a7cbff; color: #111b2a; font-weight: 650; }
+    .action.primary:hover { background: #d2e5ff; }
+    .action:hover { border-color: currentColor; }
+    .section { padding-block: 29px; margin-top: 24px; border-top: 1px solid var(--line); }
+    .method { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    .method p, .changes li, footer { color: var(--muted); }
+    .changes ul { padding-left: 1.4em; margin-bottom: 0; }
+    .changes time { color: #e9bd81; font-variant-numeric: tabular-nums; margin-right: .5em; }
+    footer { border-top: 1px solid var(--line); padding-block: 20px 28px; font-size: .88rem; }
+    @media (max-width: 730px) { .grid { grid-template-columns: 1fr; } }
+    @media (max-width: 490px) { .masthead nav { margin-left: 0; } }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <strong>Jillax · 人类图谱系列</strong>
+      <nav aria-label="网站导航">
+        <a href="#projects">项目展厅</a>
+        <a href="./methodology.html">加权设计</a>
+        <a href="#updates">版本动态</a>
+        <a href="https://github.com/Jillax/human-atlas-series">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <h1>人类图谱系列</h1>
+      <p>浏览全球科技和人文社科的领域地图，查看中国各产业的省区分布，或对照美国国会党团的历史榜与当届雷达图。</p>
+    </div>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">项目展厅</h2>
+      <div class="grid">
+        <article class="card" id="tech">
+          <figure>
+            <img src="./tech/assets/photos/astronomy.jpg" alt="詹姆斯·韦布空间望远镜的分片镜面">
+            <figcaption><a href="https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Mirror37.jpg">NASA/MSFC · 公有领域</a></figcaption>
+          </figure>
+          <div class="body">
+            <div class="meta">1950–2026 · 72 个领域 · 76 页</div>
+            <h3>人类文明现代科技的全球版图</h3>
+            <p>浏览各领域的全球份额、研究重镇、代表企业和技术里程碑，或直接查看全领域总表与国家和地区积分榜。</p>
+            <div class="actions">
+              <a class="action primary" href="./tech/">进入科技图谱</a>
+              <a class="action" href="./tech/?slide=73">领域总表</a>
+              <a class="action" href="./tech/?slide=74">积分榜</a>
+              <a class="action" href="./methodology.html#tech">科技权重</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="humanities">
+          <figure>
+            <img src="./humanities/assets/photos/philosophy-of-science.jpg" alt="约瑟夫·赖特的《气泵里的鸟实验》" loading="lazy">
+            <figcaption><a href="https://commons.wikimedia.org/wiki/File:An_Experiment_on_a_Bird_in_the_Air_Pump.jpg">Joseph Wright of Derby · 公有领域</a></figcaption>
+          </figure>
+          <div class="body">
+            <div class="meta">1950–2026 · 153 领域学术地图 · 72 领域图谱</div>
+            <h3>人类现代人文社科实力图谱</h3>
+            <p>在学术地图中按学科群、学科组或领域探索研究分布，也可逐页浏览 72 领域图谱、领域总表和综合实力榜。</p>
+            <div class="actions">
+              <a class="action primary" href="./humanities/">进入学术地图</a>
+              <a class="action" href="./humanities/legacy_96.html">浏览 72 领域图谱</a>
+              <a class="action" href="./methodology.html#humanities">人文社科权重</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="china">
+          <figure>
+            <img src="./china/assets/photos/cotton-sugar-oil.jpg" alt="新疆棉花采收" loading="lazy">
+            <figcaption><a href="https://commons.wikimedia.org/wiki/File:Cotton_harvest_in_Xinjiang.jpg">Azonesa · CC BY-SA 4.0</a></figcaption>
+          </figure>
+          <div class="body">
+            <div class="meta">8 大板块 · 60 个产业专题</div>
+            <h3>中国各产业版图分布图谱</h3>
+            <p>按产业查看省区分布、区域分工、产业集群、代表企业和发展里程碑。各页标注对应的统计指标与样本口径。</p>
+            <div class="actions">
+              <a class="action primary" href="./china/">进入产业图谱</a>
+              <a class="action" href="./china/?slide=61">产业总表</a>
+              <a class="action" href="./methodology.html#china">产业统计口径</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="congress">
+          <figure>
+            <img src="./congress/atlas/assets/capitol.webp" alt="美国国会大厦西立面" loading="lazy">
+            <figcaption><a href="https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg">Architect of the Capitol</a></figcaption>
+          </figure>
+          <div class="body">
+            <div class="meta">1949–2026 历史榜 · 第 119 届结构图谱</div>
+            <h3>美国国会党团图谱</h3>
+            <p>历史榜展示综合实力 Top 30、每个党团的得分与依据。当届雷达图提供党团画像、双团对照、分项榜和名册来源。</p>
+            <div class="actions">
+              <a class="action primary" href="./congress/top20/">浏览历史 Top 30</a>
+              <a class="action" href="./congress/atlas/">第 119 届八维雷达</a>
+              <a class="action" href="./methodology.html#congress">国会党团权重</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section method" id="methodology">
+      <div>
+        <h2>加权设计</h2>
+        <p>集中查看四个项目的指标配比、计分公式和统计口径。</p>
+      </div>
+      <a class="action" href="./methodology.html">进入加权设计</a>
+    </section>
+
+    <section class="section changes" id="updates">
+      <h2>版本动态</h2>
+      <ul>
+        <li><time datetime="2026-12-04">2026-12-04</time>项目展厅开放四个项目的交互页面，加权设计可从各项目卡片直达。</li>
+        <li><time datetime="2026-12-04">2026-12-04</time>国会党团历史榜更新至 v3.0.9，校准国会茶党党团的历史评分。</li>
+        <li><time datetime="2026-12-02">2026-12-02</time>科技图谱更新至 v5.4.11，包括跨年代高校榜和国家与地区积分榜。</li>
+        <li><time datetime="2026-12-02">2026-12-02</time>人文社科 72 领域版补齐 12 个新增领域配图。第 119 届党团图谱归档批次纳入 24 个团体。</li>
+        <li><time datetime="2026-11-29">2026-11-29</time>中国产业图谱统一 60 个专题的区域分工、产业集群与代表主体页面结构。</li>
+      </ul>
+    </section>
+  </main>
+  <footer><div class="wrap">制作 Jillax · 人类图谱系列</div></footer>
+</body>
+</html>

@@ -43,6 +43,7 @@ Thumbs.db
 /pv_sunrise_v2/
 /pv_valhalla_pixel/
 /site/*
+!/site/index.html
 !/site/methodology.html
 /CHANGELOG.md
 /PROJECT_RETROSPECTIVE.md

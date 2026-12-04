@@ -1,6 +1,6 @@
 # 人类文明现代科技的全球版图（1950–2026）
 
-当前本地成片为 **v5.4.11**，共 76 页，其中 72 页为领域页。成片位于本地 `release/人类现代科技史实力图谱_1950-2026_1080p_v5.4.11.mp4`。[加权设计](https://jillax.github.io/human-atlas-series/#tech) · [B 站封面](release/B站封面_16x9.png) · [投稿简介](release/B站投稿简介.md) · [版本记录](CHANGELOG.md)
+当前本地成片为 **v5.4.11**，共 76 页，其中 72 页为领域页。成片位于本地 `release/人类现代科技史实力图谱_1950-2026_1080p_v5.4.11.mp4`。[加权设计](https://jillax.github.io/human-atlas-series/methodology.html#tech) · [B 站封面](release/B站封面_16x9.png) · [投稿简介](release/B站投稿简介.md) · [版本记录](CHANGELOG.md)
 
 ## 文件放在哪里
 
@@ -28,7 +28,7 @@ python -m http.server 8765 --bind 127.0.0.1 --directory Tech/web
 
 **修改领域数据**　当前领域目录是 `scripts/fields_catalog_v5.py`，合成入口仍叫 `scripts/build_v4_data.py`。它会写回页面数据、地图脚本和方法说明。调整排名前可查阅[数据方法](DATA_METHODOLOGY_60.md)和[机构排名方法](INSTITUTION_METHODOLOGY_72.md)。
 
-**更新右下角高校榜**　72 个领域各列八所高校。1950–2026 年论文按期分组，2026 年检索截止到 12 月 2 日。各年代的公开研究证据占总分 90%，2021–2025 年的 OpenAlex 综合指标另占 10%。方法摘要见[加权设计](https://jillax.github.io/human-atlas-series/#tech)，完整方法与逐席依据保存在本地 `output/university_history/`。
+**更新右下角高校榜**　72 个领域各列八所高校。1950–2026 年论文按期分组，2026 年检索截止到 12 月 2 日。各年代的公开研究证据占总分 90%，2021–2025 年的 OpenAlex 综合指标另占 10%。方法摘要见[加权设计](https://jillax.github.io/human-atlas-series/methodology.html#tech)，完整方法与逐席依据保存在本地 `output/university_history/`。
 
 ```powershell
 python Tech/scripts/rank_university_history.py

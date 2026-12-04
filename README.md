@@ -1,4 +1,4 @@
-# 人类图谱系列
+# 数据可视化项目
 
 **[在线项目展厅](https://jillax.github.io/human-atlas-series/)** · **[加权设计](https://jillax.github.io/human-atlas-series/methodology.html)**
 

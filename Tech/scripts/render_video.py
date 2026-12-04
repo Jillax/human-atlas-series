@@ -3,14 +3,9 @@
 Razor-Sharp Lossless PNG-Frame + FFmpeg CRF-14 Master 1080p MP4 Renderer
 for the 60-Field Global Tech Atlas.
 
-Why this looks 10x sharper than Playwright record_video:
-- Playwright's built-in record_video uses low-bitrate VP8 screencasting (soft/blurry).
-- This renderer captures 100% LOSSLESS 1920x1080 PNG frames during a 4x slow-motion
-  entrance window (KPI roll-up, staggered milestones, tiered world-map wave reveal,
-  growing bars & flag pie), pipes them straight into FFmpeg at 25fps (~1.5s silky
-  entrance), holds the final lossless PNG for the reading window, overlays a native
-  30fps 3px accent top progress bar + smooth fade-in/out, and encodes with H.264
-  High Profile CRF 14 (broadcast / Blu-ray sharpness!).
+Browser JavaScript and CSS animations advance on an explicit 30fps
+timeline. Captures are independent of host load and PNG encoding time.
+The final entrance frame is held until the original beat-aligned cut.
 
 Usage:
   python scripts/render_video.py --force --workers 4
@@ -28,6 +23,7 @@ import sys
 import threading
 import time
 from pathlib import Path
+from datetime import datetime, timedelta, timezone
 
 from playwright.sync_api import sync_playwright
 
@@ -143,6 +139,56 @@ def slide_duration(s_idx: int, total_slides: int, intro_sec: float, field_sec: f
     return field_sec
 
 
+FPS = 30
+ENTRANCE_FRAMES = 54
+CLOCK_EPOCH = datetime(2026, 1, 1, tzinfo=timezone.utc)
+
+
+def open_frame_clock(context):
+    page = context.new_page()
+    page.clock.install(time=CLOCK_EPOCH)
+    page.clock.pause_at(CLOCK_EPOCH + timedelta(minutes=1))
+    return page
+
+
+def start_field_motion(page, url):
+    page.goto(f"{url}&frameclock=1", wait_until="domcontentloaded", timeout=30000)
+    page.locator('[data-capture-ready="true"]').wait_for(state="attached", timeout=10000)
+    # Playwright's virtual requestAnimationFrame callbacks run on a 16 ms grid.
+    phase = page.evaluate("Math.round(performance.now()) % 16")
+    if phase:
+        page.clock.run_for(16 - phase)
+    page.evaluate("window.__startAtlasCapture()")
+    page.locator(".field-screen").wait_for(state="attached", timeout=10000)
+    page.evaluate("""async () => {
+        await document.fonts.ready;
+        await Promise.all([...document.images].map(img => img.decode().catch(() => undefined)));
+    }""")
+
+
+def step_field_motion(page, previous_ms, target_ms):
+    if target_ms != previous_ms:
+        page.clock.run_for(target_ms - previous_ms)
+    page.evaluate("""time => {
+        for (const animation of document.getAnimations()) {
+            animation.pause();
+            animation.currentTime = time;
+        }
+    }""", target_ms)
+
+
+def capture_field_entrance(page, url, fdir, entrance_frames=ENTRANCE_FRAMES):
+    """Advance JS timers and CSS animations to the same absolute frame times."""
+    start_field_motion(page, url)
+    previous_ms = 0
+    for frame in range(entrance_frames):
+        target_ms = round(1000 * frame / FPS)
+        step_field_motion(page, previous_ms, target_ms)
+        name = "final.png" if frame == entrance_frames - 1 else f"f_{frame:03d}.png"
+        page.screenshot(path=str(fdir / name), type="png", animations="allow")
+        previous_ms = target_ms
+
+
 def _render_batch_worker(
     worker_id: int,
     port: int,
@@ -150,6 +196,7 @@ def _render_batch_worker(
     force: bool,
     beat_sync: bool = False,
     num_fields: int = 72,
+    outro_index: int = 74,
 ) -> list[int]:
     """Capture lossless 1920x1080 PNG entrance sequence + final hold frame, then encode CRF 14 MP4."""
     tmp_root = OUT_DIR / f"_png_w{worker_id}"
@@ -163,6 +210,7 @@ def _render_batch_worker(
                 device_scale_factor=1,
             )
             page = context.new_page()
+            animation_page = None
 
             for s_idx, dur, dur_frames, accent_hex in batch:
                 clip_mp4 = CLIPS_DIR / f"clip_{s_idx:02d}.mp4"
@@ -177,44 +225,18 @@ def _render_batch_worker(
 
                 is_field = (s_idx > 0 and s_idx <= num_fields)
                 if is_field:
-                    # Deterministic 12x slow-mo entrance (19.2s wall-clock -> exact 1.60s @ native 30fps)
-                    # With 0.400s per screenshot budget, even lossless 1080p PNG capture never lags behind
-                    # target_t, guaranteeing 100% identical entrance animation speed across all 60 fields!
-                    anim_scale = 12
-                    anim_fps = 30
-                    n_frames = 48  # 48 / 30 = 1.60s exact entrance
-                    step_wall = anim_scale / anim_fps  # 0.400s per frame
-                    url = f"http://127.0.0.1:{port}/?export=1&slide={s_idx}&dur={dur:.3f}&animscale={anim_scale}&notopbar=1"
-                    page.goto(url, wait_until="domcontentloaded", timeout=30000)
-                    page.wait_for_selector(".field-screen", timeout=10000)
-                    t_start = time.perf_counter()
-                    max_drift = 0.0
-                    for k in range(n_frames):
-                        target_t = t_start + k * step_wall
-                        now = time.perf_counter()
-                        if target_t > now:
-                            time.sleep(target_t - now)
-                        else:
-                            max_drift = max(max_drift, (now - target_t) * 1000.0)
-                        page.screenshot(path=str(fdir / f"f_{k:03d}.png"), type="png")
-                    # Ensure all entrance animations have 100% settled for final crisp hold frame
-                    settle_t = t_start + (n_frames + 3) * step_wall
-                    now = time.perf_counter()
-                    if settle_t > now:
-                        time.sleep(settle_t - now)
+                    if animation_page is None:
+                        animation_page = open_frame_clock(context)
+                    url = f"http://127.0.0.1:{port}/?export=1&slide={s_idx}&dur={dur:.3f}&notopbar=1"
+                    capture_field_entrance(animation_page, url, fdir)
                     final_png = fdir / "final.png"
-                    page.screenshot(path=str(final_png), type="png")
-
-                    anim_sec = n_frames / anim_fps
-                    # Pad hold_sec slightly; exact frame count is enforced by -frames:v dur_frames
-                    hold_sec = max(1.0, dur - anim_sec + 0.5)
-                    # Keep beat-synced cuts punchy: 0.25s×2 = 0.5s black on the downbeat
+                    hold_sec = max(1.0, dur - (ENTRANCE_FRAMES - 1) / FPS + 0.5)
                     fade_in_d = 0.08
                     fade_out_d = 0.08
                     fade_out_st = max(0.0, dur - fade_out_d)
                     hex_col = accent_hex.lstrip("#")
 
-                    # Combine 48-frame native-30fps lossless PNG entrance + lossless final hold + smooth 3px top progress bar
+                    # Join the fixed-clock entrance, final hold, and progress bar.
                     fc = (
                         f"[0:v]fps=30,setpts=PTS-STARTPTS[v0];"
                         f"[1:v]fps=30,setpts=PTS-STARTPTS[v1];"
@@ -225,7 +247,7 @@ def _render_batch_worker(
                     )
                     cmd = [
                         "ffmpeg", "-y",
-                        "-framerate", str(anim_fps), "-i", str(fdir / "f_%03d.png"),
+                        "-framerate", str(FPS), "-i", str(fdir / "f_%03d.png"),
                         "-loop", "1", "-t", f"{hold_sec:.3f}", "-i", str(final_png),
                         "-filter_complex", fc,
                         "-map", "[vout]",
@@ -240,11 +262,11 @@ def _render_batch_worker(
                     url = f"http://127.0.0.1:{port}/?export=1&slide={s_idx}&dur={dur:.3f}&notopbar=1"
                     page.goto(url, wait_until="networkidle", timeout=30000)
                     # Wait long enough for all staggered matrix cells & counters to settle at 100% opacity
-                    page.wait_for_timeout(1900 if s_idx in (num_fields + 1, num_fields + 2) else 400)
+                    page.wait_for_timeout(1900 if s_idx > num_fields else 400)
                     still_png = fdir / "still.png"
                     page.screenshot(path=str(still_png), type="png")
                     fade_in_d = 0.80 if s_idx == 0 else 0.30
-                    fade_out_d = 2.00 if s_idx == (num_fields + 2) else 0.30
+                    fade_out_d = 2.00 if s_idx == outro_index else 0.30
                     fade_out_st = max(0.0, dur - fade_out_d)
                     vf = f"fps=30,fade=t=in:st=0:d={fade_in_d:.2f},fade=t=out:st={fade_out_st:.4f}:d={fade_out_d:.2f},format=yuv420p"
                     cmd = [
@@ -263,8 +285,7 @@ def _render_batch_worker(
                     raise RuntimeError(f"FFmpeg HQ clip failed for slide {s_idx}:\n{res.stderr[-900:]}")
                 shutil.rmtree(fdir, ignore_errors=True)
                 done.append(s_idx)
-                drift_note = f", drift={max_drift:.0f}ms" if is_field else ""
-                print(f"   [W{worker_id}] HQ clip_{s_idx:02d}.mp4 ({dur:.2f}s / {dur_frames}f{drift_note}) OK", flush=True)
+                print(f"   [W{worker_id}] HQ clip_{s_idx:02d}.mp4 ({dur:.2f}s / {dur_frames}f) OK", flush=True)
 
             browser.close()
     finally:
@@ -280,6 +301,7 @@ def render_hq_clips(
     workers: int = 4,
     beat_sync: bool = False,
     num_fields: int = 72,
+    outro_index: int = 74,
 ) -> list[Path]:
     CLIPS_DIR.mkdir(parents=True, exist_ok=True)
     httpd, port = start_static_server(WEB_DIR)
@@ -298,7 +320,7 @@ def render_hq_clips(
     try:
         with concurrent.futures.ThreadPoolExecutor(max_workers=actual_workers) as ex:
             futs = [
-                ex.submit(_render_batch_worker, wid + 1, port, b, force, beat_sync, num_fields)
+                ex.submit(_render_batch_worker, wid + 1, port, b, force, beat_sync, num_fields, outro_index)
                 for wid, b in enumerate(batches)
                 if b
             ]
@@ -387,7 +409,7 @@ def main():
     args = parser.parse_args()
 
     data = json.loads((WEB_DIR / "data" / "full_60_data.json").read_text(encoding="utf-8"))
-    total_slides = len(data["fields"]) + 3
+    total_slides = len(data["fields"]) + 3 + bool(data["meta"].get("country_ranking"))
     accents = {i + 1: f.get("accent", "#f0b94b") for i, f in enumerate(data["fields"])}
 
     slide_indices = [int(x.strip()) for x in args.slides.split(",") if x.strip()] if args.slides else list(range(total_slides))
@@ -400,6 +422,8 @@ def main():
         beat_sync = True
         for entry in sched["slides"]:
             durations_map[int(entry["slide"])] = (float(entry["duration_sec"]), int(entry["frames"]))
+        if not set(slide_indices).issubset(durations_map) or (not args.slides and len(durations_map) != total_slides):
+            parser.error("Beat schedule does not match the current slide catalog")
         if sched.get("master_audio"):
             prebuilt_master = Path(sched["master_audio"])
     else:
@@ -420,6 +444,7 @@ def main():
             workers=args.workers,
             beat_sync=beat_sync,
             num_fields=len(data["fields"]),
+            outro_index=total_slides - 1,
         )
 
     assemble_final_mp4(

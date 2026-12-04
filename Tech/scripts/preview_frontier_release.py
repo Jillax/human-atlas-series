@@ -9,6 +9,7 @@ from playwright.sync_api import sync_playwright
 
 from frontier_release_data import ROOT, load_release
 from rank_frontier_release import OUT
+from history_university_inputs import OUT as HISTORY_OUT
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -20,8 +21,9 @@ def main():
     web = ROOT / "web"
     dataset = json.loads((web/"data"/"full_60_data.json").read_bytes())["fields"]
     ranking = load_release(dataset)
-    screenshots = {17:"芯片设计", 19:"先进封装", 29:"航空发动机", 38:"高速铁路"}
-    preview = OUT / "上屏预览"
+    screenshots = {1:"数学", 17:"芯片设计", 19:"先进封装", 29:"航空发动机", 38:"高速铁路"}
+    output = HISTORY_OUT if any(f.get("periods") for f in ranking.values()) else OUT
+    preview = output / "上屏预览"
     preview.mkdir(exist_ok=True)
     handler = functools.partial(QuietHandler, directory=str(web))
     with http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler) as server:
@@ -42,6 +44,7 @@ def main():
                     # Drive the same slide selector as the interactive preview.
                     if index != 1:
                         page.locator("#slide-select").select_option(str(index), force=True)
+                    assert page.locator(".beacon-rank-hint").first.inner_text() == field["science_ranking"]["hint"]
                     box = page.locator(".beacon-row").all()[:8]
                     assert len(box) == 8
                     observed = page.locator(".beacon-row").evaluate_all("""rows => rows.slice(0, 8).map(row => {
@@ -57,10 +60,18 @@ def main():
                         label = " ".join((expected["en"], expected["zh"]))
                         assert real["name"] == label, (index, real["name"], label)
                         if expected["country"] == "TW":
-                            assert real["title"] == "中国台湾" and real["region"] == "台" and not real["flags"]
+                            assert real["title"] == "中国台湾" and real["region"] == "中台" and not real["flags"]
                             region_count += 1
+                        if expected["country"] == "HR":
+                            assert real["region"] == "克罗地亚" and real["flags"] == 1, real
                         if real["overflow"]:
                             all_overflow.append([index, real["name"]])
+                    regional_rows = [(i, row) for i, row in enumerate(ranking[field["slug"]]["top8"])
+                                     if row["country"] in ("HK", "MO")]
+                    for i, expected in regional_rows:
+                        assert observed[i]["region"] == "中", expected
+                        flag = page.locator(".beacon-row").nth(i).locator(".beacon-cc img")
+                        assert flag.count() == 1 and flag.get_attribute("src").endswith("/cn.svg"), expected
                     if index in screenshots:
                         expected_shares = [f"{item['share']:.1f}%" for item in field["top5"]]
                         if field.get("others", {}).get("share", 0) > 0:
@@ -77,7 +88,7 @@ def main():
                 browser.close()
             visual = {"pages":len(dataset),"seats":8*len(dataset),"taiwan_badges":region_count,
                       "javascript_errors":list(dict.fromkeys(errors)),"overflow":all_overflow}
-            (OUT/"高校定榜_网页验收.json").write_text(json.dumps(visual, ensure_ascii=False, indent=2),encoding="utf8")
+            (output/"高校定榜_网页验收.json").write_text(json.dumps(visual, ensure_ascii=False, indent=2),encoding="utf8")
             assert not errors, errors
             assert not all_overflow, all_overflow
             print(json.dumps(visual,ensure_ascii=False))

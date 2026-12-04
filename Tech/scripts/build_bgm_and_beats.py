@@ -131,7 +131,7 @@ def build_raw_master_wav(tracks: list[Path], out_wav: Path, min_total_sec: float
         str(out_wav),
     ]
     print(f"[1/3] Building 48kHz master WAV from {len(playlist)} Synthwave track slots...")
-    res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, encoding="utf-8", errors="replace")
     if res.returncode != 0:
         raise RuntimeError(f"FFmpeg master WAV failed:\n{res.stderr[-1500:]}")
 
@@ -276,7 +276,7 @@ def finalize_master_aac(wav_path: Path, total_duration: float, out_m4a: Path):
         str(out_m4a),
     ]
     print(f"[3/3] Encoding final 320kbps 48kHz AAC master ({total_duration:.3f}s) -> {out_m4a.name}")
-    res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, encoding="utf-8", errors="replace")
     if res.returncode != 0:
         raise RuntimeError(f"FFmpeg final AAC failed:\n{res.stderr[-1200:]}")
 
@@ -290,7 +290,7 @@ def main():
         sys.exit(1)
 
     data = json.loads(WEB_DATA.read_text(encoding="utf-8"))
-    n_slides = len(data["fields"]) + 3
+    n_slides = len(data["fields"]) + 3 + bool(data["meta"].get("country_ranking"))
     print(f"Found {len(tracks)} Synthwave tracks, {n_slides} total slides.")
 
     raw_wav = OUT_DIR / "_bgm_raw_master.wav"

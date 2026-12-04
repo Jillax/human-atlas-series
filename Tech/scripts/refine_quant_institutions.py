@@ -99,7 +99,7 @@ CC_ZH = {
     "ES": "西", "IL": "以", "RU": "俄", "IN": "印", "AT": "奥", "HK": "中",
     "TW": "中", "SA": "沙", "BR": "巴", "PL": "波", "CZ": "捷", "IE": "爱",
     "PT": "葡", "NZ": "新西", "ZA": "南非", "GR": "希", "TR": "土", "IR": "伊",
-    "MY": "马", "EG": "埃",
+    "MY": "马", "EG": "埃", "HR": "克罗地亚",
 }
 
 from build_quant_institutions import (

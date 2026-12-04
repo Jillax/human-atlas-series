@@ -6,10 +6,14 @@ ROOT = Path(__file__).resolve().parents[1]
 RANK_FILE = ROOT / "scripts" / "cache_rankings" / "frontier_top8_all72.json"
 
 
-def load_release(fields):
-    if not RANK_FILE.exists():
+HISTORY_RANK_FILE = RANK_FILE.with_name("history_top8_all72.json")
+
+
+def load_release(fields, path=None):
+    path = path or (HISTORY_RANK_FILE if HISTORY_RANK_FILE.exists() else RANK_FILE)
+    if not path.exists():
         return {}
-    rankings = json.loads(RANK_FILE.read_bytes())
+    rankings = json.loads(path.read_bytes())
     if set(rankings) != {field["slug"] for field in fields}:
         raise ValueError("Expected university rankings for all 72 fields")
     for slug, item in rankings.items():
@@ -21,6 +25,20 @@ def load_release(fields):
 
 def field_payload(item):
     rows = item["top8"]
+    if item.get("periods"):
+        cutoff = item["periods"][-1][-1]
+        low_overlap = min(sum(r["variant_ranks"][i] <= 8 for r in rows) for i in range(3))
+        last = item["last_2026"]
+        sample = f"2026 样本最晚 {last}" if last else "本领域 2026 样本暂无符合检索的记录"
+        return {
+            "science_hubs": [row["label"] for row in rows],
+            "science_ranking": {
+                "hint": "1950–2026 · 按综合实力排序",
+                "method": f"1950–{cutoff} · 多年代科研积累与近年表现 · {sample} · 调权前八最少保留 {low_overlap}/8 · 达标高校 {item['eligible']} 所",
+                "ranks": [row["rank"] for row in rows],
+                "source": "university-history-1950-2026",
+            },
+        }
     sensitivity = min(item["sensitivity"].values())
     basis = "OpenAlex 2021–2025 · 作者级分数计数 · 五年发文量下限20篇"
     years = min(item["year_sensitivity"].values())

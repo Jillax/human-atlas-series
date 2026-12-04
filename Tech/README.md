@@ -1,6 +1,6 @@
 # 人类文明现代科技的全球版图（1950–2026）
 
-当前本地成片为 **v5.4.6**，共 75 页，其中 72 页为领域页。[打开成片](release/人类现代科技史实力图谱_1950-2026_1080p_v5.4.6.mp4) · [B 站封面](release/B站封面_16x9.png) · [投稿简介](release/B站投稿简介.md) · [版本记录](CHANGELOG.md)
+当前本地成片为 **v5.4.11**，共 76 页，其中 72 页为领域页。成片位于本地 `release/人类现代科技史实力图谱_1950-2026_1080p_v5.4.11.mp4`。[加权设计](https://jillax.github.io/human-atlas-series/#tech) · [B 站封面](release/B站封面_16x9.png) · [投稿简介](release/B站投稿简介.md) · [版本记录](CHANGELOG.md)
 
 ## 文件放在哪里
 
@@ -16,6 +16,8 @@
 
 ## 接着制作
 
+成片的「各国积分排行」位于 **30:22.067–30:46.067**，随后为「制作说明与致谢」。
+
 以下命令从系列工作区根目录（即 `Tech` 的上一级）运行。
 
 **预览页面**　运行后用浏览器打开 <http://127.0.0.1:8765/index.html?slide=0>，用左右方向键翻页。
@@ -26,22 +28,21 @@ python -m http.server 8765 --bind 127.0.0.1 --directory Tech/web
 
 **修改领域数据**　当前领域目录是 `scripts/fields_catalog_v5.py`，合成入口仍叫 `scripts/build_v4_data.py`。它会写回页面数据、地图脚本和方法说明。调整排名前可查阅[数据方法](DATA_METHODOLOGY_60.md)和[机构排名方法](INSTITUTION_METHODOLOGY_72.md)。
 
-**更新右下角高校榜**　72 个领域的上屏版共 576 席，采用 OpenAlex 2021–2025 年三套文献检索。方法、逐页结果和逐席论文见[高校定榜](output/frontier_ranking_72/高校定榜_方法与结果.md)。旧片所用的榜单及原始统计口径保存在[旧榜说明](INSTITUTION_METHODOLOGY_72.md)中。右栏企业与项目的简注和实绩仍在四份 enrich 文件和 `scripts/industry_role_notes.json` 中维护。
+**更新右下角高校榜**　72 个领域各列八所高校。1950–2026 年论文按期分组，2026 年检索截止到 12 月 2 日。各年代的公开研究证据占总分 90%，2021–2025 年的 OpenAlex 综合指标另占 10%。方法摘要见[加权设计](https://jillax.github.io/human-atlas-series/#tech)，完整方法与逐席依据保存在本地 `output/university_history/`。
 
 ```powershell
-python Tech/scripts/rank_frontier_release.py
+python Tech/scripts/rank_university_history.py
 python Tech/scripts/frontier_release_data.py
 python Tech/scripts/verify_rankings.py
-python Tech/scripts/report_frontier_release.py
 python Tech/scripts/preview_frontier_release.py
 ```
 
-重算使用 `output/frontier_ranking_72` 的逐篇固定快照及两套机构分组存档。各页记录五年发文量下限、去重署名、达门槛候选数和名次敏感性。编排渲染只需已存的 `scripts/cache_rankings/frontier_top8_all72.json`，合成入口和页面数据补丁均读取这份定榜文件。
+历史榜的重算和逐席复核需要本地 `output/university_history` 的 OpenAIRE 样本、专业刊 DOI 样本、ROR 快照和既有近五年分项。网页数据合成和视频渲染使用仓库中的 [72 领域高校榜快照](scripts/cache_rankings/history_top8_all72.json)。没有原始快照的检出副本可以运行 `verify_rankings.py` 检查页面与已发布榜单快照是否一致。
 
-**重新压制**　安装 Python、Playwright 及 Chromium，并确保 FFmpeg 和 ffprobe 可用。下面的命令使用现有节拍表，重新生成逐页视频，把整片写到工作目录。节拍表中的 `master_audio` 是本机绝对路径，迁移项目后需更新。
+**重新压制**　安装 Python、支持 Clock API 的 Playwright 及 Chromium，并确保 FFmpeg 和 ffprobe 可用。下面的命令使用现有节拍表，重新生成逐页视频，把整片写到工作目录。节拍表中的 `master_audio` 是本机绝对路径，迁移项目后需更新。
 
 ```powershell
-python Tech/scripts/render_video.py --beat-schedule Tech/output/beat_schedule.json --output Tech/output/out.mp4 --force --workers 3
+python Tech/scripts/render_video.py --beat-schedule Tech/output/country_ranking_video/beat_schedule_with_country_ranking.json --output Tech/output/out.mp4 --force --workers 3
 ```
 
 验收后，将带版本号的成片放入 `release/`，把上一版移入 `release/archive/`，并在 `CHANGELOG.md` 记录改动。历史日志中的文件路径保留生成当时的写法。

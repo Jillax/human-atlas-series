@@ -19,7 +19,10 @@ SUBJECT_VENUES = {
 }
 # For wider journals, require a match to a field query before inclusion.
 REQUIRE_TITLE = {"high-speed-rail","gene-editing","ev-autonomous","electronic-materials",
-                 "wind-hydro","env-carbon","spaceflight","silicon-photonics"}
+                 "wind-hydro","env-carbon","spaceflight","silicon-photonics",
+                 "aero-engines","hydrogen","medtech-imaging","precision-agri",
+                 "cloud-computing","cnc-machine-tools","industrial-automation",
+                 "chem-engineering","rf-radar"}
 
 
 def jobs():

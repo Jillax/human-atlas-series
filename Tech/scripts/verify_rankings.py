@@ -5,7 +5,7 @@ from pathlib import Path
 
 from apply_quant_institutions import MERGE_ALIAS, institution_matcher
 from institution_composite import CACHE, QUERIES
-from frontier_release_data import RANK_FILE as CURRENT_RANKS
+from frontier_release_data import HISTORY_RANK_FILE, RANK_FILE as CURRENT_RANKS, field_payload, load_release
 from review_institution_evidence import review
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,6 +14,20 @@ read = lambda p: json.loads(p.read_bytes())
 
 
 def main():
+    if HISTORY_RANK_FILE.exists():
+        from history_university_inputs import OUT
+
+        if OUT.exists():
+            from verify_university_history import verify
+            verify()
+        else:
+            fields = read(ROOT / "web/data/full_60_data.json")["fields"]
+            rankings = load_release(fields)
+            for field in fields:
+                expected = field_payload(rankings[field["slug"]])
+                assert all(field[key] == value for key, value in expected.items()), field["slug"]
+            print(f"Verified {len(fields)} fields against the published historical rankings snapshot.")
+        return
     if CURRENT_RANKS.exists():
         from verify_frontier_release import verify
         verify()

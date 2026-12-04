@@ -66,8 +66,9 @@
       field: f,
       label: `${f.index} · ${f.name_zh}${f.is_gold ? " ★" : ""}`,
     })),
-    { type: "summary", label: `${String(data.fields.length + 1).padStart(2, "0")} · 全领域总表 (60)` },
-    { type: "outro", label: `${String(data.fields.length + 2).padStart(2, "0")} · 片尾说明` },
+    { type: "summary", label: `${String(data.fields.length + 1).padStart(2, "0")} · 全领域总表` },
+    ...(data.meta.country_ranking?.length ? [{ type: "ranking", label: `${String(data.fields.length + 2).padStart(2, "0")} · 各国综合实力总榜` }] : []),
+    { type: "outro", label: `${String(data.fields.length + (data.meta.country_ranking?.length ? 3 : 2)).padStart(2, "0")} · 片尾说明` },
   ];
 
   // Populate dropdown selector once
@@ -101,7 +102,7 @@
     "挪威": "NO", "奥地利": "AT", "比利时": "BE", "俄罗斯": "RU", "苏联": "SU", "新西兰": "NZ",
     "欧洲": "EU", "欧盟": "EU",
     "哥伦比亚": "CO", "秘鲁": "PE", "保加利亚": "BG", "卢森堡": "LU", "菲律宾": "PH",
-    "伊朗": "IR", "罗马尼亚": "RO", "爱沙尼亚": "EE",
+    "伊朗": "IR", "罗马尼亚": "RO", "爱沙尼亚": "EE", "克罗地亚": "HR",
     "阿根廷": "AR", "智利": "CL", "捷克": "CZ", "埃及": "EG", "希腊": "GR",
     "匈牙利": "HU", "印度尼西亚": "ID", "印尼": "ID", "爱尔兰": "IE", "冰岛": "IS",
     "肯尼亚": "KE", "墨西哥": "MX", "马来西亚": "MY", "尼日利亚": "NG", "波兰": "PL",
@@ -125,6 +126,19 @@
     return `<span class="tw-mark" aria-hidden="true">${label}</span>`;
   }
 
+  const BEACON_REGION_LABELS = {
+    HK: "中", MO: "中", "港": "中", "香港": "中", "中国香港": "中", "中國香港": "中",
+    "澳门": "中", "澳門": "中", "中国澳门": "中", "中國澳門": "中",
+    HR: "克罗地亚",
+  };
+
+  function normalizeBeaconRegion(location) {
+    return [...new Set(location.split("/").map((part) => {
+      const label = part.trim();
+      return BEACON_REGION_LABELS[label.toUpperCase()] ?? label;
+    }))].join("/");
+  }
+
   function beaconFlagsHTML(ccLabel, itemName = "") {
     if (!ccLabel) return "";
     const parts = ccLabel.split("/").map((s) => s.trim()).filter(Boolean);
@@ -135,7 +149,7 @@
         if (icons.length >= 2) break;
         continue;
       }
-      let code = SHORT_ZH_TO_CC[p] || ZH_TO_CC[p];
+      let code = SHORT_ZH_TO_CC[p] || ZH_TO_CC[p] || (/^[A-Z]{2}$/.test(p) ? p : "");
       if (p === "新" && /Rocket Lab|蒂斯/i.test(itemName)) code = "NZ";
       if (p === "爱" && /塔尔图/i.test(itemName)) code = "EE";
       if (!code) continue;
@@ -366,13 +380,17 @@
     const renderBeaconItem = (ranks, facts, roles) => (item, idx) => {
       const raw = typeof item === "string" ? item : item.name;
       const m = raw.match(/^(.+?)\s*\(([^)]+)\)$/);
-      const taiwanInstitution = raw.startsWith("中国台湾 · ");
-      const name = taiwanInstitution ? raw.slice("中国台湾 · ".length) : (m ? m[1].trim() : raw);
-      const cc = taiwanInstitution ? "中国台湾" : (m ? m[2].trim().replace(/中台/g, "中国台湾") : "");
+      const taiwanPrefix = raw.startsWith("中国台湾 · ");
+      const taiwanInstitution = taiwanPrefix || /^(?:台|中台|台湾|中国台湾|TW)$/i.test(m?.[2]?.trim() || "") ||
+        /(?:阳明交通大学|陽明交通大學|National Yang Ming Chiao Tung University|\bNYCU\b)/i.test(raw);
+      const printedName = taiwanPrefix ? raw.slice("中国台湾 · ".length) : (m ? m[1].trim() : raw);
+      const name = /^(?:阳明交通大学|陽明交通大學)$/.test(printedName) ? "NYCU 阳明交通大学" : printedName;
+      const location = m ? m[2].trim() : "";
+      const cc = taiwanInstitution ? "中国台湾" : normalizeBeaconRegion(location);
       const delay = ((1.06 + idx * 0.032) * animScale).toFixed(2);
       const ccFlags = cc ? beaconFlagsHTML(cc, name) : "";
       const badge = cc === "中国台湾"
-        ? `<span class="beacon-cc" title="中国台湾">台</span>`
+        ? `<span class="beacon-cc" title="中国台湾">中台</span>`
         : cc ? `<span class="beacon-cc">${ccFlags}<span>${cc}</span></span>` : "";
       const rank = ranks?.[idx];
       const fact = facts?.[raw];
@@ -510,7 +528,7 @@
             <div class="map-panel anim-map-panel">
               <div class="choropleth-wrap" id="field-map"></div>
               ${continentOverlayHTML}
-              <div class="map-meta-bar">
+              <div class="map-meta-bar anim-map-meta">
                 <div class="map-formula-note">
                   <span class="formula-pill">${f.track_label}</span>
                   ${f.has_soviet_in_top5 ? '<span class="map-hist-note">地图仅绘现存国界 · 苏联(50–91)计入环状图</span>' : ""}
@@ -551,7 +569,7 @@
                   <div class="beacon-col">
                     <div class="beacon-heading">
                       <span>${leftHeading}</span>
-                      <span class="beacon-rank-hint" title="${f.science_ranking?.method || ''}">按综合实力排序</span>
+                      <span class="beacon-rank-hint" title="${f.science_ranking?.method || ''}">${f.science_ranking?.hint || "按综合实力排序"}</span>
                     </div>
                     <div class="beacon-list">${sciHubsHTML}</div>
                   </div>
@@ -974,6 +992,90 @@
   }
 
   // ==================== RENDER OUTRO CREDITS & NOTES ====================
+  function renderRanking() {
+    stage.style.setProperty("--accent", "#E5B85C");
+    const rows = ((data.meta && data.meta.country_ranking) || []).slice(0, 20);
+    const maxScore = rows.length ? Math.max(1, rows[0].score) : 1;
+    const leftRows = rows.slice(0, 10);
+    const rightRows = rows.slice(10, 20);
+
+    const barColorFor = (r) => {
+      if (r.rank === 1) return "#6495DB";
+      if (r.rank === 2) return "#E5B85C";
+      if (r.rank === 3) return "#D65A54";
+      if (r.rank === 4) return "#4FB8C6";
+      return COUNTRY_COLORS[r.cc] || "#8B847A";
+    };
+
+    const renderRow = (r, idx) => {
+      const pctW = (r.score / maxScore) * 100;
+      const tierCls = r.rank <= 4 ? ` rank-tier-${r.rank}` : "";
+      const delay = ((0.12 + idx * 0.038) * animScale).toFixed(2);
+      const bColor = barColorFor(r);
+      const top1Badge = r.top1_count > 0 ? `<span class="rk-crown">★${r.top1_count}</span>` : "";
+      return `
+        <div class="rank-row anim-matrix-cell${tierCls}" style="animation-delay:${delay}s">
+          <div class="rank-bar-bg" style="width:${pctW.toFixed(1)}%"></div>
+          <span class="rk-pos tabular">${r.rank}</span>
+          <span class="rk-country">${r.cc === "TW" ? "" : flagImg(r.cc)}<span class="rk-cname">${r.name_zh}</span>${top1Badge}</span>
+          <div class="rk-bar-track">
+            <div class="rk-bar-fill" style="width:${pctW.toFixed(1)}%;background:linear-gradient(90deg, ${bColor}cc, ${bColor});box-shadow:0 0 12px ${bColor}66;"></div>
+          </div>
+          <span class="rk-score tabular" id="rk-sc-${r.rank}">0.0<span class="rk-unit">分</span></span>
+          <span class="rk-share tabular">${r.avg_share.toFixed(1)}%</span>
+        </div>`;
+    };
+
+    const colHeader = `
+      <div class="rank-col-head">
+        <span>名次</span>
+        <span>国家 / 地区</span>
+        <span>相对实力</span>
+        <span class="rk-right">综合总分</span>
+        <span class="rk-right">平均份额</span>
+      </div>`;
+
+    const nFields = data.fields.length;
+    const totalPool = (nFields * 100).toLocaleString("en-US");
+    stage.innerHTML = `
+      <div class="ranking-screen">
+        <div class="ranking-header anim-header">
+          <div>
+            <div class="ranking-title">现代科技综合实力总榜 · ${nFields} 领域积分排名</div>
+            <div class="summary-rule"></div>
+            <div class="ranking-sub">${nFields} 个核心领域等权累计折算（每领域 1% = 1 分，全球总分池 ${totalPool} 分）· 前 20 名 · 苏联按历史实体单列</div>
+          </div>
+          <div class="ranking-rule-box tabular">
+            <div class="rr-label">计分规则 · SCORING</div>
+            <div class="rr-val">1.00% = <strong>1.0 分</strong> · ${nFields} 领域总分池 <strong>${totalPool} 分</strong></div>
+          </div>
+        </div>
+
+        <div class="ranking-cols">
+          <div class="rank-col">
+            ${colHeader}
+            <div class="rank-list">${leftRows.map((r, i) => renderRow(r, i)).join("")}</div>
+          </div>
+          <div class="rank-col">
+            ${colHeader}
+            <div class="rank-list">${rightRows.map((r, i) => renderRow(r, i + 4)).join("")}</div>
+          </div>
+        </div>
+
+        ${footerHTML(`各领域按综合份额计分 · ★ 表示位列领域第一的次数 · 苏联按历史实体单列`)}
+      </div>`;
+
+    rows.forEach((r, idx) => {
+      const el = document.getElementById(`rk-sc-${r.rank}`);
+      const delayMs = (160 + (idx % 10) * 38) * animScale;
+      setTimeout(() => {
+        if (el && el.isConnected) {
+          animateCounter(el, r.score, true, '<span class="rk-unit">分</span>', 650, 1);
+        }
+      }, delayMs);
+    });
+  }
+
   function renderOutro() {
     stage.style.setProperty("--accent", "#f0b94b");
     const totalWorks = fmtInt(data.meta.global_total_works);
@@ -992,10 +1094,10 @@
             <div class="outro-card-title">现代科学史 × 产业现实双轨模型</div>
             <ul class="outro-list">
               <li><b>科学史底盘（1950–2024）</b>：汇总 OpenAlex 全球顶级期刊与顶会 <b>${totalWorks}</b> 篇高引文献，衡量基础公理、理论奠基与原始发现贡献。</li>
-              <li><b>产业现实主导（70%–100%）</b>：59 个工程/应用领域采用全实算公式，汇集 SEMI、WSTS、IEA、GWEC、SNE、IFR、UIC、Clarksons、USGS、IAEA、IQVIA 与 ENR 真实市占、营收与装机量。</li>
+              <li><b>产业实绩（50% 或 70%）</b>：58 个双轨领域按主题选用市场份额、营收、产量和装机量等数据，来源包括 SEMI、WSTS、IEA、GWEC、IFR、USGS 与 IAEA。</li>
               <li><b>研发专利校验（10%–40%）</b>：高研发密度与标准必要专利（SEP）领域辅以 WIPO PCT 及生成式 AI/量子专利族作研发护城河校验，兼顾研发转化与市场真相。</li>
               <li><b>三档动态权重</b>：基础科学主导（100/0）、科研×产业双轨（50/50）、工程产业主导（30/70），避免单一论文或单一产能视角失真。</li>
-              <li><b>机构与案例</b>：左栏按领域基础样本与专题论文产出、引用表现综合计分，同分并列。右栏名次采用各领域的编辑顺序，行内短语说明技术专长或产业地位，部分条目可点击查阅来源。</li>
+              <li><b>高校与企业案例</b>：高校按跨年代科研证据（90%）和 2021–2025 OpenAlex 综合指标（10%）计分。企业案例按领域编排，部分条目可点击查阅来源。</li>
             </ul>
           </div>
 
@@ -1040,6 +1142,7 @@
     if (s.type === "intro") renderIntro();
     else if (s.type === "field") renderField(s.field);
     else if (s.type === "summary") renderSummary();
+    else if (s.type === "ranking") renderRanking();
     else renderOutro();
     slideSelect.value = String(current);
     slideCounter.textContent = `${current + 1} / ${slides.length}`;
@@ -1073,5 +1176,10 @@
     }
   });
 
-  goTo(current);
+  if (params.get("frameclock") === "1") {
+    window.__startAtlasCapture = () => goTo(current);
+    stage.dataset.captureReady = "true";
+  } else {
+    goTo(current);
+  }
 })();

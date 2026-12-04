@@ -9,7 +9,7 @@ from fetch_university_history import ERAS, jobs
 from fetch_history_venues import REQUIRE_TITLE, jobs as venue_jobs
 from frontier_ranking import UNIVERSITY_SYSTEM_IDS
 from history_university_inputs import CUTOFF, FRONTIER, OUT, ROOT, read, save, scopes
-from institution_composite import title_matches
+from institution_composite import normalize
 from rank_frontier_release import RESEARCH_ONLY, exclusion_reason
 from refine_quant_institutions import CC_ZH
 from report_frontier_all import labels
@@ -18,6 +18,15 @@ RELEASE = ROOT/"scripts/cache_rankings/history_top8_all72.json"
 ERA_WEIGHTS = (.25,.25,.30,.20)
 HISTORY_SHARE = .90
 REGISTRY = OUT/"ror_v2.16.json"
+
+# The archived OpenAIRE organization record has a verified university name
+# but no identifier. Keep the separate Guangzhou university ID and mixed nodes.
+REVIEWED_ORGANIZATIONS = {
+    "pending_org_::31ecc957147e2cc757d7765f91b20265": (
+        "Hong Kong University of Science and Technology (香港科技大學)",
+        "https://ror.org/00q4vv597",
+    ),
+}
 
 
 class Identities:
@@ -58,8 +67,12 @@ class Identities:
 
     def slots(self, orgs):
         slots = set()
-        for org, _, rors, mags in orgs:
+        for org, name, rors, mags in orgs:
             ids = set(rors) if rors else {self.mag["I"+m] for m in mags if "I"+m in self.mag}
+            if not ids and org in REVIEWED_ORGANIZATIONS:
+                verified_name, ror = REVIEWED_ORGANIZATIONS[org]
+                if name == verified_name:
+                    ids.add(ror)
             mapped = {self.canonical(i) for i in ids}
             school = next(iter(mapped)) if len(mapped)==1 else None
             slots.add(school or org)
@@ -88,16 +101,85 @@ def mix(components):
     return result
 
 
+@lru_cache(maxsize=4096)
+def term_form(word):
+    if word.endswith("ies") and len(word) > 4:
+        return word[:-3] + "y"
+    if len(word) > 3 and word.endswith("s") and not word.endswith(("ss","ics","sis","gas")):
+        return word[:-1]
+    return word
+
+
+@lru_cache(maxsize=100000)
+def term_tokens(title):
+    return tuple(term_form(word) for word in normalize(title).split())
+
+
+def contiguous(tokens, phrase):
+    n = len(phrase)
+    return bool(n) and any(tokens[i:i+n] == phrase for i in range(len(tokens) - n + 1))
+
+
+RARE_TERMS = (("rare","earth"), ("lanthanide",), ("monazite",), ("bastnaesite",),
+              ("bastnasite",), ("neodymium",))
+RARE_PROCESS = frozenset(term_form(word) for word in (
+    "separation","extract","extraction","leaching","leach","flotation","beneficiation",
+    "metallurgy","recovery","recycling","processing","purification","hydrometallurgy",
+    "electrolysis","smelting","refining","precipitation","concentration","roasting",
+))
+REVIEW_NOTICE = re.compile(r"^(?:an? )?(?:(?:systematic|critical|comprehensive|scoping|narrative|literature) )?review (?:of|on|about|and)\s|^review[:：]|^(?:guest )?editorial\b",re.I)
+
+
+# Established names, historic spellings and unambiguous phrase reversals.
+# Each alias is confined to its field and query. It remains an ordered phrase.
+TITLE_ALIASES = {
+    ("ai-ml","machine learning"): ("extreme learning machine",),
+    ("astronomy","galaxy formation"): ("formation of galaxies", "formation of the galaxy"),
+    ("env-carbon","carbon capture"): ("carbon dioxide capture", "capture of carbon dioxide", "carbon dioxide sequestration"),
+    ("bioinformatics","protein structure prediction"): ("prediction of protein structure", "prediction of atomic level protein structure"),
+    ("robotics","robot control"): ("control of robots", "control of soft robots", "control of robot manipulators"),
+    ("mechanical-thermal","heat transfer"): ("heat and mass transfer", "heat mass and momentum transfer", "transfer of heat and mass"),
+    ("mechanical-thermal","turbulent convection"): ("turbulent gravitational convection", "turbulent natural convection"),
+    ("oncology","cancer therapy"): ("therapy of cancer", "cancer treatment", "treatment of cancer"),
+    ("climate-meteorology","climate change"): ("changes in climate", "changes in daily climate extremes"),
+    ("telecom-5g","wireless communication"): ("wireless infrared communications", "wireless optical communication"),
+    ("quantum-tech","quantum communication"): ("quantum direct communication", "quantum secure direct communication"),
+    ("cnc-machine-tools","machine tool"): ("computer numerically controlled machine", "numerically controlled machine tool"),
+}
+AMBIGUOUS_QUERY_CONTEXT = {
+    ("mathematics","functional analysis"): {"gene","genome","protein","promoter","transcript","cell","receptor"},
+    ("hpc","parallel processing"): {"stroop","psychology","cognitive","attention","visual perception"},
+}
+
+
+def relevant_title(title, term, slug):
+    tokens = term_tokens(title)
+    if slug == "rare-earths":
+        return any(contiguous(tokens, ref) for ref in RARE_TERMS) and not RARE_PROCESS.isdisjoint(tokens)
+    if slug == "drones-low-altitude" and term.lower() == "autonomous flight":
+        if not any(contiguous(tokens, term_tokens(aircraft)) for aircraft in
+                   ("UAV","unmanned aerial vehicle","drone","quadrotor","rotorcraft","multirotor","aerial robot","MAV")):
+            return False
+    context = AMBIGUOUS_QUERY_CONTEXT.get((slug, term.lower()), ())
+    if any(contiguous(tokens, term_tokens(word)) for word in context):
+        return False
+    aliases = TITLE_ALIASES.get((slug, term.lower()), ())
+    return any(contiguous(tokens, term_tokens(query)) for query in (term, *aliases))
+
+
 def compile_field(slug, field, inputs, identity, venues=()):
     papers = {}
     samples = defaultdict(set)
+    dropped = defaultdict(set)
+
     def include(record,branch,era,order):
         oid,doi,title,date,cites,orgs = record
         if not title or not date or not ERAS[era][0] <= date[:10] <= ERAS[era][1]:
             return
-        if exclusion_reason({"title":title,"doi":doi}):
-            return
         key = doi or oid
+        if exclusion_reason({"title":title,"doi":doi}) or REVIEW_NOTICE.search(title):
+            dropped["文献类型"].add(key)
+            return
         slots = identity.slots(orgs)
         if key not in papers:
             papers[key] = {"key":key,"id":oid,"doi":doi,"title":title,"date":date[:10],
@@ -114,15 +196,20 @@ def compile_field(slug, field, inputs, identity, venues=()):
             raise ValueError(f"Wrong snapshot: {path}")
         terms[branch].add(term)
         for record in source["works"]:
-            if record[2] and title_matches(record[2],term,slug):
+            title = record[2] or ""
+            if title and relevant_title(title,term,slug):
                 include(record,branch,era,order)
+            elif title:
+                dropped["未通过题名筛选"].add(record[1] or record[0])
     for _,branch,era,issn,path in venues:
         source = read(path)
         if source["issn"] != issn:
             raise ValueError(f"Wrong journal: {path}")
         for record in source["works"]:
-            if slug not in REQUIRE_TITLE or any(title_matches(record[2] or "",t,slug) for t in terms[branch]):
+            if slug not in REQUIRE_TITLE or any(relevant_title(record[2] or "",t,slug) for t in terms[branch]):
                 include(record,branch,era,"venue")
+            else:
+                dropped["专业刊题名不符"].add(record[1] or record[0])
     evidence = defaultdict(set)
     for key,paper in papers.items():
         for school in paper["slots"]:
@@ -143,12 +230,12 @@ def compile_field(slug, field, inputs, identity, venues=()):
             for order,w in (("relevance",.35),("citations",.45),("venue",.20)):
                 mass = Counter()
                 occ = Counter()
-                for key in samples[branch,era,order]:
+                for key in sorted(samples[branch,era,order]):
                     p = papers[key]
                     if not start <= p["date"] <= end or (order=="citations" and not p["citations"]):
                         continue
                     slots = p["slots"]
-                    for ror in slots:
+                    for ror in sorted(slots):
                         if ror in identity.registry:
                             observed.add(key)
                             mass[ror] += 1/len(slots)
@@ -181,7 +268,7 @@ def compile_field(slug, field, inputs, identity, venues=()):
         info = identity.registry[ror]
         en,zh = identity.label(ror)
         cc = info["cc"]
-        region = "中国台湾" if cc=="TW" else CC_ZH.get(cc,cc)
+        region = {"TW":"中国台湾","HK":"中","MO":"中"}.get(cc,CC_ZH.get(cc,cc))
         name = " ".join([en,zh]).strip()
         label = "中国台湾 · "+name if cc=="TW" else f"{name} ({region})"
         keys = evidence[ror]
@@ -199,6 +286,7 @@ def compile_field(slug, field, inputs, identity, venues=()):
     return {"slug":slug,"name":field_name(slug),"branches":[b[0] for b in field],"periods":ERAS,
             "eligible":len(ranked),"coverage":coverage,"era_support":support,
             "matched":len(papers),"linked":len(set.union(set(),*evidence.values())),
+            "excluded":{reason:len(keys.difference(papers)) for reason,keys in sorted(dropped.items())},
             "last_2026":max((p["date"] for p in papers.values() if p["date"].startswith("2026")),default=None),
             "top8":rows[:8],"rows":rows}
 

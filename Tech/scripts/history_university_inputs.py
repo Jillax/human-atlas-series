@@ -18,6 +18,10 @@ PERIODS = [("1950-01-01","1979-12-31"), ("1980-01-01","1999-12-31"),
            ("2000-01-01","2019-12-31"), ("2020-01-01",CUTOFF)]
 BASE = "type:article|conference-paper,is_retracted:false,primary_location.source.type:journal|conference"
 SPLIT = {
+    "hydrogen": [
+        ("氢能","primary_topic.id:T10811",'"hydrogen energy" OR "hydrogen production" OR "hydrogen storage" OR "water electrolysis" OR "water splitting"'),
+        ("地热能","primary_topic.id:T11225",'"geothermal energy" OR "geothermal reservoir" OR "geothermal power" OR "enhanced geothermal systems"'),
+        ("长时储能","primary_topic.id:T11690",'"long duration energy storage" OR "vanadium redox flow battery" OR "pumped hydro storage" OR "compressed air energy storage"')],
     "polar-water": [
         ("极地与冰冻圈","primary_topic.id:T10644",'"polar science" OR "Arctic" OR "Antarctic" OR "cryosphere"'),
         ("水资源工程","primary_topic.id:T10969|T13375",'"water resources" OR "water management"')],

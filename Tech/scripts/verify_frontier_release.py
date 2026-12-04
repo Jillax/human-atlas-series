@@ -5,7 +5,7 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from frontier_release_data import field_payload, load_release
+from frontier_release_data import RANK_FILE, field_payload, load_release
 from rank_frontier_release import FRAME_DIRS, FRAME_NAMES, ROOT, OUT, original_by_title, reconcile_byline
 from frontier_ranking import UNIVERSITY_SYSTEM_IDS, author_credit, identity_map, short_id
 
@@ -38,7 +38,7 @@ def supports(slug, selected):
 
 def verify():
     data = read(ROOT / "web" / "data" / "full_60_data.json")["fields"]
-    rankings = load_release(data)
+    rankings = load_release(data, path=RANK_FILE)
     assert len(data) == len(rankings) == 72
     ordered = defaultdict(list)
     with (OUT/"高校定榜_逐校与分项.csv").open(encoding="utf-8-sig", newline="") as file:

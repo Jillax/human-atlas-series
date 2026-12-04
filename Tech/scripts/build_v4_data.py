@@ -147,7 +147,7 @@ def load_science_cache(cache_dir: Path, cache_slugs: list[str]) -> tuple[int, di
     return total_sum, counts
 
 
-def build():
+def build(*, write_outputs=True):
     root = Path(__file__).resolve().parent.parent
     cache_dir = root / "web" / "data" / "cache_60"
 
@@ -198,6 +198,7 @@ def build():
     fields_out = []
     domain_color_map = dict(DOMAINS_V4)
     top1_counter = Counter()
+    country_scores = Counter()
     pattern_counter = Counter()
     domain_counter = Counter()
 
@@ -299,6 +300,7 @@ def build():
         comp_total = sum(comp_raw.values()) or 1.0
         comp_shares = {cc: (v / comp_total) * 100.0 for cc, v in comp_raw.items()}
         comp_sorted = sorted(comp_shares.items(), key=lambda x: x[1], reverse=True)
+        country_scores.update(comp_shares)
 
         # Map choropleth: extant sovereign nations only (never map dissolved USSR onto modern borders)
         extant_shares = {cc: sh for cc, sh in comp_shares.items() if cc not in HISTORICAL_CCS}
@@ -459,6 +461,12 @@ def build():
         for cc, cnt in top1_counter.most_common()
     ]
 
+    country_ranking = [
+        {"cc": cc, "name_zh": get_country_zh(cc), "rank": i,
+         "score": points, "avg_share": points / len(fields_out), "top1_count": top1_counter[cc]}
+        for i, (cc, points) in enumerate(sorted(country_scores.items(), key=lambda x: (-x[1], x[0])), 1)
+    ]
+
     output_obj = {
         "meta": {
             "version": "V4.0 Dual-Track Modern Tech History",
@@ -472,6 +480,7 @@ def build():
             "mvp_fields": len(fields_out),
             "domains": [{"name": d[0], "color": d[1], "count": domain_counter[d[0]]} for d in DOMAINS_V4],
             "leader_summary": leader_summary,
+            "country_ranking": country_ranking,
             "pattern_summary": dict(pattern_counter),
         },
         "intro_points": intro_points,
@@ -479,6 +488,8 @@ def build():
     }
 
     out_path = root / "web" / "data" / "full_60_data.json"
+    if not write_outputs:
+        return output_obj
     out_path.write_text(json.dumps(output_obj, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # Export full 60-field empirical methodology & formula audit report

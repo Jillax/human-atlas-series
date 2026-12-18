@@ -1,0 +1,41 @@
+/* English copy in the published Chinese dashboard. The stage geometry and animations come from styles.css. */
+html[lang="en"] .field-name-zh { font-size: 53px; letter-spacing: -.025em; }
+html[lang="en"] .field-domain-pill, html[lang="en"] .pattern-badge { font-size: 12px; letter-spacing: .01em; }
+html[lang="en"] .kpi-strip { flex-shrink: 0; }
+html[lang="en"] .kpi-label { font-size: 14px; letter-spacing: 0; }
+html[lang="en"] .kpi-sub { font-size: 12px; letter-spacing: 0; }
+html[lang="en"] .kpi-unit { font-size: 13px; }
+html[lang="en"] .kpi-block { min-width: 137px; }
+html[lang="en"] .milestones-title { font-size: 14px; letter-spacing: .01em; }
+html[lang="en"] .milestone-row { grid-template-columns: 57px 1fr; font-size: 13.6px; line-height: 1.16; }
+html[lang="en"] .ms-year { font-size: 13px; }
+html[lang="en"] .milestones-box { gap: 1px; }
+html[lang="en"] .narrative-text { font-size: 15px; line-height: 1.25; }
+html[lang="en"] .beacon-heading { font-size: 13px; letter-spacing: 0; }
+html[lang="en"] .beacon-rank-hint { font-size: 10px; letter-spacing: 0; }
+html[lang="en"] .beacon-cc { font-size: 10px; padding-inline: 4px; gap: 2px; white-space: nowrap; }
+html[lang="en"] .beacon-role, html[lang="en"] .beacon-fact { max-width: 57%; font-size: 11px; }
+html[lang="en"] .beacon-name { font-size: 12.8px; }
+html[lang="en"] .dt-label { letter-spacing: 0; font-size: 12px; }
+html[lang="en"] .dt-items { font-size: 12px; }
+html[lang="en"] .patent-title { font-size: 13px; letter-spacing: 0; }
+html[lang="en"] .patent-meta { font-size: 11.6px; letter-spacing: 0; }
+html[lang="en"] .legend-title, html[lang="en"] .mc-sub { letter-spacing: 0; }
+html[lang="en"] .map-hist-note { font-size: 10px; letter-spacing: 0; }
+html[lang="en"] .pie-cname { font-size: 12.5px; letter-spacing: 0; }
+html[lang="en"] .matrix-grid.cols-6 .m-name { white-space: normal; line-height: 1.07; letter-spacing: -.02em; }
+html[lang="en"] .matrix-grid.cols-6 .m-top { letter-spacing: 0; font-size: 9px; }
+html[lang="en"] .matrix-grid.cols-6 .m-val { font-size: 10.5px; letter-spacing: 0; }
+html[lang="en"] .intro-title { font-size: 74px; letter-spacing: -.017em; }
+html[lang="en"] .intro-funnel { font-size: 23px; }
+html[lang="en"] .intro-callout { font-size: 15px; }
+html[lang="en"] .outro-list { gap: 9px; line-height: 1.35; }
+html[lang="en"] .outro-card-title { min-height: 60px; }
+html[lang="en"] .outro-quote { font-size: 19px; }
+html[lang="en"] .ranking-title { font-size: 46px; letter-spacing: -.015em; }
+html[lang="en"] .footer-bar { font-size: 10.5px; letter-spacing: 0; }
+html[lang="en"] .narrative-text { width: 100%; font-size: 14px; line-height: 1.23; }
+html[lang="en"] .mc-row { grid-template-columns: 83px 1fr 43px; }
+html[lang="en"] .mc-name { font-size: 12px; }
+html[lang="en"] .outro-card-title { min-height: auto; }
+html[lang="en"] .intro-callout b { margin-right: .25em; }

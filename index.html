@@ -42,7 +42,7 @@
     .meta { font-size: .86rem; color: #e9bd81; margin-bottom: 6px; }
     .card-info { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; }
     .status { display: inline-block; font-size: .79rem; padding: 1px 8px; border: 1px solid currentColor; border-radius: 999px; }
-    .status-paused { color: #f2c278; background: #292417; }
+    .status-progress { color: #f2c278; background: #292417; }
     .status-published { color: #99ddbb; background: #152a24; }
     .status-note { color: var(--muted); margin-top: 4px; font-size: .9rem; }
     .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 17px; margin-top: auto; }
@@ -80,7 +80,7 @@
 
     <section id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">项目展厅</h2>
-      <p class="status-note">人文社科与中国产业两项图谱暂时搁置。两者的数据统计口径和可视化表现形式都还需调整，现有交互版仍可浏览。</p>
+      <p class="status-note">人文社科与中国产业图谱正在调整数据口径和表现形式，现有交互版可继续浏览。</p>
       <div class="grid">
         <article class="card" id="tech">
           <figure>
@@ -96,6 +96,7 @@
             <p>浏览各领域的全球份额、研究重镇、代表企业和技术里程碑，或直接查看全领域总表与国家和地区积分榜。</p>
             <div class="actions">
               <a class="action primary" href="./tech/">进入科技图谱</a>
+              <a class="action" href="./tech/en.html" lang="en">English version</a>
               <a class="action" href="./tech/?slide=73">领域总表</a>
               <a class="action" href="./tech/?slide=74">积分榜</a>
               <a class="action" href="./methodology.html#tech">科技权重</a>
@@ -111,7 +112,7 @@
           <div class="body">
             <div class="card-info">
             <span class="meta">1950–2026 · 153 领域学术地图 · 72 领域图谱</span>
-            <span class="status status-paused">已搁置</span>
+            <span class="status status-progress">施工中</span>
           </div>
             <h3>人类现代人文社科实力图谱</h3>
             <p>在学术地图中按学科群、学科组或领域探索研究分布，也可逐页浏览 72 领域图谱、领域总表和综合实力榜。</p>
@@ -131,7 +132,7 @@
           <div class="body">
             <div class="card-info">
             <span class="meta">8 大板块 · 60 个产业专题</span>
-            <span class="status status-paused">已搁置</span>
+            <span class="status status-progress">施工中</span>
           </div>
             <h3>中国各产业版图分布图谱</h3>
             <p>按产业查看省区分布、区域分工、产业集群、代表企业和发展里程碑。各页标注对应的统计指标与样本口径。</p>
@@ -176,7 +177,7 @@
     <section class="section changes" id="updates">
       <h2>版本动态</h2>
       <ul>
-        <li><time datetime="2026-12-18">2026-12-18</time>因数据口径和表现形式尚未确定，人文社科与中国产业图谱暂停更新。</li>
+        <li><time datetime="2026-12-18">2026-12-18</time>科技图谱新增英文交互版，覆盖全部 72 个领域。</li>
         <li><time datetime="2026-12-04">2026-12-04</time>项目展厅开放四个项目的交互页面，加权设计可从各项目卡片直达。</li>
         <li><time datetime="2026-12-04">2026-12-04</time>国会党团历史榜更新至 v3.0.9，校准国会茶党党团的历史评分。</li>
         <li><time datetime="2026-12-02">2026-12-02</time>科技图谱更新至 v5.4.11，包括跨年代高校榜和国家与地区积分榜。</li>

@@ -65,9 +65,9 @@
         "count": 5
       },
       {
-        "code": "BJ",
-        "name_zh": "北京",
-        "short_zh": "京",
+        "code": "SC",
+        "name_zh": "四川",
+        "short_zh": "川",
         "count": 4
       },
       {
@@ -83,9 +83,9 @@
         "count": 3
       },
       {
-        "code": "SC",
-        "name_zh": "四川",
-        "short_zh": "川",
+        "code": "BJ",
+        "name_zh": "北京",
+        "short_zh": "京",
         "count": 3
       }
     ]
@@ -14258,22 +14258,22 @@
         "license": "CC BY-SA 3.0",
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Li_River_8_hills_in_mist_near_Guilin.jpg/1280px-Li_River_8_hills_in_mist_near_Guilin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
       },
-      "pattern_label": "京沪澳样本营收居前",
-      "metric_label": "2024样本营收·现注册地及总部（35项）",
-      "source_ref": "东方财富年报数据及公司资料公开接口（采集2026-11-28，2024年报；上市日期不晚于2024-12-31）；本地逐企业凭据 scripts/parts/codex_representative_audit_2024.json。上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：A股二级行业=旅游及景区、酒店餐饮；香港加入香港上海大酒店；澳门加入金沙中国非博彩分部。 港为香港上海大酒店合并收入，包含住宅销售等非酒店收入；澳为金沙中国四类非博彩分部收入1734百万美元。包含零售餐饮，样本混合公司及相关分部。 https://datacenter-web.eastmoney.com/api/data/v1/get https://datacenter.eastmoney.com/securities/api/data/v1/get https://www.hkexnews.hk/listedco/listconews/sehk/2025/0326/2025032600392_c.pdf https://www.hshgroup.com/-/media/files/hsh/investors/financial-results/2024/hsh-website-announcement-english.pdf https://www.stats.gov.cn/sj/ndsj/2025/html/C18-09.jpg https://www.stats.gov.cn/sj/ndsj/2025/html/C28-23.jpg",
-      "source_status": "representative_listed_sample",
-      "metric_scope": "旅游酒店企业及分部",
-      "scope_note": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：A股二级行业=旅游及景区、酒店餐饮；香港加入香港上海大酒店；澳门加入金沙中国非博彩分部。 港为香港上海大酒店合并收入，包含住宅销售等非酒店收入；澳为金沙中国四类非博彩分部收入1734百万美元。包含零售餐饮，样本混合公司及相关分部。",
-      "sample_count": 35,
-      "sample_revenue_cny": 88953352648.85,
-      "sample_manifest": "scripts/parts/codex_representative_audit_2024.json",
+      "pattern_label": "川苏浙游客花费居前",
+      "metric_label": "2024年已公布游客花费·25省",
+      "source_ref": "2024年各省统计公报、文旅部门发布会及政府网站。采用各省2024年已公布的游客花费绝对额，优先使用国内旅游收入或国内游客花费；只公布旅游总花费、旅游总收入或全域旅游综合收入的省区用该公布额，并在逐省来源标明指标名。广东、广西、四川、云南按原文万亿元精度折算。分母是这25个省区的合计，不是全国居民国内出游总花费。山西、吉林、江西、湖北、贵州、宁夏未见可引用的2024年绝对额，不估测。灰色表示尚未列入，不等于产业为零。 四川17600亿元（国内游客总花费）https://www.sc.gov.cn/10462/10464/10797/2025/6/17/38044fcb835d46e9b8c64233f3f4bda7.shtml 江苏13170.9亿元（国内旅游收入）http://district.ce.cn/newarea/roll/202503/18/t20250318_39323529.shtml 浙江12376.4亿元（全域旅游综合收入）http://zj.news.cn/20250220/8044472e252948b28447bc62e17716ac/c.html 云南11400亿元（旅游总花费）https://www.yn.gov.cn/ztgg/zfgzbgjd/cyjd/bgsl/202501/t20250115_2915041.html 河北11148.3亿元（旅游总花费）http://district.ce.cn/newarea/roll/202504/14/t20250414_39343533.shtml 广东11000亿元（旅游总收入）https://www.gd.gov.cn/gdywdt/bmdt/content/post_4661279.html 山东10879.2亿元（国内旅游收入）http://district.ce.cn/newarea/roll/202503/25/t20250325_39330297.shtml 湖南10653.8亿元（国内外游客总花费）http://district.ce.cn/newarea/roll/202503/25/t20250325_39330080.shtml 河南10304.13亿元（旅游收入）https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/hn/202502/t20250211_958342.html 广西10200亿元（国内旅游收入（花费））http://district.ce.cn/newarea/roll/202504/07/t20250407_39339426.shtml 安徽9433亿元（国内旅游花费）http://ah.news.cn/20251211/1e32de2e86d84a71b25fad3a774f4bfa/c.html 福建8065.16亿元（国内游客旅游花费）http://district.ce.cn/newarea/roll/202503/18/t20250318_39323542.shtml 陕西7668亿元（旅游收入）https://www.shaanxi.gov.cn/xw/sxyw/202502/t20250205_3425053.html 北京6372.9亿元（国内旅游收入）http://district.ce.cn/newarea/roll/202503/20/t20250320_39325963.shtml 辽宁6325.2亿元（旅游收入）https://www.ln.gov.cn/web/spzb/2025nxwfbh/2025021214511333428/index.shtml 重庆5031.93亿元（国内游客花费）https://whlyw.cq.gov.cn/sjfb/202506/t20250617_14719822.html 上海4972.64亿元（国内旅游收入）http://district.ce.cn/newarea/roll/202503/25/t20250325_39330275.shtml 内蒙古4140亿元（国内旅游收入）http://district.ce.cn/newarea/roll/202504/07/t20250407_39339422.shtml 黑龙江3566.9亿元（国内游客旅游花费）http://district.ce.cn/newarea/roll/202506/t20250604_2315897.shtml 甘肃3452亿元（国内旅游综合收入）http://district.ce.cn/newarea/roll/202503/14/t20250314_39319726.shtml 新疆3274.69亿元（国内游客花费）https://www.xinjiang.gov.cn/xinjiang/tjgb/202503/f0578f74e4e04369af0ee82566586397.shtml 天津2930.98亿元（国内旅游收入）http://district.ce.cn/newarea/roll/202503/25/t20250325_39330283.shtml 海南2040.14亿元（游客总花费）http://district.ce.cn/newarea/roll/202503/14/t20250314_39319748.shtml 西藏735.17亿元（国内旅游花费）http://district.ce.cn/newarea/roll/202504/14/t20250414_39343497.shtml 青海515.65亿元（国内旅游收入）https://mp.weixin.qq.com/s/NiXeavm951stAUfywef_Fg",
+      "source_status": "representative_official",
+      "metric_scope": "已公布2024年游客花费的25个省区",
+      "scope_note": "采用各省2024年已公布的游客花费绝对额，优先使用国内旅游收入或国内游客花费；只公布旅游总花费、旅游总收入或全域旅游综合收入的省区用该公布额，并在逐省来源标明指标名。广东、广西、四川、云南按原文万亿元精度折算。分母是这25个省区的合计，不是全国居民国内出游总花费。山西、吉林、江西、湖北、贵州、宁夏未见可引用的2024年绝对额，不估测。灰色表示尚未列入，不等于产业为零。",
+      "sample_count": 25,
+      "sample_revenue_cny": 18725709000000.0,
+      "sample_manifest": "china/data/tourism_spend_2024.json",
       "composite_method": {
-        "type": "representative_sample",
-        "description": "上市样本份额=各地所选企业或明确分部2024营收之和/本项全部所选营收；非全行业全国份额。A股按采集时注册地，港澳按经营总部或主要经营地归集；合并营收包含异地、境外经营且可能存在上市母子公司重复。未出现的省份表示未观测到样本，不等于产业为零。 筛选：A股二级行业=旅游及景区、酒店餐饮；香港加入香港上海大酒店；澳门加入金沙中国非博彩分部。 港为香港上海大酒店合并收入，包含住宅销售等非酒店收入；澳为金沙中国四类非博彩分部收入1734百万美元。包含零售餐饮，样本混合公司及相关分部。"
+        "type": "representative_single_indicator",
+        "description": "分母为已公布具体数额的25个省区合计。山西、吉林、江西、湖北、贵州、宁夏的2024年公报或发布会没有给出可用的绝对额，不记入分母，地图留灰，不表示花费为零。港澳台不在这组省区口径内。各省指标名称不完全相同，见逐省来源。"
       },
-      "share_basis": "listed_company_sample_revenue",
+      "share_basis": "sum_of_observed_provinces",
       "unallocated_share": 0,
-      "narrative": "本图以旅游酒店企业及分部为代表性样本，按2026年11月采集时注册地或经营总部归集2024年营收。样本中北京、上海、澳门居前，前三地合计58.8%。企业跨省及境外收入仍归入注册地或总部，不能据此判断当地工厂产量。",
+      "narrative": "本图改用2024年各省已经公布的游客花费，不再使用旅游酒店上市公司的注册地营收。已列入25个省区，合计18.73万亿元；四川、江苏、浙江居前，前三地合计23.0%。山西、吉林、江西、湖北、贵州、宁夏没有可引用的绝对额，地图留灰，不表示当地没有旅游花费。各省指标名称不完全相同，广东、广西、四川、云南按原文的万亿元精度计入。分母只含已公布省区，不是全国居民国内出游总花费。",
       "milestones": [
         {
           "year": "1979",
@@ -14337,125 +14337,131 @@
         "北京环球度假区 (京)"
       ],
       "provinces": {
-        "430000": 116,
-        "440000": 484,
-        "510000": 160,
-        "610000": 281,
-        "460000": 73,
-        "450000": 49,
-        "530000": 154,
-        "420000": 161,
-        "110000": 2907,
-        "330000": 446,
-        "650000": 34,
-        "340000": 587,
-        "320000": 358,
-        "210000": 57,
-        "540000": 24,
-        "310000": 1581,
-        "220000": 84,
-        "810000": 1056,
-        "820000": 1388
+        "110000": 340,
+        "120000": 157,
+        "130000": 595,
+        "150000": 221,
+        "210000": 338,
+        "230000": 190,
+        "310000": 266,
+        "320000": 703,
+        "330000": 661,
+        "340000": 504,
+        "350000": 431,
+        "370000": 581,
+        "410000": 550,
+        "430000": 569,
+        "440000": 587,
+        "450000": 545,
+        "460000": 109,
+        "500000": 269,
+        "510000": 940,
+        "530000": 609,
+        "540000": 39,
+        "610000": 409,
+        "620000": 184,
+        "630000": 28,
+        "650000": 175
       },
       "bins": [
         [
           0,
-          100
+          184
         ],
         [
-          100,
-          300
+          184,
+          340
         ],
         [
-          300,
-          800
+          340,
+          569
         ],
         [
-          800,
-          1800
+          569,
+          609
         ],
         [
-          1800,
-          2960
+          609,
+          940
         ]
       ],
       "regions": {
-        "华东": 29.72,
-        "华南": 30.5,
-        "华北": 29.07,
-        "华中": 2.77,
-        "西南": 3.38,
-        "西北": 3.15,
-        "东北": 1.41
+        "华东": 31.46,
+        "华南": 12.41,
+        "华北": 13.13,
+        "华中": 11.19,
+        "西南": 18.57,
+        "西北": 7.96,
+        "东北": 5.28
       },
       "top5": [
         {
-          "code": "BJ",
-          "adcode": "110000",
-          "name_zh": "北京",
-          "short_zh": "京",
+          "code": "SC",
+          "adcode": "510000",
+          "name_zh": "四川",
+          "short_zh": "川",
+          "region": "西南",
+          "share": 9.4
+        },
+        {
+          "code": "JS",
+          "adcode": "320000",
+          "name_zh": "江苏",
+          "short_zh": "苏",
+          "region": "华东",
+          "share": 7.0
+        },
+        {
+          "code": "ZJ",
+          "adcode": "330000",
+          "name_zh": "浙江",
+          "short_zh": "浙",
+          "region": "华东",
+          "share": 6.6
+        },
+        {
+          "code": "YN",
+          "adcode": "530000",
+          "name_zh": "云南",
+          "short_zh": "云",
+          "region": "西南",
+          "share": 6.1
+        },
+        {
+          "code": "HE",
+          "adcode": "130000",
+          "name_zh": "河北",
+          "short_zh": "冀",
           "region": "华北",
-          "share": 29.1
-        },
-        {
-          "code": "SH",
-          "adcode": "310000",
-          "name_zh": "上海",
-          "short_zh": "沪",
-          "region": "华东",
-          "share": 15.8
-        },
-        {
-          "code": "MO",
-          "adcode": "820000",
-          "name_zh": "澳门",
-          "short_zh": "澳",
-          "region": "华南",
-          "share": 13.9
-        },
-        {
-          "code": "HK",
-          "adcode": "810000",
-          "name_zh": "香港",
-          "short_zh": "港",
-          "region": "华南",
-          "share": 10.6
-        },
-        {
-          "code": "AH",
-          "adcode": "340000",
-          "name_zh": "安徽",
-          "short_zh": "皖",
-          "region": "华东",
-          "share": 5.9
+          "share": 6.0
         }
       ],
       "others": {
         "share": 24.7
       },
       "kpis": {
-        "top_prov_code": "BJ",
-        "top_prov_short": "京",
-        "top_prov_zh": "北京",
-        "top_prov_share": 29.1,
+        "top_prov_code": "SC",
+        "top_prov_short": "川",
+        "top_prov_zh": "四川",
+        "top_prov_share": 9.4,
         "scale_kpi": {
-          "label": "样本营收合计",
-          "value": 889.53,
-          "unit": "亿元",
+          "label": "已公布省区合计",
+          "value": 18.73,
+          "unit": "万亿元",
           "is_float": true,
-          "decimals": 1,
-          "sub": "合并收入或明示分部；按注册地或总部归集"
+          "decimals": 2,
+          "sub": "2024年；25个已公布省区，不是全国总量"
         },
         "global_kpi": {
-          "label": "样本观察值",
-          "value": 35,
+          "label": "有值省份",
+          "value": 25,
           "unit": "个",
           "is_float": false,
           "decimals": 0,
-          "sub": "覆盖19个省级地区；非全行业"
+          "sub": "6个省区未公布绝对额"
         },
-        "top3_share": 58.8,
-        "major_players": 8
+        "top3_share": 23.0,
+        "major_players": 15
       }
     },
     {

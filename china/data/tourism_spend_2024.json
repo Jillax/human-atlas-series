@@ -1,0 +1,227 @@
+{
+  "field": "culture-tourism",
+  "year": 2024,
+  "unit": "亿元",
+  "denominator": "sum_of_published_provinces",
+  "total_cny_100m": 187257.09,
+  "included": [
+    {
+      "adcode": "110000",
+      "name": "北京",
+      "value": 6372.9,
+      "metric": "国内旅游收入",
+      "source": "2024年北京市国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202503/20/t20250320_39325963.shtml"
+    },
+    {
+      "adcode": "120000",
+      "name": "天津",
+      "value": 2930.98,
+      "metric": "国内旅游收入",
+      "source": "2024年天津市国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202503/25/t20250325_39330283.shtml"
+    },
+    {
+      "adcode": "130000",
+      "name": "河北",
+      "value": 11148.3,
+      "metric": "旅游总花费",
+      "source": "2024年河北省国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202504/14/t20250414_39343533.shtml"
+    },
+    {
+      "adcode": "150000",
+      "name": "内蒙古",
+      "value": 4140,
+      "metric": "国内旅游收入",
+      "source": "2024年内蒙古自治区国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202504/07/t20250407_39339422.shtml"
+    },
+    {
+      "adcode": "210000",
+      "name": "辽宁",
+      "value": 6325.2,
+      "metric": "旅游收入",
+      "source": "辽宁省文化和旅游厅2025年2月12日发布会实录",
+      "url": "https://www.ln.gov.cn/web/spzb/2025nxwfbh/2025021214511333428/index.shtml"
+    },
+    {
+      "adcode": "230000",
+      "name": "黑龙江",
+      "value": 3566.9,
+      "metric": "国内游客旅游花费",
+      "source": "2024年黑龙江省国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202506/t20250604_2315897.shtml"
+    },
+    {
+      "adcode": "310000",
+      "name": "上海",
+      "value": 4972.64,
+      "metric": "国内旅游收入",
+      "source": "2024年上海市国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202503/25/t20250325_39330275.shtml"
+    },
+    {
+      "adcode": "320000",
+      "name": "江苏",
+      "value": 13170.9,
+      "metric": "国内旅游收入",
+      "source": "2024年江苏省国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202503/18/t20250318_39323529.shtml"
+    },
+    {
+      "adcode": "330000",
+      "name": "浙江",
+      "value": 12376.4,
+      "metric": "全域旅游综合收入",
+      "source": "浙江日报转述省文化广电和旅游厅，新华网浙江2025-02-20",
+      "url": "http://zj.news.cn/20250220/8044472e252948b28447bc62e17716ac/c.html"
+    },
+    {
+      "adcode": "340000",
+      "name": "安徽",
+      "value": 9433,
+      "metric": "国内旅游花费",
+      "source": "安徽省文化和旅游厅厅长周明洁在省政府新闻办发布会的介绍，新华网2025-12-11",
+      "url": "http://ah.news.cn/20251211/1e32de2e86d84a71b25fad3a774f4bfa/c.html"
+    },
+    {
+      "adcode": "350000",
+      "name": "福建",
+      "value": 8065.16,
+      "metric": "国内游客旅游花费",
+      "source": "2024年福建省国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202503/18/t20250318_39323542.shtml"
+    },
+    {
+      "adcode": "370000",
+      "name": "山东",
+      "value": 10879.2,
+      "metric": "国内旅游收入",
+      "source": "2024年山东省国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202503/25/t20250325_39330297.shtml"
+    },
+    {
+      "adcode": "410000",
+      "name": "河南",
+      "value": 10304.13,
+      "metric": "旅游收入",
+      "source": "中国文化报，文化和旅游部转载，2025-02-11",
+      "url": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/hn/202502/t20250211_958342.html"
+    },
+    {
+      "adcode": "430000",
+      "name": "湖南",
+      "value": 10653.8,
+      "metric": "国内外游客总花费",
+      "source": "2024年湖南省国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202503/25/t20250325_39330080.shtml"
+    },
+    {
+      "adcode": "440000",
+      "name": "广东",
+      "value": 11000,
+      "metric": "旅游总收入",
+      "source": "广东省文化和旅游厅初步测算，广东省人民政府网站2025-01-26；原文为1.1万亿元",
+      "url": "https://www.gd.gov.cn/gdywdt/bmdt/content/post_4661279.html"
+    },
+    {
+      "adcode": "450000",
+      "name": "广西",
+      "value": 10200,
+      "metric": "国内旅游收入（花费）",
+      "source": "2024年广西壮族自治区国民经济和社会发展统计公报；原文为1.02万亿元",
+      "url": "http://district.ce.cn/newarea/roll/202504/07/t20250407_39339426.shtml"
+    },
+    {
+      "adcode": "460000",
+      "name": "海南",
+      "value": 2040.14,
+      "metric": "游客总花费",
+      "source": "2024年海南省国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202503/14/t20250314_39319748.shtml"
+    },
+    {
+      "adcode": "500000",
+      "name": "重庆",
+      "value": 5031.93,
+      "metric": "国内游客花费",
+      "source": "2024年重庆市旅游业统计公报",
+      "url": "https://whlyw.cq.gov.cn/sjfb/202506/t20250617_14719822.html"
+    },
+    {
+      "adcode": "510000",
+      "name": "四川",
+      "value": 17600,
+      "metric": "国内游客总花费",
+      "source": "四川省人民政府网站转载四川日报，省文化和旅游厅口径；原文为1.76万亿元",
+      "url": "https://www.sc.gov.cn/10462/10464/10797/2025/6/17/38044fcb835d46e9b8c64233f3f4bda7.shtml"
+    },
+    {
+      "adcode": "530000",
+      "name": "云南",
+      "value": 11400,
+      "metric": "旅游总花费",
+      "source": "云南省人民政府门户网站，来源云南省人民政府办公厅；原文为1.14万亿元",
+      "url": "https://www.yn.gov.cn/ztgg/zfgzbgjd/cyjd/bgsl/202501/t20250115_2915041.html"
+    },
+    {
+      "adcode": "540000",
+      "name": "西藏",
+      "value": 735.17,
+      "metric": "国内旅游花费",
+      "source": "2024年西藏自治区国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202504/14/t20250414_39343497.shtml"
+    },
+    {
+      "adcode": "610000",
+      "name": "陕西",
+      "value": 7668,
+      "metric": "旅游收入",
+      "source": "陕西省人民政府网站转载陕西日报，省文化和旅游厅；人民日报另述为国内游客总花费7668亿元",
+      "url": "https://www.shaanxi.gov.cn/xw/sxyw/202502/t20250205_3425053.html"
+    },
+    {
+      "adcode": "620000",
+      "name": "甘肃",
+      "value": 3452,
+      "metric": "国内旅游综合收入",
+      "source": "2024年甘肃省国民经济和社会发展统计公报",
+      "url": "http://district.ce.cn/newarea/roll/202503/14/t20250314_39319726.shtml"
+    },
+    {
+      "adcode": "630000",
+      "name": "青海",
+      "value": 515.65,
+      "metric": "国内旅游收入",
+      "source": "青海省2024年国民经济和社会发展统计公报全文转载",
+      "url": "https://mp.weixin.qq.com/s/NiXeavm951stAUfywef_Fg"
+    },
+    {
+      "adcode": "650000",
+      "name": "新疆",
+      "value": 3274.69,
+      "metric": "国内游客花费",
+      "source": "新疆维吾尔自治区2024年国民经济和社会发展统计公报",
+      "url": "https://www.xinjiang.gov.cn/xinjiang/tjgb/202503/f0578f74e4e04369af0ee82566586397.shtml"
+    }
+  ],
+  "unpublished_exact_value": [
+    "山西",
+    "吉林",
+    "江西",
+    "湖北",
+    "贵州",
+    "宁夏"
+  ],
+  "not_in_scope": [
+    "香港",
+    "澳门",
+    "台湾"
+  ],
+  "rejected_estimates": [
+    "贵州2024年旅游总花费只有增速13.3%，不用2023年1.46万亿元外推",
+    "江西2024年公报只有增速，不用2023年9668亿元外推",
+    "河南「超万亿元」不单独使用；已改用中国文化报10304.13亿元"
+  ]
+}
